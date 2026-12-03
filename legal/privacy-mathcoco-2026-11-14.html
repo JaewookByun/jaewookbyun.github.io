@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" translate="no" class="notranslate">
 <head>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
@@ -12,6 +12,7 @@
     </script>
     
     <meta charset="UTF-8">
+    <meta name="google" content="notranslate">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, follow">
     <title>개인정보 처리방침 - 매쓰고치 (MathCoco)</title>
@@ -238,7 +239,23 @@
             white-space: nowrap;
         }
         .archive-banner a:hover { background: #4834D4; }
-        </style>
+
+        html[lang="ko"] body {
+            font-family: 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+        html[lang="en"] body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+        html[lang="ja"] body {
+            font-family: 'Noto Sans JP', 'Hiragino Sans', 'Meiryo', sans-serif;
+        }
+        html[lang^="zh-Hant"] body {
+            font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+        }
+        html[lang^="zh-Hans"] body {
+            font-family: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+        }
+    </style>
 </head>
 <body>
 
@@ -267,7 +284,7 @@
         <!-- ======================================================= -->
         <!-- 1. 한국어 개인정보 처리방침 본문 (Korean) -->
         <!-- ======================================================= -->
-        <div id="content-ko" class="lang-content">
+        <div id="content-ko" class="lang-content" lang="ko">
             
             <div class="local-first-box">
                 <h4>🛡️ 개인정보 보호 및 아동 안심 3대 핵심 원칙</h4>
@@ -351,7 +368,7 @@
         <!-- ======================================================= -->
         <!-- 2. 영문 개인정보 처리방침 본문 (English) -->
         <!-- ======================================================= -->
-        <div id="content-en" class="lang-content hidden">
+        <div id="content-en" class="lang-content hidden" lang="en">
             
             <div class="local-first-box">
                 <h4>🛡️ Core Principles for Children's Privacy & Safety</h4>
@@ -435,7 +452,7 @@
         <!-- ======================================================= -->
         <!-- 3. 일본어 개인정보 처리방침 본문 (Japanese) -->
         <!-- ======================================================= -->
-        <div id="content-ja" class="lang-content hidden">
+        <div id="content-ja" class="lang-content hidden" lang="ja">
             
             <div class="local-first-box">
                 <h4>🛡️ 個人情報保護およびお子さまの安心に関する3大原則</h4>
@@ -519,7 +536,7 @@
         <!-- ======================================================= -->
         <!-- 4. 대만 번체 개인정보 처리방침 본문 (Traditional Chinese) -->
         <!-- ======================================================= -->
-        <div id="content-zh-tw" class="lang-content hidden">
+        <div id="content-zh-tw" class="lang-content hidden" lang="zh-Hant">
             
             <div class="local-first-box">
                 <h4>🛡️ 個人資料保護與兒童安心 3 大核心原則</h4>
@@ -603,7 +620,7 @@
         <!-- ======================================================= -->
         <!-- 5. 중국 간체 개인정보 처리방침 본문 (Simplified Chinese) -->
         <!-- ======================================================= -->
-        <div id="content-zh-cn" class="lang-content hidden">
+        <div id="content-zh-cn" class="lang-content hidden" lang="zh-Hans">
             
             <div class="local-first-box">
                 <h4>🛡️ 个人信息保护与儿童安心 3 大核心原则</h4>
