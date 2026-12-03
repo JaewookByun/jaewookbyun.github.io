@@ -210,7 +210,61 @@
             header { flex-direction: column; align-items: stretch; }
             .lang-switch { align-self: flex-start; }
         }
-    </style>
+
+        .version-bar {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            margin-top: 8px;
+        }
+        .version-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 3px 10px;
+            border-radius: 999px;
+            background: #EDE9FE;
+            color: #5B21B6;
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.01em;
+        }
+        .version-select {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: #475569;
+            background: #F8FAFC;
+            border: 1px solid #CBD5E1;
+            border-radius: 8px;
+            padding: 3px 10px;
+            cursor: pointer;
+        }
+        .version-history-box {
+            background-color: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: 12px;
+            padding: 18px 20px;
+            margin-top: 24px;
+            font-size: 0.9rem;
+        }
+        .version-history-box h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #1E293B;
+        }
+        .version-history-box ul {
+            margin-bottom: 0;
+            padding-left: 1.2rem;
+        }
+        .version-history-box a {
+            color: var(--brand-color);
+            font-weight: 700;
+            text-decoration: none;
+        }
+        .version-history-box a:hover { text-decoration: underline; }
+        </style>
 </head>
 <body>
 
@@ -220,7 +274,14 @@
         <header>
             <div class="header-title-area">
                 <h1 id="page-title">[매쓰고치] 개인정보 처리방침</h1>
-                <p class="date" id="page-date">시행일자: 2026년 8월 29일 | 최종 개정일: 2026년 11월 14일</p>
+                <p class="date" id="page-date">게시(개정)일: 2026년 12월 4일 | 최초 시행일: 2026년 8월 29일</p>
+                <div class="version-bar">
+                    <span class="version-pill">v2.0</span>
+                    <select id="version-select" class="version-select" aria-label="Policy Version" onchange="onVersionChange(this)">
+                        <option value="current" selected>v2.0 (2026-12-04 · 현재)</option>
+                        <option value="legal/privacy-mathcoco-2026-11-14.html">v1.1 (2026-11-14 · 이전 버전)</option>
+                    </select>
+                </div>
             </div>
             <div class="lang-switch">
                 <button class="lang-btn active" data-lang="ko" onclick="setLanguage('ko')">🇰🇷 한국어</button>
@@ -264,7 +325,8 @@
                 <p>앱의 모든 학습 활동 및 커스텀 데이터는 사용자 단말기 내부에서만 안전하게 처리됩니다.</p>
                 <ol>
                     <li><strong>부모 음성 녹음 및 사진 데이터:</strong> 퀴즈 정답 및 오답 시 아이를 격려하기 위해 보호자가 직접 등록한 음성 녹음 파일 및 셀프 카메라 사진은 오직 <strong>이용자의 기기 내부 샌드박스(Sandbox) 보안 영역에만 보관</strong>되며, 회사 서버나 외부로 절대 업로드되지 않습니다.</li>
-                    <li><strong>학습 진도 및 활동 데이터:</strong> 문제 풀이 기록, 화면 손글씨 연산 입력, 맞춤형 PDF 학습지 생성·인쇄 데이터, 획득한 과일 및 동물 파트너 성장 상태는 기기 로컬 스토리지 내부에서만 처리·저장되며, 앱 삭제 시 함께 영구히 파기됩니다.</li>
+                    <li><strong>다중 프로필 및 학습 활동 데이터:</strong> 프로필별 닉네임·이모지, 문제 풀이 기록, 화면 손글씨 연산 입력, 맞춤형 PDF 학습지 생성·인쇄 데이터, 획득한 과일 및 동물 파트너 성장 상태는 기기 로컬 스토리지 내부에서만 처리·저장되며, 앱 삭제 시 함께 영구히 파기됩니다.</li>
+                    <li><strong>블루투스(Bluetooth, 선택) 오프라인 스마트 공유:</strong> 가까운 기기 간 학습 기록(닉네임·이모지·퀴즈 성적 및 단원 진도)을 사용자의 명시적 동의하에 오프라인 로컬로 직접 전송하기 위해서만 사용됩니다. 프로필 사진·녹음된 음성·PIN 등 민감정보는 전송되지 않으며, 어떠한 데이터도 외부 서버로 전송·수집되지 않습니다.</li>
                 </ol>
             </section>
 
@@ -310,7 +372,15 @@
                     • 사업자 등록 구분: 통신판매업 신고 완료<br>
                     • 공식 문의 이메일: <a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a><br>
                     • 1:1 실시간 카카오톡 상담: <a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/sqj5v6Ki</a><br>
-                    • 시행일자: 2026년 8월 29일 (최종 개정일: 2026년 11월 14일)
+                    • 게시(개정)일: 2026년 12월 4일 (v2.0 · 최초 시행일: 2026년 8월 29일)
+                </div>
+                <div class="version-history-box">
+                    <h3>🗂️ 개정 이력 (Version History)</h3>
+                    <ul>
+                        <li><strong>v2.0 (2026년 12월 4일 · 현재):</strong> 블루투스(선택) 오프라인 스마트 공유 권한 안내 및 다중 프로필 로컬 데이터 처리 기준 추가</li>
+                        <li><strong>v1.1 (2026년 11월 14일):</strong> MathCoco 브랜드 통합 및 맞춤형 PDF 학습지 로컬 처리 명시 — <a href="legal/privacy-mathcoco-2026-11-14.html?lang=ko">이전 버전 보기</a></li>
+                        <li><strong>v1.0 (2026년 8월 29일):</strong> 최초 제정 및 시행</li>
+                    </ul>
                 </div>
             </section>
         </div>
@@ -348,7 +418,8 @@
                 <p>All learning progress and custom user data remain strictly localized on the user's device.</p>
                 <ol>
                     <li><strong>Parent Voice & Photo Recordings:</strong> Audio clips and selfie photos recorded by parents for quiz encouragement are stored exclusively in the device's sandboxed local storage. They are <strong>NEVER uploaded to external cloud servers</strong>.</li>
-                    <li><strong>Study Records & Learning Activities:</strong> Quiz progress, on-screen handwriting inputs, custom PDF worksheet generation and printing data, earned fruit counts, and companion evolution stages are processed and stored solely on your device and are permanently deleted upon App uninstallation.</li>
+                    <li><strong>Multi-Profile & Study Records:</strong> Profile display nicknames, emoji avatars, quiz progress, on-screen handwriting inputs, custom PDF worksheet generation and printing data, earned fruit counts, and companion growth stages are processed and stored solely on your device and are permanently deleted upon App uninstallation.</li>
+                    <li><strong>Bluetooth (Optional):</strong> Used solely for optional, local peer-to-peer transfer of non-sensitive quiz records (display nickname, emoji avatar, quiz scores, and unit progress) between nearby devices only with explicit user action. Sensitive media (photos, voice recordings, PINs) is excluded, and no data is sent to or collected by external servers.</li>
                 </ol>
             </section>
 
@@ -394,7 +465,15 @@
                     • Mail-Order Business Registration: Completed (Republic of Korea)<br>
                     • Support Email: <a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a><br>
                     • 1:1 Live KakaoTalk Chat: <a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/sqj5v6Ki</a><br>
-                    • Effective Date: August 29, 2026 (Last Updated: November 14, 2026)
+                    • Published / Last Updated: December 4, 2026 (v2.0 · Initial Effective Date: August 29, 2026)
+                </div>
+                <div class="version-history-box">
+                    <h3>🗂️ Version History</h3>
+                    <ul>
+                        <li><strong>v2.0 (December 4, 2026 · Current):</strong> Added optional Bluetooth offline peer-to-peer sharing disclosure and multi-profile on-device storage details.</li>
+                        <li><strong>v1.1 (November 14, 2026):</strong> Unified MathCoco branding and custom PDF local processing details — <a href="legal/privacy-mathcoco-2026-11-14.html?lang=en">View previous version</a></li>
+                        <li><strong>v1.0 (August 29, 2026):</strong> Initial publication.</li>
+                    </ul>
                 </div>
             </section>
         </div>
@@ -432,7 +511,8 @@
                 <p>本アプリのすべての学習履歴およびカスタムデータは、ユーザーのデバイス内部でのみ安全に処理されます。</p>
                 <ol>
                     <li><strong>保護者の録音音声および写真データ：</strong>クイズの正解・不正解時にお子さまを励ますために保護者が登録した応援ボイスや写真は、<strong>お使いのデバイス内部のサンドボックス（Sandbox）保護領域にのみ保管</strong>され、当社サーバーや外部へアップロードされることは一切ありません。</li>
-                    <li><strong>学習進捗および活動データ：</strong>問題解答や手書き筆算の入力、カスタムPDF問題プリントの作成・印刷データ、獲得したフルーツ、および相棒の成長状態はお使いのデバイス内でのみ処理・保存され、本アプリをアンインストール（削除）すると同時に永久に破棄されます。</li>
+                    <li><strong>マルチプロフィールおよび学習活動データ：</strong>プロフィールごとのニックネーム・絵文字アバター、問題解答や手書き筆算の入力、カスタムPDF問題プリントの作成・印刷データ、獲得したフルーツ、および相棒の成長状態はお使いのデバイス内でのみ処理・保存され、本アプリをアンインストール（削除）すると同時に永久に破棄されます。</li>
+                    <li><strong>Bluetooth（任意）オフライン・スマート共有：</strong>ユーザーの明示的な操作・同意のもと、近くのデバイス間で学習記録（表示ニックネーム・絵文字アバター・クイズ成績および単元進捗）をオフラインのローカル通信のみで直接転送する目的に限って使用されます。プロフィール写真・録音音声・PIN などの機微なデータは転送されず、外部サーバーへ送信・収集されることも一切ありません。</li>
                 </ol>
             </section>
 
@@ -478,7 +558,15 @@
                     • 通信販売業届出：届出済（大韓民国）<br>
                     • 公式サポートメール：<a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a><br>
                     • 1:1 カカオトーク相談：<a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/sqj5v6Ki</a><br>
-                    • 施行日：2026年8月29日（最終改定日：2026年11月14日）
+                    • 掲示（改定）日：2026年12月4日（v2.0・初回施行日：2026年8月29日）
+                </div>
+                <div class="version-history-box">
+                    <h3>🗂️ 改定履歴（Version History）</h3>
+                    <ul>
+                        <li><strong>v2.0（2026年12月4日・現在）：</strong>Bluetooth（任意）オフライン・スマート共有権限およびマルチプロフィールのローカル処理内容を追記</li>
+                        <li><strong>v1.1（2026年11月14日）：</strong>MathCoco ブランド統合およびカスタムPDFローカル処理を明記 — <a href="legal/privacy-mathcoco-2026-11-14.html?lang=ja">以前のバージョンを見る</a></li>
+                        <li><strong>v1.0（2026年8月29日）：</strong>初回制定・施行</li>
+                    </ul>
                 </div>
             </section>
         </div>
@@ -516,7 +604,8 @@
                 <p>本應用的所有學習活動與自訂資料均僅在使用者的裝置內部安全處理。</p>
                 <ol>
                     <li><strong>家長錄音與照片資料：</strong>家長為了在測驗答對或答錯時鼓勵孩子而親自錄製的語音檔案與自拍照片，僅<strong>儲存在使用者裝置內部的沙盒（Sandbox）安全區域</strong>，絕不會上傳至本公司伺服器或外部雲端。</li>
-                    <li><strong>學習進度與活動紀錄：</strong>答題紀錄、螢幕手寫演算輸入、客製化 PDF 學習單產生與列印資料、獲得的水果數量以及動物夥伴的進化狀態，均僅在本機端處理與儲存；當您從裝置上移除（解除安裝）本應用時，所有資料將一併永久刪除。</li>
+                    <li><strong>多組個人檔案與學習活動紀錄：</strong>各檔案之顯示暱稱與表情頭像、答題紀錄、螢幕手寫演算輸入、客製化 PDF 學習單產生與列印資料、獲得的水果數量以及動物夥伴的成長狀態，均僅在本機端處理與儲存；當您從裝置上移除（解除安裝）本應用時，所有資料將一併永久刪除。</li>
+                    <li><strong>藍牙（Bluetooth，選用）離線智慧分享：</strong>僅在使用者明確操作與同意下，用於在鄰近裝置間透過本機離線方式直接傳輸非敏感學習紀錄（顯示暱稱、表情符號頭像、測驗成績與單元進度）。不會傳輸個人照片、錄音檔或 PIN 碼等敏感資訊，且絕不向外部伺服器傳送或蒐集任何資料。</li>
                 </ol>
             </section>
 
@@ -562,7 +651,15 @@
                     • 營業登記類別：通訊販售業申報完成（大韓民國）<br>
                     • 官方客服信箱：<a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a><br>
                     • 1:1 即時 KakaoTalk 諮詢：<a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/sqj5v6Ki</a><br>
-                    • 生效日期：2026年8月29日（最後更新：2026年11月14日）
+                    • 發布（修訂）日期：2026年12月4日（v2.0・首次生效日：2026年8月29日）
+                </div>
+                <div class="version-history-box">
+                    <h3>🗂️ 修訂歷史（Version History）</h3>
+                    <ul>
+                        <li><strong>v2.0（2026年12月4日・目前版本）：</strong>新增藍牙（選用）離線智慧分享權限說明與多組檔案本機儲存規範</li>
+                        <li><strong>v1.1（2026年11月14日）：</strong>整合 MathCoco 品牌與客製化 PDF 本機處理說明 — <a href="legal/privacy-mathcoco-2026-11-14.html?lang=zh-tw">查看先前版本</a></li>
+                        <li><strong>v1.0（2026年8月29日）：</strong>首次發布生效</li>
+                    </ul>
                 </div>
             </section>
         </div>
@@ -600,7 +697,8 @@
                 <p>本应用的所有学习活动与自定义数据均仅在用户的设备内部安全处理。</p>
                 <ol>
                     <li><strong>家长录音与照片数据：</strong>家长为了在测验答对或答错时鼓励孩子而亲自录制的语音文件与自拍照片，仅<strong>存储在用户设备内部的沙盒（Sandbox）安全区域</strong>，绝不会上传至本公司服务器或外部云端。</li>
-                    <li><strong>学习进度与活动记录：</strong>答题记录、屏幕手写演算输入、定制化 PDF 练习卷生成与打印数据、获得的水果数量以及动物伙伴的进化状态，均仅在本地设备内处理与存储；当您从设备上卸载（删除）本应用时，所有数据将一并永久销毁。</li>
+                    <li><strong>多档案与学习活动记录：</strong>各档案的显示昵称与表情头像、答题记录、屏幕手写演算输入、定制化 PDF 练习卷生成与打印数据、获得的水果数量以及动物伙伴的成长状态，均仅在本地设备内处理与存储；当您从设备上卸载（删除）本应用时，所有数据将一并永久销毁。</li>
+                    <li><strong>蓝牙（Bluetooth，可选）离线智能共享：</strong>仅在用户明确操作并同意的情况下，用于在邻近设备间通过本地离线方式直接传输非敏感学习记录（显示昵称、表情头像、测验成绩与单元进度）。不包含个人照片、录音或 PIN 码等敏感信息，且绝不向外部服务器发送或收集任何数据。</li>
                 </ol>
             </section>
 
@@ -646,7 +744,15 @@
                     • 营业登记类别：通信销售业申报完成（大韩民国）<br>
                     • 官方客服邮箱：<a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a><br>
                     • 1:1 实时 KakaoTalk 咨询：<a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/sqj5v6Ki</a><br>
-                    • 生效日期：2026年8月29日（最后更新：2026年11月14日）
+                    • 发布（修订）日期：2026年12月4日（v2.0・首次生效日：2026年8月29日）
+                </div>
+                <div class="version-history-box">
+                    <h3>🗂️ 修订历史（Version History）</h3>
+                    <ul>
+                        <li><strong>v2.0（2026年12月4日・当前版本）：</strong>新增蓝牙（可选）离线智能共享权限说明与多档案本地存储规范</li>
+                        <li><strong>v1.1（2026年11月14日）：</strong>统一 MathCoco 品牌及定制化 PDF 本地处理说明 — <a href="legal/privacy-mathcoco-2026-11-14.html?lang=zh-cn">查看历史版本</a></li>
+                        <li><strong>v1.0（2026年8月29日）：</strong>首次发布生效</li>
+                    </ul>
                 </div>
             </section>
         </div>
@@ -662,38 +768,56 @@
     </footer>
 
     <script>
+        let currentLang = 'ko';
         const i18nMeta = {
             'ko': {
-                docTitle: '개인정보 처리방침 - 매쓰고치 (MathCoco)',
+                docTitle: '개인정보 처리방침 (v2.0) - 매쓰고치 (MathCoco)',
                 pageTitle: '[매쓰고치] 개인정보 처리방침',
-                pageDate: '시행일자: 2026년 8월 29일 | 최종 개정일: 2026년 11월 14일',
+                pageDate: '게시(개정)일: 2026년 12월 4일 | 최초 시행일: 2026년 8월 29일',
+                vCurrent: 'v2.0 (2026-12-04 · 현재)',
+                vPrev: 'v1.1 (2026-11-14 · 이전 버전)',
                 htmlLang: 'ko'
             },
             'en': {
-                docTitle: 'Privacy Policy - MathCoco',
+                docTitle: 'Privacy Policy (v2.0) - MathCoco',
                 pageTitle: '[MathCoco] Privacy Policy',
-                pageDate: 'Effective Date: August 29, 2026 | Last Updated: November 14, 2026',
+                pageDate: 'Published: December 4, 2026 | Initial Effective Date: August 29, 2026',
+                vCurrent: 'v2.0 (2026-12-04 · Current)',
+                vPrev: 'v1.1 (2026-11-14 · Previous)',
                 htmlLang: 'en'
             },
             'ja': {
-                docTitle: 'プライバシーポリシー - MathCoco（マスココ）',
+                docTitle: 'プライバシーポリシー (v2.0) - MathCoco（マスココ）',
                 pageTitle: '[MathCoco（マスココ）] プライバシーポリシー',
-                pageDate: '施行日：2026年8月29日 ｜ 最終改定日：2026年11月14日',
+                pageDate: '掲示(改定)日：2026年12月4日 ｜ 初回施行日：2026年8月29日',
+                vCurrent: 'v2.0 (2026-12-04・現在)',
+                vPrev: 'v1.1 (2026-11-14・旧版)',
                 htmlLang: 'ja'
             },
             'zh-tw': {
-                docTitle: '隱私權政策 - MathCoco',
+                docTitle: '隱私權政策 (v2.0) - MathCoco',
                 pageTitle: '[MathCoco] 隱私權政策',
-                pageDate: '生效日期：2026年8月29日 ｜ 最後更新：2026年11月14日',
+                pageDate: '發布(修訂)日期：2026年12月4日 ｜ 首次生效日：2026年8月29日',
+                vCurrent: 'v2.0 (2026-12-04・目前)',
+                vPrev: 'v1.1 (2026-11-14・舊版)',
                 htmlLang: 'zh-Hant'
             },
             'zh-cn': {
-                docTitle: '隐私政策 - MathCoco',
+                docTitle: '隐私政策 (v2.0) - MathCoco',
                 pageTitle: '[MathCoco] 隐私政策',
-                pageDate: '生效日期：2026年8月29日 ｜ 最后更新：2026年11月14日',
+                pageDate: '发布(修订)日期：2026年12月4日 ｜ 首次生效日：2026年8月29日',
+                vCurrent: 'v2.0 (2026-12-04・当前)',
+                vPrev: 'v1.1 (2026-11-14・旧版)',
                 htmlLang: 'zh-Hans'
             }
         };
+
+        function onVersionChange(selectEl) {
+            const val = selectEl.value;
+            if (val && val !== 'current') {
+                window.location.href = val + '?lang=' + encodeURIComponent(currentLang);
+            }
+        }
 
         function setLanguage(lang) {
             const targetLang = i18nMeta[lang] ? lang : 'ko';
@@ -711,7 +835,13 @@
             document.title = meta.docTitle;
             document.documentElement.lang = meta.htmlLang;
             document.getElementById('page-title').textContent = meta.pageTitle;
+            currentLang = targetLang;
             document.getElementById('page-date').textContent = meta.pageDate;
+            const vs = document.getElementById('version-select');
+            if (vs && vs.options.length >= 2) {
+                vs.options[0].textContent = meta.vCurrent;
+                vs.options[1].textContent = meta.vPrev;
+            }
 
             document.querySelectorAll('.lang-btn').forEach(btn => {
                 if (btn.getAttribute('data-lang') === targetLang) {

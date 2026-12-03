@@ -234,7 +234,61 @@
             header { flex-direction: column; align-items: stretch; }
             .lang-switch { align-self: flex-start; }
         }
-    </style>
+
+        .version-bar {
+            display: inline-flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 8px;
+            margin-top: 8px;
+        }
+        .version-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 3px 10px;
+            border-radius: 999px;
+            background: #EDE9FE;
+            color: #5B21B6;
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.01em;
+        }
+        .version-select {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: #475569;
+            background: #F8FAFC;
+            border: 1px solid #CBD5E1;
+            border-radius: 8px;
+            padding: 3px 10px;
+            cursor: pointer;
+        }
+        .version-history-box {
+            background-color: #F8FAFC;
+            border: 1px solid #E2E8F0;
+            border-radius: 12px;
+            padding: 18px 20px;
+            margin-top: 24px;
+            font-size: 0.9rem;
+        }
+        .version-history-box h3 {
+            margin-top: 0;
+            margin-bottom: 10px;
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #1E293B;
+        }
+        .version-history-box ul {
+            margin-bottom: 0;
+            padding-left: 1.2rem;
+        }
+        .version-history-box a {
+            color: var(--brand-color);
+            font-weight: 700;
+            text-decoration: none;
+        }
+        .version-history-box a:hover { text-decoration: underline; }
+        </style>
 </head>
 <body>
 
@@ -244,7 +298,14 @@
         <header>
             <div class="header-title-area">
                 <h1 id="page-title">[매쓰고치] 서비스 이용약관</h1>
-                <p class="date" id="page-date">시행일자: 2026년 8월 29일 | 최종 개정일: 2026년 11월 14일</p>
+                <p class="date" id="page-date">게시(개정)일: 2026년 12월 4일 | 최초 시행일: 2026년 8월 29일</p>
+                <div class="version-bar">
+                    <span class="version-pill">v2.0</span>
+                    <select id="version-select" class="version-select" aria-label="Terms Version" onchange="onVersionChange(this)">
+                        <option value="current" selected>v2.0 (2026-12-04 · 현재)</option>
+                        <option value="legal/terms-mathcoco-2026-11-14.html">v1.1 (2026-11-14 · 이전 버전)</option>
+                    </select>
+                </div>
             </div>
             <div class="lang-switch">
                 <button class="lang-btn active" data-lang="ko" onclick="setLanguage('ko')">🇰🇷 한국어</button>
@@ -280,7 +341,7 @@
             <section>
                 <h2>제 2 조 (용어의 정의 및 서비스 주체)</h2>
                 <ol>
-                    <li><strong>"서비스"</strong>란 회사가 앱을 통해 제공하는 아동 교육용 시계 읽기, 시간 계산·연산 학습, 손글씨 기반 사칙연산 퀴즈, 맞춤형 PDF 학습지·풀이집 생성 및 인쇄, 2048 수학 퍼즐, 동물 파트너 육성, 부모 커스텀 음성/사진 응원 기능 및 향후 추가되는 모든 학습 콘텐츠를 의미합니다.</li>
+                    <li><strong>"서비스"</strong>란 회사가 앱을 통해 제공하는 아동 교육용 시계 읽기, 시간 계산·달력·3D 천문대 원리 학습, 시각 교구(CPA) 및 손글씨 기반 사칙연산 퀴즈, 맞춤형 PDF 학습지·풀이집 생성 및 인쇄, 2048 수학 퍼즐, 다중 프로필 및 동물 파트너 육성, 부모 커스텀 음성/사진 응원 기능, 근거리 기기 간 블루투스(Bluetooth) 오프라인 학습 기록 공유 기능 및 향후 추가되는 모든 학습 콘텐츠를 의미합니다.</li>
                     <li><strong>"회원"</strong>이란 본 약관에 동의하고 서비스를 이용하는 법정대리인(부모 등 보호자) 및 아동을 의미합니다.</li>
                     <li><strong>"구독"</strong>이란 정기 결제를 통해 회사가 제공하는 모든 프리미엄 학습 콘텐츠를 제한 없이 이용할 수 있는 권한을 의미합니다.</li>
                 </ol>
@@ -299,7 +360,7 @@
                 <h2>제 4 조 (구독 요금 및 결제)</h2>
                 <ol>
                     <li>구독 결제는 구매 확인 시 이용자의 <strong>Apple ID (App Store) 또는 Google Play 계정</strong>으로 청구됩니다.</li>
-                    <li><strong>(무료 체험 프로모션)</strong> 7일 무료 체험 프로모션이 제공되는 경우, 무료 체험 기간 종료 최소 24시간 전에 취소하지 않으면 정규 월간 구독 요금이 자동으로 청구됩니다.</li>
+                    <li><strong>(정기 구독 플랜 및 무료 체험)</strong> 회사는 월간 구독 또는 연간 구독 등 다양한 정기 구독 플랜을 제공할 수 있습니다. 7일 무료 체험 프로모션이 제공되는 경우, 무료 체험 기간 종료 최소 24시간 전에 취소하지 않으면 이용자가 선택한 정기 구독 플랜(월간 또는 연간)의 정규 요금이 자동으로 청구됩니다.</li>
                     <li><strong>(자동 갱신)</strong> 구독은 현재 구독 기간 만료 최소 24시간 전에 자동 갱신을 해제하지 않으면 동일한 가격 및 기간으로 자동 갱신됩니다.</li>
                     <li>결제 금액, 청구 통화 및 청구 주기는 결제 시 앱 내 화면 및 앱 스토어 결제 승인 창에 명시된 금액과 조건(해당 지역 세금 포함)에 따릅니다.</li>
                 </ol>
@@ -337,6 +398,7 @@
                     <li><strong>(불가항력 및 시스템 오류)</strong> 회사는 천재지변, 기기 고장, OS 오류 등 불가항력적인 사유로 인한 서비스 일시 중단에 대해 책임을 지지 않습니다.</li>
                     <li><strong>(앱 업데이트 및 로컬 데이터 면책)</strong> 본 앱은 개인정보 보호를 위한 로컬 온디바이스(On-Device) 저장 방식으로 동작합니다. 서비스 기능 개선 및 콘텐츠 추가를 위한 <strong>앱 업데이트, 데이터베이스 구조 변경(Schema Migration), 기기 변경 또는 앱 삭제로 인한 로컬 데이터(학습 기록, 파트너 성장 데이터, 부모 커스텀 음성·사진)의 소실 및 초기화</strong>에 대하여 회사의 고의 또는 중대한 과실이 없는 한 회사는 일체의 복구 책임을 부담하지 않습니다.</li>
                     <li><strong>(보호자의 지도·감독 및 전적인 관리 책임)</strong> 본 앱은 아동용 교육 콘텐츠로서, <strong>아동의 이용 여부, 이용 시간, 사용 빈도 및 학습 환경에 대한 관리와 지도는 전적으로 법정대리인(보호자)의 자율적인 판단과 책임하에 이루어집니다.</strong> 보호자의 지도·감독 소홀이나 방치로 인해 발생한 과도한 기기 사용, 과몰입 등 제반 문제에 대해 회사는 일체의 책임을 지지 않습니다.</li>
+                    <li><strong>(오프라인 블루투스 공유 면책)</strong> 근거리 기기 간 블루투스(Bluetooth) 오프라인 공유 기능은 사용자의 명시적 동의 및 기기 환경에 따라 동작하는 선택적 편의 기능이며, 무선 간섭·기기 호환성·OS 권한 설정 등으로 인한 전송 지연 또는 실패에 대해 회사는 책임을 지지 않습니다.</li>
                     <li><strong>(유료 구독 권한의 영구 보존)</strong> 제2항의 로컬 데이터 소실과 무관하게 회원의 <strong>유료 구독 자격 및 결제 내역은 Apple ID 또는 Google 계정에 안전하게 귀속</strong>되어, 앱 재설치 또는 업데이트 후에도 [구매 복원]을 통해 정상적으로 복구 및 유지됩니다.</li>
                 </ol>
             </section>
@@ -350,7 +412,15 @@
                     • 사업자 등록 구분: 통신판매업 신고 완료<br>
                     • 대표자 문의 이메일: <a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a><br>
                     • 실시간 1:1 카카오톡 상담: <a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/sqj5v6Ki</a><br>
-                    • 시행일자: 2026년 8월 29일 (최종 개정일: 2026년 11월 14일)
+                    • 게시(개정)일: 2026년 12월 4일 (v2.0 · 최초 시행일: 2026년 8월 29일)
+                </div>
+                <div class="version-history-box">
+                    <h3>🗂️ 개정 이력 (Version History)</h3>
+                    <ul>
+                        <li><strong>v2.0 (2026년 12월 4일 · 현재):</strong> 2.0 서비스 범위(달력·3D 천문대·시각 교구 CPA·다중 프로필·블루투스 오프라인 공유) 및 월간·연간 구독 플랜 안내 반영</li>
+                        <li><strong>v1.1 (2026년 11월 14일):</strong> MathCoco 브랜드 통합 및 맞춤형 PDF 학습지·시간 계산 기능 반영 — <a href="legal/terms-mathcoco-2026-11-14.html?lang=ko">이전 버전 보기</a></li>
+                        <li><strong>v1.0 (2026년 8월 29일):</strong> 최초 제정 및 시행</li>
+                    </ul>
                 </div>
             </section>
         </div>
@@ -380,7 +450,7 @@
             <section>
                 <h2>2. Services & Subscriptions</h2>
                 <ol>
-                    <li><strong>"Service"</strong> refers to interactive clock reading, elapsed time & time math lessons, handwritten 4-operation math quizzes, custom printable PDF worksheets & answer keys, 2048 math puzzles, companion growth systems, parent-customized encouragement media, and all future educational features provided through the App.</li>
+                    <li><strong>"Service"</strong> refers to interactive clock reading, time & calendar math with 3D Observatory exploration, visual CPA and handwritten 4-operation math quizzes, custom printable PDF worksheets & answer keys, 2048 math puzzles, multi-profile companion growth systems, parent-customized encouragement media, optional offline Bluetooth peer-to-peer quiz record sharing, and all future educational features provided through the App.</li>
                     <li><strong>"Subscription"</strong> grants unlimited, uninterrupted access to all current and upcoming educational modules ("MathCoco Premium") during the active billing period.</li>
                 </ol>
             </section>
@@ -398,7 +468,7 @@
                 <h2>4. Billing, Free Trial & Auto-Renewal</h2>
                 <ol>
                     <li>Payment will be charged to your <strong>Apple ID or Google Play account</strong> upon confirmation of purchase.</li>
-                    <li><strong>(Free Trial)</strong> If a 7-day free trial is offered, it will automatically renew to a paid monthly subscription unless canceled at least 24 hours before the trial ends.</li>
+                    <li><strong>(Subscription Plans & Free Trial)</strong> The Company may offer multiple recurring subscription plans, such as Monthly or Annual plans. If a 7-day free trial is offered, it will automatically renew to your selected paid subscription plan (Monthly or Annual) unless canceled at least 24 hours before the trial ends.</li>
                     <li><strong>(Auto-Renewal)</strong> Subscriptions automatically renew unless auto-renew is turned off at least 24 hours before the end of the current billing cycle.</li>
                     <li>Subscription prices, currencies, and billing terms are determined by the amounts displayed on the in-app purchase screen and App Store / Google Play confirmation sheet.</li>
                 </ol>
@@ -433,6 +503,7 @@
                     <li><strong>(Force Majeure)</strong> The Company shall not be liable for service interruptions caused by natural disasters, hardware failures, or operating system anomalies.</li>
                     <li><strong>(App Updates & Local Storage)</strong> Operating on an on-device local storage principle, the Company assumes no liability for the loss or reset of local study records, companion progress, or custom parent recordings resulting from <strong>app updates, database schema migrations, device changes, or app uninstallation</strong>, except in cases of intentional misconduct or gross negligence.</li>
                     <li><strong>(Parental Guidance & Discretion)</strong> The App is an educational tool intended to be used <strong>under the sole discretion, supervision, and active guidance of a parent or legal guardian.</strong> The determination of appropriate screen time, usage duration, and usage environment rests entirely with the guardian. The Company assumes no responsibility or liability for excessive screen time or unsupervised use by children.</li>
+                    <li><strong>(Offline Bluetooth Sharing)</strong> Optional local peer-to-peer Bluetooth sharing operates solely upon explicit user action and depends on nearby wireless conditions, device compatibility, and OS permission settings. The Company is not liable for transfer interruptions or failures caused by local hardware or wireless environments.</li>
                     <li><strong>(Subscription Entitlements)</strong> Regardless of local data status, all <strong>active subscription entitlements remain permanently associated with your Apple ID or Google account</strong> and can be restored at any time via the [Restore Purchases] feature.</li>
                 </ol>
             </section>
@@ -446,7 +517,15 @@
                     • Mail-Order Business Registration: Completed (Republic of Korea)<br>
                     • Support Email: <a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a><br>
                     • 1:1 Live KakaoTalk Chat: <a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/sqj5v6Ki</a><br>
-                    • Effective Date: August 29, 2026 (Last Updated: November 14, 2026)
+                    • Published / Last Updated: December 4, 2026 (v2.0 · Initial Effective Date: August 29, 2026)
+                </div>
+                <div class="version-history-box">
+                    <h3>🗂️ Version History</h3>
+                    <ul>
+                        <li><strong>v2.0 (December 4, 2026 · Current):</strong> Updated service scope (calendar, 3D Observatory, visual CPA, multi-profile, optional offline Bluetooth sharing) and Monthly/Annual subscription plan terms.</li>
+                        <li><strong>v1.1 (November 14, 2026):</strong> Unified MathCoco branding and custom PDF/time math terms — <a href="legal/terms-mathcoco-2026-11-14.html?lang=en">View previous version</a></li>
+                        <li><strong>v1.0 (August 29, 2026):</strong> Initial publication.</li>
+                    </ul>
                 </div>
             </section>
         </div>
@@ -476,7 +555,7 @@
             <section>
                 <h2>第2条（用語の定義およびサービス内容）</h2>
                 <ol>
-                    <li><strong>「サービス」</strong>とは、当社が本アプリを通じて提供する時計の読み方・時間の計算学習、手書き筆算による四則計算クイズ、カスタムPDF問題プリント・解答集の作成・印刷、2048パズル、相棒（ペット）育成、保護者の応援ボイス・写真機能、および今後追加されるすべての学習コンテンツを意味します。</li>
+                    <li><strong>「サービス」</strong>とは、当社が本アプリを通じて提供する時計の読み方・時間やカレンダー・3D天文台による原理学習、視覚教材（CPA）および手書き筆算による四則計算クイズ、カスタムPDF問題プリント・解答集の作成・印刷、2048パズル、マルチプロフィールおよび相棒（ペット）育成、保護者の応援ボイス・写真機能、近くのデバイス間のBluetoothオフライン学習記録共有機能、および今後追加されるすべての学習コンテンツを意味します。</li>
                     <li><strong>「会員」</strong>とは、本規約に同意の上でサービスを利用する法定代理人（保護者）およびお子さまを意味します。</li>
                     <li><strong>「サブスクリプション」</strong>とは、定期決済を通じて、当社が提供するすべてのプレミアム学習コンテンツを制限なく利用できる権限を意味します。</li>
                 </ol>
@@ -495,7 +574,7 @@
                 <h2>第4条（サブスクリプション料金および決済）</h2>
                 <ol>
                     <li>サブスクリプションの決済は、購入確認時に利用者の<strong>Apple ID（App Store）または Google Play アカウント</strong>に請求されます。</li>
-                    <li><strong>（無料トライアル）</strong>7日間の無料トライアルが提供される場合、トライアル期間終了の少なくとも24時間前にキャンセルしない限り、通常の月額サブスクリプション料金が自動的に請求されます。</li>
+                    <li><strong>（サブスクリプションプランおよび無料トライアル）</strong>当社は、月額プランや年額プランなどの定期サブスクリプションプランを提供する場合があります。7日間の無料トライアルが提供される場合、トライアル期間終了の少なくとも24時間前にキャンセルしない限り、選択した定期サブスクリプションプラン（月額または年額）の通常料金が自動的に請求されます。</li>
                     <li><strong>（自動更新）</strong>サブスクリプションは、現在の購読期間終了の少なくとも24時間前に自動更新をオフにしない限り、同一の価格および期間で自動的に更新されます。</li>
                     <li>決済金額、請求通貨、および請求サイクルは、決済時にアプリ内画面およびApp Store／Google Playの決済確認画面に表示される金額と条件（該当地域の税金を含む）に従います。</li>
                 </ol>
@@ -533,6 +612,7 @@
                     <li><strong>（不可抗力およびシステムエラー）</strong>当社は、天災地変、デバイスの故障、OSの不具合など不可抗力的な事由によるサービスの一時中断について責任を負いません。</li>
                     <li><strong>（アプリアップデートおよびローカルデータに関する免責）</strong>本アプリは個人情報保護のため、デバイス内（オンデバイス）保存方式で動作します。機能改善やコンテンツ追加に伴う<strong>アプリのアップデート、データベース構造の変更（スキーママイグレーション）、機種変更、またはアプリのアンインストール（削除）によって生じたローカルデータ（学習履歴、相棒の育成データ、保護者の録音音声・写真）の消失および初期化</strong>について、当社の故意または重過失がない限り、当社は一切の復旧責任を負いません。</li>
                     <li><strong>（保護者の指導・監督および管理責任）</strong>本アプリはお子さま向けの教育コンテンツであり、<strong>お子さまの利用有無、利用時間、利用頻度、および学習環境の管理・指導は、すべて法定代理人（保護者）の自主的な判断と責任のもとで行われるものとします。</strong>保護者の指導・監督の不足や放置によって生じた過度なデバイス使用や使いすぎ等の諸問題について、当社は一切の責任を負いません。</li>
+                    <li><strong>（オフラインBluetooth共有に関する免責）</strong>近くのデバイス間のBluetoothオフライン共有機能は、ユーザーの明示的な同意およびデバイス環境に応じて動作する任意の機能であり、無線干渉・端末互換性・OS権限設定等に起因する転送の遅延や失敗について、当社は責任を負いません。</li>
                     <li><strong>（有料サブスクリプション権限の永続的保持）</strong>第2項のローカルデータの消失にかかわらず、会員の<strong>有料サブスクリプション資格および決済履歴はApple IDまたはGoogleアカウントに安全に紐付けられており</strong>、アプリの再インストールやアップデート後も［購入の復元］機能を通じて正常に復元・維持されます。</li>
                 </ol>
             </section>
@@ -546,7 +626,15 @@
                     • 通信販売業届出：届出済（大韓民国）<br>
                     • 公式サポートメール：<a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a><br>
                     • 1:1 カカオトーク相談：<a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/sqj5v6Ki</a><br>
-                    • 施行日：2026年8月29日（最終改定日：2026年11月14日）
+                    • 掲示（改定）日：2026年12月4日（v2.0・初回施行日：2026年8月29日）
+                </div>
+                <div class="version-history-box">
+                    <h3>🗂️ 改定履歴（Version History）</h3>
+                    <ul>
+                        <li><strong>v2.0（2026年12月4日・現在）：</strong>2.0サービス範囲（カレンダー・3D天文台・視覚教材CPA・マルチプロフィール・Bluetoothオフライン共有）および月額・年額プラン規定を反映</li>
+                        <li><strong>v1.1（2026年11月14日）：</strong>MathCoco ブランド統合およびカスタムPDF・時間計算機能を反映 — <a href="legal/terms-mathcoco-2026-11-14.html?lang=ja">以前のバージョンを見る</a></li>
+                        <li><strong>v1.0（2026年8月29日）：</strong>初回制定・施行</li>
+                    </ul>
                 </div>
             </section>
         </div>
@@ -576,7 +664,7 @@
             <section>
                 <h2>第 2 條（名詞定義與服務內容）</h2>
                 <ol>
-                    <li><strong>「服務」</strong>係指本公司透過本應用所提供之兒童認識時鐘、時間的計算與時鐘運算、螢幕手寫四則直式測驗、客製化 PDF 學習單與解答卷列印、2048 數學拼圖、動物夥伴養成、家長自訂語音／照片加油功能，以及未來持續擴充之所有學習內容。</li>
+                    <li><strong>「服務」</strong>係指本公司透過本應用所提供之兒童認識時鐘、時間計算與日曆及 3D 天文台原理探索、視覺化教具（CPA）與螢幕手寫四則直式測驗、客製化 PDF 學習單與解答卷列印、2048 數學拼圖、多組個人檔案與動物夥伴養成、家長自訂語音／照片加油功能、鄰近裝置間藍牙（Bluetooth）離線學習紀錄分享功能，以及未來持續擴充之所有學習內容。</li>
                     <li><strong>「會員」</strong>係指同意本條款並使用本服務之法定代理人（父母或監護人）及孩童。</li>
                     <li><strong>「訂閱」</strong>係指透過定期付款，於有效期間內無限制使用本公司所提供之所有進階學習內容的權限。</li>
                 </ol>
@@ -595,7 +683,7 @@
                 <h2>第 4 條（訂閱費用與付款）</h2>
                 <ol>
                     <li>訂閱費用將於確認購買時，透過使用者的 <strong>Apple ID（App Store）或 Google Play 帳戶</strong>進行扣款。</li>
-                    <li><strong>（免費試用優惠）</strong>若提供 7 天免費試用，除非在免費試用期結束至少 24 小時前取消訂閱，否則系統將自動轉為正式月費訂閱並進行扣款。</li>
+                    <li><strong>（訂閱方案與免費試用優惠）</strong>本公司得提供月費或年費等不同週期之定期訂閱方案。若提供 7 天免費試用，除非在免費試用期結束至少 24 小時前取消訂閱，否則系統將自動轉為您所選擇之正式訂閱方案（月費或年費）並進行扣款。</li>
                     <li><strong>（自動續訂）</strong>除非在當期訂閱期間屆滿至少 24 小時前關閉自動續訂功能，否則訂閱將以相同價格與週期自動續訂。</li>
                     <li>實際付款金額、計價幣別與扣款週期，皆以購買時應用內畫面及 App Store／Google Play 付款確認視窗所顯示之金額與條件（含當地稅金）為準。</li>
                 </ol>
@@ -633,6 +721,7 @@
                     <li><strong>（不可抗力與系統異常）</strong>因天災、裝置故障、作業系統異常等不可抗力事由所導致之服務暫時中斷，本公司不負賠償責任。</li>
                     <li><strong>（應用更新與本機資料免責）</strong>本應用採用保護隱私之本機端（On-Device）儲存方式運作。除本公司有故意或重大過失外，因改善服務功能或新增內容所進行之<strong>應用程式更新、資料庫結構變更（Schema Migration）、更換裝置或移除應用程式，進而導致本機資料（學習紀錄、夥伴養成進度、家長自訂語音與照片）遺失或重置</strong>，本公司概不負資料復原之責任。</li>
                     <li><strong>（家長之指導監督與管理責任）</strong>本應用為兒童教育內容，<strong>孩童是否使用、使用時間長短、使用頻率及學習環境之管理與指導，完全由法定代理人（家長或監護人）自主判斷並負起完全責任。</strong>因家長疏於指導監督或放任不管而導致之過度使用裝置或沉迷等問題，本公司概不負責。</li>
+                    <li><strong>（離線藍牙分享免責）</strong>鄰近裝置間之藍牙（Bluetooth）離線分享功能係依使用者明確同意與裝置環境運作之選用功能，因無線干擾、裝置相容性或作業系統權限設定所導致之傳輸延遲或失敗，本公司不負賠償責任。</li>
                     <li><strong>（付費訂閱權限之永久保留）</strong>無論第 2 項之本機資料是否遺失，會員的<strong>付費訂閱資格與購買紀錄均安全綁定於您的 Apple ID 或 Google 帳戶中</strong>，重新安裝或更新應用程式後，皆可透過「恢復購買」功能正常復原並繼續使用。</li>
                 </ol>
             </section>
@@ -646,7 +735,15 @@
                     • 營業登記類別：通訊販售業申報完成（大韓民國）<br>
                     • 官方客服信箱：<a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a><br>
                     • 1:1 即時 KakaoTalk 諮詢：<a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/sqj5v6Ki</a><br>
-                    • 生效日期：2026年8月29日（最後更新：2026年11月14日）
+                    • 發布（修訂）日期：2026年12月4日（v2.0・首次生效日：2026年8月29日）
+                </div>
+                <div class="version-history-box">
+                    <h3>🗂️ 修訂歷史（Version History）</h3>
+                    <ul>
+                        <li><strong>v2.0（2026年12月4日・目前版本）：</strong>新增 2.0 服務內容（日曆、3D 天文台、視覺教具 CPA、多組檔案、離線藍牙分享）與月費／年費訂閱方案條款</li>
+                        <li><strong>v1.1（2026年11月14日）：</strong>整合 MathCoco 品牌與客製化 PDF、時間計算功能條款 — <a href="legal/terms-mathcoco-2026-11-14.html?lang=zh-tw">查看先前版本</a></li>
+                        <li><strong>v1.0（2026年8月29日）：</strong>首次發布生效</li>
+                    </ul>
                 </div>
             </section>
         </div>
@@ -676,7 +773,7 @@
             <section>
                 <h2>第 2 条（术语定义与服务内容）</h2>
                 <ol>
-                    <li><strong>“服务”</strong>是指本公司通过本应用提供的儿童认识钟表、时间的计算与时钟运算、屏幕手写四则竖式测验、定制化 PDF 练习卷与详解集打印、2048 数字拼图、动物伙伴养成、家长自定义语音／照片加油功能，以及未来持续新增的所有学习内容。</li>
+                    <li><strong>“服务”</strong>是指本公司通过本应用提供的儿童认识钟表、时间计算与日历及 3D 天文台原理探索、可视化教具（CPA）与屏幕手写四则竖式测验、定制化 PDF 练习卷与详解集打印、2048 数字拼图、多档案与动物伙伴养成、家长自定义语音／照片加油功能、邻近设备间蓝牙（Bluetooth）离线学习记录共享功能，以及未来持续新增的所有学习内容。</li>
                     <li><strong>“会员”</strong>是指同意本条款并使用本服务的法定代理人（父母等监护人）及儿童。</li>
                     <li><strong>“订阅”</strong>是指通过定期付款，在有效期内无限制使用本公司提供的所有高级学习内容的权限。</li>
                 </ol>
@@ -695,7 +792,7 @@
                 <h2>第 4 条（订阅费用与付款）</h2>
                 <ol>
                     <li>订阅费用将在确认购买时，从用户的 <strong>Apple ID（App Store）或 Google Play 账户</strong>中扣除。</li>
-                    <li><strong>（免费试用优惠）</strong>若提供 7 天免费试用，除非在免费试用期结束至少 24 小时前取消订阅，否则系统将自动转为正式月度订阅并扣取费用。</li>
+                    <li><strong>（订阅方案与免费试用优惠）</strong>本公司可提供月度或年度等不同周期的定期订阅方案。若提供 7 天免费试用，除非在免费试用期结束至少 24 小时前取消订阅，否则系统将自动为您所选择的正式订阅方案（月度或年度）扣取费用。</li>
                     <li><strong>（自动续订）</strong>除非在当前订阅期届满至少 24 小时前关闭自动续订功能，否则订阅将以相同的价格和周期自动续订。</li>
                     <li>实际付款金额、计价币种与扣款周期，均以购买时应用内界面及 App Store／Google Play 付款确认弹窗所显示的金额与条件（含当地税费）为准。</li>
                 </ol>
@@ -733,6 +830,7 @@
                     <li><strong>（不可抗力与系统异常）</strong>因自然灾害、设备故障、操作系统异常等不可抗力原因导致的服务暂时中断，本公司不承担赔偿责任。</li>
                     <li><strong>（应用更新与本地数据免责）</strong>本应用采用保护隐私的设备本地（On-Device）存储方式运行。除非本公司存在故意或重大过失，否则因优化服务功能或新增内容而进行的<strong>应用更新、数据库结构变更（Schema Migration）、更换设备或卸载（删除）应用，进而导致本地数据（学习记录、伙伴养成进度、家长自定义语音与照片）丢失或重置</strong>，本公司概不承担任何恢复责任。</li>
                     <li><strong>（家长的指导监督与全面管理责任）</strong>本应用为儿童教育内容，<strong>儿童是否使用、使用时长、使用频率及学习环境的管理与指导，完全由法定代理人（家长或监护人）自主判断并承担全部责任。</strong>因家长疏于指导监督或放任不管而导致的过度使用设备、沉迷等一切问题，本公司概不负责。</li>
+                    <li><strong>（离线蓝牙共享免责）</strong>邻近设备间的蓝牙（Bluetooth）离线共享功能是基于用户明确同意及设备环境运行的可选便利功能，因无线干扰、设备兼容性或操作系统权限设置导致的传输延迟或失败，本公司不承担责任。</li>
                     <li><strong>（付费订阅权限的永久保留）</strong>无论第 2 款所述的本地数据是否丢失，会员的<strong>付费订阅资格与购买记录均安全绑定在您的 Apple ID 或 Google 账户名下</strong>，在重新安装或更新应用后，均可通过“恢复购买”功能正常恢复并继续使用。</li>
                 </ol>
             </section>
@@ -746,7 +844,15 @@
                     • 营业登记类别：通信销售业申报完成（大韩民国）<br>
                     • 官方客服邮箱：<a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a><br>
                     • 1:1 实时 KakaoTalk 咨询：<a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/sqj5v6Ki</a><br>
-                    • 生效日期：2026年8月29日（最后更新：2026年11月14日）
+                    • 发布（修订）日期：2026年12月4日（v2.0・首次生效日：2026年8月29日）
+                </div>
+                <div class="version-history-box">
+                    <h3>🗂️ 修订历史（Version History）</h3>
+                    <ul>
+                        <li><strong>v2.0（2026年12月4日・当前版本）：</strong>更新 2.0 服务范围（日历、3D 天文台、可视化教具 CPA、多档案、离线蓝牙共享）及月度／年度订阅方案条款</li>
+                        <li><strong>v1.1（2026年11月14日）：</strong>统一 MathCoco 品牌及定制化 PDF、时间计算功能条款 — <a href="legal/terms-mathcoco-2026-11-14.html?lang=zh-cn">查看历史版本</a></li>
+                        <li><strong>v1.0（2026年8月29日）：</strong>首次发布生效</li>
+                    </ul>
                 </div>
             </section>
         </div>
@@ -762,38 +868,56 @@
     </footer>
 
     <script>
+        let currentLang = 'ko';
         const i18nMeta = {
             'ko': {
-                docTitle: '서비스 이용약관 - 매쓰고치 (MathCoco)',
+                docTitle: '서비스 이용약관 (v2.0) - 매쓰고치 (MathCoco)',
                 pageTitle: '[매쓰고치] 서비스 이용약관',
-                pageDate: '시행일자: 2026년 8월 29일 | 최종 개정일: 2026년 11월 14일',
+                pageDate: '게시(개정)일: 2026년 12월 4일 | 최초 시행일: 2026년 8월 29일',
+                vCurrent: 'v2.0 (2026-12-04 · 현재)',
+                vPrev: 'v1.1 (2026-11-14 · 이전 버전)',
                 htmlLang: 'ko'
             },
             'en': {
-                docTitle: 'Terms of Use (EULA) - MathCoco',
+                docTitle: 'Terms of Use (v2.0) - MathCoco',
                 pageTitle: '[MathCoco] Terms of Use (EULA)',
-                pageDate: 'Effective Date: August 29, 2026 | Last Updated: November 14, 2026',
+                pageDate: 'Published: December 4, 2026 | Initial Effective Date: August 29, 2026',
+                vCurrent: 'v2.0 (2026-12-04 · Current)',
+                vPrev: 'v1.1 (2026-11-14 · Previous)',
                 htmlLang: 'en'
             },
             'ja': {
-                docTitle: 'サービス利用規約 - MathCoco（マスココ）',
+                docTitle: 'サービス利用規約 (v2.0) - MathCoco（マスココ）',
                 pageTitle: '[MathCoco（マスココ）] サービス利用規約',
-                pageDate: '施行日：2026年8月29日 ｜ 最終改定日：2026年11月14日',
+                pageDate: '掲示(改定)日：2026年12月4日 ｜ 初回施行日：2026年8月29日',
+                vCurrent: 'v2.0 (2026-12-04・現在)',
+                vPrev: 'v1.1 (2026-11-14・旧版)',
                 htmlLang: 'ja'
             },
             'zh-tw': {
-                docTitle: '服務條款 - MathCoco',
+                docTitle: '服務條款 (v2.0) - MathCoco',
                 pageTitle: '[MathCoco] 服務條款',
-                pageDate: '生效日期：2026年8月29日 ｜ 最後更新：2026年11月14日',
+                pageDate: '發布(修訂)日期：2026年12月4日 ｜ 首次生效日：2026年8月29日',
+                vCurrent: 'v2.0 (2026-12-04・目前)',
+                vPrev: 'v1.1 (2026-11-14・舊版)',
                 htmlLang: 'zh-Hant'
             },
             'zh-cn': {
-                docTitle: '服务条款 - MathCoco',
+                docTitle: '服务条款 (v2.0) - MathCoco',
                 pageTitle: '[MathCoco] 服务条款',
-                pageDate: '生效日期：2026年8月29日 ｜ 最后更新：2026年11月14日',
+                pageDate: '发布(修订)日期：2026年12月4日 ｜ 首次生效日：2026年8月29日',
+                vCurrent: 'v2.0 (2026-12-04・当前)',
+                vPrev: 'v1.1 (2026-11-14・旧版)',
                 htmlLang: 'zh-Hans'
             }
         };
+
+        function onVersionChange(selectEl) {
+            const val = selectEl.value;
+            if (val && val !== 'current') {
+                window.location.href = val + '?lang=' + encodeURIComponent(currentLang);
+            }
+        }
 
         function setLanguage(lang) {
             const targetLang = i18nMeta[lang] ? lang : 'ko';
@@ -811,7 +935,13 @@
             document.title = meta.docTitle;
             document.documentElement.lang = meta.htmlLang;
             document.getElementById('page-title').textContent = meta.pageTitle;
+            currentLang = targetLang;
             document.getElementById('page-date').textContent = meta.pageDate;
+            const vs = document.getElementById('version-select');
+            if (vs && vs.options.length >= 2) {
+                vs.options[0].textContent = meta.vCurrent;
+                vs.options[1].textContent = meta.vPrev;
+            }
 
             document.querySelectorAll('.lang-btn').forEach(btn => {
                 if (btn.getAttribute('data-lang') === targetLang) {
