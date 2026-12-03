@@ -3,16 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>매쓰고치 (Mathgotchi) - 스토어 이동 중...</title>
-    
+    <title>매쓰고치 (MathCoco) - 스토어 이동 중...</title>
+    <link rel="icon" href="mathcoco/icon-192.png" type="image/png">
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="mathcoco/icon-512.png">
+
     <!-- SNS 공유 시 깔끔하게 노출되는 Open Graph 태그 -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.chronolaboratory.com/go.html">
-    <meta property="og:title" content="매쓰고치 - 우리아이 첫 수학·시계 공부방">
-    <meta property="og:description" content="바늘을 직접 돌리는 시계 탐험과 손글씨 세로셈 연산! App Store & Google Play 무료 체험">
-    <meta property="og:image" content="https://www.chronolaboratory.com/mathgotchi/icon_1024_white.png">
+    <meta property="og:title" content="매쓰고치 (MathCoco) - 우리아이 첫 시계 & 수학 공부방">
+    <meta property="og:description" content="바늘을 직접 돌리는 시계 탐험과 손글씨 세로셈 연산, 무제한 PDF 학습지! App Store & Google Play 무료 체험">
+    <meta property="og:image" content="https://www.chronolaboratory.com/mathcoco/hero_kr.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://www.chronolaboratory.com/mathcoco/hero_kr.jpeg">
 
-    <!-- 1. Google Analytics (GA4: G-DCW9DPCM02) 연동 -->
+    <!-- Google Analytics (GA4: G-DCW9DPCM02) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -22,33 +27,28 @@
 
         (function() {
             var ua = navigator.userAgent || navigator.vendor || window.opera;
-            var isIOS = (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) || 
+            var isIOS = (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) ||
                         (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
             var isAndroid = /android/i.test(ua);
 
-            // 유입될 때 붙어온 UTM 꼬리표(?utm_source=...)를 가져옴
-            var queryParams = window.location.search; // 예: ?utm_source=instagram&utm_medium=cpc
-            var defaultAndroidUtm = "?utm_source=smart_link&utm_medium=redirect&utm_campaign=mathgotchi";
+            var queryParams = window.location.search || "";
+            var defaultReferrer = "utm_source=smart_link&utm_medium=redirect&utm_campaign=mathcoco";
 
             var targetPlatform = "web_pc";
             var targetUrl = "https://www.chronolaboratory.com/index-kr.html" + queryParams;
 
-            // 기기별 분기 및 UTM 파라미터 안전 결합 (충돌 원천 차단)
             if (isIOS) {
                 targetPlatform = "ios_appstore";
-                targetUrl = "https://apps.apple.com/us/app/mathgotchi-early-math-time/id6806621843";
+                targetUrl = "https://apps.apple.com/kr/app/id6806621843";
             } else if (isAndroid) {
                 targetPlatform = "android_playstore";
                 var playStoreBase = "https://play.google.com/store/apps/details?id=com.chronolab.wooagong";
-                
-                if (queryParams) {
-                    // 유입된 쿼리스트링이 ?로 시작하므로 앞의 ?를 &로 바꿔서 결합
-                    var cleanParams = queryParams.startsWith('?') ? queryParams.substring(1) : queryParams;
-                    targetUrl = playStoreBase + "&" + cleanParams;
-                } else {
-                    targetUrl = playStoreBase + defaultAndroidUtm;
-                }
+                var cleanParams = queryParams.startsWith('?') ? queryParams.substring(1) : queryParams;
+                var referrerPayload = cleanParams || defaultReferrer;
+                targetUrl = playStoreBase + "&referrer=" + encodeURIComponent(referrerPayload);
             }
+
+            window.__mathcocoTargetUrl = targetUrl;
 
             var redirected = false;
             function doRedirect() {
@@ -58,10 +58,9 @@
                 }
             }
 
-            // 안전장치: 네트워크 지연 시 최대 0.6초 뒤 강제 스토어 이동
+            // 네트워크 지연 시 최대 0.6초 뒤 강제 이동
             setTimeout(doRedirect, 600);
 
-            // GA4에 플랫폼 유입 로그를 기록한 직후 리다이렉트 실행
             gtag('event', 'store_redirect', {
                 'destination_platform': targetPlatform,
                 'destination_url': targetUrl,
@@ -73,48 +72,62 @@
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-            background-color: #F8FAFC;
-            color: #334155;
+            background-color: #FBF9F5;
+            color: #2D3436;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
             height: 100vh;
             margin: 0;
+            padding: 20px;
             text-align: center;
         }
+        .app-icon {
+            width: 68px;
+            height: 68px;
+            border-radius: 18px;
+            box-shadow: 0 8px 20px rgba(108, 92, 231, 0.22);
+            margin-bottom: 18px;
+        }
         .loader {
-            width: 40px;
-            height: 40px;
+            width: 34px;
+            height: 34px;
             border: 4px solid #E2E8F0;
             border-top: 4px solid #6C5CE7;
             border-radius: 50%;
             animation: spin 0.8s linear infinite;
-            margin-bottom: 16px;
+            margin-bottom: 14px;
         }
         @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
         .manual-btn {
             display: inline-block;
-            margin-top: 24px;
-            padding: 10px 20px;
+            margin-top: 22px;
+            padding: 11px 22px;
             background-color: #6C5CE7;
             color: #FFFFFF;
             text-decoration: none;
-            border-radius: 20px;
-            font-size: 13px;
+            border-radius: 24px;
+            font-size: 14px;
             font-weight: 700;
-            box-shadow: 0 4px 12px rgba(108, 92, 231, 0.25);
+            box-shadow: 0 4px 12px rgba(108, 92, 231, 0.28);
         }
     </style>
 </head>
 <body>
+    <img src="mathcoco/icon-192.png" alt="매쓰고치 (MathCoco)" class="app-icon">
     <div class="loader"></div>
-    <div style="font-weight: 700; font-size: 16px;">매쓰고치 스토어로 이동 중입니다...</div>
+    <div style="font-weight: 800; font-size: 16px;">매쓰고치 (MathCoco) 스토어로 이동 중입니다...</div>
     <div style="font-size: 13px; color: #64748B; margin-top: 6px;">잠시만 기다려 주세요.</div>
-    
-    <!-- 인앱 브라우저 등의 이유로 자동 이동이 지연될 때 수동으로 누를 수 있는 안전장치 버튼 -->
-    <a href="https://www.chronolaboratory.com/index-kr.html" class="manual-btn" onclick="window.location.reload(); return false;">
+
+    <!-- 인앱 브라우저 등에서 자동 이동이 막힐 때 목적지 스토어 또는 홈페이지로 직접 이동 -->
+    <a id="manual-link" href="https://www.chronolaboratory.com/index-kr.html" class="manual-btn">
         페이지가 안 넘어가면 여기를 누르세요
     </a>
+    <script>
+        if (window.__mathcocoTargetUrl) {
+            document.getElementById('manual-link').href = window.__mathcocoTargetUrl;
+        }
+    </script>
 </body>
 </html>
