@@ -213,32 +213,81 @@
     <!-- 网页互动体验专区 (WASM) -->
     <section id="web-taste-section" class="web-taste-section">
         <div class="container">
-            <div class="web-taste-card" data-aos="fade-up">
-                <div class="web-taste-emblem" aria-hidden="true">
-                    <img src="demo/addition-lv1/composeResources/wooagong.webapp.generated.resources/drawable/icon_cray_plus_speed_quiz.webp" alt="加法 第1阶段">
-                    <span class="web-taste-live-dot"></span>
-                </div>
-                <div class="web-taste-body">
-                    <div class="web-taste-eyebrow">
-                        ✨ 免安装免登录 • MathCoco 网页互动体验
+            <div class="web-taste-stack">
+                <!-- 1. 3D 迷你天文台 1 分钟体验 -->
+                <div class="web-taste-card web-taste-card-cosmic" data-aos="fade-up">
+                    <div class="web-taste-emblem" aria-hidden="true">
+                        <svg width="58" height="58" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <radialGradient id="obsEarthCn" cx="35%" cy="32%" r="68%">
+                                    <stop offset="0%" stop-color="#38BDF8"/>
+                                    <stop offset="55%" stop-color="#0284C7"/>
+                                    <stop offset="100%" stop-color="#1E3A8A"/>
+                                </radialGradient>
+                            </defs>
+                            <ellipse cx="32" cy="34" rx="28" ry="11" transform="rotate(-18 32 34)" stroke="#7DD3FC" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
+                            <circle cx="31" cy="33" r="18" fill="url(#obsEarthCn)"/>
+                            <path d="M23 23C27 21 31 23 30 27C29 31 24 31 22 35C20 38 17 36 17 32C17 28 19 25 23 23Z" fill="#34D399" fill-opacity="0.9"/>
+                            <path d="M35 28C39 27 44 30 43 35C42 39 37 42 34 39C32 36 32 30 35 28Z" fill="#10B981" fill-opacity="0.88"/>
+                            <circle cx="51" cy="22" r="5.2" fill="#FEF08A"/>
+                            <circle cx="52.6" cy="21.4" r="4.6" fill="#0F172A" fill-opacity="0.42"/>
+                            <circle cx="13" cy="17" r="1.6" fill="#FEF08A"/>
+                            <circle cx="50" cy="46" r="1.4" fill="#BAE6FD"/>
+                        </svg>
+                        <span class="web-taste-live-dot"></span>
                     </div>
-                    <h2 class="web-taste-title">加法 第1阶段 · 自动播放立即体验</h2>
-                    <p class="web-taste-desc">
-                        题目出现时大声说出答案，立即在浏览器体验 16 款动态视觉教具、原音朗读与屏幕手写！
-                    </p>
-                    <div class="web-taste-chips">
-                        <span class="web-taste-chip">🎨 16 款视觉教具</span>
-                        <span class="web-taste-chip">🔊 5 语原音朗读</span>
-                        <span class="web-taste-chip">✏️ 屏幕直接手写</span>
-                        <span class="web-taste-chip">⚡ 随机 10 题</span>
+                    <div class="web-taste-body">
+                        <div class="web-taste-eyebrow">
+                            🌌 NEW · v2.0 抢先预览 • 免安装 3D 宇宙网页体验
+                        </div>
+                        <h2 class="web-taste-title">3D 迷你天文台 · 1 分钟宇宙体验</h2>
+                        <p class="web-taste-desc">
+                            360° 旋转探索地球与月球、实时观看月相与太阳系八大行星公转，30 秒后更会自动从卫星 HD 变身为哑光黏土风格！
+                        </p>
+                        <div class="web-taste-chips">
+                            <span class="web-taste-chip">🌍 地球・月球 360°</span>
+                            <span class="web-taste-chip">◎ 寻找 Coco</span>
+                            <span class="web-taste-chip">🪐 太阳系 1x~3x 播放</span>
+                            <span class="web-taste-chip">🎨 30 秒哑光黏土变身</span>
+                        </div>
+                    </div>
+                    <div class="web-taste-action">
+                        <a href="demo/observatory/cn.html" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-web-taste-cosmic">
+                            <span>🚀 体验 1 分钟</span>
+                            <i class="bi bi-box-arrow-up-right" style="font-size: 0.9rem;"></i>
+                        </a>
+                        <div class="web-taste-hint">在新标签页打开 · 支持电脑、平板与手机</div>
                     </div>
                 </div>
-                <div class="web-taste-action">
-                    <a href="demo/addition-lv1/cn.html" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-web-taste-launch">
-                        <span>▶ 立即体验</span>
-                        <i class="bi bi-box-arrow-up-right" style="font-size: 0.9rem;"></i>
-                    </a>
-                    <div class="web-taste-hint">在新标签页打开 · 支持电脑、平板与手机</div>
+
+                <!-- 2. 加法 第1阶段 自动播放 -->
+                <div class="web-taste-card" data-aos="fade-up" data-aos-delay="60">
+                    <div class="web-taste-emblem" aria-hidden="true">
+                        <img src="demo/addition-lv1/composeResources/wooagong.webapp.generated.resources/drawable/icon_cray_plus_speed_quiz.webp" alt="加法 第1阶段">
+                        <span class="web-taste-live-dot"></span>
+                    </div>
+                    <div class="web-taste-body">
+                        <div class="web-taste-eyebrow">
+                            ✨ 免安装免登录 • MathCoco 网页互动体验
+                        </div>
+                        <h2 class="web-taste-title">加法 第1阶段 · 自动播放立即体验</h2>
+                        <p class="web-taste-desc">
+                            题目出现时大声说出答案，立即在浏览器体验 16 款动态视觉教具、原音朗读与屏幕手写！
+                        </p>
+                        <div class="web-taste-chips">
+                            <span class="web-taste-chip">🎨 16 款视觉教具</span>
+                            <span class="web-taste-chip">🔊 5 语原音朗读</span>
+                            <span class="web-taste-chip">✏️ 屏幕直接手写</span>
+                            <span class="web-taste-chip">⚡ 随机 10 题</span>
+                        </div>
+                    </div>
+                    <div class="web-taste-action">
+                        <a href="demo/addition-lv1/cn.html" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-web-taste-launch">
+                            <span>▶ 立即体验</span>
+                            <i class="bi bi-box-arrow-up-right" style="font-size: 0.9rem;"></i>
+                        </a>
+                        <div class="web-taste-hint">在新标签页打开 · 支持电脑、平板与手机</div>
+                    </div>
                 </div>
             </div>
         </div>

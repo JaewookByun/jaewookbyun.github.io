@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-DCW9DPCM02');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#020617">
+
+    <title>매쓰코코 체험 — 3D 미니 천문대 1분 우주 맛보기 (설치·로그인 없는 웹 체험) | ChronoLab</title>
+    <meta name="description" content="설치나 로그인 없이 브라우저에서 바로 체험하는 매쓰코코(MathCoco) 3D 미니 천문대. 지구와 달 360° 탐험, Coco 위치 찾기, 실시간 달의 위상과 태양계 8행성 공전, 위성 HD부터 무광 클레이 변신까지 1분 동안 체험해 보세요.">
+    <meta name="keywords" content="매쓰코코, 매쓰고치, MathCoco, 미니 천문대, 3D 태양계, 달의 위상, 지구 자전 공전, 초등 과학 천문, 웹 체험판, WebAssembly 3D, ChronoLab">
+    <meta name="author" content="ChronoLab">
+
+    <link rel="canonical" href="https://www.chronolaboratory.com/demo/observatory/kr.html">
+    <link rel="alternate" hreflang="en" href="https://www.chronolaboratory.com/demo/observatory/" />
+    <link rel="alternate" hreflang="ko" href="https://www.chronolaboratory.com/demo/observatory/kr.html" />
+    <link rel="alternate" hreflang="ja" href="https://www.chronolaboratory.com/demo/observatory/jp.html" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://www.chronolaboratory.com/demo/observatory/tw.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://www.chronolaboratory.com/demo/observatory/cn.html" />
+    <link rel="alternate" hreflang="x-default" href="https://www.chronolaboratory.com/demo/observatory/" />
+
+    <!-- Open Graph (Social Sharing) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.chronolaboratory.com/demo/observatory/kr.html">
+    <meta property="og:title" content="매쓰코코 3D 미니 천문대 — 1분 우주 맛보기 체험">
+    <meta property="og:description" content="설치·로그인 없이 바로 시작! 3D 지구·달 탐험, 실시간 달 위상과 태양계 공전, 30초 뒤 무광 클레이 변신까지 브라우저에서 체험해 보세요.">
+    <meta property="og:image" content="https://www.chronolaboratory.com/mathcoco/hero_v2_kr.jpg">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:site_name" content="ChronoLab">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://www.chronolaboratory.com/demo/observatory/kr.html">
+    <meta name="twitter:title" content="매쓰코코 3D 미니 천문대 — 1분 우주 맛보기 체험">
+    <meta name="twitter:description" content="설치·로그인 없이 바로 시작! 3D 지구·달 탐험, 실시간 달 위상과 태양계 공전, 30초 뒤 무광 클레이 변신까지 브라우저에서 체험해 보세요.">
+    <meta name="twitter:image" content="https://www.chronolaboratory.com/mathcoco/hero_v2_kr.jpg">
+
+    <link rel="icon" href="../../mathcoco/icon-192.png" type="image/png">
+    <link rel="shortcut icon" href="../../favicon.ico">
+    <link rel="apple-touch-icon" href="../../mathcoco/icon-512.png">
+
+    <!-- Structured Data (Schema.org WebApplication) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "매쓰코코 3D 미니 천문대 — 1분 우주 맛보기 체험",
+      "url": "https://www.chronolaboratory.com/demo/observatory/kr.html",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web, iOS, iPadOS, Android, macOS",
+      "browserRequirements": "Requires WebAssembly and JavaScript",
+      "isAccessibleForFree": true,
+      "inLanguage": "ko",
+      "description": "설치나 로그인 없이 브라우저에서 바로 체험하는 매쓰코코(MathCoco) 3D 미니 천문대. 지구와 달 360° 탐험, Coco 위치 찾기, 실시간 달의 위상과 태양계 8행성 공전, 위성 HD부터 무광 클레이 변신까지 1분 동안 체험해 보세요.",
+      "image": "https://www.chronolaboratory.com/mathcoco/hero_v2_kr.jpg",
+      "author": {
+            "@type": "Organization",
+            "name": "ChronoLab",
+            "url": "https://www.chronolaboratory.com/"
+      },
+      "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "KRW"
+      }
+    }
+    </script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="loading-overlay" aria-live="polite">
+    <div class="loader-card">
+        <div class="loader-spinner"></div>
+        <div class="loader-title" id="loader-title">매쓰코코 3D 천문대</div>
+        <div class="loader-sub" id="loader-sub">3D 미니 천문대 불러오는 중...</div>
+    </div>
+</div>
+<script>
+(() => {
+    window.__MC_DEFAULT_LANG = "ko";
+    try {
+        const params = new URLSearchParams(window.location.search || '');
+        const q = params.get('lang');
+        if (!q) return;
+        const raw = q.trim().toLowerCase().replace('_', '-');
+        let cfg = null;
+        if (raw === 'kr' || raw.startsWith('ko')) {
+            cfg = { lang: 'ko-KR', title: '매쓰코코 3D 미니 천문대 체험 · MathCoco', head: '매쓰코코 3D 천문대', sub: '3D 미니 천문대 불러오는 중...' };
+        } else if (raw === 'jp' || raw.startsWith('ja')) {
+            cfg = { lang: 'ja-JP', title: 'マスココ 3D ミニてんもんだい たいけん · MathCoco', head: 'マスココ 3D てんもんだい', sub: '3D ミニてんもんだいを じゅんびちゅう...' };
+        } else if (raw === 'tw' || raw === 'hk' || raw.startsWith('zh-tw') || raw.startsWith('zh-hk') || raw.startsWith('zh-mo') || raw.includes('hant')) {
+            cfg = { lang: 'zh-TW', title: 'MathCoco 3D 迷你天文台體驗', head: 'MathCoco 3D 天文台', sub: '正在載入 3D 迷你天文台...' };
+        } else if (raw === 'cn' || raw.startsWith('zh')) {
+            cfg = { lang: 'zh-CN', title: 'MathCoco 3D 迷你天文台体验', head: 'MathCoco 3D 天文台', sub: '正在加载 3D 迷你天文台...' };
+        } else if (raw.startsWith('en')) {
+            cfg = { lang: 'en-US', title: 'MathCoco 3D Mini Observatory Preview', head: 'MathCoco 3D Observatory', sub: 'Loading 3D Mini Observatory...' };
+        }
+        if (cfg) {
+            document.documentElement.lang = cfg.lang;
+            document.title = cfg.title;
+            const t = document.getElementById('loader-title');
+            const sub = document.getElementById('loader-sub');
+            if (t) t.textContent = cfg.head;
+            if (sub) sub.textContent = cfg.sub;
+        }
+    } catch (_) {}
+})();
+</script>
+<noscript>
+    <main style="max-width:680px;margin:48px auto;padding:24px;font-family:sans-serif;line-height:1.7;color:#e2e8f0;background:#020617;">
+        <h1>매쓰코코(MathCoco) — 3D 미니 천문대 1분 우주 맛보기 체험</h1>
+        <p>지구와 달을 360° 돌려보고, 지구 위 Coco 위치 찾기, 태양계 8행성 공전과 실시간 달의 위상, 위성 HD에서 무광 클레이 스타일 변신까지 브라우저에서 바로 체험할 수 있습니다. 체험을 실행하려면 JavaScript와 WebAssembly를 활성화해 주세요.</p>
+        <p><a href="../../index-kr.html" style="color:#7dd3fc;">매쓰코코 공식 홈페이지 바로가기</a></p>
+    </main>
+</noscript>
+<div id="ComposeTarget"></div>
+<script type="application/javascript" src="mathcoco_mul_lv1.js"></script>
+</body>
+</html>
