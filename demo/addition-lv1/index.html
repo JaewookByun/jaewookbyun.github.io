@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-DCW9DPCM02');
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#FFF5F0">
+
+    <title>MathCoco Interactive Preview — Addition Stage 1 Auto Play | ChronoLab</title>
+    <meta name="description" content="Try MathCoco Addition Stage 1 Auto Play right in your browser with zero install or login. Experience 16 moving visual CPA manipulatives, 5-language native voice narration, and freehand on-screen pencil.">
+    <meta name="keywords" content="MathCoco, ChronoLab, visual math preview, addition stage 1, CPA manipulatives, kids math web demo, single digit addition, interactive math auto play, elementary math app">
+    <meta name="author" content="ChronoLab">
+
+    <link rel="canonical" href="https://www.chronolaboratory.com/demo/addition-lv1/">
+    <link rel="alternate" hreflang="en" href="https://www.chronolaboratory.com/demo/addition-lv1/" />
+    <link rel="alternate" hreflang="ko" href="https://www.chronolaboratory.com/demo/addition-lv1/kr.html" />
+    <link rel="alternate" hreflang="ja" href="https://www.chronolaboratory.com/demo/addition-lv1/jp.html" />
+    <link rel="alternate" hreflang="zh-Hant" href="https://www.chronolaboratory.com/demo/addition-lv1/tw.html" />
+    <link rel="alternate" hreflang="zh-Hans" href="https://www.chronolaboratory.com/demo/addition-lv1/cn.html" />
+    <link rel="alternate" hreflang="x-default" href="https://www.chronolaboratory.com/demo/addition-lv1/" />
+
+    <!-- Open Graph (Social Sharing) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.chronolaboratory.com/demo/addition-lv1/">
+    <meta property="og:title" content="MathCoco Interactive Preview — Addition Stage 1 Auto Play">
+    <meta property="og:description" content="Say the answer out loud and watch 16 visual CPA manipulatives come alive right in your browser. Zero ads, zero login!">
+    <meta property="og:image" content="https://www.chronolaboratory.com/mathcoco/hero_en.jpeg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="ChronoLab">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://www.chronolaboratory.com/demo/addition-lv1/">
+    <meta name="twitter:title" content="MathCoco Interactive Preview — Addition Stage 1 Auto Play">
+    <meta name="twitter:description" content="Say the answer out loud and watch 16 visual CPA manipulatives come alive right in your browser. Zero ads, zero login!">
+    <meta name="twitter:image" content="https://www.chronolaboratory.com/mathcoco/hero_en.jpeg">
+
+    <link rel="icon" href="../../mathcoco/icon-192.png" type="image/png">
+    <link rel="shortcut icon" href="../../favicon.ico">
+    <link rel="apple-touch-icon" href="../../mathcoco/icon-512.png">
+
+    <!-- Structured Data (Schema.org WebApplication) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "MathCoco Interactive Preview — Addition Stage 1 Auto Play",
+      "url": "https://www.chronolaboratory.com/demo/addition-lv1/",
+      "applicationCategory": "EducationalApplication",
+      "operatingSystem": "Web, iOS, iPadOS, Android, macOS",
+      "browserRequirements": "Requires WebAssembly and JavaScript",
+      "isAccessibleForFree": true,
+      "inLanguage": "en",
+      "description": "Try MathCoco Addition Stage 1 Auto Play right in your browser with zero install or login. Experience 16 moving visual CPA manipulatives, 5-language native voice narration, and freehand on-screen pencil.",
+      "image": "https://www.chronolaboratory.com/mathcoco/hero_en.jpeg",
+      "author": {
+            "@type": "Organization",
+            "name": "ChronoLab",
+            "url": "https://www.chronolaboratory.com/"
+      },
+      "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+      }
+}
+    </script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="loading-overlay" aria-live="polite">
+    <div class="loader-card">
+        <div class="loader-spinner"></div>
+        <div class="loader-title" id="loader-title">MathCoco</div>
+        <div class="loader-sub" id="loader-sub">Loading interactive preview...</div>
+    </div>
+</div>
+<script>
+(() => {
+    window.__MC_DEFAULT_LANG = "en";
+    try {
+        const params = new URLSearchParams(window.location.search || '');
+        const q = params.get('lang');
+        if (!q) return;
+        const raw = q.trim().toLowerCase().replace('_', '-');
+        let cfg = null;
+        if (raw === 'kr' || raw.startsWith('ko')) {
+            cfg = { lang: 'ko-KR', title: '매쓰고치 체험 · MathCoco', head: '매쓰고치', sub: '매쓰고치 체험 불러오는 중...' };
+        } else if (raw === 'jp' || raw.startsWith('ja')) {
+            cfg = { lang: 'ja-JP', title: 'マスココ たいけん · MathCoco', head: 'マスココ', sub: 'マスココ たいけんを じゅんびちゅう...' };
+        } else if (raw === 'tw' || raw === 'hk' || raw.startsWith('zh-tw') || raw.startsWith('zh-hk') || raw.startsWith('zh-mo') || raw.includes('hant')) {
+            cfg = { lang: 'zh-TW', title: 'MathCoco 互動體驗', head: 'MathCoco', sub: '正在載入互動體驗...' };
+        } else if (raw === 'cn' || raw.startsWith('zh')) {
+            cfg = { lang: 'zh-CN', title: 'MathCoco 互动体验', head: 'MathCoco', sub: '正在加载互动体验...' };
+        } else if (raw.startsWith('en')) {
+            cfg = { lang: 'en-US', title: 'MathCoco Interactive Preview', head: 'MathCoco', sub: 'Loading interactive preview...' };
+        }
+        if (cfg) {
+            document.documentElement.lang = cfg.lang;
+            document.title = cfg.title;
+            const t = document.getElementById('loader-title');
+            const sub = document.getElementById('loader-sub');
+            if (t) t.textContent = cfg.head;
+            if (sub) sub.textContent = cfg.sub;
+        }
+    } catch (_) {}
+})();
+</script>
+<noscript>
+    <main style="max-width:680px;margin:48px auto;padding:24px;font-family:sans-serif;line-height:1.7;color:#1e293b;">
+        <h1>MathCoco — Addition Stage 1 Auto Play (Interactive Web Preview)</h1>
+        <p>Say your answer out loud and watch 16 moving visual CPA manipulatives (Ring Toss, Watermelon, Lego Blocks, Juice Beaker, Number Bond, Bar Model, and more) with native voice narration and on-screen pencil. Please enable JavaScript and WebAssembly to launch the interactive preview.</p>
+        <p><a href="../../index.html">Explore ChronoLab MathCoco Homepage</a></p>
+    </main>
+</noscript>
+<div id="ComposeTarget"></div>
+<script type="application/javascript" src="mathcoco_mul_lv1.js"></script>
+</body>
+</html>
