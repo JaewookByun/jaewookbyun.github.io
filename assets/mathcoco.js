@@ -1122,10 +1122,69 @@
     window.submitMathCheck = submitMathCheck;
     window.closeResultOverlay = closeResultOverlay;
 
+    /* =========================================================================
+       6. GA4 Store Click Tracking & Play Store UTM Referrer Forwarding
+       ========================================================================= */
+    function initStoreClickTracking() {
+        const params = new URLSearchParams(window.location.search || '');
+        const pageLang = (document.documentElement && document.documentElement.lang) || 'unknown';
+        const utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+
+        const utmObj = {};
+        const refParts = [];
+        utmKeys.forEach((key) => {
+            const val = params.get(key);
+            if (val) {
+                utmObj[key] = val;
+                refParts.push(`${key}=${encodeURIComponent(val)}`);
+            }
+        });
+
+        const referrerPayload = refParts.length > 0
+            ? refParts.join('&')
+            : `utm_source=website&utm_medium=landing&utm_campaign=mathcoco_${encodeURIComponent(pageLang.toLowerCase())}`;
+
+        const storeLinks = document.querySelectorAll('a[href*="apps.apple.com"], a[href*="play.google.com/store/apps"]');
+        let appStoreIdx = 0;
+        let playStoreIdx = 0;
+
+        storeLinks.forEach((linkEl) => {
+            const rawHref = linkEl.getAttribute('href') || '';
+            const isAppStore = rawHref.includes('apps.apple.com');
+            const isPlayStore = rawHref.includes('play.google.com/store/apps');
+            if (!isAppStore && !isPlayStore) return;
+
+            if (isPlayStore && !rawHref.includes('referrer=')) {
+                const sep = rawHref.includes('?') ? '&' : '?';
+                linkEl.setAttribute('href', `${rawHref}${sep}referrer=${encodeURIComponent(referrerPayload)}`);
+            }
+
+            const idx = isAppStore ? ++appStoreIdx : ++playStoreIdx;
+            const isHero = linkEl.classList.contains('btn-appstore') || linkEl.classList.contains('btn-googleplay');
+            const buttonPosition = isHero ? 'hero' : `section_${idx}`;
+
+            linkEl.addEventListener('click', () => {
+                if (typeof window.gtag !== 'function') return;
+                const eventName = isAppStore ? 'app_store_click' : 'play_store_click';
+                window.gtag('event', eventName, {
+                    store_platform: isAppStore ? 'app_store' : 'google_play',
+                    button_position: buttonPosition,
+                    page_lang: pageLang,
+                    utm_source: utmObj.utm_source || '(direct)',
+                    utm_medium: utmObj.utm_medium || '(none)',
+                    utm_campaign: utmObj.utm_campaign || '(none)',
+                    link_url: linkEl.href,
+                    transport_type: 'beacon'
+                });
+            });
+        });
+    }
+
     // Initialize
     initShortsShowroom();
     resizeSkyCanvas();
     setupClockHiDPI();
     renderClock();
     initPdfLibrary();
+    initStoreClickTracking();
 })();
