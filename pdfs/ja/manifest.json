@@ -1,0 +1,729 @@
+{
+  "version": "2.0",
+  "lang": "ja",
+  "paper": "A4",
+  "paperSlug": "a4",
+  "orientation": "portrait",
+  "problemCount": 10,
+  "generatedAt": "2026-12-08",
+  "quizzes": [
+    {
+      "id": "add",
+      "category": "arithmetic",
+      "label": "たし算",
+      "levels": [
+        {
+          "level": 1,
+          "label": "1けたのたし算（くり上がりなし）",
+          "items": [
+            {"opt":"c-mix","label":"具体物 · ミックス","file":"add/add_lv01__c-mix_a4_p10.pdf"},
+            {"opt":"c-watermelon","label":"具体物 · すいか","file":"add/add_lv01__c-watermelon_a4_p10.pdf"},
+            {"opt":"p-mix","label":"図式(CPA) · ミックス","file":"add/add_lv01__p-mix_a4_p10.pdf"},
+            {"opt":"p-space","label":"図式(CPA) · 3Dブロック","file":"add/add_lv01__p-space_a4_p10.pdf"},
+            {"opt":"v-plain","label":"筆算 · 標準","file":"add/add_lv01__v-plain_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"add/add_lv01__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "10をこえる1けたのたし算",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"add/add_lv02__v-carry_a4_p10.pdf"},
+            {"opt":"v-aid-circle","label":"筆算 · まる視覚補助","file":"add/add_lv02__v-aid-circle_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"add/add_lv02__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "2けたのたし算（くり上がりなし）",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"add/add_lv03__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-guide","label":"筆算 · 位取りガイド","file":"add/add_lv03__v-carry-guide_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"add/add_lv03__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "2けたのたし算（くり上がりあり）",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"add/add_lv04__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"筆算 · くり上がり＋ガイド","file":"add/add_lv04__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"add/add_lv04__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "3けたのたし算のひっさん",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"add/add_lv05__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"筆算 · くり上がり＋ガイド","file":"add/add_lv05__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"add/add_lv05__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "3つの数のたし算（1けた）",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"add/add_lv06__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"筆算 · くり上がり＋ガイド","file":"add/add_lv06__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"add/add_lv06__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "3つの数のたし算（2けた）",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"add/add_lv07__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"筆算 · くり上がり＋ガイド","file":"add/add_lv07__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"add/add_lv07__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 8,
+          "label": "3つの数のたし算（3けた）",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"add/add_lv08__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"筆算 · くり上がり＋ガイド","file":"add/add_lv08__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"add/add_lv08__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 9,
+          "label": "さいきょうのたし算マスター",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"add/add_lv09__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"筆算 · くり上がり＋ガイド","file":"add/add_lv09__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"add/add_lv09__h_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sub",
+      "category": "arithmetic",
+      "label": "ひき算",
+      "levels": [
+        {
+          "level": 1,
+          "label": "1けたのひき算（くり下がりなし）",
+          "items": [
+            {"opt":"c-mix","label":"具体物 · ミックス","file":"sub/sub_lv01__c-mix_a4_p10.pdf"},
+            {"opt":"c-watermelon","label":"具体物 · すいか","file":"sub/sub_lv01__c-watermelon_a4_p10.pdf"},
+            {"opt":"p-mix","label":"図式(CPA) · ミックス","file":"sub/sub_lv01__p-mix_a4_p10.pdf"},
+            {"opt":"p-space","label":"図式(CPA) · 3Dブロック","file":"sub/sub_lv01__p-space_a4_p10.pdf"},
+            {"opt":"v-plain","label":"筆算 · 標準","file":"sub/sub_lv01__v-plain_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"sub/sub_lv01__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "10からひく計算（10のまとまり）",
+          "items": [
+            {"opt":"v-borrow","label":"筆算 · くり下がり枠","file":"sub/sub_lv02__v-borrow_a4_p10.pdf"},
+            {"opt":"v-aid-circle","label":"筆算 · まる視覚補助","file":"sub/sub_lv02__v-aid-circle_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"sub/sub_lv02__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "2けたのひき算（くり下がりなし）",
+          "items": [
+            {"opt":"v-borrow","label":"筆算 · くり下がり枠","file":"sub/sub_lv03__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-guide","label":"筆算 · 位取りガイド","file":"sub/sub_lv03__v-borrow-guide_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"sub/sub_lv03__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "十いくつからひく（くり下がりのきほん）",
+          "items": [
+            {"opt":"v-borrow","label":"筆算 · くり下がり枠","file":"sub/sub_lv04__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"筆算 · くり下がり＋ガイド","file":"sub/sub_lv04__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"sub/sub_lv04__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "2けた - 1けた（くり下がりあり）",
+          "items": [
+            {"opt":"v-borrow","label":"筆算 · くり下がり枠","file":"sub/sub_lv05__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"筆算 · くり下がり＋ガイド","file":"sub/sub_lv05__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"sub/sub_lv05__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "2けた - 2けたのひっさん",
+          "items": [
+            {"opt":"v-borrow","label":"筆算 · くり下がり枠","file":"sub/sub_lv06__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"筆算 · くり下がり＋ガイド","file":"sub/sub_lv06__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"sub/sub_lv06__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "3けたのひき算のひっさん",
+          "items": [
+            {"opt":"v-borrow","label":"筆算 · くり下がり枠","file":"sub/sub_lv07__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"筆算 · くり下がり＋ガイド","file":"sub/sub_lv07__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"sub/sub_lv07__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 8,
+          "label": "4けたのひき算",
+          "items": [
+            {"opt":"v-borrow","label":"筆算 · くり下がり枠","file":"sub/sub_lv08__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"筆算 · くり下がり＋ガイド","file":"sub/sub_lv08__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"sub/sub_lv08__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 9,
+          "label": "5けたのひき算",
+          "items": [
+            {"opt":"v-borrow","label":"筆算 · くり下がり枠","file":"sub/sub_lv09__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"筆算 · くり下がり＋ガイド","file":"sub/sub_lv09__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"sub/sub_lv09__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 10,
+          "label": "さいきょうのひき算マスター",
+          "items": [
+            {"opt":"v-borrow","label":"筆算 · くり下がり枠","file":"sub/sub_lv10__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"筆算 · くり下がり＋ガイド","file":"sub/sub_lv10__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"sub/sub_lv10__h_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mul",
+      "category": "arithmetic",
+      "label": "かけ算",
+      "levels": [
+        {
+          "level": 1,
+          "label": "1けたのかけ算（九九）",
+          "items": [
+            {"opt":"c-mix","label":"具体物 · ミックス","file":"mul/mul_lv01__c-mix_a4_p10.pdf"},
+            {"opt":"c-hippo","label":"具体物 · カバとすいか","file":"mul/mul_lv01__c-hippo_a4_p10.pdf"},
+            {"opt":"p-mix","label":"図式(CPA) · ミックス","file":"mul/mul_lv01__p-mix_a4_p10.pdf"},
+            {"opt":"p-line","label":"図式(CPA) · 交差線","file":"mul/mul_lv01__p-line_a4_p10.pdf"},
+            {"opt":"v-plain","label":"筆算 · 標準","file":"mul/mul_lv01__v-plain_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"mul/mul_lv01__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "2けた × 1けた（くり上がりなし）",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"mul/mul_lv02__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"筆算 · くり上がり＋ガイド","file":"mul/mul_lv02__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"mul/mul_lv02__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "2けた × 1けた（くり上がりあり）",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"mul/mul_lv03__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"筆算 · くり上がり＋ガイド","file":"mul/mul_lv03__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"mul/mul_lv03__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "3けた × 1けた",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"mul/mul_lv04__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"筆算 · くり上がり＋ガイド","file":"mul/mul_lv04__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"mul/mul_lv04__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "2けた × 何十",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"mul/mul_lv05__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"筆算 · くり上がり＋ガイド","file":"mul/mul_lv05__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"mul/mul_lv05__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "2けた × 2けた（しくみぶんかい）",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"mul/mul_lv06__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"筆算 · くり上がり＋ガイド","file":"mul/mul_lv06__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"mul/mul_lv06__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "2けた × 2けた（2だんのひっさん）",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"mul/mul_lv07__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"筆算 · くり上がり＋ガイド","file":"mul/mul_lv07__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"mul/mul_lv07__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 8,
+          "label": "3けた × 2けた",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"mul/mul_lv08__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"筆算 · くり上がり＋ガイド","file":"mul/mul_lv08__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"mul/mul_lv08__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 9,
+          "label": "さいきょうのかけ算マスター",
+          "items": [
+            {"opt":"v-carry","label":"筆算 · くり上がり枠","file":"mul/mul_lv09__v-carry_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"mul/mul_lv09__h_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "div",
+      "category": "arithmetic",
+      "label": "わり算",
+      "levels": [
+        {
+          "level": 1,
+          "label": "1けたのわり算（九九）",
+          "items": [
+            {"opt":"c-mix","label":"具体物 · ミックス","file":"div/div_lv01__c-mix_a4_p10.pdf"},
+            {"opt":"c-watermelon","label":"具体物 · すいか","file":"div/div_lv01__c-watermelon_a4_p10.pdf"},
+            {"opt":"p-mix","label":"図式(CPA) · ミックス","file":"div/div_lv01__p-mix_a4_p10.pdf"},
+            {"opt":"p-plane","label":"図式(CPA) · 面積モデル","file":"div/div_lv01__p-plane_a4_p10.pdf"},
+            {"opt":"v-plain","label":"筆算 · 標準","file":"div/div_lv01__v-plain_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"div/div_lv01__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "2けた ÷ 1けた（くり下がりなし）",
+          "items": [
+            {"opt":"v-plain","label":"筆算 · 標準","file":"div/div_lv02__v-plain_a4_p10.pdf"},
+            {"opt":"v-help","label":"筆算 · たて方ガイド","file":"div/div_lv02__v-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"div/div_lv02__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "2けた ÷ 1けた（十のくらいのくり下がり）",
+          "items": [
+            {"opt":"v-plain","label":"筆算 · 標準","file":"div/div_lv03__v-plain_a4_p10.pdf"},
+            {"opt":"v-help","label":"筆算 · たて方ガイド","file":"div/div_lv03__v-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"div/div_lv03__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "3けた ÷ 1けた（こたえが2けた）",
+          "items": [
+            {"opt":"v-plain","label":"筆算 · 標準","file":"div/div_lv04__v-plain_a4_p10.pdf"},
+            {"opt":"v-help","label":"筆算 · たて方ガイド","file":"div/div_lv04__v-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"div/div_lv04__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "2けたの数でわる ①（こたえが1けた）",
+          "items": [
+            {"opt":"v-plain","label":"筆算 · 標準","file":"div/div_lv05__v-plain_a4_p10.pdf"},
+            {"opt":"v-help","label":"筆算 · たて方ガイド","file":"div/div_lv05__v-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"div/div_lv05__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "2けたの数でわる ②（こたえが2けた）",
+          "items": [
+            {"opt":"v-plain","label":"筆算 · 標準","file":"div/div_lv06__v-plain_a4_p10.pdf"},
+            {"opt":"v-help","label":"筆算 · たて方ガイド","file":"div/div_lv06__v-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"div/div_lv06__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "さいきょうのわり算マスター",
+          "items": [
+            {"opt":"v-plain","label":"筆算 · 標準","file":"div/div_lv07__v-plain_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 暗算","file":"div/div_lv07__h_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clock",
+      "category": "time",
+      "label": "時計の読み方",
+      "levels": [
+        {
+          "level": 1,
+          "label": "ぴったり何時（ちょうど）",
+          "items": [
+            {"opt":"read-clock","label":"時計を読む（時刻を書く）","file":"clock/clock_lv01__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"針をかく（時刻に合わせる）","file":"clock/clock_lv01__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "30分（はん）のとけい",
+          "items": [
+            {"opt":"read-clock","label":"時計を読む（時刻を書く）","file":"clock/clock_lv02__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"針をかく（時刻に合わせる）","file":"clock/clock_lv02__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "5分とびのとけい",
+          "items": [
+            {"opt":"read-clock","label":"時計を読む（時刻を書く）","file":"clock/clock_lv03__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"針をかく（時刻に合わせる）","file":"clock/clock_lv03__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "1分きざみのとけい",
+          "items": [
+            {"opt":"read-clock","label":"時計を読む（時刻を書く）","file":"clock/clock_lv04__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"針をかく（時刻に合わせる）","file":"clock/clock_lv04__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "数字のないとけい",
+          "items": [
+            {"opt":"read-clock","label":"時計を読む（時刻を書く）","file":"clock/clock_lv05__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"針をかく（時刻に合わせる）","file":"clock/clock_lv05__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "15分と「〜分前」",
+          "items": [
+            {"opt":"read-clock","label":"時計を読む（時刻を書く）","file":"clock/clock_lv06__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"針をかく（時刻に合わせる）","file":"clock/clock_lv06__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "さいきょうのとけいマスター",
+          "items": [
+            {"opt":"read-clock","label":"時計を読む（時刻を書く）","file":"clock/clock_lv07__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"針をかく（時刻に合わせる）","file":"clock/clock_lv07__draw-hands_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duration",
+      "category": "time",
+      "label": "時間の計算",
+      "levels": [
+        {
+          "level": 1,
+          "label": "レベル1: ちょうどのじこくの計算",
+          "items": [
+            {"opt":"aid-on","label":"視覚ガイド ON","file":"duration/duration_lv01__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"視覚ガイド OFF（実践）","file":"duration/duration_lv01__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "レベル2: 30分ごとの時間計算",
+          "items": [
+            {"opt":"aid-on","label":"視覚ガイド ON","file":"duration/duration_lv02__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"視覚ガイド OFF（実践）","file":"duration/duration_lv02__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "レベル3: 5分ごとの時間計算",
+          "items": [
+            {"opt":"aid-on","label":"視覚ガイド ON","file":"duration/duration_lv03__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"視覚ガイド OFF（実践）","file":"duration/duration_lv03__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "レベル4: 1分ごとの時間計算",
+          "items": [
+            {"opt":"aid-on","label":"視覚ガイド ON","file":"duration/duration_lv04__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"視覚ガイド OFF（実践）","file":"duration/duration_lv04__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "レベル5: きょうの午前 → きょうの午後",
+          "items": [
+            {"opt":"aid-on","label":"視覚ガイド ON","file":"duration/duration_lv05__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"視覚ガイド OFF（実践）","file":"duration/duration_lv05__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "レベル6: きょうの午後 → つぎの日の午前",
+          "items": [
+            {"opt":"aid-on","label":"視覚ガイド ON","file":"duration/duration_lv06__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"視覚ガイド OFF（実践）","file":"duration/duration_lv06__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "レベル7: きょうの午前 → つぎの日の午前",
+          "items": [
+            {"opt":"aid-on","label":"視覚ガイド ON","file":"duration/duration_lv07__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"視覚ガイド OFF（実践）","file":"duration/duration_lv07__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 8,
+          "label": "レベル8: きょうの午後 → つぎの日の午後",
+          "items": [
+            {"opt":"aid-on","label":"視覚ガイド ON","file":"duration/duration_lv08__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"視覚ガイド OFF（実践）","file":"duration/duration_lv08__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 9,
+          "label": "レベル9: きょうの午前 → つぎの日の午後",
+          "items": [
+            {"opt":"aid-on","label":"視覚ガイド ON","file":"duration/duration_lv09__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"視覚ガイド OFF（実践）","file":"duration/duration_lv09__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 10,
+          "label": "レベル10: きょう → あさって (+2日)",
+          "items": [
+            {"opt":"aid-on","label":"視覚ガイド ON","file":"duration/duration_lv10__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"視覚ガイド OFF（実践）","file":"duration/duration_lv10__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 11,
+          "label": "レベル11: さいきょうの時間計算マスター",
+          "items": [
+            {"opt":"aid-on","label":"視覚ガイド ON","file":"duration/duration_lv11__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"視覚ガイド OFF（実践）","file":"duration/duration_lv11__aid-off_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "timeop",
+      "category": "time",
+      "label": "とけいの計算",
+      "levels": [
+        {
+          "level": 1,
+          "label": "レベル1: 何時間後・何時間前",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"時計 ON · くり上がり枠 ON","file":"timeop/timeop_lv01__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"時計 ON · 枠 OFF","file":"timeop/timeop_lv01__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"時計 OFF · 筆算のみ","file":"timeop/timeop_lv01__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "レベル2: 何時間何分（くり上がり・くり下がりなし）",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"時計 ON · くり上がり枠 ON","file":"timeop/timeop_lv02__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"時計 ON · 枠 OFF","file":"timeop/timeop_lv02__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"時計 OFF · 筆算のみ","file":"timeop/timeop_lv02__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "レベル3: 何時間何分（くり上がり・くり下がりあり）",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"時計 ON · くり上がり枠 ON","file":"timeop/timeop_lv03__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"時計 ON · 枠 OFF","file":"timeop/timeop_lv03__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"時計 OFF · 筆算のみ","file":"timeop/timeop_lv03__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "レベル4: 時間の計算（午前・午後がかわる）",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"時計 ON · くり上がり枠 ON","file":"timeop/timeop_lv04__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"時計 ON · 枠 OFF","file":"timeop/timeop_lv04__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"時計 OFF · 筆算のみ","file":"timeop/timeop_lv04__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "レベル5: 時間の計算（ひづけがかわる）",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"時計 ON · くり上がり枠 ON","file":"timeop/timeop_lv05__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"時計 ON · 枠 OFF","file":"timeop/timeop_lv05__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"時計 OFF · 筆算のみ","file":"timeop/timeop_lv05__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "レベル6: 時間の計算（ひづけマスター）",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"時計 ON · くり上がり枠 ON","file":"timeop/timeop_lv06__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"時計 ON · 枠 OFF","file":"timeop/timeop_lv06__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"時計 OFF · 筆算のみ","file":"timeop/timeop_lv06__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "レベル7: とけいの計算マスター",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"時計 ON · くり上がり枠 ON","file":"timeop/timeop_lv07__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"時計 ON · 枠 OFF","file":"timeop/timeop_lv07__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"時計 OFF · 筆算のみ","file":"timeop/timeop_lv07__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-period",
+      "category": "time",
+      "label": "きかん計算",
+      "levels": [
+        {
+          "level": 1,
+          "label": "期間計算プリント - Lv.1 同じ月（1週間いない）",
+          "items": [
+            {"opt":"cal-on","label":"ミニカレンダー ON","file":"cal-period/cal-period_lv01__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"ミニカレンダー OFF（実践）","file":"cal-period/cal-period_lv01__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "期間計算プリント - Lv.2 同じ月（1週間いじょう）",
+          "items": [
+            {"opt":"cal-on","label":"ミニカレンダー ON","file":"cal-period/cal-period_lv02__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"ミニカレンダー OFF（実践）","file":"cal-period/cal-period_lv02__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "期間計算プリント - Lv.3 同じ月（月のさいごまで）",
+          "items": [
+            {"opt":"cal-on","label":"ミニカレンダー ON","file":"cal-period/cal-period_lv03__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"ミニカレンダー OFF（実践）","file":"cal-period/cal-period_lv03__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "期間計算プリント - Lv.4 つぎの月までの日数",
+          "items": [
+            {"opt":"cal-on","label":"ミニカレンダー ON","file":"cal-period/cal-period_lv04__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"ミニカレンダー OFF（実践）","file":"cal-period/cal-period_lv04__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "期間計算プリント - Lv.5 2か月後までの日数",
+          "items": [
+            {"opt":"cal-on","label":"ミニカレンダー ON","file":"cal-period/cal-period_lv05__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"ミニカレンダー OFF（実践）","file":"cal-period/cal-period_lv05__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "期間計算プリント - Lv.6 きかん計算マスター",
+          "items": [
+            {"opt":"cal-on","label":"ミニカレンダー ON","file":"cal-period/cal-period_lv06__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"ミニカレンダー OFF（実践）","file":"cal-period/cal-period_lv06__cal-off_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-datecalc",
+      "category": "time",
+      "label": "ひづけ計算",
+      "levels": [
+        {
+          "level": 1,
+          "label": "日付計算プリント - Lv.1 同じ月（6日前・後まで）",
+          "items": [
+            {"opt":"cal-on","label":"ミニカレンダー ON","file":"cal-datecalc/cal-datecalc_lv01__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"ミニカレンダー OFF（実践）","file":"cal-datecalc/cal-datecalc_lv01__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "日付計算プリント - Lv.2 同じ月（7日いじょう前・後）",
+          "items": [
+            {"opt":"cal-on","label":"ミニカレンダー ON","file":"cal-datecalc/cal-datecalc_lv02__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"ミニカレンダー OFF（実践）","file":"cal-datecalc/cal-datecalc_lv02__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "日付計算プリント - Lv.3 となりの月",
+          "items": [
+            {"opt":"cal-on","label":"ミニカレンダー ON","file":"cal-datecalc/cal-datecalc_lv03__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"ミニカレンダー OFF（実践）","file":"cal-datecalc/cal-datecalc_lv03__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "日付計算プリント - Lv.4 2か月またぎ",
+          "items": [
+            {"opt":"cal-on","label":"ミニカレンダー ON","file":"cal-datecalc/cal-datecalc_lv04__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"ミニカレンダー OFF（実践）","file":"cal-datecalc/cal-datecalc_lv04__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "日付計算プリント - Lv.5 ひづけ計算マスター",
+          "items": [
+            {"opt":"cal-on","label":"ミニカレンダー ON","file":"cal-datecalc/cal-datecalc_lv05__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"ミニカレンダー OFF（実践）","file":"cal-datecalc/cal-datecalc_lv05__cal-off_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-datefind",
+      "category": "time",
+      "label": "ひづけさがし",
+      "levels": [
+        {
+          "level": 1,
+          "label": "日付探しプリント - Lv.1 同じ月（6日いないをさがす）",
+          "items": [
+            {"opt":"default","label":"標準カレンダー問題","file":"cal-datefind/cal-datefind_lv01__default_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "日付探しプリント - Lv.2 同じ月（7日いじょうジャンプ）",
+          "items": [
+            {"opt":"default","label":"標準カレンダー問題","file":"cal-datefind/cal-datefind_lv02__default_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "日付探しプリント - Lv.3 べつの月のひづけさがし",
+          "items": [
+            {"opt":"default","label":"標準カレンダー問題","file":"cal-datefind/cal-datefind_lv03__default_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "日付探しプリント - Lv.4 ひづけさがしマスター",
+          "items": [
+            {"opt":"default","label":"標準カレンダー問題","file":"cal-datefind/cal-datefind_lv04__default_a4_p10.pdf"}
+          ]
+        }
+      ]
+    }
+  ]
+}

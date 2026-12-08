@@ -396,35 +396,62 @@
                 </div>
             </div>
 
-            <!-- Live PDF Worksheet Showroom (Connected to 'pdf/' folder & 'pdf/list.txt') -->
+            <!-- Live PDF Worksheet Showroom (pdfs/zh-cn/manifest.json — 全10种测验 · 75关卡 · 198套) -->
             <div class="pdf-library-card" data-aos="zoom-in">
-                <!-- 1. 5 Subject Tabs -->
-                <div class="pdf-subject-tabs" id="pdf-subject-tabs">
-                    <button type="button" class="pdf-subject-btn active" data-subj="add" onclick="selectPdfSubject('add', this)">
-                        ➕ 加法 <span class="count-pill" id="count-add">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" data-subj="sub" onclick="selectPdfSubject('sub', this)">
-                        ➖ 减法 <span class="count-pill" id="count-sub">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" data-subj="mul" onclick="selectPdfSubject('mul', this)">
-                        ✖️ 乘法 <span class="count-pill" id="count-mul">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" data-subj="div" onclick="selectPdfSubject('div', this)">
-                        ➗ 除法 <span class="count-pill" id="count-div">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" onclick="selectPdfSubject('clock', this)">
-                        ⏰ 时钟 <span class="count-pill" id="count-clock">1</span>
-                    </button>
+                <div class="pdf-spec-meta-bar">
+                    <span class="pdf-spec-chip">📐 A4 竖版 · 固定 10 题</span>
+                    <span class="pdf-spec-chip">🖍️ 学生练习卷 + 红笔详解集（2 页）</span>
+                    <span class="pdf-spec-chip">📚 全 10 种测验 · 75 关卡 · 共 <strong id="pdf-total-count">198</strong> 套</span>
                 </div>
 
-                <!-- 2. Stage & Worksheet Number Selector Toolbar -->
+                <!-- 1. 10 Quiz Tabs (四则运算 4 + 时钟・时间・日历 6) -->
+                <div class="pdf-subject-tabs" id="pdf-subject-tabs">
+                    <div class="pdf-tab-row">
+                        <span class="pdf-tab-group-label">四则运算</span>
+                        <button type="button" class="pdf-subject-btn active" data-subj="add" onclick="selectPdfSubject('add', this)">
+                            ➕ 加法 <span class="count-pill" id="count-add">30</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="sub" onclick="selectPdfSubject('sub', this)">
+                            ➖ 减法 <span class="count-pill" id="count-sub">33</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="mul" onclick="selectPdfSubject('mul', this)">
+                            ✖️ 乘法 <span class="count-pill" id="count-mul">29</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="div" onclick="selectPdfSubject('div', this)">
+                            ➗ 除法 <span class="count-pill" id="count-div">23</span>
+                        </button>
+                    </div>
+                    <div class="pdf-tab-row">
+                        <span class="pdf-tab-group-label">时钟・时间・日历</span>
+                        <button type="button" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" onclick="selectPdfSubject('clock', this)">
+                            ⏰ 认识时钟 <span class="count-pill" id="count-clock">14</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="duration" onclick="selectPdfSubject('duration', this)">
+                            ⏱️ 时间计算 <span class="count-pill" id="count-duration">22</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="timeop" onclick="selectPdfSubject('timeop', this)">
+                            🕒 时钟运算 <span class="count-pill" id="count-timeop">21</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="cal-period" onclick="selectPdfSubject('cal-period', this)">
+                            📆 天数计算 <span class="count-pill" id="count-cal-period">12</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="cal-datecalc" onclick="selectPdfSubject('cal-datecalc', this)">
+                            📅 日期推算 <span class="count-pill" id="count-cal-datecalc">10</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="cal-datefind" onclick="selectPdfSubject('cal-datefind', this)">
+                            🔍 寻找日期 <span class="count-pill" id="count-cal-datefind">4</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 2. Level & Option Selector Toolbar -->
                 <div class="pdf-selector-toolbar">
                     <div class="pdf-select-group">
-                        <label for="pdf-stage-select" class="small fw-bold text-secondary mb-0">阶段选择</label>
+                        <label for="pdf-stage-select" class="small fw-bold text-secondary mb-0">关卡选择</label>
                         <select id="pdf-stage-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfStageChange()">
                         </select>
 
-                        <label for="pdf-num-select" class="small fw-bold text-secondary mb-0 ms-1">练习卷编号 #</label>
+                        <label for="pdf-num-select" class="small fw-bold text-secondary mb-0 ms-1">题型选项</label>
                         <select id="pdf-num-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfNumberChange()">
                         </select>
                     </div>
@@ -450,7 +477,7 @@
                             <div class="pdf-sheet-box">
                                 <div class="d-flex justify-content-between align-items-center mb-2 px-1">
                                     <span class="badge bg-dark rounded-pill px-3 py-1">📄 第 1 页：学生练习卷</span>
-                                    <span class="text-muted small fw-bold font-monospace" id="current-pdf-title">add_1_1.pdf</span>
+                                    <span class="text-muted small fw-bold font-monospace" id="current-pdf-title">加法 · Lv.1 · 实物图 · 综合混合</span>
                                 </div>
                                 <div class="pdf-canvas-wrap" onclick="openCurrentPdfInNewTab()" title="点击在新标签页中打开完整 PDF">
                                     <canvas id="pdfCanvasPage1"></canvas>
@@ -482,10 +509,10 @@
                         💡 点击上方任意练习卷页面或右侧按钮，无需注册即可立即打开打印！
                     </span>
                     <div class="d-flex flex-wrap gap-2">
-                        <a id="pdf-open-btn" href="pdf/add_1_1.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-learn-minute btn-sm px-4 py-2">
+                        <a id="pdf-open-btn" href="pdfs/zh-cn/add/add_lv01__c-mix_a4_p10.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-learn-minute btn-sm px-4 py-2">
                             <i class="bi bi-printer-fill"></i> 打开完整 PDF • 打印
                         </a>
-                        <a id="pdf-download-btn" href="pdf/add_1_1.pdf" download class="btn btn-clay btn-googleplay btn-sm px-3 py-2" style="min-height: 40px;">
+                        <a id="pdf-download-btn" href="pdfs/zh-cn/add/add_lv01__c-mix_a4_p10.pdf" download="add_lv01__c-mix_a4_p10.pdf" class="btn btn-clay btn-googleplay btn-sm px-3 py-2" style="min-height: 40px;">
                             <i class="bi bi-download"></i> 保存 PDF
                         </a>
                     </div>
@@ -833,11 +860,10 @@
 
     <script>
         window.MATHCOCO_CONFIG = {
-            pdfFolder: 'pdf',
-            subjectLabels: { add: '加法', sub: '减法', mul: '乘法', div: '除法', clock: '时钟' },
-            stageLabel: (st) => `第 ${st} 阶段`,
-            emptyStageText: '暂无阶段数据',
-            displayTitle: (subj, st, num, fn) => `${subj} 第${st}阶段 · #${num} (${fn})`,
+            pdfFolder: 'pdfs/zh-cn',
+            pdfManifestUrl: 'pdfs/zh-cn/manifest.json',
+            stageLabel: (st) => `第 ${st} 关`,
+            emptyStageText: '暂无关卡数据',
             pdfErrorHtml: (url, folder, fn) => `📂 未找到 <code>${url}</code>，请确认 <code>${folder}/</code> 文件夹中存在 <strong>${fn}</strong>。`,
             switchVideoAria: (label) => `切换至 ${label}`,
             longformVideoId: null,

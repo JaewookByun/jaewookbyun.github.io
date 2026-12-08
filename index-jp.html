@@ -399,35 +399,62 @@
                 </div>
             </div>
 
-            <!-- Live PDF Worksheet Showroom (Connected to 'pdf/' folder & 'pdf/list.txt') -->
+            <!-- Live PDF Worksheet Showroom (pdfs/ja/manifest.json — 全10クイズ · 75ステップ · 198種) -->
             <div class="pdf-library-card" data-aos="zoom-in">
-                <!-- 1. 5 Subject Tabs -->
-                <div class="pdf-subject-tabs" id="pdf-subject-tabs">
-                    <button type="button" class="pdf-subject-btn active" data-subj="add" onclick="selectPdfSubject('add', this)">
-                        ➕ たし算 <span class="count-pill" id="count-add">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" data-subj="sub" onclick="selectPdfSubject('sub', this)">
-                        ➖ ひき算 <span class="count-pill" id="count-sub">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" data-subj="mul" onclick="selectPdfSubject('mul', this)">
-                        ✖️ かけ算 <span class="count-pill" id="count-mul">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" data-subj="div" onclick="selectPdfSubject('div', this)">
-                        ➗ わり算 <span class="count-pill" id="count-div">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" onclick="selectPdfSubject('clock', this)">
-                        ⏰ 時計 <span class="count-pill" id="count-clock">1</span>
-                    </button>
+                <div class="pdf-spec-meta-bar">
+                    <span class="pdf-spec-chip">📐 A4 縦向き · 10問固定</span>
+                    <span class="pdf-spec-chip">🖍️ 問題プリント + 赤ペン解答集（2ページ）</span>
+                    <span class="pdf-spec-chip">📚 全10クイズ · 75ステップ · 全<strong id="pdf-total-count">198</strong>種</span>
                 </div>
 
-                <!-- 2. Stage & Worksheet Number Selector Toolbar -->
+                <!-- 1. 10 Quiz Tabs (四則計算 4 + 時計・時間・カレンダー 6) -->
+                <div class="pdf-subject-tabs" id="pdf-subject-tabs">
+                    <div class="pdf-tab-row">
+                        <span class="pdf-tab-group-label">四則計算</span>
+                        <button type="button" class="pdf-subject-btn active" data-subj="add" onclick="selectPdfSubject('add', this)">
+                            ➕ たし算 <span class="count-pill" id="count-add">30</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="sub" onclick="selectPdfSubject('sub', this)">
+                            ➖ ひき算 <span class="count-pill" id="count-sub">33</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="mul" onclick="selectPdfSubject('mul', this)">
+                            ✖️ かけ算 <span class="count-pill" id="count-mul">29</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="div" onclick="selectPdfSubject('div', this)">
+                            ➗ わり算 <span class="count-pill" id="count-div">23</span>
+                        </button>
+                    </div>
+                    <div class="pdf-tab-row">
+                        <span class="pdf-tab-group-label">時計・時間・カレンダー</span>
+                        <button type="button" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" onclick="selectPdfSubject('clock', this)">
+                            ⏰ 時計の読み方 <span class="count-pill" id="count-clock">14</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="duration" onclick="selectPdfSubject('duration', this)">
+                            ⏱️ 時間の計算 <span class="count-pill" id="count-duration">22</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="timeop" onclick="selectPdfSubject('timeop', this)">
+                            🕒 とけいの計算 <span class="count-pill" id="count-timeop">21</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="cal-period" onclick="selectPdfSubject('cal-period', this)">
+                            📆 きかん計算 <span class="count-pill" id="count-cal-period">12</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="cal-datecalc" onclick="selectPdfSubject('cal-datecalc', this)">
+                            📅 ひづけ計算 <span class="count-pill" id="count-cal-datecalc">10</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="cal-datefind" onclick="selectPdfSubject('cal-datefind', this)">
+                            🔍 ひづけさがし <span class="count-pill" id="count-cal-datefind">4</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 2. Level & Option Selector Toolbar -->
                 <div class="pdf-selector-toolbar">
                     <div class="pdf-select-group">
                         <label for="pdf-stage-select" class="small fw-bold text-secondary mb-0">ステップ</label>
                         <select id="pdf-stage-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfStageChange()">
                         </select>
 
-                        <label for="pdf-num-select" class="small fw-bold text-secondary mb-0 ms-1">プリント番号 #</label>
+                        <label for="pdf-num-select" class="small fw-bold text-secondary mb-0 ms-1">オプション</label>
                         <select id="pdf-num-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfNumberChange()">
                         </select>
                     </div>
@@ -453,7 +480,7 @@
                             <div class="pdf-sheet-box">
                                 <div class="d-flex justify-content-between align-items-center mb-2 px-1">
                                     <span class="badge bg-dark rounded-pill px-3 py-1">📄 1ページ目 : 問題プリント</span>
-                                    <span class="text-muted small fw-bold font-monospace" id="current-pdf-title">add_1_1.pdf</span>
+                                    <span class="text-muted small fw-bold font-monospace" id="current-pdf-title">たし算 · Lv.1 · 具体物・総合ミックス</span>
                                 </div>
                                 <div class="pdf-canvas-wrap" onclick="openCurrentPdfInNewTab()" title="クリックして新しいタブでPDFを開く">
                                     <canvas id="pdfCanvasPage1"></canvas>
@@ -485,10 +512,10 @@
                         💡 上のプリント画面または右のボタンをクリックすると、会員登録なしで今すぐお試し印刷できます！
                     </span>
                     <div class="d-flex flex-wrap gap-2">
-                        <a id="pdf-open-btn" href="pdf/add_1_1.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-learn-minute btn-sm px-4 py-2">
+                        <a id="pdf-open-btn" href="pdfs/ja/add/add_lv01__c-mix_a4_p10.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-learn-minute btn-sm px-4 py-2">
                             <i class="bi bi-printer-fill"></i> PDFを開く・印刷する
                         </a>
-                        <a id="pdf-download-btn" href="pdf/add_1_1.pdf" download class="btn btn-clay btn-googleplay btn-sm px-3 py-2" style="min-height: 40px;">
+                        <a id="pdf-download-btn" href="pdfs/ja/add/add_lv01__c-mix_a4_p10.pdf" download="add_lv01__c-mix_a4_p10.pdf" class="btn btn-clay btn-googleplay btn-sm px-3 py-2" style="min-height: 40px;">
                             <i class="bi bi-download"></i> PDFを保存
                         </a>
                     </div>
@@ -836,11 +863,10 @@
 
     <script>
         window.MATHCOCO_CONFIG = {
-            pdfFolder: 'pdf',
-            subjectLabels: { add: 'たし算', sub: 'ひき算', mul: 'かけ算', div: 'わり算', clock: '時計' },
-            stageLabel: (st) => `ステップ ${st}`,
+            pdfFolder: 'pdfs/ja',
+            pdfManifestUrl: 'pdfs/ja/manifest.json',
+            stageLabel: (st) => `ステップ${st}`,
             emptyStageText: 'ステップなし',
-            displayTitle: (subj, st, num, fn) => `${subj} ステップ${st} · #${num} (${fn})`,
             pdfErrorHtml: (url, folder, fn) => `📂 <code>${url}</code> が見つかりませんでした。<code>${folder}/</code> フォルダに <strong>${fn}</strong> があるかご確認ください。`,
             switchVideoAria: (label) => `${label} の動画へ切り替え`,
             longformVideoId: null,

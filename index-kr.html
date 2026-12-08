@@ -403,35 +403,62 @@
                 </div>
             </div>
 
-            <!-- 실물 PDF 뷰어 쇼룸 (pdf-ko 폴더 연동) -->
+            <!-- 실물 PDF 뷰어 쇼룸 (pdfs/ko/manifest.json 10개 퀴즈 · 75단계 · 198종 연동) -->
             <div class="pdf-library-card" data-aos="zoom-in">
-                <!-- 1. 5대 과목별 탭 -->
-                <div class="pdf-subject-tabs" id="pdf-subject-tabs">
-                    <button type="button" class="pdf-subject-btn active" data-subj="add" onclick="selectPdfSubject('add', this)">
-                        ➕ 덧셈 <span class="count-pill" id="count-add">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" data-subj="sub" onclick="selectPdfSubject('sub', this)">
-                        ➖ 뺄셈 <span class="count-pill" id="count-sub">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" data-subj="mul" onclick="selectPdfSubject('mul', this)">
-                        ✖️ 곱셈 <span class="count-pill" id="count-mul">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" data-subj="div" onclick="selectPdfSubject('div', this)">
-                        ➗ 나눗셈 <span class="count-pill" id="count-div">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" onclick="selectPdfSubject('clock', this)">
-                        ⏰ 시계 <span class="count-pill" id="count-clock">1</span>
-                    </button>
+                <div class="pdf-spec-meta-bar">
+                    <span class="pdf-spec-chip">📐 A4 세로 · 10문제 고정</span>
+                    <span class="pdf-spec-chip">🖍️ 문제지 + 빨간펜 풀이집 (2쪽)</span>
+                    <span class="pdf-spec-chip">📚 전 10개 퀴즈 · 75단계 · 총 <strong id="pdf-total-count">198</strong>종</span>
                 </div>
 
-                <!-- 2. 단계(Stage) & 번호(Number) 컨트롤 바 -->
+                <!-- 1. 10개 퀴즈 2-그룹 탭 (사칙연산 4 + 시계·시간·달력 6) -->
+                <div class="pdf-subject-tabs" id="pdf-subject-tabs">
+                    <div class="pdf-tab-row">
+                        <span class="pdf-tab-group-label">사칙연산</span>
+                        <button type="button" class="pdf-subject-btn active" data-subj="add" onclick="selectPdfSubject('add', this)">
+                            ➕ 덧셈 <span class="count-pill" id="count-add">30</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="sub" onclick="selectPdfSubject('sub', this)">
+                            ➖ 뺄셈 <span class="count-pill" id="count-sub">33</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="mul" onclick="selectPdfSubject('mul', this)">
+                            ✖️ 곱셈 <span class="count-pill" id="count-mul">29</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="div" onclick="selectPdfSubject('div', this)">
+                            ➗ 나눗셈 <span class="count-pill" id="count-div">23</span>
+                        </button>
+                    </div>
+                    <div class="pdf-tab-row">
+                        <span class="pdf-tab-group-label">시계 · 시간 · 달력</span>
+                        <button type="button" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" onclick="selectPdfSubject('clock', this)">
+                            ⏰ 시계 읽기 <span class="count-pill" id="count-clock">14</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="duration" onclick="selectPdfSubject('duration', this)">
+                            ⏱️ 시간 계산 <span class="count-pill" id="count-duration">22</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="timeop" onclick="selectPdfSubject('timeop', this)">
+                            🕒 시계 연산 <span class="count-pill" id="count-timeop">21</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="cal-period" onclick="selectPdfSubject('cal-period', this)">
+                            📆 기간 계산 <span class="count-pill" id="count-cal-period">12</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="cal-datecalc" onclick="selectPdfSubject('cal-datecalc', this)">
+                            📅 날짜 계산 <span class="count-pill" id="count-cal-datecalc">10</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="cal-datefind" onclick="selectPdfSubject('cal-datefind', this)">
+                            🔍 날짜 찾기 <span class="count-pill" id="count-cal-datefind">4</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 2. 단계(Stage) & 옵션(Option) 컨트롤 바 -->
                 <div class="pdf-selector-toolbar">
                     <div class="pdf-select-group">
                         <label for="pdf-stage-select" class="small fw-bold text-secondary mb-0">단계 선택</label>
                         <select id="pdf-stage-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfStageChange()">
                         </select>
 
-                        <label for="pdf-num-select" class="small fw-bold text-secondary mb-0 ms-1">유형 번호</label>
+                        <label for="pdf-num-select" class="small fw-bold text-secondary mb-0 ms-1">옵션 · 유형</label>
                         <select id="pdf-num-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfNumberChange()">
                         </select>
                     </div>
@@ -457,7 +484,7 @@
                             <div class="pdf-sheet-box">
                                 <div class="d-flex justify-content-between align-items-center mb-2 px-1">
                                     <span class="badge bg-dark rounded-pill px-3 py-1">📄 1페이지 : 학생용 문제지</span>
-                                    <span class="text-muted small fw-bold font-monospace" id="current-pdf-title">add_1_1.pdf</span>
+                                    <span class="text-muted small fw-bold font-monospace" id="current-pdf-title">덧셈 · Lv.1 · 구체물 · 종합 믹스</span>
                                 </div>
                                 <div class="pdf-canvas-wrap" onclick="openCurrentPdfInNewTab()" title="클릭하면 원본 PDF가 새 창에서 열립니다">
                                     <canvas id="pdfCanvasPage1"></canvas>
@@ -489,10 +516,10 @@
                         💡 위 샘플 학습지 화면을 클릭하거나 우측 버튼을 눌러 회원가입 없이 지금 바로 인쇄해 보세요!
                     </span>
                     <div class="d-flex flex-wrap gap-2">
-                        <a id="pdf-open-btn" href="pdf-ko/add_1_1.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-learn-minute btn-sm px-4 py-2">
+                        <a id="pdf-open-btn" href="pdfs/ko/add/add_lv01__c-mix_a4_p10.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-learn-minute btn-sm px-4 py-2">
                             <i class="bi bi-printer-fill"></i> 원본 PDF 크게 보기 · 인쇄하기
                         </a>
-                        <a id="pdf-download-btn" href="pdf-ko/add_1_1.pdf" download class="btn btn-clay btn-googleplay btn-sm px-3 py-2" style="min-height: 40px;">
+                        <a id="pdf-download-btn" href="pdfs/ko/add/add_lv01__c-mix_a4_p10.pdf" download="add_lv01__c-mix_a4_p10.pdf" class="btn btn-clay btn-googleplay btn-sm px-3 py-2" style="min-height: 40px;">
                             <i class="bi bi-download"></i> 파일 저장
                         </a>
                     </div>
@@ -910,11 +937,10 @@
 
     <script>
         window.MATHCOCO_CONFIG = {
-            pdfFolder: 'pdf-ko',
-            subjectLabels: { add: '덧셈', sub: '뺄셈', mul: '곱셈', div: '나눗셈', clock: '시계' },
+            pdfFolder: 'pdfs/ko',
+            pdfManifestUrl: 'pdfs/ko/manifest.json',
             stageLabel: (st) => `${st}단계`,
             emptyStageText: '등록된 단계 없음',
-            displayTitle: (subj, st, num, fn) => `${subj} ${st}단계 · #${num} (${fn})`,
             pdfErrorHtml: (url, folder, fn) => `📂 <code>${url}</code> 파일을 찾지 못했습니다. <code>${folder}/</code> 폴더 안에 <strong>${fn}</strong> 파일이 들어있는지 확인해 주세요.`,
             switchVideoAria: (label) => `${label} 영상으로 전환`,
             longformVideoId: 'wf1RxHSHKQE',

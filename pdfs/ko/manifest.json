@@ -1,0 +1,729 @@
+{
+  "version": "2.0",
+  "lang": "ko",
+  "paper": "A4",
+  "paperSlug": "a4",
+  "orientation": "portrait",
+  "problemCount": 10,
+  "generatedAt": "2026-12-08",
+  "quizzes": [
+    {
+      "id": "add",
+      "category": "arithmetic",
+      "label": "덧셈",
+      "levels": [
+        {
+          "level": 1,
+          "label": "한 자리 수 (올림 없음)",
+          "items": [
+            {"opt":"c-mix","label":"구체물 · 종합 믹스","file":"add/add_lv01__c-mix_a4_p10.pdf"},
+            {"opt":"c-watermelon","label":"구체물 · 수박","file":"add/add_lv01__c-watermelon_a4_p10.pdf"},
+            {"opt":"p-mix","label":"도식(CPA) · 종합 믹스","file":"add/add_lv01__p-mix_a4_p10.pdf"},
+            {"opt":"p-space","label":"도식(CPA) · 3D 큐브","file":"add/add_lv01__p-space_a4_p10.pdf"},
+            {"opt":"v-plain","label":"세로셈 · 기본","file":"add/add_lv01__v-plain_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"add/add_lv01__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "10이 넘는 한 자리 수",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"add/add_lv02__v-carry_a4_p10.pdf"},
+            {"opt":"v-aid-circle","label":"세로셈 · 원 시각 보조","file":"add/add_lv02__v-aid-circle_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"add/add_lv02__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "두 자리 수 (올림 없음)",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"add/add_lv03__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-guide","label":"세로셈 · 자릿값 가이드","file":"add/add_lv03__v-carry-guide_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"add/add_lv03__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "두 자리 수 (올림 있음)",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"add/add_lv04__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"세로셈 · 받아올림 + 단계 가이드","file":"add/add_lv04__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"add/add_lv04__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "세 자리 수 세로셈",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"add/add_lv05__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"세로셈 · 받아올림 + 단계 가이드","file":"add/add_lv05__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"add/add_lv05__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "한 자리 수 세 개 덧셈",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"add/add_lv06__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"세로셈 · 받아올림 + 단계 가이드","file":"add/add_lv06__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"add/add_lv06__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "두 자리 수 세 개 덧셈",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"add/add_lv07__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"세로셈 · 받아올림 + 단계 가이드","file":"add/add_lv07__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"add/add_lv07__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 8,
+          "label": "세 자리 수 세 개 덧셈",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"add/add_lv08__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"세로셈 · 받아올림 + 단계 가이드","file":"add/add_lv08__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"add/add_lv08__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 9,
+          "label": "궁극의 덧셈 마스터",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"add/add_lv09__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"세로셈 · 받아올림 + 단계 가이드","file":"add/add_lv09__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"add/add_lv09__h_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sub",
+      "category": "arithmetic",
+      "label": "뺄셈",
+      "levels": [
+        {
+          "level": 1,
+          "label": "한 자리 수 (받아내림 없음)",
+          "items": [
+            {"opt":"c-mix","label":"구체물 · 종합 믹스","file":"sub/sub_lv01__c-mix_a4_p10.pdf"},
+            {"opt":"c-watermelon","label":"구체물 · 수박","file":"sub/sub_lv01__c-watermelon_a4_p10.pdf"},
+            {"opt":"p-mix","label":"도식(CPA) · 종합 믹스","file":"sub/sub_lv01__p-mix_a4_p10.pdf"},
+            {"opt":"p-space","label":"도식(CPA) · 3D 큐브","file":"sub/sub_lv01__p-space_a4_p10.pdf"},
+            {"opt":"v-plain","label":"세로셈 · 기본","file":"sub/sub_lv01__v-plain_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"sub/sub_lv01__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "10에서 빼기 (보수)",
+          "items": [
+            {"opt":"v-borrow","label":"세로셈 · 받아내림칸","file":"sub/sub_lv02__v-borrow_a4_p10.pdf"},
+            {"opt":"v-aid-circle","label":"세로셈 · 원 시각 보조","file":"sub/sub_lv02__v-aid-circle_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"sub/sub_lv02__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "두 자리 수 (받아내림 없음)",
+          "items": [
+            {"opt":"v-borrow","label":"세로셈 · 받아내림칸","file":"sub/sub_lv03__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-guide","label":"세로셈 · 자릿값 가이드","file":"sub/sub_lv03__v-borrow-guide_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"sub/sub_lv03__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "십몇에서 빼기 (받아내림 기초)",
+          "items": [
+            {"opt":"v-borrow","label":"세로셈 · 받아내림칸","file":"sub/sub_lv04__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"세로셈 · 받아내림 + 단계 가이드","file":"sub/sub_lv04__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"sub/sub_lv04__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "두 자리 - 한 자리 (받아내림)",
+          "items": [
+            {"opt":"v-borrow","label":"세로셈 · 받아내림칸","file":"sub/sub_lv05__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"세로셈 · 받아내림 + 단계 가이드","file":"sub/sub_lv05__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"sub/sub_lv05__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "두 자리 - 두 자리",
+          "items": [
+            {"opt":"v-borrow","label":"세로셈 · 받아내림칸","file":"sub/sub_lv06__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"세로셈 · 받아내림 + 단계 가이드","file":"sub/sub_lv06__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"sub/sub_lv06__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "세 자리 수 세로셈",
+          "items": [
+            {"opt":"v-borrow","label":"세로셈 · 받아내림칸","file":"sub/sub_lv07__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"세로셈 · 받아내림 + 단계 가이드","file":"sub/sub_lv07__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"sub/sub_lv07__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 8,
+          "label": "네 자리 수 뺄셈",
+          "items": [
+            {"opt":"v-borrow","label":"세로셈 · 받아내림칸","file":"sub/sub_lv08__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"세로셈 · 받아내림 + 단계 가이드","file":"sub/sub_lv08__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"sub/sub_lv08__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 9,
+          "label": "다섯 자리 수 뺄셈",
+          "items": [
+            {"opt":"v-borrow","label":"세로셈 · 받아내림칸","file":"sub/sub_lv09__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"세로셈 · 받아내림 + 단계 가이드","file":"sub/sub_lv09__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"sub/sub_lv09__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 10,
+          "label": "궁극의 뺄셈 마스터",
+          "items": [
+            {"opt":"v-borrow","label":"세로셈 · 받아내림칸","file":"sub/sub_lv10__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"세로셈 · 받아내림 + 단계 가이드","file":"sub/sub_lv10__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"sub/sub_lv10__h_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mul",
+      "category": "arithmetic",
+      "label": "곱셈",
+      "levels": [
+        {
+          "level": 1,
+          "label": "한 자리 수 곱셈",
+          "items": [
+            {"opt":"c-mix","label":"구체물 · 종합 믹스","file":"mul/mul_lv01__c-mix_a4_p10.pdf"},
+            {"opt":"c-hippo","label":"구체물 · 하마와 수박","file":"mul/mul_lv01__c-hippo_a4_p10.pdf"},
+            {"opt":"p-mix","label":"도식(CPA) · 종합 믹스","file":"mul/mul_lv01__p-mix_a4_p10.pdf"},
+            {"opt":"p-line","label":"도식(CPA) · 교차선","file":"mul/mul_lv01__p-line_a4_p10.pdf"},
+            {"opt":"v-plain","label":"세로셈 · 기본","file":"mul/mul_lv01__v-plain_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"mul/mul_lv01__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "두 자리 수 × 한 자리 수 (올림 없음)",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"mul/mul_lv02__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"세로셈 · 받아올림 + 단계 가이드","file":"mul/mul_lv02__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"mul/mul_lv02__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "두 자리 수 × 한 자리 수 (올림 있음)",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"mul/mul_lv03__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"세로셈 · 받아올림 + 단계 가이드","file":"mul/mul_lv03__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"mul/mul_lv03__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "세 자리 수 × 한 자리 수",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"mul/mul_lv04__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"세로셈 · 받아올림 + 단계 가이드","file":"mul/mul_lv04__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"mul/mul_lv04__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "두 자리 수 × 몇십",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"mul/mul_lv05__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"세로셈 · 받아올림 + 단계 가이드","file":"mul/mul_lv05__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"mul/mul_lv05__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "두 자리 수 × 두 자리 수 (원리 분해)",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"mul/mul_lv06__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"세로셈 · 받아올림 + 단계 가이드","file":"mul/mul_lv06__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"mul/mul_lv06__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "두 자리 수 × 두 자리 수 (실전 압축)",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"mul/mul_lv07__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"세로셈 · 받아올림 + 단계 가이드","file":"mul/mul_lv07__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"mul/mul_lv07__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 8,
+          "label": "세 자리 수 × 두 자리 수",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"mul/mul_lv08__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"세로셈 · 받아올림 + 단계 가이드","file":"mul/mul_lv08__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"mul/mul_lv08__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 9,
+          "label": "궁극의 곱셈 마스터",
+          "items": [
+            {"opt":"v-carry","label":"세로셈 · 받아올림칸","file":"mul/mul_lv09__v-carry_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"mul/mul_lv09__h_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "div",
+      "category": "arithmetic",
+      "label": "나눗셈",
+      "levels": [
+        {
+          "level": 1,
+          "label": "한 자리 수 나눗셈",
+          "items": [
+            {"opt":"c-mix","label":"구체물 · 종합 믹스","file":"div/div_lv01__c-mix_a4_p10.pdf"},
+            {"opt":"c-watermelon","label":"구체물 · 수박","file":"div/div_lv01__c-watermelon_a4_p10.pdf"},
+            {"opt":"p-mix","label":"도식(CPA) · 종합 믹스","file":"div/div_lv01__p-mix_a4_p10.pdf"},
+            {"opt":"p-plane","label":"도식(CPA) · 면적 배열","file":"div/div_lv01__p-plane_a4_p10.pdf"},
+            {"opt":"v-plain","label":"세로셈 · 기본","file":"div/div_lv01__v-plain_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"div/div_lv01__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "두 자리 ÷ 한 자리 (내림 없음)",
+          "items": [
+            {"opt":"v-plain","label":"세로셈 · 기본","file":"div/div_lv02__v-plain_a4_p10.pdf"},
+            {"opt":"v-help","label":"세로셈 · 어림셈 가이드","file":"div/div_lv02__v-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"div/div_lv02__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "두 자리 ÷ 한 자리 (십의 자리 환전)",
+          "items": [
+            {"opt":"v-plain","label":"세로셈 · 기본","file":"div/div_lv03__v-plain_a4_p10.pdf"},
+            {"opt":"v-help","label":"세로셈 · 어림셈 가이드","file":"div/div_lv03__v-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"div/div_lv03__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "세 자리 ÷ 한 자리 (두 자리 몫)",
+          "items": [
+            {"opt":"v-plain","label":"세로셈 · 기본","file":"div/div_lv04__v-plain_a4_p10.pdf"},
+            {"opt":"v-help","label":"세로셈 · 어림셈 가이드","file":"div/div_lv04__v-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"div/div_lv04__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "두 자리 수로 나누기 ① (한 자리 몫)",
+          "items": [
+            {"opt":"v-plain","label":"세로셈 · 기본","file":"div/div_lv05__v-plain_a4_p10.pdf"},
+            {"opt":"v-help","label":"세로셈 · 어림셈 가이드","file":"div/div_lv05__v-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"div/div_lv05__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "두 자리 수로 나누기 ② (두 자리 몫)",
+          "items": [
+            {"opt":"v-plain","label":"세로셈 · 기본","file":"div/div_lv06__v-plain_a4_p10.pdf"},
+            {"opt":"v-help","label":"세로셈 · 어림셈 가이드","file":"div/div_lv06__v-help_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"div/div_lv06__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "궁극의 나눗셈 마스터",
+          "items": [
+            {"opt":"v-plain","label":"세로셈 · 기본","file":"div/div_lv07__v-plain_a4_p10.pdf"},
+            {"opt":"h","label":"가로셈 · 암산","file":"div/div_lv07__h_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clock",
+      "category": "time",
+      "label": "시계 읽기",
+      "levels": [
+        {
+          "level": 1,
+          "label": "정각 맞히기",
+          "items": [
+            {"opt":"read-clock","label":"시계 보고 시각 쓰기","file":"clock/clock_lv01__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"시각 보고 바늘 그리기","file":"clock/clock_lv01__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "30분 반 바퀴",
+          "items": [
+            {"opt":"read-clock","label":"시계 보고 시각 쓰기","file":"clock/clock_lv02__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"시각 보고 바늘 그리기","file":"clock/clock_lv02__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "5분씩 점프",
+          "items": [
+            {"opt":"read-clock","label":"시계 보고 시각 쓰기","file":"clock/clock_lv03__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"시각 보고 바늘 그리기","file":"clock/clock_lv03__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "1분 단위 꼼꼼 시계",
+          "items": [
+            {"opt":"read-clock","label":"시계 보고 시각 쓰기","file":"clock/clock_lv04__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"시각 보고 바늘 그리기","file":"clock/clock_lv04__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "숫자 없는 시계",
+          "items": [
+            {"opt":"read-clock","label":"시계 보고 시각 쓰기","file":"clock/clock_lv05__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"시각 보고 바늘 그리기","file":"clock/clock_lv05__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "15분과 ~분 전",
+          "items": [
+            {"opt":"read-clock","label":"시계 보고 시각 쓰기","file":"clock/clock_lv06__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"시각 보고 바늘 그리기","file":"clock/clock_lv06__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "궁극의 시계 마스터",
+          "items": [
+            {"opt":"read-clock","label":"시계 보고 시각 쓰기","file":"clock/clock_lv07__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"시각 보고 바늘 그리기","file":"clock/clock_lv07__draw-hands_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duration",
+      "category": "time",
+      "label": "시간 계산",
+      "levels": [
+        {
+          "level": 1,
+          "label": "1단계: 정각끼리 시간 계산",
+          "items": [
+            {"opt":"aid-on","label":"시각 보조 가이드 ON","file":"duration/duration_lv01__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"시각 보조 가이드 OFF (실전)","file":"duration/duration_lv01__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "2단계: 30분 단위 시간 계산",
+          "items": [
+            {"opt":"aid-on","label":"시각 보조 가이드 ON","file":"duration/duration_lv02__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"시각 보조 가이드 OFF (실전)","file":"duration/duration_lv02__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "3단계: 5분 단위 시간 계산",
+          "items": [
+            {"opt":"aid-on","label":"시각 보조 가이드 ON","file":"duration/duration_lv03__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"시각 보조 가이드 OFF (실전)","file":"duration/duration_lv03__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "4단계: 1분 단위 시간 계산",
+          "items": [
+            {"opt":"aid-on","label":"시각 보조 가이드 ON","file":"duration/duration_lv04__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"시각 보조 가이드 OFF (실전)","file":"duration/duration_lv04__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "5단계: 오늘 오전 → 오늘 오후",
+          "items": [
+            {"opt":"aid-on","label":"시각 보조 가이드 ON","file":"duration/duration_lv05__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"시각 보조 가이드 OFF (실전)","file":"duration/duration_lv05__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "6단계: 오늘 오후 → 내일 오전",
+          "items": [
+            {"opt":"aid-on","label":"시각 보조 가이드 ON","file":"duration/duration_lv06__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"시각 보조 가이드 OFF (실전)","file":"duration/duration_lv06__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "7단계: 오늘 오전 → 내일 오전",
+          "items": [
+            {"opt":"aid-on","label":"시각 보조 가이드 ON","file":"duration/duration_lv07__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"시각 보조 가이드 OFF (실전)","file":"duration/duration_lv07__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 8,
+          "label": "8단계: 오늘 오후 → 내일 오후",
+          "items": [
+            {"opt":"aid-on","label":"시각 보조 가이드 ON","file":"duration/duration_lv08__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"시각 보조 가이드 OFF (실전)","file":"duration/duration_lv08__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 9,
+          "label": "9단계: 오늘 오전 → 내일 오후",
+          "items": [
+            {"opt":"aid-on","label":"시각 보조 가이드 ON","file":"duration/duration_lv09__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"시각 보조 가이드 OFF (실전)","file":"duration/duration_lv09__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 10,
+          "label": "10단계: 오늘 → 모레 (+2일)",
+          "items": [
+            {"opt":"aid-on","label":"시각 보조 가이드 ON","file":"duration/duration_lv10__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"시각 보조 가이드 OFF (실전)","file":"duration/duration_lv10__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 11,
+          "label": "11단계: 궁극의 시간 계산 마스터",
+          "items": [
+            {"opt":"aid-on","label":"시각 보조 가이드 ON","file":"duration/duration_lv11__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"시각 보조 가이드 OFF (실전)","file":"duration/duration_lv11__aid-off_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "timeop",
+      "category": "time",
+      "label": "시계 연산",
+      "levels": [
+        {
+          "level": 1,
+          "label": "1단계: 몇 시간 후·전",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"시계 ON · 올림/내림칸 ON","file":"timeop/timeop_lv01__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"시계 ON · 칸 OFF","file":"timeop/timeop_lv01__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"시계 OFF · 세로셈 집중","file":"timeop/timeop_lv01__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "2단계: 몇 시간 몇 분 후·전 (올림·내림 없음)",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"시계 ON · 올림/내림칸 ON","file":"timeop/timeop_lv02__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"시계 ON · 칸 OFF","file":"timeop/timeop_lv02__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"시계 OFF · 세로셈 집중","file":"timeop/timeop_lv02__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "3단계: 몇 시간 몇 분 후·전 (올림·내림 있음)",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"시계 ON · 올림/내림칸 ON","file":"timeop/timeop_lv03__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"시계 ON · 칸 OFF","file":"timeop/timeop_lv03__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"시계 OFF · 세로셈 집중","file":"timeop/timeop_lv03__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "4단계: 시간 연산 (오전·오후 바뀜)",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"시계 ON · 올림/내림칸 ON","file":"timeop/timeop_lv04__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"시계 ON · 칸 OFF","file":"timeop/timeop_lv04__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"시계 OFF · 세로셈 집중","file":"timeop/timeop_lv04__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "5단계: 시간 연산 (날짜 바뀜 기초)",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"시계 ON · 올림/내림칸 ON","file":"timeop/timeop_lv05__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"시계 ON · 칸 OFF","file":"timeop/timeop_lv05__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"시계 OFF · 세로셈 집중","file":"timeop/timeop_lv05__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "6단계: 시간 연산 (날짜 바뀜 완성)",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"시계 ON · 올림/내림칸 ON","file":"timeop/timeop_lv06__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"시계 ON · 칸 OFF","file":"timeop/timeop_lv06__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"시계 OFF · 세로셈 집중","file":"timeop/timeop_lv06__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "7단계: 시계 연산 마스터",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"시계 ON · 올림/내림칸 ON","file":"timeop/timeop_lv07__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"시계 ON · 칸 OFF","file":"timeop/timeop_lv07__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"시계 OFF · 세로셈 집중","file":"timeop/timeop_lv07__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-period",
+      "category": "time",
+      "label": "기간 계산",
+      "levels": [
+        {
+          "level": 1,
+          "label": "기간 계산 학습지 - Lv.1 같은 달 (일주일 이내)",
+          "items": [
+            {"opt":"cal-on","label":"미니 달력 ON","file":"cal-period/cal-period_lv01__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"미니 달력 OFF (실전)","file":"cal-period/cal-period_lv01__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "기간 계산 학습지 - Lv.2 같은 달 (일주일 이상)",
+          "items": [
+            {"opt":"cal-on","label":"미니 달력 ON","file":"cal-period/cal-period_lv02__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"미니 달력 OFF (실전)","file":"cal-period/cal-period_lv02__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "기간 계산 학습지 - Lv.3 같은 달 (마지막 날까지)",
+          "items": [
+            {"opt":"cal-on","label":"미니 달력 ON","file":"cal-period/cal-period_lv03__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"미니 달력 OFF (실전)","file":"cal-period/cal-period_lv03__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "기간 계산 학습지 - Lv.4 다음 달까지 일수",
+          "items": [
+            {"opt":"cal-on","label":"미니 달력 ON","file":"cal-period/cal-period_lv04__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"미니 달력 OFF (실전)","file":"cal-period/cal-period_lv04__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "기간 계산 학습지 - Lv.5 다다음 달까지 일수",
+          "items": [
+            {"opt":"cal-on","label":"미니 달력 ON","file":"cal-period/cal-period_lv05__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"미니 달력 OFF (실전)","file":"cal-period/cal-period_lv05__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "기간 계산 학습지 - Lv.6 기간 계산 마스터",
+          "items": [
+            {"opt":"cal-on","label":"미니 달력 ON","file":"cal-period/cal-period_lv06__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"미니 달력 OFF (실전)","file":"cal-period/cal-period_lv06__cal-off_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-datecalc",
+      "category": "time",
+      "label": "날짜 계산",
+      "levels": [
+        {
+          "level": 1,
+          "label": "날짜 계산 학습지 - Lv.1 같은 달 (6일 전후)",
+          "items": [
+            {"opt":"cal-on","label":"미니 달력 ON","file":"cal-datecalc/cal-datecalc_lv01__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"미니 달력 OFF (실전)","file":"cal-datecalc/cal-datecalc_lv01__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "날짜 계산 학습지 - Lv.2 같은 달 (7일 이상 전후)",
+          "items": [
+            {"opt":"cal-on","label":"미니 달력 ON","file":"cal-datecalc/cal-datecalc_lv02__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"미니 달력 OFF (실전)","file":"cal-datecalc/cal-datecalc_lv02__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "날짜 계산 학습지 - Lv.3 이웃한 달 날짜 계산",
+          "items": [
+            {"opt":"cal-on","label":"미니 달력 ON","file":"cal-datecalc/cal-datecalc_lv03__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"미니 달력 OFF (실전)","file":"cal-datecalc/cal-datecalc_lv03__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "날짜 계산 학습지 - Lv.4 두 달 넘어가는 날짜 계산",
+          "items": [
+            {"opt":"cal-on","label":"미니 달력 ON","file":"cal-datecalc/cal-datecalc_lv04__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"미니 달력 OFF (실전)","file":"cal-datecalc/cal-datecalc_lv04__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "날짜 계산 학습지 - Lv.5 날짜 계산 마스터",
+          "items": [
+            {"opt":"cal-on","label":"미니 달력 ON","file":"cal-datecalc/cal-datecalc_lv05__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"미니 달력 OFF (실전)","file":"cal-datecalc/cal-datecalc_lv05__cal-off_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-datefind",
+      "category": "time",
+      "label": "날짜 찾기",
+      "levels": [
+        {
+          "level": 1,
+          "label": "날짜 찾기 학습지 - Lv.1 같은 달 (6일 전후 찾기)",
+          "items": [
+            {"opt":"default","label":"표준 달력 문제지","file":"cal-datefind/cal-datefind_lv01__default_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "날짜 찾기 학습지 - Lv.2 같은 달 (7일 이상 점프)",
+          "items": [
+            {"opt":"default","label":"표준 달력 문제지","file":"cal-datefind/cal-datefind_lv02__default_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "날짜 찾기 학습지 - Lv.3 다른 달 날짜 찾기",
+          "items": [
+            {"opt":"default","label":"표준 달력 문제지","file":"cal-datefind/cal-datefind_lv03__default_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "날짜 찾기 학습지 - Lv.4 날짜 찾기 마스터",
+          "items": [
+            {"opt":"default","label":"표준 달력 문제지","file":"cal-datefind/cal-datefind_lv04__default_a4_p10.pdf"}
+          ]
+        }
+      ]
+    }
+  ]
+}

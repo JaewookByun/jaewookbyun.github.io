@@ -398,35 +398,62 @@
                 </div>
             </div>
 
-            <!-- Live PDF Worksheet Showroom (Connected to 'pdf/' folder & 'pdf/list.txt') -->
+            <!-- Live PDF Worksheet Showroom (pdfs/en/manifest.json — 10 Quizzes · 75 Levels · 198 US Letter Sheets) -->
             <div class="pdf-library-card" data-aos="zoom-in">
-                <!-- 1. 5 Subject Tabs -->
-                <div class="pdf-subject-tabs" id="pdf-subject-tabs">
-                    <button type="button" class="pdf-subject-btn active" data-subj="add" onclick="selectPdfSubject('add', this)">
-                        ➕ Addition <span class="count-pill" id="count-add">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" data-subj="sub" onclick="selectPdfSubject('sub', this)">
-                        ➖ Subtraction <span class="count-pill" id="count-sub">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" data-subj="mul" onclick="selectPdfSubject('mul', this)">
-                        ✖️ Multiplication <span class="count-pill" id="count-mul">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" data-subj="div" onclick="selectPdfSubject('div', this)">
-                        ➗ Division <span class="count-pill" id="count-div">1</span>
-                    </button>
-                    <button type="button" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" onclick="selectPdfSubject('clock', this)">
-                        ⏰ Clock <span class="count-pill" id="count-clock">1</span>
-                    </button>
+                <div class="pdf-spec-meta-bar">
+                    <span class="pdf-spec-chip">📐 US Letter Portrait · 10 Problems</span>
+                    <span class="pdf-spec-chip">🖍️ Worksheet + Red-Pen Answer Key (2 Pages)</span>
+                    <span class="pdf-spec-chip">📚 All 10 Quizzes · 75 Levels · <strong id="pdf-total-count">198</strong> Sheets</span>
                 </div>
 
-                <!-- 2. Stage & Worksheet Number Selector Toolbar -->
+                <!-- 1. 10 Quiz Tabs (4 Arithmetic + 6 Time & Calendar) -->
+                <div class="pdf-subject-tabs" id="pdf-subject-tabs">
+                    <div class="pdf-tab-row">
+                        <span class="pdf-tab-group-label">Arithmetic</span>
+                        <button type="button" class="pdf-subject-btn active" data-subj="add" onclick="selectPdfSubject('add', this)">
+                            ➕ Addition <span class="count-pill" id="count-add">30</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="sub" onclick="selectPdfSubject('sub', this)">
+                            ➖ Subtraction <span class="count-pill" id="count-sub">33</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="mul" onclick="selectPdfSubject('mul', this)">
+                            ✖️ Multiplication <span class="count-pill" id="count-mul">29</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="div" onclick="selectPdfSubject('div', this)">
+                            ➗ Division <span class="count-pill" id="count-div">23</span>
+                        </button>
+                    </div>
+                    <div class="pdf-tab-row">
+                        <span class="pdf-tab-group-label">Clock · Time · Calendar</span>
+                        <button type="button" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" onclick="selectPdfSubject('clock', this)">
+                            ⏰ Clock Reading <span class="count-pill" id="count-clock">14</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="duration" onclick="selectPdfSubject('duration', this)">
+                            ⏱️ Elapsed Time <span class="count-pill" id="count-duration">22</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="timeop" onclick="selectPdfSubject('timeop', this)">
+                            🕒 Time Math <span class="count-pill" id="count-timeop">21</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="cal-period" onclick="selectPdfSubject('cal-period', this)">
+                            📆 Period Count <span class="count-pill" id="count-cal-period">12</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="cal-datecalc" onclick="selectPdfSubject('cal-datecalc', this)">
+                            📅 Date Math <span class="count-pill" id="count-cal-datecalc">10</span>
+                        </button>
+                        <button type="button" class="pdf-subject-btn" data-subj="cal-datefind" onclick="selectPdfSubject('cal-datefind', this)">
+                            🔍 Date Finder <span class="count-pill" id="count-cal-datefind">4</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 2. Level & Option Selector Toolbar -->
                 <div class="pdf-selector-toolbar">
                     <div class="pdf-select-group">
-                        <label for="pdf-stage-select" class="small fw-bold text-secondary mb-0">Stage</label>
+                        <label for="pdf-stage-select" class="small fw-bold text-secondary mb-0">Level</label>
                         <select id="pdf-stage-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfStageChange()">
                         </select>
 
-                        <label for="pdf-num-select" class="small fw-bold text-secondary mb-0 ms-1">Worksheet #</label>
+                        <label for="pdf-num-select" class="small fw-bold text-secondary mb-0 ms-1">Style &amp; Option</label>
                         <select id="pdf-num-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfNumberChange()">
                         </select>
                     </div>
@@ -452,7 +479,7 @@
                             <div class="pdf-sheet-box">
                                 <div class="d-flex justify-content-between align-items-center mb-2 px-1">
                                     <span class="badge bg-dark rounded-pill px-3 py-1">📄 Page 1 : Student Worksheet</span>
-                                    <span class="text-muted small fw-bold font-monospace" id="current-pdf-title">add_1_1.pdf</span>
+                                    <span class="text-muted small fw-bold font-monospace" id="current-pdf-title">Addition · Lv.1 · Concrete · Mixed Scenes</span>
                                 </div>
                                 <div class="pdf-canvas-wrap" onclick="openCurrentPdfInNewTab()" title="Click to open full PDF in a new tab">
                                     <canvas id="pdfCanvasPage1"></canvas>
@@ -484,10 +511,10 @@
                         💡 Click any sample page above or use the buttons on the right to print right away—no sign-up needed!
                     </span>
                     <div class="d-flex flex-wrap gap-2">
-                        <a id="pdf-open-btn" href="pdf/add_1_1.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-learn-minute btn-sm px-4 py-2">
+                        <a id="pdf-open-btn" href="pdfs/en/add/add_lv01__c-mix_letter_p10.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-learn-minute btn-sm px-4 py-2">
                             <i class="bi bi-printer-fill"></i> Open Full PDF • Print
                         </a>
-                        <a id="pdf-download-btn" href="pdf/add_1_1.pdf" download class="btn btn-clay btn-googleplay btn-sm px-3 py-2" style="min-height: 40px;">
+                        <a id="pdf-download-btn" href="pdfs/en/add/add_lv01__c-mix_letter_p10.pdf" download="add_lv01__c-mix_letter_p10.pdf" class="btn btn-clay btn-googleplay btn-sm px-3 py-2" style="min-height: 40px;">
                             <i class="bi bi-download"></i> Save PDF
                         </a>
                     </div>
@@ -835,11 +862,10 @@
 
     <script>
         window.MATHCOCO_CONFIG = {
-            pdfFolder: 'pdf',
-            subjectLabels: { add: 'Addition', sub: 'Subtraction', mul: 'Multiplication', div: 'Division', clock: 'Clock' },
-            stageLabel: (st) => `Stage ${st}`,
-            emptyStageText: 'No stages available',
-            displayTitle: (subj, st, num, fn) => `${subj} Stage ${st} · #${num} (${fn})`,
+            pdfFolder: 'pdfs/en',
+            pdfManifestUrl: 'pdfs/en/manifest.json',
+            stageLabel: (st) => `Lv.${st}`,
+            emptyStageText: 'No levels available',
             pdfErrorHtml: (url, folder, fn) => `📂 Could not find <code>${url}</code>. Please check <strong>${fn}</strong> inside <code>${folder}/</code>.`,
             switchVideoAria: (label) => `Switch to ${label}`,
             longformVideoId: null,

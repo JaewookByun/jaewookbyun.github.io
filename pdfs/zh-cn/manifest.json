@@ -1,0 +1,729 @@
+{
+  "version": "2.0",
+  "lang": "zh-cn",
+  "paper": "A4",
+  "paperSlug": "a4",
+  "orientation": "portrait",
+  "problemCount": 10,
+  "generatedAt": "2026-12-08",
+  "quizzes": [
+    {
+      "id": "add",
+      "category": "arithmetic",
+      "label": "加法",
+      "levels": [
+        {
+          "level": 1,
+          "label": "一位数加法 (不进位)",
+          "items": [
+            {"opt":"c-mix","label":"具体物 · 综合随机","file":"add/add_lv01__c-mix_a4_p10.pdf"},
+            {"opt":"c-watermelon","label":"具体物 · 西瓜","file":"add/add_lv01__c-watermelon_a4_p10.pdf"},
+            {"opt":"p-mix","label":"图示(CPA) · 综合随机","file":"add/add_lv01__p-mix_a4_p10.pdf"},
+            {"opt":"p-space","label":"图示(CPA) · 3D 方块","file":"add/add_lv01__p-space_a4_p10.pdf"},
+            {"opt":"v-plain","label":"竖式 · 标准","file":"add/add_lv01__v-plain_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"add/add_lv01__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "凑十法进位加法 (一位数)",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"add/add_lv02__v-carry_a4_p10.pdf"},
+            {"opt":"v-aid-circle","label":"竖式 · 圆点视觉辅助","file":"add/add_lv02__v-aid-circle_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"add/add_lv02__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "两位数加法 (不进位)",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"add/add_lv03__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-guide","label":"竖式 · 数位引导格","file":"add/add_lv03__v-carry-guide_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"add/add_lv03__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "两位数加法 (进位)",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"add/add_lv04__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"竖式 · 进位＋步骤提示","file":"add/add_lv04__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"add/add_lv04__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "三位数竖式加法",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"add/add_lv05__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"竖式 · 进位＋步骤提示","file":"add/add_lv05__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"add/add_lv05__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "三个一位数连加",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"add/add_lv06__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"竖式 · 进位＋步骤提示","file":"add/add_lv06__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"add/add_lv06__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "三个两位数连加",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"add/add_lv07__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"竖式 · 进位＋步骤提示","file":"add/add_lv07__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"add/add_lv07__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 8,
+          "label": "三个三位数连加",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"add/add_lv08__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"竖式 · 进位＋步骤提示","file":"add/add_lv08__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"add/add_lv08__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 9,
+          "label": "终极加法大挑战",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"add/add_lv09__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"竖式 · 进位＋步骤提示","file":"add/add_lv09__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"add/add_lv09__h_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sub",
+      "category": "arithmetic",
+      "label": "减法",
+      "levels": [
+        {
+          "level": 1,
+          "label": "一位数减法 (不退位)",
+          "items": [
+            {"opt":"c-mix","label":"具体物 · 综合随机","file":"sub/sub_lv01__c-mix_a4_p10.pdf"},
+            {"opt":"c-watermelon","label":"具体物 · 西瓜","file":"sub/sub_lv01__c-watermelon_a4_p10.pdf"},
+            {"opt":"p-mix","label":"图示(CPA) · 综合随机","file":"sub/sub_lv01__p-mix_a4_p10.pdf"},
+            {"opt":"p-space","label":"图示(CPA) · 3D 方块","file":"sub/sub_lv01__p-space_a4_p10.pdf"},
+            {"opt":"v-plain","label":"竖式 · 标准","file":"sub/sub_lv01__v-plain_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"sub/sub_lv01__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "10 的减法 (凑十好朋友)",
+          "items": [
+            {"opt":"v-borrow","label":"竖式 · 退位辅助格","file":"sub/sub_lv02__v-borrow_a4_p10.pdf"},
+            {"opt":"v-aid-circle","label":"竖式 · 圆点视觉辅助","file":"sub/sub_lv02__v-aid-circle_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"sub/sub_lv02__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "两位数减法 (不退位)",
+          "items": [
+            {"opt":"v-borrow","label":"竖式 · 退位辅助格","file":"sub/sub_lv03__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-guide","label":"竖式 · 数位引导格","file":"sub/sub_lv03__v-borrow-guide_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"sub/sub_lv03__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "十几减几 (退位基础)",
+          "items": [
+            {"opt":"v-borrow","label":"竖式 · 退位辅助格","file":"sub/sub_lv04__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"竖式 · 退位＋步骤提示","file":"sub/sub_lv04__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"sub/sub_lv04__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "两位数 - 一位数 (退位)",
+          "items": [
+            {"opt":"v-borrow","label":"竖式 · 退位辅助格","file":"sub/sub_lv05__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"竖式 · 退位＋步骤提示","file":"sub/sub_lv05__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"sub/sub_lv05__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "两位数 - 两位数",
+          "items": [
+            {"opt":"v-borrow","label":"竖式 · 退位辅助格","file":"sub/sub_lv06__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"竖式 · 退位＋步骤提示","file":"sub/sub_lv06__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"sub/sub_lv06__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "三位数竖式减法",
+          "items": [
+            {"opt":"v-borrow","label":"竖式 · 退位辅助格","file":"sub/sub_lv07__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"竖式 · 退位＋步骤提示","file":"sub/sub_lv07__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"sub/sub_lv07__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 8,
+          "label": "四位数减法",
+          "items": [
+            {"opt":"v-borrow","label":"竖式 · 退位辅助格","file":"sub/sub_lv08__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"竖式 · 退位＋步骤提示","file":"sub/sub_lv08__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"sub/sub_lv08__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 9,
+          "label": "五位数减法",
+          "items": [
+            {"opt":"v-borrow","label":"竖式 · 退位辅助格","file":"sub/sub_lv09__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"竖式 · 退位＋步骤提示","file":"sub/sub_lv09__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"sub/sub_lv09__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 10,
+          "label": "终极减法大挑战",
+          "items": [
+            {"opt":"v-borrow","label":"竖式 · 退位辅助格","file":"sub/sub_lv10__v-borrow_a4_p10.pdf"},
+            {"opt":"v-borrow-help","label":"竖式 · 退位＋步骤提示","file":"sub/sub_lv10__v-borrow-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"sub/sub_lv10__h_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mul",
+      "category": "arithmetic",
+      "label": "乘法",
+      "levels": [
+        {
+          "level": 1,
+          "label": "一位数乘法 (表内乘法)",
+          "items": [
+            {"opt":"c-mix","label":"具体物 · 综合随机","file":"mul/mul_lv01__c-mix_a4_p10.pdf"},
+            {"opt":"c-hippo","label":"具体物 · 河马与西瓜","file":"mul/mul_lv01__c-hippo_a4_p10.pdf"},
+            {"opt":"p-mix","label":"图示(CPA) · 综合随机","file":"mul/mul_lv01__p-mix_a4_p10.pdf"},
+            {"opt":"p-line","label":"图示(CPA) · 交叉线","file":"mul/mul_lv01__p-line_a4_p10.pdf"},
+            {"opt":"v-plain","label":"竖式 · 标准","file":"mul/mul_lv01__v-plain_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"mul/mul_lv01__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "两位数 × 一位数 (不进位)",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"mul/mul_lv02__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"竖式 · 进位＋步骤提示","file":"mul/mul_lv02__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"mul/mul_lv02__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "两位数 × 一位数 (进位)",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"mul/mul_lv03__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"竖式 · 进位＋步骤提示","file":"mul/mul_lv03__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"mul/mul_lv03__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "三位数 × 一位数",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"mul/mul_lv04__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"竖式 · 进位＋步骤提示","file":"mul/mul_lv04__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"mul/mul_lv04__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "两位数 × 整十数",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"mul/mul_lv05__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"竖式 · 进位＋步骤提示","file":"mul/mul_lv05__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"mul/mul_lv05__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "两位数 × 两位数 (原理拆解)",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"mul/mul_lv06__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"竖式 · 进位＋步骤提示","file":"mul/mul_lv06__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"mul/mul_lv06__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "两位数 × 两位数 (标准竖式)",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"mul/mul_lv07__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"竖式 · 进位＋步骤提示","file":"mul/mul_lv07__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"mul/mul_lv07__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 8,
+          "label": "三位数 × 两位数",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"mul/mul_lv08__v-carry_a4_p10.pdf"},
+            {"opt":"v-carry-help","label":"竖式 · 进位＋步骤提示","file":"mul/mul_lv08__v-carry-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"mul/mul_lv08__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 9,
+          "label": "终极乘法大挑战",
+          "items": [
+            {"opt":"v-carry","label":"竖式 · 进位辅助格","file":"mul/mul_lv09__v-carry_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"mul/mul_lv09__h_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "div",
+      "category": "arithmetic",
+      "label": "除法",
+      "levels": [
+        {
+          "level": 1,
+          "label": "表内除法 (一位数求商)",
+          "items": [
+            {"opt":"c-mix","label":"具体物 · 综合随机","file":"div/div_lv01__c-mix_a4_p10.pdf"},
+            {"opt":"c-watermelon","label":"具体物 · 西瓜","file":"div/div_lv01__c-watermelon_a4_p10.pdf"},
+            {"opt":"p-mix","label":"图示(CPA) · 综合随机","file":"div/div_lv01__p-mix_a4_p10.pdf"},
+            {"opt":"p-plane","label":"图示(CPA) · 面积阵列","file":"div/div_lv01__p-plane_a4_p10.pdf"},
+            {"opt":"v-plain","label":"竖式 · 标准","file":"div/div_lv01__v-plain_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"div/div_lv01__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "两位数 ÷ 一位数 (十位整除)",
+          "items": [
+            {"opt":"v-plain","label":"竖式 · 标准","file":"div/div_lv02__v-plain_a4_p10.pdf"},
+            {"opt":"v-help","label":"竖式 · 估商步骤提示","file":"div/div_lv02__v-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"div/div_lv02__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "两位数 ÷ 一位数 (十位有余数拆分)",
+          "items": [
+            {"opt":"v-plain","label":"竖式 · 标准","file":"div/div_lv03__v-plain_a4_p10.pdf"},
+            {"opt":"v-help","label":"竖式 · 估商步骤提示","file":"div/div_lv03__v-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"div/div_lv03__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "三位数 ÷ 一位数 (商是两位数)",
+          "items": [
+            {"opt":"v-plain","label":"竖式 · 标准","file":"div/div_lv04__v-plain_a4_p10.pdf"},
+            {"opt":"v-help","label":"竖式 · 估商步骤提示","file":"div/div_lv04__v-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"div/div_lv04__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "除以两位数 ① (商是一位数)",
+          "items": [
+            {"opt":"v-plain","label":"竖式 · 标准","file":"div/div_lv05__v-plain_a4_p10.pdf"},
+            {"opt":"v-help","label":"竖式 · 估商步骤提示","file":"div/div_lv05__v-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"div/div_lv05__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "除以两位数 ② (商是两位数)",
+          "items": [
+            {"opt":"v-plain","label":"竖式 · 标准","file":"div/div_lv06__v-plain_a4_p10.pdf"},
+            {"opt":"v-help","label":"竖式 · 估商步骤提示","file":"div/div_lv06__v-help_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"div/div_lv06__h_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "终极除法大挑战",
+          "items": [
+            {"opt":"v-plain","label":"竖式 · 标准","file":"div/div_lv07__v-plain_a4_p10.pdf"},
+            {"opt":"h","label":"横式 · 口算","file":"div/div_lv07__h_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clock",
+      "category": "time",
+      "label": "认识时钟",
+      "levels": [
+        {
+          "level": 1,
+          "label": "认识整点",
+          "items": [
+            {"opt":"read-clock","label":"看时钟写时刻","file":"clock/clock_lv01__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"看时刻画指针","file":"clock/clock_lv01__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "认识半点（30分）",
+          "items": [
+            {"opt":"read-clock","label":"看时钟写时刻","file":"clock/clock_lv02__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"看时刻画指针","file":"clock/clock_lv02__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "5分钟一数",
+          "items": [
+            {"opt":"read-clock","label":"看时钟写时刻","file":"clock/clock_lv03__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"看时刻画指针","file":"clock/clock_lv03__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "1分钟精准认钟",
+          "items": [
+            {"opt":"read-clock","label":"看时钟写时刻","file":"clock/clock_lv04__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"看时刻画指针","file":"clock/clock_lv04__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "没有数字的时钟",
+          "items": [
+            {"opt":"read-clock","label":"看时钟写时刻","file":"clock/clock_lv05__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"看时刻画指针","file":"clock/clock_lv05__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "15分与“几点差几分”",
+          "items": [
+            {"opt":"read-clock","label":"看时钟写时刻","file":"clock/clock_lv06__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"看时刻画指针","file":"clock/clock_lv06__draw-hands_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "终极时钟大师",
+          "items": [
+            {"opt":"read-clock","label":"看时钟写时刻","file":"clock/clock_lv07__read-clock_a4_p10.pdf"},
+            {"opt":"draw-hands","label":"看时刻画指针","file":"clock/clock_lv07__draw-hands_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "duration",
+      "category": "time",
+      "label": "时间计算",
+      "levels": [
+        {
+          "level": 1,
+          "label": "第1关：整点时刻计算",
+          "items": [
+            {"opt":"aid-on","label":"视觉辅助 ON","file":"duration/duration_lv01__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"视觉辅助 OFF（实战）","file":"duration/duration_lv01__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "第2关：30分钟单位计算",
+          "items": [
+            {"opt":"aid-on","label":"视觉辅助 ON","file":"duration/duration_lv02__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"视觉辅助 OFF（实战）","file":"duration/duration_lv02__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "第3关：5分钟单位计算",
+          "items": [
+            {"opt":"aid-on","label":"视觉辅助 ON","file":"duration/duration_lv03__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"视觉辅助 OFF（实战）","file":"duration/duration_lv03__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "第4关：1分钟单位计算",
+          "items": [
+            {"opt":"aid-on","label":"视觉辅助 ON","file":"duration/duration_lv04__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"视觉辅助 OFF（实战）","file":"duration/duration_lv04__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "第5关：今天上午 → 今天下午",
+          "items": [
+            {"opt":"aid-on","label":"视觉辅助 ON","file":"duration/duration_lv05__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"视觉辅助 OFF（实战）","file":"duration/duration_lv05__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "第6关：今天下午 → 次日上午",
+          "items": [
+            {"opt":"aid-on","label":"视觉辅助 ON","file":"duration/duration_lv06__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"视觉辅助 OFF（实战）","file":"duration/duration_lv06__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "第7关：今天上午 → 次日上午",
+          "items": [
+            {"opt":"aid-on","label":"视觉辅助 ON","file":"duration/duration_lv07__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"视觉辅助 OFF（实战）","file":"duration/duration_lv07__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 8,
+          "label": "第8关：今天下午 → 次日下午",
+          "items": [
+            {"opt":"aid-on","label":"视觉辅助 ON","file":"duration/duration_lv08__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"视觉辅助 OFF（实战）","file":"duration/duration_lv08__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 9,
+          "label": "第9关：今天上午 → 次日下午",
+          "items": [
+            {"opt":"aid-on","label":"视觉辅助 ON","file":"duration/duration_lv09__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"视觉辅助 OFF（实战）","file":"duration/duration_lv09__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 10,
+          "label": "第10关：今天 → 后天 (+2天)",
+          "items": [
+            {"opt":"aid-on","label":"视觉辅助 ON","file":"duration/duration_lv10__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"视觉辅助 OFF（实战）","file":"duration/duration_lv10__aid-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 11,
+          "label": "第11关：终极时间计算大师",
+          "items": [
+            {"opt":"aid-on","label":"视觉辅助 ON","file":"duration/duration_lv11__aid-on_a4_p10.pdf"},
+            {"opt":"aid-off","label":"视觉辅助 OFF（实战）","file":"duration/duration_lv11__aid-off_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "timeop",
+      "category": "time",
+      "label": "时钟运算",
+      "levels": [
+        {
+          "level": 1,
+          "label": "第 1 关：几小时后 · 几小时前",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"时钟 ON · 进退位格 ON","file":"timeop/timeop_lv01__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"时钟 ON · 辅助格 OFF","file":"timeop/timeop_lv01__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"时钟 OFF · 纯竖式","file":"timeop/timeop_lv01__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "第 2 关：几小时几分后/前（无进退位）",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"时钟 ON · 进退位格 ON","file":"timeop/timeop_lv02__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"时钟 ON · 辅助格 OFF","file":"timeop/timeop_lv02__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"时钟 OFF · 纯竖式","file":"timeop/timeop_lv02__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "第 3 关：几小时几分后/前（有进退位）",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"时钟 ON · 进退位格 ON","file":"timeop/timeop_lv03__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"时钟 ON · 辅助格 OFF","file":"timeop/timeop_lv03__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"时钟 OFF · 纯竖式","file":"timeop/timeop_lv03__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "第 4 关：时间加减（上午下午转换）",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"时钟 ON · 进退位格 ON","file":"timeop/timeop_lv04__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"时钟 ON · 辅助格 OFF","file":"timeop/timeop_lv04__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"时钟 OFF · 纯竖式","file":"timeop/timeop_lv04__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "第 5 关：时间加减（跨日基础）",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"时钟 ON · 进退位格 ON","file":"timeop/timeop_lv05__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"时钟 ON · 辅助格 OFF","file":"timeop/timeop_lv05__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"时钟 OFF · 纯竖式","file":"timeop/timeop_lv05__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "第 6 关：时间加减（跨日精通）",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"时钟 ON · 进退位格 ON","file":"timeop/timeop_lv06__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"时钟 ON · 辅助格 OFF","file":"timeop/timeop_lv06__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"时钟 OFF · 纯竖式","file":"timeop/timeop_lv06__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 7,
+          "label": "第 7 关：时钟运算大师",
+          "items": [
+            {"opt":"clk-on-carry-on","label":"时钟 ON · 进退位格 ON","file":"timeop/timeop_lv07__clk-on-carry-on_a4_p10.pdf"},
+            {"opt":"clk-on-carry-off","label":"时钟 ON · 辅助格 OFF","file":"timeop/timeop_lv07__clk-on-carry-off_a4_p10.pdf"},
+            {"opt":"clk-off-carry-on","label":"时钟 OFF · 纯竖式","file":"timeop/timeop_lv07__clk-off-carry-on_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-period",
+      "category": "time",
+      "label": "天数计算",
+      "levels": [
+        {
+          "level": 1,
+          "label": "天数计算练习纸 - Lv.1 同月（一周以内）",
+          "items": [
+            {"opt":"cal-on","label":"迷你日历 ON","file":"cal-period/cal-period_lv01__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"迷你日历 OFF（实战）","file":"cal-period/cal-period_lv01__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "天数计算练习纸 - Lv.2 同月（超过一周）",
+          "items": [
+            {"opt":"cal-on","label":"迷你日历 ON","file":"cal-period/cal-period_lv02__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"迷你日历 OFF（实战）","file":"cal-period/cal-period_lv02__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "天数计算练习纸 - Lv.3 同月（到月末最后一天）",
+          "items": [
+            {"opt":"cal-on","label":"迷你日历 ON","file":"cal-period/cal-period_lv03__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"迷你日历 OFF（实战）","file":"cal-period/cal-period_lv03__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "天数计算练习纸 - Lv.4 跨到下个月",
+          "items": [
+            {"opt":"cal-on","label":"迷你日历 ON","file":"cal-period/cal-period_lv04__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"迷你日历 OFF（实战）","file":"cal-period/cal-period_lv04__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "天数计算练习纸 - Lv.5 跨到下下个月",
+          "items": [
+            {"opt":"cal-on","label":"迷你日历 ON","file":"cal-period/cal-period_lv05__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"迷你日历 OFF（实战）","file":"cal-period/cal-period_lv05__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 6,
+          "label": "天数计算练习纸 - Lv.6 天数计算大师",
+          "items": [
+            {"opt":"cal-on","label":"迷你日历 ON","file":"cal-period/cal-period_lv06__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"迷你日历 OFF（实战）","file":"cal-period/cal-period_lv06__cal-off_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-datecalc",
+      "category": "time",
+      "label": "日期推算",
+      "levels": [
+        {
+          "level": 1,
+          "label": "日期推算练习纸 - Lv.1 同月（6天内·前/后）",
+          "items": [
+            {"opt":"cal-on","label":"迷你日历 ON","file":"cal-datecalc/cal-datecalc_lv01__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"迷你日历 OFF（实战）","file":"cal-datecalc/cal-datecalc_lv01__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "日期推算练习纸 - Lv.2 同月（7天以上·前/后）",
+          "items": [
+            {"opt":"cal-on","label":"迷你日历 ON","file":"cal-datecalc/cal-datecalc_lv02__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"迷你日历 OFF（实战）","file":"cal-datecalc/cal-datecalc_lv02__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "日期推算练习纸 - Lv.3 相邻月份",
+          "items": [
+            {"opt":"cal-on","label":"迷你日历 ON","file":"cal-datecalc/cal-datecalc_lv03__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"迷你日历 OFF（实战）","file":"cal-datecalc/cal-datecalc_lv03__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "日期推算练习纸 - Lv.4 跨越两个月",
+          "items": [
+            {"opt":"cal-on","label":"迷你日历 ON","file":"cal-datecalc/cal-datecalc_lv04__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"迷你日历 OFF（实战）","file":"cal-datecalc/cal-datecalc_lv04__cal-off_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 5,
+          "label": "日期推算练习纸 - Lv.5 日期推算大师",
+          "items": [
+            {"opt":"cal-on","label":"迷你日历 ON","file":"cal-datecalc/cal-datecalc_lv05__cal-on_a4_p10.pdf"},
+            {"opt":"cal-off","label":"迷你日历 OFF（实战）","file":"cal-datecalc/cal-datecalc_lv05__cal-off_a4_p10.pdf"}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cal-datefind",
+      "category": "time",
+      "label": "寻找日期",
+      "levels": [
+        {
+          "level": 1,
+          "label": "寻找日期练习纸 - Lv.1 同月（6天内·前/后）",
+          "items": [
+            {"opt":"default","label":"标准日历练习卷","file":"cal-datefind/cal-datefind_lv01__default_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 2,
+          "label": "寻找日期练习纸 - Lv.2 同月（纵向跳7天）",
+          "items": [
+            {"opt":"default","label":"标准日历练习卷","file":"cal-datefind/cal-datefind_lv02__default_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 3,
+          "label": "寻找日期练习纸 - Lv.3 跨月寻找日期",
+          "items": [
+            {"opt":"default","label":"标准日历练习卷","file":"cal-datefind/cal-datefind_lv03__default_a4_p10.pdf"}
+          ]
+        },
+        {
+          "level": 4,
+          "label": "寻找日期练习纸 - Lv.4 寻找日期大师",
+          "items": [
+            {"opt":"default","label":"标准日历练习卷","file":"cal-datefind/cal-datefind_lv04__default_a4_p10.pdf"}
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -27,154 +27,155 @@
     }
 
     /* =========================================================================
-       0. PDF Worksheet Bank Engine (pdf/ or pdf-ko/ + list.txt)
+       0. PDF Worksheet Bank Engine (pdfs/{lang}/manifest.json — 10 Quizzes)
        ========================================================================= */
     if (typeof pdfjsLib !== 'undefined') {
         pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
     }
 
-    const PDF_FOLDER = CFG.pdfFolder || 'pdf';
-    const SUBJECT_LABELS = CFG.subjectLabels || {
-        add: 'Addition',
-        sub: 'Subtraction',
-        mul: 'Multiplication',
-        div: 'Division',
-        clock: 'Clock'
-    };
+    const PDF_FOLDER = CFG.pdfFolder || 'pdfs/en';
+    const PDF_MANIFEST_URL = CFG.pdfManifestUrl || `${PDF_FOLDER}/manifest.json`;
 
-    let pdfFileList = [
-        'add_1_1.pdf',
-        'sub_1_1.pdf',
-        'mul_1_1.pdf',
-        'div_1_1.pdf',
-        'clock_1_1.pdf'
-    ];
-
-    let parsedPdfCatalog = [];
+    let pdfCatalogByQuiz = {};
+    let currentQuizId = 'add';
     let currentFilteredList = [];
     let currentItemIndex = 0;
     let currentPdfUrl = '';
     let pdfRenderToken = 0;
     const activeRenderTasks = {};
 
-    function parsePdfFileName(rawEntry) {
-        let cleanEntry = rawEntry.trim().split('/').pop();
-        if (!cleanEntry) return null;
-        if (!cleanEntry.toLowerCase().endsWith('.pdf')) {
-            cleanEntry += '.pdf';
+    function formatLevelOptionLabel(levelNum, rawLabel) {
+        let clean = (rawLabel || '').trim();
+        const dashIdx = clean.indexOf(' - ');
+        if (dashIdx !== -1 && clean.slice(dashIdx + 3).match(/^Lv\.\s*\d+/i)) {
+            clean = clean.slice(dashIdx + 3).trim();
         }
-
-        const match = cleanEntry.match(/^([a-zA-Z]+)_(\d+)_(\d+)\.pdf$/i);
-        if (!match) return null;
-
-        const rawPrefix = match[1].toLowerCase();
-        const stageNum = parseInt(match[2], 10);
-        const patternNum = parseInt(match[3], 10);
-        const subjectKey = SUBJECT_LABELS[rawPrefix] ? rawPrefix : 'add';
-        const subjectLabel = SUBJECT_LABELS[subjectKey] || rawPrefix;
-
-        const displayTitle = typeof CFG.displayTitle === 'function'
-            ? CFG.displayTitle(subjectLabel, stageNum, patternNum, cleanEntry)
-            : `${subjectLabel} Lv.${stageNum} · #${patternNum} (${cleanEntry})`;
-
-        return {
-            fileName: cleanEntry,
-            url: `${PDF_FOLDER}/${cleanEntry}`,
-            subjectKey,
-            subjectLabel,
-            stage: stageNum,
-            num: patternNum,
-            displayTitle
-        };
+        const alreadyPrefixed = /^(\d+단계|Level\s*\d+|Lv\.\s*\d+|レベル\s*\d+|第\s*\d+\s*[關关]|단계\s*\d+)/i.test(clean);
+        if (alreadyPrefixed) return clean;
+        const prefix = typeof CFG.stageLabel === 'function' ? CFG.stageLabel(levelNum) : `Lv.${levelNum}`;
+        return clean ? `${prefix} · ${clean}` : prefix;
     }
 
-    function buildPdfCatalog(rawList) {
-        const uniqueSet = new Set(rawList.map(s => s.trim()).filter(Boolean));
-        const subjectOrder = { add: 1, sub: 2, mul: 3, div: 4, clock: 5 };
+    function escapeHtmlOption(str) {
+        return String(str || '')
+            .replace(/&/g, '&amp;')
+            .replace(/</g, '&lt;')
+            .replace(/>/g, '&gt;')
+            .replace(/"/g, '&quot;');
+    }
 
-        parsedPdfCatalog = Array.from(uniqueSet)
-            .map(parsePdfFileName)
-            .filter(Boolean)
-            .sort((a, b) => {
-                const ordA = subjectOrder[a.subjectKey] || 99;
-                const ordB = subjectOrder[b.subjectKey] || 99;
-                if (ordA !== ordB) return ordA - ordB;
-                if (a.stage !== b.stage) return a.stage - b.stage;
-                return a.num - b.num;
+    function buildCatalogFromManifest(manifest) {
+        pdfCatalogByQuiz = {};
+        let totalPdfs = 0;
+
+        (manifest.quizzes || []).forEach(q => {
+            const flatItems = [];
+            const levels = (q.levels || []).map(lv => {
+                const lvOptionLabel = formatLevelOptionLabel(lv.level, lv.label);
+                const items = (lv.items || []).map(it => {
+                    const relFile = it.file;
+                    const baseName = relFile.split('/').pop();
+                    const fullUrl = `${PDF_FOLDER}/${relFile}`;
+                    const displayTitle = `${q.label} · Lv.${lv.level} · ${it.label}`;
+                    const obj = {
+                        quizId: q.id,
+                        quizLabel: q.label,
+                        stage: lv.level,
+                        levelLabel: lvOptionLabel,
+                        opt: it.opt,
+                        optLabel: it.label,
+                        fileName: baseName,
+                        url: fullUrl,
+                        displayTitle
+                    };
+                    flatItems.push(obj);
+                    return obj;
+                });
+                return { level: lv.level, label: lvOptionLabel, items };
             });
 
-        ['add', 'sub', 'mul', 'div', 'clock'].forEach(subj => {
-            const count = parsedPdfCatalog.filter(x => x.subjectKey === subj).length;
-            const badgeEl = document.getElementById(`count-${subj}`);
-            if (badgeEl) badgeEl.textContent = count;
+            pdfCatalogByQuiz[q.id] = {
+                id: q.id,
+                category: q.category,
+                label: q.label,
+                levels,
+                flatItems
+            };
+            totalPdfs += flatItems.length;
+
+            const badgeEl = document.getElementById(`count-${q.id}`);
+            if (badgeEl) badgeEl.textContent = flatItems.length;
         });
+
+        const totalEl = document.getElementById('pdf-total-count');
+        if (totalEl && totalPdfs > 0) {
+            totalEl.textContent = totalPdfs;
+        }
     }
 
     async function initPdfLibrary() {
         if (!document.getElementById('pdf-subject-tabs')) return;
 
         try {
-            const listRes = await fetch(`${PDF_FOLDER}/list.txt`, { cache: 'no-cache' });
-            if (listRes.ok) {
-                const text = await listRes.text();
-                const lines = text.split(/\r?\n/).map(l => l.trim()).filter(l => l && !l.startsWith('#'));
-                if (lines.length > 0) {
-                    pdfFileList = [...new Set([...pdfFileList, ...lines])];
-                }
+            const res = await fetch(PDF_MANIFEST_URL, { cache: 'no-cache' });
+            if (res.ok) {
+                const manifest = await res.json();
+                buildCatalogFromManifest(manifest);
             }
-        } catch (_) {
-            // Fallback to default pdfFileList
+        } catch (err) {
+            console.warn('PDF manifest load warning:', err);
         }
 
-        buildPdfCatalog(pdfFileList);
-        selectPdfSubject('add', document.querySelector('.pdf-subject-btn[data-subj="add"]'));
+        const firstQuiz = pdfCatalogByQuiz.add ? 'add' : Object.keys(pdfCatalogByQuiz)[0] || 'add';
+        selectPdfSubject(firstQuiz, document.querySelector(`.pdf-subject-btn[data-subj="${firstQuiz}"]`));
     }
 
     function selectPdfSubject(subjectKey, btnEl) {
+        currentQuizId = subjectKey;
         if (btnEl) {
             document.querySelectorAll('#pdf-subject-tabs .pdf-subject-btn').forEach(b => b.classList.remove('active'));
             btnEl.classList.add('active');
         }
 
-        currentFilteredList = parsedPdfCatalog.filter(item => item.subjectKey === subjectKey);
+        const quiz = pdfCatalogByQuiz[subjectKey];
+        currentFilteredList = quiz ? quiz.flatItems : [];
         const stageSelect = document.getElementById('pdf-stage-select');
         const numSelect = document.getElementById('pdf-num-select');
         if (!stageSelect || !numSelect) return;
 
-        if (currentFilteredList.length === 0) {
-            stageSelect.innerHTML = `<option value="">${CFG.emptyStageText || 'No stages available'}</option>`;
+        if (!quiz || quiz.levels.length === 0) {
+            stageSelect.innerHTML = `<option value="">${escapeHtmlOption(CFG.emptyStageText || 'No stages available')}</option>`;
             numSelect.innerHTML = '<option value="">-</option>';
             updateNavButtons();
             return;
         }
 
-        const stages = [...new Set(currentFilteredList.map(item => item.stage))].sort((a, b) => a - b);
-        const formatStage = typeof CFG.stageLabel === 'function'
-            ? CFG.stageLabel
-            : (st) => `Stage ${st}`;
-        stageSelect.innerHTML = stages.map(st => `<option value="${st}">${formatStage(st)}</option>`).join('');
-
-        populatePdfNumbersForStage(stages[0]);
-    }
-
-    function populatePdfNumbersForStage(stageNum, targetPatternNum = null) {
-        const numSelect = document.getElementById('pdf-num-select');
-        if (!numSelect) return;
-
-        const stageItems = currentFilteredList
-            .filter(item => item.stage === stageNum)
-            .sort((a, b) => a.num - b.num);
-
-        numSelect.innerHTML = stageItems
-            .map(item => `<option value="${item.num}">#${item.num} (${item.fileName})</option>`)
+        stageSelect.innerHTML = quiz.levels
+            .map(lv => `<option value="${lv.level}">${escapeHtmlOption(lv.label)}</option>`)
             .join('');
 
-        const chosenItem = (targetPatternNum !== null)
-            ? (stageItems.find(x => x.num === targetPatternNum) || stageItems[0])
+        populatePdfNumbersForStage(quiz.levels[0].level);
+    }
+
+    function populatePdfNumbersForStage(stageNum, targetOpt = null) {
+        const numSelect = document.getElementById('pdf-num-select');
+        const quiz = pdfCatalogByQuiz[currentQuizId];
+        if (!numSelect || !quiz) return;
+
+        const lvObj = quiz.levels.find(l => l.level === stageNum) || quiz.levels[0];
+        if (!lvObj) return;
+
+        const stageItems = lvObj.items;
+        numSelect.innerHTML = stageItems
+            .map(item => `<option value="${escapeHtmlOption(item.opt)}">${escapeHtmlOption(item.optLabel)}</option>`)
+            .join('');
+
+        const chosenItem = targetOpt
+            ? (stageItems.find(x => x.opt === targetOpt) || stageItems[0])
             : stageItems[0];
 
         if (chosenItem) {
-            numSelect.value = chosenItem.num;
+            numSelect.value = chosenItem.opt;
             currentItemIndex = currentFilteredList.indexOf(chosenItem);
             loadPdfItem(chosenItem);
         }
@@ -189,8 +190,8 @@
 
     function onPdfNumberChange() {
         const stageVal = parseInt(document.getElementById('pdf-stage-select').value, 10);
-        const numVal = parseInt(document.getElementById('pdf-num-select').value, 10);
-        const foundIdx = currentFilteredList.findIndex(x => x.stage === stageVal && x.num === numVal);
+        const optVal = document.getElementById('pdf-num-select').value;
+        const foundIdx = currentFilteredList.findIndex(x => x.stage === stageVal && x.opt === optVal);
         if (foundIdx !== -1) {
             currentItemIndex = foundIdx;
             loadPdfItem(currentFilteredList[foundIdx]);
@@ -204,7 +205,7 @@
 
         const nextItem = currentFilteredList[nextIdx];
         document.getElementById('pdf-stage-select').value = nextItem.stage;
-        populatePdfNumbersForStage(nextItem.stage, nextItem.num);
+        populatePdfNumbersForStage(nextItem.stage, nextItem.opt);
     }
 
     function pickRandomPdfItem() {
@@ -215,7 +216,7 @@
         }
         const randItem = currentFilteredList[randIdx];
         document.getElementById('pdf-stage-select').value = randItem.stage;
-        populatePdfNumbersForStage(randItem.stage, randItem.num);
+        populatePdfNumbersForStage(randItem.stage, randItem.opt);
     }
 
     function updateNavButtons() {
@@ -271,7 +272,12 @@
         if (typeof pdfjsLib === 'undefined') return;
 
         try {
-            const pdfDoc = await pdfjsLib.getDocument(item.url).promise;
+            const pdfDoc = await pdfjsLib.getDocument({
+                url: item.url,
+                cMapUrl: 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/cmaps/',
+                cMapPacked: true,
+                standardFontDataUrl: 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/standard_fonts/'
+            }).promise;
             if (myToken !== pdfRenderToken) return;
 
             await renderPdfPageToCanvas(pdfDoc, 1, 'pdfCanvasPage1', myToken);
