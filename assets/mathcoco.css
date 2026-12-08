@@ -1310,3 +1310,95 @@ html[lang^="zh-Hans"] body {
         max-width: 320px;
     }
 }
+
+/* =====================================================================
+   MathCoco 2.0 Creator Philosophy 3-Pillar Section
+   ===================================================================== */
+.philosophy-section {
+    padding: 56px 0;
+    background: linear-gradient(180deg, #FFFFFF 0%, #FAF8FF 100%);
+    border-bottom: 1px solid rgba(226, 232, 240, 0.75);
+}
+.philosophy-quote-lead {
+    max-width: 760px;
+    margin: 0 auto 30px;
+    font-size: 1.04rem;
+    line-height: 1.78;
+    color: #475569;
+}
+.philosophy-card {
+    background: #FFFFFF;
+    border-radius: 26px;
+    padding: 28px 24px;
+    height: 100%;
+    border: 2px solid #EDE9FE;
+    box-shadow: 0 10px 26px rgba(108, 92, 231, 0.07), 0 4px 0 #DDD6FE;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    text-align: left;
+}
+.philosophy-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 32px rgba(108, 92, 231, 0.12), 0 5px 0 #C4B5FD;
+}
+.philosophy-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #6C5CE7 0%, #4834D4 100%);
+    color: #FFFFFF;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 14px;
+    box-shadow: 0 4px 10px rgba(108, 92, 231, 0.25);
+}
+.philosophy-card h4 {
+    font-size: 1.12rem;
+    font-weight: 900;
+    color: #1E1B4B;
+    line-height: 1.45;
+    margin-bottom: 8px;
+}
+.philosophy-card p {
+    font-size: 0.9rem;
+    color: #64748B;
+    line-height: 1.65;
+    margin-bottom: 0;
+}
+
+/* Compact 16:9 YouTube Documentary Links under Shorts Carousel */
+.doc-series-strip {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+.doc-series-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: #FFFFFF;
+    border: 1.5px solid #E2E8F0;
+    border-radius: 999px;
+    padding: 5px 12px;
+    font-size: 0.76rem;
+    font-weight: 800;
+    color: #334155;
+    text-decoration: none;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+    transition: all 0.16s ease;
+}
+.doc-series-link:hover {
+    border-color: #DC2626;
+    color: #DC2626;
+    transform: translateY(-1px);
+}
+.doc-series-link i {
+    color: #DC2626;
+    font-size: 0.88rem;
+}
