@@ -291,11 +291,12 @@
         <header>
             <div class="header-title-area">
                 <h1 id="page-title">[매쓰고치] 개인정보 처리방침</h1>
-                <p class="date" id="page-date">게시(개정)일: 2026년 12월 4일 | 최초 시행일: 2026년 8월 29일</p>
+                <p class="date" id="page-date">게시(개정)일: 2026년 12월 17일 | 최초 시행일: 2026년 8월 29일</p>
                 <div class="version-bar">
-                    <span class="version-pill">v2.0</span>
+                    <span class="version-pill">v2.2</span>
                     <select id="version-select" class="version-select" aria-label="Policy Version" onchange="onVersionChange(this)">
-                        <option value="current" selected>v2.0 (2026-12-04 · 현재)</option>
+                        <option value="current" selected>v2.2 (2026-12-17 · 현재)</option>
+                        <option value="legal/privacy-mathcoco-2026-12-04.html">v2.0 (2026-12-04 · 이전 버전)</option>
                         <option value="legal/privacy-mathcoco-2026-11-14.html">v1.1 (2026-11-14 · 이전 버전)</option>
                     </select>
                 </div>
@@ -321,9 +322,9 @@
                 </p>
                 <hr style="opacity: 0.15; margin: 12px 0;">
                 <ul>
-                    <li><strong>1. 개인식별정보(PII) 미수집:</strong> 회원가입 절차가 없으며 이름, 이메일, 전화번호, 광고 식별자(IDFA)를 일절 수집·저장하지 않습니다.</li>
-                    <li><strong>2. 100% 온디바이스 로컬 저장:</strong> 부모님의 격려 음성과 사진, 학습 활동 데이터는 외부 서버로 전송되지 않고 오직 기기 내부 보안 영역에만 저장됩니다.</li>
-                    <li><strong>3. 100% 무광고 & 부모 안심 잠금(Parental Gate):</strong> 광고 및 추적 도구가 없으며, 아동의 무단 결제 및 설정·외부 이탈을 원천 차단합니다.</li>
+                    <li><strong>1. 개인식별정보(PII) 미수집:</strong> 회원가입 절차가 없으며 이름, 이메일, 전화번호, 정밀 위치(GPS), 광고 식별자(IDFA/GAID)를 일절 수집·저장하지 않습니다.</li>
+                    <li><strong>2. 로컬 우선(Local-First) 및 선택형 익명 랭킹:</strong> 부모님의 격려 음성과 사진, 학습 활동 데이터, PDF QR 스캔, 가족 미션은 기기 내부에만 안전하게 저장됩니다. 온라인 랭킹은 기본 꺼짐 상태이며 보호자 확인 후 직접 켠 경우에만 무작위 익명 식별자·프리셋 별명·퀴즈 점수만 암호화 전송합니다.</li>
+                    <li><strong>3. 100% 무광고 &amp; 부모 안심 잠금(Parental Gate):</strong> 광고 및 추적 도구가 없으며, 아동의 무단 결제·온라인 랭킹 설정·외부 이탈을 원천 차단합니다.</li>
                 </ul>
             </div>
 
@@ -332,23 +333,32 @@
                 <p>본 앱은 별도의 회원가입이나 계정 생성 절차가 없으며, 다음과 같은 개인식별정보(PII)를 일절 수집·저장하거나 외부 서버로 전송하지 않습니다.</p>
                 <ul>
                     <li>이름, 생년월일, 전화번호, 이메일 주소 등 인적 사항</li>
-                    <li>정밀 위치 정보 (GPS 위치)</li>
-                    <li>사용자 추적용 광고 식별자 (UDID, IDFA, GAID 등)</li>
+                    <li>정밀 위치 정보 (GPS 위치) 및 원본 IP 주소 영구 저장</li>
+                    <li>사용자 추적용 기기·광고 식별자 (UDID, IDFA, GAID 등)</li>
                 </ul>
             </section>
 
             <section>
                 <h2>제 2 조 (로컬 온디바이스 데이터 처리)</h2>
-                <p>앱의 모든 학습 활동 및 커스텀 데이터는 사용자 단말기 내부에서만 안전하게 처리됩니다.</p>
+                <p>앱의 핵심 학습 활동 및 커스텀 미디어 데이터는 사용자 단말기 내부에서만 안전하게 처리됩니다.</p>
                 <ol>
-                    <li><strong>부모 음성 녹음 및 사진 데이터:</strong> 퀴즈 정답 및 오답 시 아이를 격려하기 위해 보호자가 직접 등록한 음성 녹음 파일 및 셀프 카메라 사진은 오직 <strong>이용자의 기기 내부 샌드박스(Sandbox) 보안 영역에만 보관</strong>되며, 회사 서버나 외부로 절대 업로드되지 않습니다.</li>
-                    <li><strong>다중 프로필 및 학습 활동 데이터:</strong> 프로필별 닉네임·이모지, 문제 풀이 기록, 화면 손글씨 연산 입력, 맞춤형 PDF 학습지 생성·인쇄 데이터, 획득한 과일 및 동물 파트너 성장 상태는 기기 로컬 스토리지 내부에서만 처리·저장되며, 앱 삭제 시 함께 영구히 파기됩니다.</li>
-                    <li><strong>블루투스(Bluetooth, 선택) 오프라인 스마트 공유:</strong> 가까운 기기 간 학습 기록(닉네임·이모지·퀴즈 성적 및 단원 진도)을 사용자의 명시적 동의하에 오프라인 로컬로 직접 전송하기 위해서만 사용됩니다. 프로필 사진·녹음된 음성·PIN 등 민감정보는 전송되지 않으며, 어떠한 데이터도 외부 서버로 전송·수집되지 않습니다.</li>
+                    <li><strong>부모 스튜디오 음성 녹음 및 사진 데이터:</strong> 퀴즈 정답 및 오답 시 아이를 격려하기 위해 보호자가 직접 등록한 음성 녹음 파일 및 사진은 <strong>100% 이용자의 기기 내부 샌드박스(Sandbox) 보안 영역에만 보관</strong>되며, 외부 서버로 절대 전송되지 않습니다. 또한 회사는 해당 사진·음성으로부터 어떠한 얼굴·음성 생체 식별 템플릿(Biometric Template)도 생성·추출하지 않습니다.</li>
+                    <li><strong>다중 프로필, 학습 활동 및 카메라 QR 스캔(선택):</strong> 프로필별 닉네임·이모지, 어른 프로필 PIN, 문제 풀이 기록, 화면 손글씨 연산 입력, 맞춤형 PDF 학습지 생성·인쇄 데이터, 획득한 과일 및 펫 성장 상태는 기기 로컬 스토리지 내부에서만 처리·저장됩니다. 출력한 종이 PDF 학습지의 채점을 위해 카메라로 QR 코드를 스캔하는 기능 역시 100% 기기 내 온디바이스로 처리되며 카메라 영상이나 이미지는 외부로 전송되지 않습니다.</li>
+                    <li><strong>블루투스(Bluetooth, 선택) 오프라인 스마트 공유 및 가족 미션:</strong> 가까운 기기 간 비민감 학습 기록(닉네임·이모지·퀴즈 성적 및 단원 진도)과 가족 미션(일일·주간 과제 및 완료 결과)을 사용자의 명시적 동의하에 오프라인 로컬로 직접 전송하기 위해서만 사용됩니다. 프로필 사진·녹음된 음성·PIN 등 민감정보는 전송되지 않으며, 어떠한 데이터도 외부 서버로 전송·수집되지 않습니다.</li>
                 </ol>
             </section>
 
             <section>
-                <h2>제 3 조 (제3자 광고 및 추적 도구 배제)</h2>
+                <h2>제 3 조 (선택적 온라인 기능 및 정적 리소스 다운로드)</h2>
+                <p>아래 네트워크 기능은 사용자가 설정 또는 관측소에서 직접 요청한 경우에만 동작하며, 모든 통신은 HTTPS 암호화로 보호됩니다.</p>
+                <ol>
+                    <li><strong>온라인 랭킹 (선택 Opt-in · 기본 비활성화):</strong> 설정 화면에서 <strong>부모 안심 잠금(Parental Gate)</strong>을 통과해 보호자가 직접 참여를 켠 경우에만 동작합니다. 자유 입력 닉네임을 금지하며, 기기에서 무작위로 생성된 <strong>익명 식별자(UUIDv4), SHA-256 해시 토큰, 안전 프리셋 별명 코드, 2글자 국가 코드(엣지 헤더 기반, 원본 IP 미저장), 퀴즈 점수·풀이 시간</strong>만 Cloudflare Workers/D1 서버에 저장합니다. 이 데이터는 순위 표시(앱 기능) 목적에만 사용되며 제3자 공유·광고·프로파일링에 절대 사용되지 않습니다.</li>
+                    <li><strong>고화질 천체 텍스처(4K 팩) 및 공개 항공 위성 타일 다운로드 (선택):</strong> 이용자가 미니 천문대 4K 팩(<code>www.chronolaboratory.com</code>) 또는 항공 위성지도(Sentinel-2 EOX / NASA GIBS) 다운로드를 직접 선택한 경우에만 정적 이미지 파일 수신 전용 표준 HTTPS 요청이 발생합니다. 추적 쿠키나 개인 식별자는 일절 전송되지 않으며, 내려받은 파일은 기기 로컬 저장소에 보관되고 설정에서 언제든 원터치로 삭제할 수 있습니다.</li>
+                </ol>
+            </section>
+
+            <section>
+                <h2>제 4 조 (제3자 광고 및 추적 도구 배제)</h2>
                 <p>본 앱은 <strong>100% 무광고 (Ad-Free)</strong> 안심 교육 서비스입니다.</p>
                 <ul>
                     <li>어린이의 몰입을 방해하거나 유해 사이트로 연결되는 일체의 배너·전면·동영상 광고를 싣지 않습니다.</li>
@@ -357,44 +367,48 @@
             </section>
 
             <section>
-                <h2>제 4 조 (아동 사생활 보호 및 부모 안심 확인)</h2>
+                <h2>제 5 조 (아동 사생활 보호 및 부모 안심 확인)</h2>
                 <p>회사는 만 14세 미만(미국 기준 만 13세 미만) 아동의 안전한 이용을 위해 다음과 같은 아동 보호 장치를 적용하고 있습니다.</p>
                 <ul>
-                    <li><strong>부모 안심 잠금 (Parental Gate):</strong> 설정 화면 진입, 정규 구독 결제, 구매 복원, 외부 고객센터 문의 링크 클릭 등 성인의 확인이 필요한 모든 진입 단계에 곱셈 연산 기반의 성인 인증 게이트를 엄격히 적용합니다.</li>
-                    <li>아동을 대상으로 한 무단 결제 및 외부 웹 브라우저 무단 이탈을 원천적으로 차단합니다.</li>
+                    <li><strong>부모 안심 잠금 (Parental Gate):</strong> 설정 화면 진입, 온라인 랭킹 참여 전환, 정규 구독 결제, 구매 복원, 외부 고객센터 문의 링크 클릭 등 성인의 확인이 필요한 모든 진입 단계에 곱셈 연산 기반의 성인 인증 게이트를 엄격히 적용합니다.</li>
+                    <li>아동을 대상으로 한 무단 결제, 무단 온라인 기능 활성화 및 외부 웹 브라우저 이탈을 원천적으로 차단합니다.</li>
                 </ul>
             </section>
 
             <section>
-                <h2>제 5 조 (인앱 결제 및 구독 데이터 처리)</h2>
+                <h2>제 6 조 (인앱 결제 및 구독 데이터 처리)</h2>
                 <p>앱 내 모든 정기 구독 결제는 <strong>Apple Inc. (App Store) 또는 Google Play의 보안 인앱 결제 시스템</strong>을 통해 안전하게 처리됩니다. 회사는 이용자의 신용카드 번호, 결제 계좌 번호 등 민감한 금융 결제 정보를 직접 수집하거나 열람하지 않습니다.</p>
             </section>
 
-            <section>
-                <h2>제 6 조 (개인정보의 파기)</h2>
-                <p>본 앱은 외부 서버에 개인정보를 보관하지 않으므로, 이용자가 단말기에서 <strong>앱을 삭제(제거)하는 즉시 기기 내에 저장되어 있던 모든 학습 기록과 부모 커스텀 음성/사진 파일이 영구히 파기</strong>됩니다.</p>
+            <section id="deletion">
+                <h2>제 7 조 (데이터 보유 기간 및 즉시 삭제)</h2>
+                <ol>
+                    <li><strong>기기 내 로컬 데이터:</strong> 단말기에서 <strong>앱을 삭제(제거)하는 즉시 기기 내에 저장되어 있던 모든 학습 기록, 프로필, 가족 미션, 부모 음성/사진 파일 및 캐시된 4K·위성지도 파일이 영구히 파기</strong>됩니다.</li>
+                    <li><strong>선택형 온라인 랭킹 서버 데이터 (COPPA 2026 자동 만료 및 즉시 삭제):</strong> 온라인 랭킹에 참여한 경우 주간 랭킹 기록은 <strong>90일</strong>, 비활성 플레이어 기록은 <strong>365일</strong>이 지나면 서버에서 자동으로 영구 삭제됩니다. 또한 이용자는 언제든 앱 내 <strong>[설정 &gt; 온라인 랭킹 &gt; 클라우드 기록 삭제]</strong> 버튼을 눌러 서버에 저장된 익명 랭킹 기록을 즉시 영구 삭제할 수 있으며, 아래 공식 이메일을 통해서도 삭제를 요청할 수 있습니다.</li>
+                </ol>
             </section>
 
             <section>
-                <h2>제 7 조 (개인정보 처리방침의 변경 및 공지)</h2>
+                <h2>제 8 조 (개인정보 처리방침의 변경 및 공지)</h2>
                 <p>본 개인정보 처리방침은 법령 또는 서비스 변경 사항에 따라 개정될 수 있습니다. 본 앱은 회원가입 및 이메일 수집을 하지 않으므로, 개정 사항이 발생할 경우 개정 최소 7일 전부터 <strong>공식 웹페이지(privacy-mathcoco.html)를 통해서만</strong> 고지합니다.</p>
             </section>
 
             <section>
-                <h2>제 8 조 (개인정보 보호책임자 및 고객지원)</h2>
-                <p>개인정보 보호 및 앱 이용에 관한 문의사항은 아래로 연락해 주시기 바랍니다.</p>
+                <h2>제 9 조 (개인정보 보호책임자 및 고객지원)</h2>
+                <p>개인정보 보호, 온라인 랭킹 데이터 삭제 요청 및 앱 이용에 관한 문의사항은 아래로 연락해 주시기 바랍니다.</p>
                 <div class="contact-box">
                     <strong>크로노랩 (ChronoLab)</strong><br>
                     • 개인정보 보호책임자: 변재욱 (크로노랩 대표)<br>
                     • 사업자 등록 구분: 통신판매업 신고 완료<br>
                     • 공식 문의 이메일: <a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a><br>
                     • 1:1 실시간 카카오톡 상담: <a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/sqj5v6Ki</a><br>
-                    • 게시(개정)일: 2026년 12월 4일 (v2.0 · 최초 시행일: 2026년 8월 29일)
+                    • 게시(개정)일: 2026년 12월 17일 (v2.2 · 최초 시행일: 2026년 8월 29일)
                 </div>
                 <div class="version-history-box">
                     <h3>🗂️ 개정 이력 (Version History)</h3>
                     <ul>
-                        <li><strong>v2.0 (2026년 12월 4일 · 현재):</strong> 블루투스(선택) 오프라인 스마트 공유 권한 안내 및 다중 프로필 로컬 데이터 처리 기준 추가</li>
+                        <li><strong>v2.2 (2026년 12월 17일 · 현재):</strong> 선택형 온라인 랭킹(기본 OFF · 보호자 게이트 · 주간 90일/비활성 365일 자동 삭제 및 앱 내 즉시 삭제), 4K 천체 팩·공개 위성 타일 정적 다운로드, 부모 스튜디오 생체 템플릿 미생성, 종이 PDF QR 온디바이스 스캔 및 블루투스 가족 미션 동기화 안내 추가</li>
+                        <li><strong>v2.0 (2026년 12월 4일):</strong> 블루투스(선택) 오프라인 스마트 공유 권한 안내 및 다중 프로필 로컬 데이터 처리 기준 추가 — <a href="legal/privacy-mathcoco-2026-12-04.html?lang=ko">이전 버전 보기</a></li>
                         <li><strong>v1.1 (2026년 11월 14일):</strong> MathCoco 브랜드 통합 및 맞춤형 PDF 학습지 로컬 처리 명시 — <a href="legal/privacy-mathcoco-2026-11-14.html?lang=ko">이전 버전 보기</a></li>
                         <li><strong>v1.0 (2026년 8월 29일):</strong> 최초 제정 및 시행</li>
                     </ul>
@@ -414,9 +428,9 @@
                 </p>
                 <hr style="opacity: 0.15; margin: 12px 0;">
                 <ul>
-                    <li><strong>1. No PII Collection:</strong> No user registration required; names, emails, phone numbers, and ad IDs (IDFA) are never collected.</li>
-                    <li><strong>2. 100% On-Device Storage:</strong> Parent encouragement voices, photos, and learning records are stored exclusively in local secure storage and never uploaded to external servers.</li>
-                    <li><strong>3. 100% Ad-Free & Parental Gate:</strong> No third-party ads or trackers; strict adult verification prevents unintended child purchases or settings changes.</li>
+                    <li><strong>1. No PII Collection:</strong> No user registration required; names, emails, phone numbers, precise GPS locations, and ad IDs (IDFA/GAID) are never collected.</li>
+                    <li><strong>2. Local-First &amp; Optional Anonymous Ranking:</strong> Parent encouragement voices, photos, learning records, PDF QR scanning, and family missions stay strictly on-device. Optional Online Ranking is OFF by default and—only after parental gate approval—transmits a random anonymous ID, preset alias code, and quiz scores over HTTPS.</li>
+                    <li><strong>3. 100% Ad-Free &amp; Parental Gate:</strong> No third-party ads or trackers; strict adult verification prevents unintended child purchases, online ranking activation, or external navigation.</li>
                 </ul>
             </div>
 
@@ -425,23 +439,32 @@
                 <p>MathCoco does not require user registration or account creation, and never collects, stores, or transmits the following personal information to any external server:</p>
                 <ul>
                     <li>Names, dates of birth, phone numbers, or email addresses</li>
-                    <li>Precise GPS geolocation data</li>
+                    <li>Precise GPS geolocation data or permanently stored raw IP addresses</li>
                     <li>Persistent device or advertising identifiers (UDID, IDFA, GAID)</li>
                 </ul>
             </section>
 
             <section>
                 <h2>2. Strict On-Device Local Data Storage</h2>
-                <p>All learning progress and custom user data remain strictly localized on the user's device.</p>
+                <p>Core learning progress and custom user media remain strictly localized on the user's device.</p>
                 <ol>
-                    <li><strong>Parent Voice & Photo Recordings:</strong> Audio clips and selfie photos recorded by parents for quiz encouragement are stored exclusively in the device's sandboxed local storage. They are <strong>NEVER uploaded to external cloud servers</strong>.</li>
-                    <li><strong>Multi-Profile & Study Records:</strong> Profile display nicknames, emoji avatars, quiz progress, on-screen handwriting inputs, custom PDF worksheet generation and printing data, earned fruit counts, and companion growth stages are processed and stored solely on your device and are permanently deleted upon App uninstallation.</li>
-                    <li><strong>Bluetooth (Optional):</strong> Used solely for optional, local peer-to-peer transfer of non-sensitive quiz records (display nickname, emoji avatar, quiz scores, and unit progress) between nearby devices only with explicit user action. Sensitive media (photos, voice recordings, PINs) is excluded, and no data is sent to or collected by external servers.</li>
+                    <li><strong>Parent Studio Voice &amp; Photo Recordings:</strong> Audio clips and selfie photos recorded by parents for quiz encouragement are stored <strong>100% exclusively in the device's sandboxed local storage</strong> and are <strong>NEVER uploaded to external servers</strong>. ChronoLab does not generate or extract any facial or voice biometric templates from these files.</li>
+                    <li><strong>Multi-Profile, Study Records &amp; Camera QR Scan (Optional):</strong> Profile display nicknames, emoji avatars, adult profile PINs, quiz progress, on-screen handwriting inputs, custom PDF worksheet generation and printing data, earned fruit counts, and pet growth stages are processed and stored solely on your device. Camera-based QR code scanning for grading printed PDF worksheets is performed 100% on-device; no camera video or images leave the device.</li>
+                    <li><strong>Bluetooth (Optional) Offline Smart Share &amp; Family Missions:</strong> Used solely for optional, local peer-to-peer transfer of non-sensitive quiz records (display nickname, emoji avatar, quiz scores, and unit progress) and Family Missions (daily/weekly assignments and completion receipts) between nearby devices only with explicit user action. Sensitive media (photos, voice recordings, PINs) is excluded, and no data is sent to or collected by external servers.</li>
                 </ol>
             </section>
 
             <section>
-                <h2>3. 100% Ad-Free & No Third-Party Trackers</h2>
+                <h2>3. Optional Online Features &amp; Static Resource Downloads</h2>
+                <p>The following network features operate only when explicitly enabled or requested by the user, and all connections are protected with HTTPS encryption in transit.</p>
+                <ol>
+                    <li><strong>Online Ranking (Optional Opt-In · OFF by Default):</strong> Operates only when a parent passes the <strong>Parental Gate</strong> in Settings and explicitly switches Online Ranking ON. Free-text nicknames are prohibited; only a randomly generated anonymous identifier (UUIDv4), SHA-256 hashed secret token, safe preset alias code, 2-letter country code (derived from edge headers without storing raw IP addresses), and quiz scores/completion times are stored on our Cloudflare Workers/D1 backend solely for leaderboard display (App functionality). This data is never shared with third parties or used for advertising or profiling.</li>
+                    <li><strong>Ultra 4K Celestial Textures &amp; Public Aerial Satellite Tiles (Optional):</strong> Only when a user explicitly initiates downloading the 4K celestial pack (<code>www.chronolaboratory.com</code>) or offline aerial satellite tiles (Sentinel-2 EOX / NASA GIBS) does the App issue standard HTTPS GET requests solely to fetch static image files. No tracking cookies or personal identifiers are transmitted, and downloaded files are stored locally on-device with one-tap deletion in Settings.</li>
+                </ol>
+            </section>
+
+            <section>
+                <h2>4. 100% Ad-Free &amp; No Third-Party Trackers</h2>
                 <p>MathCoco provides an entirely safe, ad-free learning environment for children.</p>
                 <ul>
                     <li>No banner ads, interstitial pop-ups, or rewarded video ads are implemented.</li>
@@ -450,44 +473,48 @@
             </section>
 
             <section>
-                <h2>4. Children's Privacy & Parental Gate</h2>
+                <h2>5. Children's Privacy &amp; Parental Gate</h2>
                 <p>We enforce rigorous safeguards to prevent unauthorized access by young children under 13/14.</p>
                 <ul>
-                    <li><strong>Math-Based Parental Gate:</strong> Access to Settings, in-app subscriptions, purchase restoration, and external customer support links requires solving a multiplication challenge intended for adults.</li>
-                    <li>Young children are completely prevented from unintentional purchases or unintended external navigation.</li>
+                    <li><strong>Math-Based Parental Gate:</strong> Access to Settings, enabling Online Ranking, in-app subscriptions, purchase restoration, and external customer support links requires solving a multiplication challenge intended for adults.</li>
+                    <li>Young children are prevented from unintentional purchases, unauthorized online activation, or unintended external navigation.</li>
                 </ul>
             </section>
 
             <section>
-                <h2>5. In-App Purchase Processing</h2>
+                <h2>6. In-App Purchase Processing</h2>
                 <p>All subscription payments are securely processed through <strong>Apple Inc. (App Store) or Google Play</strong>. The Company never collects, stores, or accesses sensitive financial or payment card credentials.</p>
             </section>
 
             <section>
-                <h2>6. Data Retention & Deletion</h2>
-                <p>Since no user data is transferred to external servers, simply deleting the App from your device immediately and permanently removes all local study progress, custom parent voices, and photos.</p>
+                <h2>7. Data Retention &amp; Immediate Deletion</h2>
+                <ol>
+                    <li><strong>On-Device Local Data:</strong> Uninstalling the App from your device immediately and permanently removes all local study progress, profiles, family missions, custom parent voices/photos, and cached 4K or satellite packs.</li>
+                    <li><strong>Optional Online Ranking Server Data (COPPA 2026 Auto-Expiration &amp; On-Demand Deletion):</strong> If opted in, weekly leaderboard records are automatically deleted after <strong>90 days</strong> and inactive player records after <strong>365 days</strong>. Users can also immediately and permanently delete all server-stored anonymous ranking records at any time inside the App via <strong>Settings &gt; Online Ranking &gt; Delete Cloud Records</strong>, or by emailing our Privacy Officer below.</li>
+                </ol>
             </section>
 
             <section>
-                <h2>7. Policy Amendments & Notice</h2>
+                <h2>8. Policy Amendments &amp; Notice</h2>
                 <p>This Privacy Policy may be updated to reflect changes in legal requirements or service features. As the App operates strictly without account registration or email collection, any revisions will be announced at least 7 days in advance <strong>exclusively via this official web page (privacy-mathcoco.html)</strong>.</p>
             </section>
 
             <section>
-                <h2>8. Privacy Contact & Customer Support</h2>
-                <p>For any inquiries regarding this Privacy Policy or data protection, please contact:</p>
+                <h2>9. Privacy Contact &amp; Customer Support</h2>
+                <p>For any inquiries regarding this Privacy Policy, data deletion requests, or data protection, please contact:</p>
                 <div class="contact-box">
                     <strong>ChronoLab Privacy Team (MathCoco)</strong><br>
                     • Privacy Officer: Jaewook Byun (Representative, ChronoLab)<br>
                     • Mail-Order Business Registration: Completed (Republic of Korea)<br>
                     • Support Email: <a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a><br>
                     • 1:1 Live KakaoTalk Chat: <a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/sqj5v6Ki</a><br>
-                    • Published / Last Updated: December 4, 2026 (v2.0 · Initial Effective Date: August 29, 2026)
+                    • Published / Last Updated: December 17, 2026 (v2.2 · Initial Effective Date: August 29, 2026)
                 </div>
                 <div class="version-history-box">
                     <h3>🗂️ Version History</h3>
                     <ul>
-                        <li><strong>v2.0 (December 4, 2026 · Current):</strong> Added optional Bluetooth offline peer-to-peer sharing disclosure and multi-profile on-device storage details.</li>
+                        <li><strong>v2.2 (December 17, 2026 · Current):</strong> Added opt-in Online Ranking disclosure (OFF by default, Parental Gate, 90-day weekly / 365-day inactive auto-deletion, instant in-app cloud deletion), optional 4K celestial pack &amp; public satellite tile static downloads, no-biometric-template guarantee for Parent Studio media, on-device PDF QR scanning, and Bluetooth Family Missions.</li>
+                        <li><strong>v2.0 (December 4, 2026):</strong> Added optional Bluetooth offline peer-to-peer sharing disclosure and multi-profile on-device storage details — <a href="legal/privacy-mathcoco-2026-12-04.html?lang=en">View previous version</a></li>
                         <li><strong>v1.1 (November 14, 2026):</strong> Unified MathCoco branding and custom PDF local processing details — <a href="legal/privacy-mathcoco-2026-11-14.html?lang=en">View previous version</a></li>
                         <li><strong>v1.0 (August 29, 2026):</strong> Initial publication.</li>
                     </ul>
@@ -507,9 +534,9 @@
                 </p>
                 <hr style="opacity: 0.15; margin: 12px 0;">
                 <ul>
-                    <li><strong>1. 個人識別情報（PII）の非収集：</strong>会員登録手続きはなく、氏名、メールアドレス、電話番号、広告識別子（IDFA等）を一切収集・保存いたしません。</li>
-                    <li><strong>2. 100% デバイス内（オンデバイス）保存：</strong>保護者の応援ボイスや写真、学習データは外部サーバーへ送信されず、お使いのデバイス内の安全な領域にのみ保存されます。</li>
-                    <li><strong>3. 100% 広告なし＆保護者確認ゲート（Parental Gate）：</strong>広告や追跡ツールは一切なく、お子さまによる誤課金や設定変更・外部サイトへの移動を防止します。</li>
+                    <li><strong>1. 個人識別情報（PII）の非収集：</strong>会員登録手続きはなく、氏名、メールアドレス、電話番号、詳細な位置情報（GPS）、広告識別子（IDFA/GAID等）を一切収集・保存いたしません。</li>
+                    <li><strong>2. ローカル優先＆選択式匿名ランキング：</strong>保護者の応援ボイス・写真・学習記録・紙プリントQR採点・ファミリーミッションはすべてデバイス内に安全保存されます。オンラインランキングは初期オフであり、保護者確認のうえ有効にした場合のみ匿名ランダムID・プリセット別名・スコアをHTTPS送信します。</li>
+                    <li><strong>3. 100% 広告なし＆保護者確認ゲート（Parental Gate）：</strong>広告や追跡ツールは一切なく、お子さまによる誤課金・オンライン設定変更・外部サイトへの移動を防止します。</li>
                 </ul>
             </div>
 
@@ -518,23 +545,32 @@
                 <p>本アプリには会員登録やアカウント作成の手続きがなく、以下のような個人識別情報（PII）を一切収集・保存せず、外部サーバーへ送信することもありません。</p>
                 <ul>
                     <li>氏名、生年月日、電話番号、メールアドレスなどの個人属性情報</li>
-                    <li>詳細な位置情報（GPS位置情報）</li>
-                    <li>ユーザー追跡用の広告識別子（UDID、IDFA、GAIDなど）</li>
+                    <li>詳細な位置情報（GPS位置情報）および元IPアドレスの永続保存</li>
+                    <li>ユーザー追跡用の端末・広告識別子（UDID、IDFA、GAIDなど）</li>
                 </ul>
             </section>
 
             <section>
                 <h2>第2条（デバイス内でのローカルデータ処理）</h2>
-                <p>本アプリのすべての学習履歴およびカスタムデータは、ユーザーのデバイス内部でのみ安全に処理されます。</p>
+                <p>本アプリの主要な学習履歴およびカスタムメディアデータは、ユーザーのデバイス内部でのみ安全に処理されます。</p>
                 <ol>
-                    <li><strong>保護者の録音音声および写真データ：</strong>クイズの正解・不正解時にお子さまを励ますために保護者が登録した応援ボイスや写真は、<strong>お使いのデバイス内部のサンドボックス（Sandbox）保護領域にのみ保管</strong>され、当社サーバーや外部へアップロードされることは一切ありません。</li>
-                    <li><strong>マルチプロフィールおよび学習活動データ：</strong>プロフィールごとのニックネーム・絵文字アバター、問題解答や手書き筆算の入力、カスタムPDF問題プリントの作成・印刷データ、獲得したフルーツ、および相棒の成長状態はお使いのデバイス内でのみ処理・保存され、本アプリをアンインストール（削除）すると同時に永久に破棄されます。</li>
-                    <li><strong>Bluetooth（任意）オフライン・スマート共有：</strong>ユーザーの明示的な操作・同意のもと、近くのデバイス間で学習記録（表示ニックネーム・絵文字アバター・クイズ成績および単元進捗）をオフラインのローカル通信のみで直接転送する目的に限って使用されます。プロフィール写真・録音音声・PIN などの機微なデータは転送されず、外部サーバーへ送信・収集されることも一切ありません。</li>
+                    <li><strong>保護者スタジオの録音音声および写真データ：</strong>クイズの正解・不正解時にお子さまを励ますために保護者が登録した応援ボイスや写真は、<strong>100% お使いのデバイス内部のサンドボックス（Sandbox）保護領域にのみ保管</strong>され、外部サーバーへ送信されることは一切ありません。また、これらのデータから顔・音声の生体識別テンプレート（Biometric Template）を生成・抽出することも一切ありません。</li>
+                    <li><strong>マルチプロフィール・学習データおよびカメラQR採点（任意）：</strong>プロフィールごとのニックネーム・絵文字アバター、大人プロフィールPIN、学習記録、手書き筆算の入力、カスタムPDFプリントの作成・印刷データ、獲得フルーツ・ペット成長状態はお使いのデバイス内でのみ処理・保存されます。印刷した紙PDFのQRコードをカメラで読み取る機能も100%デバイス内で完結し、映像や画像が外部へ送信されることはありません。</li>
+                    <li><strong>Bluetooth（任意）オフライン・スマート共有およびファミリーミッション：</strong>ユーザーの明示的な操作・同意のもと、近くのデバイス間で非機微な学習記録（表示ニックネーム・絵文字アバター・クイズ成績・単元進捗）およびファミリーミッション（日次・週次課題と完了結果）をオフラインのローカル通信のみで直接転送する目的に限って使用されます。プロフィール写真・録音音声・PINなどの機微情報は転送されず、外部サーバーへ送信・収集されることも一切ありません。</li>
                 </ol>
             </section>
 
             <section>
-                <h2>第3条（第三者広告および追跡ツールの排除）</h2>
+                <h2>第3条（選択式オンライン機能および静的リソースのダウンロード）</h2>
+                <p>以下の通信機能はユーザーが明示的に有効化・要求した場合にのみ動作し、すべての通信はHTTPSで暗号化されます。</p>
+                <ol>
+                    <li><strong>オンラインランキング（任意オプトイン・初期オフ）：</strong>設定画面で<strong>保護者確認ゲート（Parental Gate）</strong>を通過し、保護者が参加をオンにした場合のみ動作します。自由入力ニックネームは禁止されており、端末生成の匿名ランダムID（UUIDv4）、SHA-256ハッシュトークン、安全なプリセット別名コード、2文字の国コード（エッジヘッダー由来・元IPアドレス非保存）、およびクイズスコア・所要時間のみをCloudflare Workers/D1サーバーに保存します。ランキング表示（アプリ機能）のみに使用し、第三者提供・広告・プロファイリングには一切使用しません。</li>
+                    <li><strong>高画質4K天体テクスチャパックおよび公開航空衛星タイル（任意）：</strong>ユーザーがミニ天文台4Kパック（<code>www.chronolaboratory.com</code>）または航空衛星マップ（Sentinel-2 EOX / NASA GIBS）のダウンロードを手動要求したときのみ、静的画像ファイル取得のための標準HTTPSリクエストを行います。追跡Cookieや個人識別子は送信されず、保存ファイルは設定からワンタップで削除できます。</li>
+                </ol>
+            </section>
+
+            <section>
+                <h2>第4条（第三者広告および追跡ツールの排除）</h2>
                 <p>本アプリは<strong>100% 広告なし（Ad-Free）</strong>の安心な知育・学習サービスです。</p>
                 <ul>
                     <li>お子さまの集中を妨げたり、外部サイトへ誘導したりするバナー広告・全面広告・動画広告を一切掲載しません。</li>
@@ -543,44 +579,48 @@
             </section>
 
             <section>
-                <h2>第4条（児童のプライバシー保護および保護者確認ゲート）</h2>
+                <h2>第5条（児童のプライバシー保護および保護者確認ゲート）</h2>
                 <p>当社は、13歳（韓国基準14歳）未満のお子さまが安全にご利用いただけるよう、以下の児童保護措置を適用しています。</p>
                 <ul>
-                    <li><strong>保護者確認ゲート（Parental Gate）：</strong>設定画面へのアクセス、定期サブスクリプションの決済、購入の復元、外部サポートリンクへの移動など、保護者の確認が必要なすべてのステップにおいて、大人向けのかけ算認証ロックを厳格に適用しています。</li>
-                    <li>お子さまによる意図しない課金や、外部Webブラウザへの勝手な移動を根本から遮断します。</li>
+                    <li><strong>保護者確認ゲート（Parental Gate）：</strong>設定画面へのアクセス、オンラインランキングの有効化、定期サブスクリプションの決済、購入の復元、外部サポートリンクへの移動など、保護者の確認が必要なすべてのステップにおいて、大人向けのかけ算認証ロックを厳格に適用しています。</li>
+                    <li>お子さまによる意図しない課金やオンライン機能変更、外部Webブラウザへの勝手な移動を根本から遮断します。</li>
                 </ul>
             </section>
 
             <section>
-                <h2>第5条（アプリ内課金およびサブスクリプションの処理）</h2>
+                <h2>第6条（アプリ内課金およびサブスクリプションの処理）</h2>
                 <p>本アプリ内のすべての定期サブスクリプション決済は、<strong>Apple Inc.（App Store）または Google Play の安全なアプリ内課金システム</strong>を通じて処理されます。当社がユーザーのクレジットカード番号や口座番号などの機密決済情報を直接収集・閲覧することはありません。</p>
             </section>
 
             <section>
-                <h2>第6条（データの保持および破棄）</h2>
-                <p>本アプリは外部サーバーに個人情報を保管しないため、ユーザーがデバイスから<strong>本アプリをアンインストール（削除）した時点で、デバイス内に保存されていたすべての学習記録および保護者の録音音声・写真ファイルは即座に永久削除</strong>されます。</p>
+                <h2>第7条（データの保持期間および即時削除）</h2>
+                <ol>
+                    <li><strong>デバイス内ローカルデータ：</strong>ユーザーがデバイスから<strong>本アプリをアンインストール（削除）した時点で、デバイス内に保存されていたすべての学習記録・プロフィール・ファミリーミッション・保護者の録音音声・写真・キャッシュ済み4K/衛星パックは即座に永久削除</strong>されます。</li>
+                    <li><strong>選択式オンラインランキングのサーバーデータ（COPPA 2026 自動期限削除＆即時削除）：</strong>参加時の週間ランキング記録は<strong>90日</strong>、非アクティブなプレイヤー記録は<strong>365日</strong>でサーバーから自動永久削除されます。また、アプリ内の<strong>「設定 &gt; オンラインランキング &gt; クラウド記録を削除」</strong>からいつでも即時削除でき、下記公式メールでも削除を依頼できます。</li>
+                </ol>
             </section>
 
             <section>
-                <h2>第7条（プライバシーポリシーの変更および告知）</h2>
+                <h2>第8条（プライバシーポリシーの変更および告知）</h2>
                 <p>本プライバシーポリシーは、法令またはサービス内容の変更に伴い改定される場合があります。本アプリは会員登録やメールアドレスの収集を行わないため、改定が生じる場合は適用日の少なくとも7日前までに<strong>本公式Webページ（privacy-mathcoco.html）を通じてのみ</strong>告知いたします。</p>
             </section>
 
             <section>
-                <h2>第8条（個人情報保護責任者およびお問い合わせ）</h2>
-                <p>個人情報保護および本アプリのご利用に関するお問い合わせは、下記までご連絡ください。</p>
+                <h2>第9条（個人情報保護責任者およびお問い合わせ）</h2>
+                <p>個人情報保護・データ削除依頼および本アプリのご利用に関するお問い合わせは、下記までご連絡ください。</p>
                 <div class="contact-box">
                     <strong>ChronoLab（クロノラボ / MathCoco）</strong><br>
                     • 個人情報保護責任者：Jaewook Byun（ChronoLab 代表）<br>
                     • 通信販売業届出：届出済（大韓民国）<br>
                     • 公式サポートメール：<a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a><br>
                     • 1:1 カカオトーク相談：<a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/sqj5v6Ki</a><br>
-                    • 改定・公開日：2026年12月4日（v2.0・初回施行日：2026年8月29日）
+                    • 改定・公開日：2026年12月17日（v2.2・初回施行日：2026年8月29日）
                 </div>
                 <div class="version-history-box">
                     <h3>🗂️ 改定履歴（Version History）</h3>
                     <ul>
-                        <li><strong>v2.0（2026年12月4日・現在）：</strong>Bluetooth（任意）オフライン・スマート共有権限およびマルチプロフィールのローカル処理内容を追記</li>
+                        <li><strong>v2.2（2026年12月17日・現在）：</strong>選択式オンラインランキング（初期オフ・保護者ゲート・週間90日/非アクティブ365日自動削除・アプリ内即時削除）、4K天体パック・公開衛星タイル静的ダウンロード、保護者スタジオ生体テンプレート非生成、紙PDF QRオンデバイス読取、Bluetoothファミリーミッション同期を追記</li>
+                        <li><strong>v2.0（2026年12月4日）：</strong>Bluetooth（任意）オフライン・スマート共有権限およびマルチプロフィールのローカル処理内容を追記 — <a href="legal/privacy-mathcoco-2026-12-04.html?lang=ja">以前のバージョンを見る</a></li>
                         <li><strong>v1.1（2026年11月14日）：</strong>MathCoco ブランド統合およびカスタムPDFローカル処理を明記 — <a href="legal/privacy-mathcoco-2026-11-14.html?lang=ja">以前のバージョンを見る</a></li>
                         <li><strong>v1.0（2026年8月29日）：</strong>初回制定・施行</li>
                     </ul>
@@ -600,9 +640,9 @@
                 </p>
                 <hr style="opacity: 0.15; margin: 12px 0;">
                 <ul>
-                    <li><strong>1. 不蒐集個人識別資訊（PII）：</strong>無需註冊會員，絕不蒐集或儲存姓名、電子郵件、電話號碼或廣告識別碼（IDFA）。</li>
-                    <li><strong>2. 100% 本機端（On-Device）儲存：</strong>家長錄製的加油語音、照片與學習資料僅安全保存在裝置內部，絕不上傳至外部伺服器。</li>
-                    <li><strong>3. 100% 無廣告 & 兒童安全家長鎖（Parental Gate）：</strong>無任何第三方廣告與追蹤工具，並透過成人驗證鎖防止孩童誤觸付款或更改設定。</li>
+                    <li><strong>1. 不蒐集個人識別資訊（PII）：</strong>無需註冊會員，絕不蒐集或儲存姓名、電子郵件、電話號碼、精確定位（GPS）或廣告識別碼（IDFA/GAID）。</li>
+                    <li><strong>2. 本機優先與選擇式匿名排行榜：</strong>家長錄製的加油語音、照片、學習紀錄、紙本 PDF QR 掃描與家庭任務皆 100% 保存在裝置內部。線上排行榜預設關閉，僅於家長通過驗證並主動開啟後，才透過 HTTPS 加密傳送隨機匿名 ID、安全預設暱稱代碼與測驗分數。</li>
+                    <li><strong>3. 100% 無廣告 &amp; 兒童安全家長鎖（Parental Gate）：</strong>無任何第三方廣告與追蹤工具，並透過成人驗證鎖防止孩童誤觸付款、開啟線上功能或更改設定。</li>
                 </ul>
             </div>
 
@@ -611,23 +651,32 @@
                 <p>本應用無需註冊帳號或建立會員資料，且絕不蒐集、儲存或向任何外部伺服器傳輸以下個人識別資訊（PII）：</p>
                 <ul>
                     <li>姓名、出生年月日、電話號碼、電子郵件地址等個人基本資料</li>
-                    <li>精確地理位置資訊（GPS 定位資料）</li>
+                    <li>精確地理位置資訊（GPS 定位資料）與永久保存之原始 IP 位址</li>
                     <li>用於追蹤使用者的裝置或廣告識別碼（UDID、IDFA、GAID 等）</li>
                 </ul>
             </section>
 
             <section>
                 <h2>第 2 條（本機端 On-Device 資料處理）</h2>
-                <p>本應用的所有學習活動與自訂資料均僅在使用者的裝置內部安全處理。</p>
+                <p>本應用的核心學習活動與自訂媒體資料均僅在使用者的裝置內部安全處理。</p>
                 <ol>
-                    <li><strong>家長錄音與照片資料：</strong>家長為了在測驗答對或答錯時鼓勵孩子而親自錄製的語音檔案與自拍照片，僅<strong>儲存在使用者裝置內部的沙盒（Sandbox）安全區域</strong>，絕不會上傳至本公司伺服器或外部雲端。</li>
-                    <li><strong>多組個人檔案與學習活動紀錄：</strong>各檔案之顯示暱稱與表情符號頭像、答題紀錄、螢幕手寫演算輸入、客製化 PDF 學習單產生與列印資料、獲得的水果數量以及動物夥伴的成長狀態，均僅在本機端處理與儲存；當您從裝置上移除（解除安裝）本應用時，所有資料將一併永久刪除。</li>
-                    <li><strong>藍牙（Bluetooth，選用）離線智慧分享：</strong>僅在使用者明確操作與同意下，用於在鄰近裝置間透過本機離線方式直接傳輸非敏感學習紀錄（顯示暱稱、表情符號頭像、測驗成績與單元進度）。不會傳輸個人照片、錄音檔或 PIN 碼等敏感資訊，且絕不向外部伺服器傳送或蒐集任何資料。</li>
+                    <li><strong>家長工作室錄音與照片資料：</strong>家長為了在測驗時鼓勵孩子而親自錄製的語音檔案與自拍照片，<strong>100% 儲存在使用者裝置內部的沙盒（Sandbox）安全區域</strong>，絕不會上傳至外部伺服器，且本公司絕不自其中產生或擷取任何臉部或語音生物識別範本（Biometric Template）。</li>
+                    <li><strong>多組個人檔案、學習紀錄與相機 QR 掃描（選用）：</strong>各檔案之顯示暱稱與表情頭像、大人檔案 PIN 碼、答題紀錄、螢幕手寫演算、客製化 PDF 學習單與寵物成長狀態皆僅於本機處理與儲存。使用相機掃描紙本 PDF 練習卷 QR 碼進行批改的功能亦 100% 於本機離線辨識，影像不會傳送至外部。</li>
+                    <li><strong>藍牙（Bluetooth，選用）離線智慧分享與家庭任務：</strong>僅在使用者明確操作與同意下，用於在鄰近裝置間透過本機離線方式直接傳輸非敏感學習紀錄與家庭任務（每日／每週任務及完成結果）。不會傳輸個人照片、錄音檔或 PIN 碼等敏感資訊，且絕不向外部伺服器傳送或蒐集任何資料。</li>
                 </ol>
             </section>
 
             <section>
-                <h2>第 3 條（排除第三方廣告與追蹤工具）</h2>
+                <h2>第 3 條（選擇式線上功能與靜態資源下載）</h2>
+                <p>以下網路功能僅於使用者主動開啟或請求時運作，所有傳輸皆以 HTTPS 加密保護。</p>
+                <ol>
+                    <li><strong>線上排行榜（選用 Opt-in・預設關閉）：</strong>僅於家長在設定中通過<strong>兒童安全家長鎖（Parental Gate）</strong>並主動啟用時運作。禁止自由輸入暱稱，僅儲存本機隨機產生之匿名識別碼（UUIDv4）、SHA-256 雜湊權杖、安全預設暱稱代碼、2 碼國家代碼（源自邊緣標頭，不保存原始 IP）及測驗分數與時間於 Cloudflare Workers/D1 伺服器，僅供排行榜顯示（應用功能）使用，絕不與第三方共享或用於廣告與剖析。</li>
+                    <li><strong>超高清 4K 天體貼圖包與公開航空衛星圖塊下載（選用）：</strong>僅於使用者手動下載 4K 天體貼圖包（<code>www.chronolaboratory.com</code>）或離線航空衛星圖（Sentinel-2 EOX / NASA GIBS）時，發送僅用於取得靜態圖檔之標準 HTTPS 請求，不傳送任何追蹤 Cookie 或個人識別碼，並可於設定中一鍵刪除已下載檔案。</li>
+                </ol>
+            </section>
+
+            <section>
+                <h2>第 4 條（排除第三方廣告與追蹤工具）</h2>
                 <p>本應用為 <strong>100% 無廣告（Ad-Free）</strong>的安心兒童教育服務。</p>
                 <ul>
                     <li>絕不包含任何會干擾孩子專注力或誘導至外部網站的橫幅、蓋版或影片廣告。</li>
@@ -636,44 +685,48 @@
             </section>
 
             <section>
-                <h2>第 4 條（兒童隱私保護與家長安全鎖）</h2>
+                <h2>第 5 條（兒童隱私保護與家長安全鎖）</h2>
                 <p>為確保未滿 13/14 歲孩童的安全使用體驗，本公司採取以下嚴格的保護機制：</p>
                 <ul>
-                    <li><strong>兒童安全家長鎖（Parental Gate）：</strong>在進入設定畫面、訂閱付款、恢復購買或點擊外部客服連結等所有需要成人確認的步驟前，皆嚴格套用成人乘法驗證機制。</li>
-                    <li>從源頭防止孩童發生非預期的應用程式內購買或誤觸外部網頁連結。</li>
+                    <li><strong>兒童安全家長鎖（Parental Gate）：</strong>在進入設定畫面、開啟線上排行榜、訂閱付款、恢復購買或點擊外部客服連結等所有需要成人確認的步驟前，皆嚴格套用成人乘法驗證機制。</li>
+                    <li>從源頭防止孩童發生非預期的應用程式內購買、開啟線上功能或誤觸外部網頁連結。</li>
                 </ul>
             </section>
 
             <section>
-                <h2>第 5 條（應用程式內購買與訂閱處理）</h2>
+                <h2>第 6 條（應用程式內購買與訂閱處理）</h2>
                 <p>本應用內的所有定期訂閱付款均透過 <strong>Apple Inc.（App Store）或 Google Play 的安全內購系統</strong>處理。本公司絕不會直接蒐集、儲存或調閱使用者的信用卡號或銀行帳戶等敏感財務資訊。</p>
             </section>
 
             <section>
-                <h2>第 6 條（資料之保留與銷毀）</h2>
-                <p>由於本應用不會在外部伺服器保存任何個人資料，當使用者從裝置中<strong>刪除（解除安裝）本應用時，儲存在裝置內的所有學習紀錄與家長自訂語音、照片檔案將立即且永久銷毀</strong>。</p>
+                <h2>第 7 條（資料保留期間與即時刪除）</h2>
+                <ol>
+                    <li><strong>本機端資料：</strong>當使用者從裝置中<strong>刪除（解除安裝）本應用時，儲存在裝置內的所有學習紀錄、檔案、家庭任務、家長語音／照片及已快取的 4K 與衛星圖檔案將立即永久銷毀</strong>。</li>
+                    <li><strong>選擇式線上排行榜伺服器資料（COPPA 2026 自動期滿與即時刪除）：</strong>若已開啟線上排行榜，每週排行紀錄將於 <strong>90 天</strong>後自動刪除，非活躍玩家紀錄將於 <strong>365 天</strong>後自動永久刪除。您亦可隨時於應用程式內<strong>「設定 &gt; 線上排行榜 &gt; 刪除雲端紀錄」</strong>一鍵立即永久刪除，或來信下方官方信箱申請刪除。</li>
+                </ol>
             </section>
 
             <section>
-                <h2>第 7 條（隱私權政策之修訂與公告）</h2>
+                <h2>第 8 條（隱私權政策之修訂與公告）</h2>
                 <p>本隱私權政策可能因應法令或服務功能變更而修訂。由於本應用不進行會員註冊亦不蒐集電子郵件，若有修訂事項，將於生效日至少 7 天前<strong>僅透過本官方網頁（privacy-mathcoco.html）</strong>進行公告。</p>
             </section>
 
             <section>
-                <h2>第 8 條（個人資料保護負責人與客戶支援）</h2>
-                <p>若您對本隱私權政策或應用使用有任何疑問，請透過以下方式與我們聯繫：</p>
+                <h2>第 9 條（個人資料保護負責人與客戶支援）</h2>
+                <p>若您對本隱私權政策、資料刪除申請或應用使用有任何疑問，請透過以下方式與我們聯繫：</p>
                 <div class="contact-box">
                     <strong>ChronoLab 隱私保護團隊（MathCoco）</strong><br>
                     • 個人資料保護負責人：Jaewook Byun（ChronoLab 代表）<br>
                     • 營業登記類別：通訊販售業申報完成（大韓民國）<br>
                     • 官方客服信箱：<a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a><br>
                     • 1:1 即時 KakaoTalk 諮詢：<a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/sqj5v6Ki</a><br>
-                    • 發布（修訂）日期：2026年12月4日（v2.0・首次生效日：2026年8月29日）
+                    • 發布（修訂）日期：2026年12月17日（v2.2・首次生效日：2026年8月29日）
                 </div>
                 <div class="version-history-box">
                     <h3>🗂️ 修訂歷史（Version History）</h3>
                     <ul>
-                        <li><strong>v2.0（2026年12月4日・目前版本）：</strong>新增藍牙（選用）離線智慧分享權限說明與多組檔案本機儲存規範</li>
+                        <li><strong>v2.2（2026年12月17日・目前版本）：</strong>新增選擇式線上排行榜（預設關閉、家長驗證、每週 90 天／非活躍 365 天自動刪除及應用內即時刪除）、4K 貼圖包與公開衛星圖靜態下載、家長工作室不建立生物識別範本、紙本 PDF QR 本機掃描與藍牙家庭任務同步說明</li>
+                        <li><strong>v2.0（2026年12月4日）：</strong>新增藍牙（選用）離線智慧分享權限說明與多組檔案本機儲存規範 — <a href="legal/privacy-mathcoco-2026-12-04.html?lang=zh-tw">查看先前版本</a></li>
                         <li><strong>v1.1（2026年11月14日）：</strong>整合 MathCoco 品牌與客製化 PDF 本機處理說明 — <a href="legal/privacy-mathcoco-2026-11-14.html?lang=zh-tw">查看先前版本</a></li>
                         <li><strong>v1.0（2026年8月29日）：</strong>首次發布生效</li>
                     </ul>
@@ -693,9 +746,9 @@
                 </p>
                 <hr style="opacity: 0.15; margin: 12px 0;">
                 <ul>
-                    <li><strong>1. 不收集个人身份信息（PII）：</strong>无需注册账号，绝不收集或存储姓名、电子邮箱、电话号码或广告标识符（IDFA）。</li>
-                    <li><strong>2. 100% 设备本地（On-Device）存储：</strong>家长录制的鼓励语音、照片与学习数据仅安全保存在设备本地，绝不上传至外部服务器。</li>
-                    <li><strong>3. 100% 无广告 & 儿童安全家长锁（Parental Gate）：</strong>无任何第三方广告与追踪工具，并通过成人验证机制防止儿童误触付款或修改设置。</li>
+                    <li><strong>1. 不收集个人身份信息（PII）：</strong>无需注册账号，绝不收集或存储姓名、电子邮箱、电话号码、精确位置（GPS）或广告标识符（IDFA/GAID）。</li>
+                    <li><strong>2. 本地优先与选择式匿名排行榜：</strong>家长录制的鼓励语音、照片、学习记录、纸质 PDF 二维码扫描与家庭任务均 100% 保存在设备本地。在线排行榜默认关闭，仅在家长通过验证并主动开启后，才通过 HTTPS 加密传输随机匿名 ID、安全预设昵称代码与测验成绩。</li>
+                    <li><strong>3. 100% 无广告 &amp; 儿童安全家长锁（Parental Gate）：</strong>无任何第三方广告与追踪工具，并通过成人验证机制防止儿童误触付款、开启在线功能或修改设置。</li>
                 </ul>
             </div>
 
@@ -704,23 +757,32 @@
                 <p>本应用无需注册会员或创建账户，且绝不收集、存储或向任何外部服务器传输以下个人身份信息（PII）：</p>
                 <ul>
                     <li>姓名、出生日期、电话号码、电子邮箱地址等个人基本信息</li>
-                    <li>精确地理位置信息（GPS 定位数据）</li>
+                    <li>精确地理位置信息（GPS 定位数据）及永久保存的原始 IP 地址</li>
                     <li>用于追踪用户的设备或广告标识符（UDID、IDFA、GAID 等）</li>
                 </ul>
             </section>
 
             <section>
                 <h2>第 2 条（设备本地 On-Device 数据处理）</h2>
-                <p>本应用的所有学习活动与自定义数据均仅在用户的设备内部安全处理。</p>
+                <p>本应用的核心学习活动与自定义媒体数据均仅在用户的设备内部安全处理。</p>
                 <ol>
-                    <li><strong>家长录音与照片数据：</strong>家长为了在测验答对或答错时鼓励孩子而亲自录制的语音文件与自拍照片，仅<strong>存储在用户设备内部的沙盒（Sandbox）安全区域</strong>，绝不会上传至本公司服务器或外部云端。</li>
-                    <li><strong>多档案与学习活动记录：</strong>各档案的显示昵称与表情头像、答题记录、屏幕手写演算输入、定制化 PDF 练习卷生成与打印数据、获得的水果数量以及动物伙伴的成长状态，均仅在本地设备内处理与存储；当您从设备上卸载（删除）本应用时，所有数据将一并永久销毁。</li>
-                    <li><strong>蓝牙（Bluetooth，可选）离线智能共享：</strong>仅在用户明确操作并同意的情况下，用于在邻近设备间通过本地离线方式直接传输非敏感学习记录（显示昵称、表情头像、测验成绩与单元进度）。不包含个人照片、录音或 PIN 码等敏感信息，且绝不向外部服务器发送或收集任何数据。</li>
+                    <li><strong>家长工作室录音与照片数据：</strong>家长为了在测验时鼓励孩子而亲自录制的语音文件与自拍照片，<strong>100% 存储在用户设备内部的沙盒（Sandbox）安全区域</strong>，绝不会上传至外部服务器，且本公司绝不从中生成或提取任何面部或声纹生物识别模板（Biometric Template）。</li>
+                    <li><strong>多档案、学习记录与相机二维码扫描（可选）：</strong>各档案的显示昵称与表情头像、成人档案 PIN 码、答题记录、屏幕手写演算、定制化 PDF 练习卷与宠物成长状态均仅在本地处理与存储。使用相机扫描纸质 PDF 练习卷二维码进行批改的功能同样 100% 在设备本地离线识别，画面不会传出设备。</li>
+                    <li><strong>蓝牙（Bluetooth，可选）离线智能共享与家庭任务：</strong>仅在用户明确操作并同意的情况下，用于在邻近设备间通过本地离线方式直接传输非敏感学习记录与家庭任务（每日／每周任务及完成结果）。不包含个人照片、录音或 PIN 码等敏感信息，且绝不向外部服务器发送或收集任何数据。</li>
                 </ol>
             </section>
 
             <section>
-                <h2>第 3 条（排除第三方广告与追踪工具）</h2>
+                <h2>第 3 条（选择式在线功能与静态资源下载）</h2>
+                <p>以下网络功能仅在用户主动开启或请求时运行，所有通信均受 HTTPS 加密保护。</p>
+                <ol>
+                    <li><strong>在线排行榜（可选 Opt-in・默认关闭）：</strong>仅在家长在设置中通过<strong>儿童安全家长锁（Parental Gate）</strong>并主动开启时运行。禁止自由输入昵称，仅向 Cloudflare Workers/D1 服务器保存本地随机生成的匿名标识符（UUIDv4）、SHA-256 哈希令牌、安全预设昵称代码、2 位国家代码（源自边缘请求头，不保存原始 IP）及测验分数与用时，仅用于排行榜展示（应用功能），绝不与第三方共享或用于广告与画像分析。</li>
+                    <li><strong>超高清 4K 天体贴图包与公开航空卫星瓦片下载（可选）：</strong>仅在用户手动下载 4K 天体贴图包（<code>www.chronolaboratory.com</code>）或离线航空卫星地图（Sentinel-2 EOX / NASA GIBS）时，发送仅用于接收静态图像文件的标准 HTTPS 请求，不携带任何追踪 Cookie 或个人标识符，并可在设置中一键删除已下载文件。</li>
+                </ol>
+            </section>
+
+            <section>
+                <h2>第 4 条（排除第三方广告与追踪工具）</h2>
                 <p>本应用为 <strong>100% 无广告（Ad-Free）</strong>的安心儿童教育服务。</p>
                 <ul>
                     <li>绝不包含任何会干扰孩子注意力或诱导至外部网站的横幅、插屏或视频广告。</li>
@@ -729,44 +791,48 @@
             </section>
 
             <section>
-                <h2>第 4 条（儿童隐私保护与家长安全锁）</h2>
+                <h2>第 5 条（儿童隐私保护与家长安全锁）</h2>
                 <p>为保障未满 13/14 周岁儿童的安全使用，本公司采取以下严格的保护机制：</p>
                 <ul>
-                    <li><strong>儿童安全家长锁（Parental Gate）：</strong>在进入设置界面、订阅付款、恢复购买或点击外部客服链接等所有需要成人确认的步骤前，均严格启用成人乘法验证机制。</li>
-                    <li>从源头防止儿童发生非预期的应用内购买或误触外部网页浏览器。</li>
+                    <li><strong>儿童安全家长锁（Parental Gate）：</strong>在进入设置界面、开启在线排行榜、订阅付款、恢复购买或点击外部客服链接等所有需要成人确认的步骤前，均严格启用成人乘法验证机制。</li>
+                    <li>从源头防止儿童发生非预期的应用内购买、开启在线功能或误触外部网页浏览器。</li>
                 </ul>
             </section>
 
             <section>
-                <h2>第 5 条（应用内购买与订阅处理）</h2>
+                <h2>第 6 条（应用内购买与订阅处理）</h2>
                 <p>本应用内的所有定期订阅付款均通过 <strong>Apple Inc.（App Store）或 Google Play 的安全应用内购买系统</strong>处理。本公司绝不会直接收集、存储或查阅用户的银行卡号或支付账户等敏感财务信息。</p>
             </section>
 
             <section>
-                <h2>第 6 条（个人信息的保留与销毁）</h2>
-                <p>由于本应用不会在外部服务器保存任何个人信息，当用户从设备中<strong>删除（卸载）本应用时，存储在设备内的所有学习记录与家长自定义语音、照片文件将立即且永久销毁</strong>。</p>
+                <h2>第 7 条（数据保留期限与即时删除）</h2>
+                <ol>
+                    <li><strong>本地设备数据：</strong>当用户从设备中<strong>删除（卸载）本应用时，存储在设备内的所有学习记录、档案、家庭任务、家长语音／照片及已缓存的 4K 与卫星地图文件将立即永久销毁</strong>。</li>
+                    <li><strong>选择式在线排行榜服务器数据（COPPA 2026 自动过期与即时删除）：</strong>如已开启在线排行榜，周榜记录将于 <strong>90 天</strong>后自动删除，非活跃玩家记录将于 <strong>365 天</strong>后自动永久删除。您亦可随时在应用内<strong>“设置 &gt; 在线排行榜 &gt; 删除云端记录”</strong>一键立即永久删除，或发送邮件至下方官方邮箱申请删除。</li>
+                </ol>
             </section>
 
             <section>
-                <h2>第 7 条（隐私政策之修订与公告）</h2>
+                <h2>第 8 条（隐私政策之修订与公告）</h2>
                 <p>本隐私政策可能根据法律法规或服务功能变更而修订。由于本应用不进行会员注册亦不收集电子邮箱，若有修订事项，将于生效日至少 7 天前<strong>仅通过本官方网页（privacy-mathcoco.html）</strong>进行公告。</p>
             </section>
 
             <section>
-                <h2>第 8 条（个人信息保护负责人与客户支持）</h2>
-                <p>如您对本隐私政策或应用使用有任何疑问，请通过以下方式与我们联系：</p>
+                <h2>第 9 条（个人信息保护负责人与客户支持）</h2>
+                <p>如您对本隐私政策、数据删除请求或应用使用有任何疑问，请通过以下方式与我们联系：</p>
                 <div class="contact-box">
                     <strong>ChronoLab 隐私保护团队（MathCoco）</strong><br>
                     • 个人信息保护负责人：Jaewook Byun（ChronoLab 代表）<br>
                     • 营业登记类别：通信销售业申报完成（大韩民国）<br>
                     • 官方客服邮箱：<a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a><br>
                     • 1:1 实时 KakaoTalk 咨询：<a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/sqj5v6Ki</a><br>
-                    • 发布（修订）日期：2026年12月4日（v2.0・首次生效日：2026年8月29日）
+                    • 发布（修订）日期：2026年12月17日（v2.2・首次生效日：2026年8月29日）
                 </div>
                 <div class="version-history-box">
                     <h3>🗂️ 修订历史（Version History）</h3>
                     <ul>
-                        <li><strong>v2.0（2026年12月4日・当前版本）：</strong>新增蓝牙（可选）离线智能共享权限说明与多档案本地存储规范</li>
+                        <li><strong>v2.2（2026年12月17日・当前版本）：</strong>新增选择式在线排行榜（默认关闭、家长验证、周榜 90 天／非活跃 365 天自动删除及应用内即时删除）、4K 贴图包与公开卫星瓦片静态下载、家长工作室不生成生物识别模板、纸质 PDF 二维码本地扫描与蓝牙家庭任务同步说明</li>
+                        <li><strong>v2.0（2026年12月4日）：</strong>新增蓝牙（可选）离线智能共享权限说明与多档案本地存储规范 — <a href="legal/privacy-mathcoco-2026-12-04.html?lang=zh-cn">查看历史版本</a></li>
                         <li><strong>v1.1（2026年11月14日）：</strong>统一 MathCoco 品牌及定制化 PDF 本地处理说明 — <a href="legal/privacy-mathcoco-2026-11-14.html?lang=zh-cn">查看历史版本</a></li>
                         <li><strong>v1.0（2026年8月29日）：</strong>首次发布生效</li>
                     </ul>
@@ -788,43 +854,48 @@
         let currentLang = 'ko';
         const i18nMeta = {
             'ko': {
-                docTitle: '개인정보 처리방침 (v2.0) - 매쓰고치 (MathCoco)',
+                docTitle: '개인정보 처리방침 (v2.2) - 매쓰고치 (MathCoco)',
                 pageTitle: '[매쓰고치] 개인정보 처리방침',
-                pageDate: '게시(개정)일: 2026년 12월 4일 | 최초 시행일: 2026년 8월 29일',
-                vCurrent: 'v2.0 (2026-12-04 · 현재)',
-                vPrev: 'v1.1 (2026-11-14 · 이전 버전)',
+                pageDate: '게시(개정)일: 2026년 12월 17일 | 최초 시행일: 2026년 8월 29일',
+                vCurrent: 'v2.2 (2026-12-17 · 현재)',
+                vPrev20: 'v2.0 (2026-12-04 · 이전 버전)',
+                vPrev11: 'v1.1 (2026-11-14 · 이전 버전)',
                 htmlLang: 'ko'
             },
             'en': {
-                docTitle: 'Privacy Policy (v2.0) - MathCoco',
+                docTitle: 'Privacy Policy (v2.2) - MathCoco',
                 pageTitle: '[MathCoco] Privacy Policy',
-                pageDate: 'Published: December 4, 2026 | Initial Effective Date: August 29, 2026',
-                vCurrent: 'v2.0 (2026-12-04 · Current)',
-                vPrev: 'v1.1 (2026-11-14 · Previous)',
+                pageDate: 'Published: December 17, 2026 | Initial Effective Date: August 29, 2026',
+                vCurrent: 'v2.2 (2026-12-17 · Current)',
+                vPrev20: 'v2.0 (2026-12-04 · Previous)',
+                vPrev11: 'v1.1 (2026-11-14 · Previous)',
                 htmlLang: 'en'
             },
             'ja': {
-                docTitle: 'プライバシーポリシー (v2.0) - MathCoco（マスココ）',
+                docTitle: 'プライバシーポリシー (v2.2) - MathCoco（マスココ）',
                 pageTitle: '[MathCoco（マスココ）] プライバシーポリシー',
-                pageDate: '改定・公開日：2026年12月4日 ｜ 初回施行日：2026年8月29日',
-                vCurrent: 'v2.0 (2026-12-04・現在)',
-                vPrev: 'v1.1 (2026-11-14・旧版)',
+                pageDate: '改定・公開日：2026年12月17日 ｜ 初回施行日：2026年8月29日',
+                vCurrent: 'v2.2 (2026-12-17・現在)',
+                vPrev20: 'v2.0 (2026-12-04・旧版)',
+                vPrev11: 'v1.1 (2026-11-14・旧版)',
                 htmlLang: 'ja'
             },
             'zh-tw': {
-                docTitle: '隱私權政策 (v2.0) - MathCoco',
+                docTitle: '隱私權政策 (v2.2) - MathCoco',
                 pageTitle: '[MathCoco] 隱私權政策',
-                pageDate: '發布(修訂)日期：2026年12月4日 ｜ 首次生效日：2026年8月29日',
-                vCurrent: 'v2.0 (2026-12-04・目前)',
-                vPrev: 'v1.1 (2026-11-14・舊版)',
+                pageDate: '發布(修訂)日期：2026年12月17日 ｜ 首次生效日：2026年8月29日',
+                vCurrent: 'v2.2 (2026-12-17・目前)',
+                vPrev20: 'v2.0 (2026-12-04・舊版)',
+                vPrev11: 'v1.1 (2026-11-14・舊版)',
                 htmlLang: 'zh-Hant'
             },
             'zh-cn': {
-                docTitle: '隐私政策 (v2.0) - MathCoco',
+                docTitle: '隐私政策 (v2.2) - MathCoco',
                 pageTitle: '[MathCoco] 隐私政策',
-                pageDate: '发布(修订)日期：2026年12月4日 ｜ 首次生效日：2026年8月29日',
-                vCurrent: 'v2.0 (2026-12-04・当前)',
-                vPrev: 'v1.1 (2026-11-14・旧版)',
+                pageDate: '发布(修订)日期：2026年12月17日 ｜ 首次生效日：2026年8月29日',
+                vCurrent: 'v2.2 (2026-12-17・当前)',
+                vPrev20: 'v2.0 (2026-12-04・旧版)',
+                vPrev11: 'v1.1 (2026-11-14・旧版)',
                 htmlLang: 'zh-Hans'
             }
         };
@@ -855,9 +926,10 @@
             currentLang = targetLang;
             document.getElementById('page-date').textContent = meta.pageDate;
             const vs = document.getElementById('version-select');
-            if (vs && vs.options.length >= 2) {
+            if (vs && vs.options.length >= 3) {
                 vs.options[0].textContent = meta.vCurrent;
-                vs.options[1].textContent = meta.vPrev;
+                vs.options[1].textContent = meta.vPrev20;
+                vs.options[2].textContent = meta.vPrev11;
             }
 
             const ftl = document.getElementById('footer-terms-link');
