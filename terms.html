@@ -1,270 +1,286 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-   <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-DCW9DPCM02');
+    </script>
 
-  gtag('config', 'G-DCW9DPCM02');
-</script>
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Service (Open Beta) - Supsiki</title>
-    
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
-    
+    <title>Terms of Service — ChronoFit</title>
+    <meta name="description" content="ChronoFit Terms of Service. Local-first data storage, ChronoFit Pro subscriptions, and medical/sensor disclaimers.">
+    <link rel="icon" href="supsiki.png" type="image/png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
     <style>
+        :root {
+            --bg: #070b14;
+            --surface: #0f172a;
+            --surface-soft: #131e36;
+            --border: rgba(148, 163, 184, 0.16);
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --indigo: #6366f1;
+            --cyan: #22d3ee;
+            --emerald: #34d399;
+            --coral: #fb7185;
+        }
+        * { box-sizing: border-box; }
         body {
-            font-family: 'Noto Sans KR', sans-serif;
-            background-color: #f5f7fa;
-            color: #333;
-            line-height: 1.7;
-            padding: 20px 0;
+            margin: 0;
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: radial-gradient(circle at 15% 10%, rgba(99, 102, 241, 0.18), transparent 42%),
+                        radial-gradient(circle at 85% 20%, rgba(34, 211, 238, 0.12), transparent 40%),
+                        var(--bg);
+            color: var(--text);
+            line-height: 1.72;
+            -webkit-font-smoothing: antialiased;
         }
-        
-        /* Main Content Box */
-        .policy-container {
-            max-width: 800px;
+        .topbar {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: blur(16px);
+            background: rgba(7, 11, 20, 0.82);
+            border-bottom: 1px solid var(--border);
+        }
+        .topbar-inner {
+            max-width: 880px;
             margin: 0 auto;
-            background: #ffffff;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
         }
-
-        /* Header */
-        header {
-            border-bottom: 2px solid #eee;
-            padding-bottom: 20px;
-            margin-bottom: 30px;
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            font-size: 1.05rem;
         }
-        h1 {
+        .brand-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--indigo), var(--cyan));
+            box-shadow: 0 0 12px rgba(34, 211, 238, 0.65);
+        }
+        .nav-pills { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .pill {
+            font-size: 0.82rem;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 999px;
+            text-decoration: none;
+            color: var(--text-muted);
+            border: 1px solid var(--border);
+            background: rgba(15, 23, 42, 0.7);
+            transition: all 0.18s ease;
+        }
+        .pill:hover { color: var(--text); border-color: rgba(34, 211, 238, 0.5); }
+        .pill.active {
+            color: #050811;
+            background: linear-gradient(135deg, var(--cyan), var(--emerald));
+            border-color: transparent;
+        }
+        main { max-width: 880px; margin: 32px auto 64px; padding: 0 20px; }
+        .hero {
+            background: linear-gradient(180deg, rgba(19, 30, 54, 0.92), rgba(15, 23, 42, 0.86));
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 36px 32px;
+            margin-bottom: 24px;
+        }
+        .eyebrow {
+            display: inline-block;
+            font-size: 0.75rem;
             font-weight: 700;
-            font-size: 1.8rem;
-            color: #111;
-            margin-bottom: 0.5rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--cyan);
+            margin-bottom: 10px;
         }
-        .date {
-            color: #666;
-            font-size: 0.9rem;
+        h1 { margin: 0 0 10px; font-size: 1.95rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.25; }
+        .meta { color: var(--text-muted); font-size: 0.9rem; margin: 0 0 22px; }
+        .callout {
+            background: rgba(99, 102, 241, 0.10);
+            border: 1px solid rgba(99, 102, 241, 0.35);
+            border-radius: 16px;
+            padding: 18px 20px;
+            color: #e0e7ff;
+            font-size: 0.94rem;
         }
-
-        /* Sections */
-        section {
-            margin-bottom: 40px;
+        .card {
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 28px 30px;
+            margin-bottom: 18px;
         }
+        .card.warning { background: rgba(251, 113, 133, 0.08); border-color: rgba(251, 113, 133, 0.35); }
         h2 {
-            font-size: 1.2rem;
+            margin: 0 0 14px;
+            font-size: 1.18rem;
             font-weight: 700;
-            color: #222;
-            margin-top: 30px;
-            margin-bottom: 15px;
-            border-left: 4px solid #4f46e5; /* Brand Color */
-            padding-left: 12px;
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            gap: 10px;
         }
-        h3 {
-            font-size: 1rem;
-            font-weight: 600;
-            color: #444;
-            margin-top: 20px;
-            margin-bottom: 10px;
+        h2::before {
+            content: "";
+            width: 4px;
+            height: 18px;
+            border-radius: 999px;
+            background: linear-gradient(180deg, var(--indigo), var(--cyan));
+            flex-shrink: 0;
         }
-
-        /* Lists */
-        ol, ul {
-            padding-left: 1.2rem;
-            color: #444;
-        }
-        li {
-            margin-bottom: 8px;
-        }
-        strong {
-            font-weight: 600;
-            color: #000;
-        }
-
-        /* Beta Notice Box */
-        .beta-notice {
-            background-color: #fff8e1;
-            border: 1px solid #ffe082;
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 40px;
-        }
-        .beta-notice h4 {
-            font-size: 1.1rem;
-            font-weight: 700;
-            color: #f57f17;
-            margin-bottom: 15px;
-        }
-        
-        /* Disclaimer Box */
-        .disclaimer-box {
-            background-color: #fff5f5;
-            border: 1px solid #ffc9c9;
-            padding: 20px;
-            border-radius: 8px;
-            margin-top: 20px;
-        }
-        .disclaimer-title {
-            color: #c92a2a;
-            font-weight: 700;
-            font-size: 1.2rem;
-            margin-bottom: 10px;
-            border: none;
-            padding: 0;
-        }
-
-        /* Mobile Optimization */
-        @media (max-width: 576px) {
-            .policy-container {
-                padding: 25px;
-                margin: 0 10px;
-            }
-            h1 { font-size: 1.5rem; }
-        }
-        
+        .card.warning h2::before { background: var(--coral); }
+        p { margin: 0 0 12px; color: #cbd5e1; font-size: 0.95rem; }
+        ul, ol { margin: 0 0 12px; padding-left: 1.25rem; color: #cbd5e1; font-size: 0.94rem; }
+        li { margin-bottom: 7px; }
+        strong { color: var(--text); font-weight: 600; }
+        a { color: var(--cyan); }
         footer {
+            max-width: 880px;
+            margin: 0 auto 48px;
+            padding: 20px;
             text-align: center;
-            margin-top: 40px;
-            color: #888;
+            color: var(--text-muted);
             font-size: 0.85rem;
+            border-top: 1px solid var(--border);
+        }
+        footer a { color: var(--text-muted); text-decoration: none; margin: 0 10px; }
+        footer a:hover { color: var(--cyan); }
+        @media (max-width: 600px) {
+            .hero, .card { padding: 22px 18px; }
+            h1 { font-size: 1.55rem; }
         }
     </style>
 </head>
 <body>
-
-    <div class="policy-container">
-        <header>
-            <h1>[Supsiki] Terms of Service (Open Beta)</h1>
-            <p class="date">Effective Date: November 19, 2025</p>
-        </header>
-
-        <div class="beta-notice">
-            <h4>🚀 Open Beta Service & Operation Policy</h4>
-            <p style="font-size: 0.95rem;">This Service is currently in the <strong>'Open Beta'</strong> stage to verify final stability before the official launch. Members must fully understand and agree to the following special conditions before using the Service.</p>
-            <hr style="opacity: 0.3;">
-            <ul style="font-size: 0.9rem;">
-                <li><strong>1. Local-First Data Storage:</strong> To protect privacy, all data is stored only on the <strong>'Member's Device'</strong> and not on the Company's servers. Data may be lost permanently if the app is deleted.</li>
-                <li><strong>2. Updates & Data Compatibility:</strong> During the beta period, <strong>existing records stored on the device may be initialized</strong> due to internal data structure (Schema) changes required for essential updates.</li>
-                <li><strong>3. Data Recovery (Health Connect):</strong> Data linked with <strong>'Google Health Connect'</strong> is safely preserved and can be restored after app reinstallation.</li>
-                <li><strong>4. Permanent Protection of Paid Purchases:</strong> Regardless of data initialization, <strong>'Pro Subscription' status and 'Purchase History' are linked to your Google Account and protected safely.</strong></li>
-                <li><strong>5. AI Operation Policy:</strong> AI features may be <strong>restricted or applied differently depending on the operating environment (cost, network, etc.) of each country</strong> due to reliance on Google Gemini LLM.</li>
-            </ul>
+    <nav class="topbar">
+        <div class="topbar-inner">
+            <a class="brand" href="chronofit.html">
+                <span class="brand-dot"></span>
+                ChronoFit
+            </a>
+            <div class="nav-pills">
+                <a class="pill" href="privacy.html">Privacy Policy</a>
+                <a class="pill active" href="terms.html">Terms</a>
+                <a class="pill" href="terms-kr.html">KR</a>
+            </div>
         </div>
+    </nav>
 
-        <section>
-            <h2>Article 1 (Purpose)</h2>
-            <p>These Terms govern the rights, obligations, and responsibilities between the Company and the Member regarding the use of the mobile application Supsiki (Open Beta version) and related services (collectively, the "Service") provided by ChronoLab (the "Company").</p>
+    <main>
+        <section class="hero">
+            <span class="eyebrow">ChronoLab Legal · Terms of Service</span>
+            <h1>ChronoFit Terms of Service</h1>
+            <p class="meta">Effective Date: December 17, 2026 &nbsp;|&nbsp; Last Updated: December 17, 2026 (Updated from former "Supsiki" terms)</p>
+            <div class="callout">
+                ChronoFit is built on a <strong>Local-First privacy architecture</strong>. Your health, workout, and nutrition records remain stored on your device (and Android Health Connect when enabled). Because uninstalling the app clears local device storage, we recommend enabling Android Health Connect synchronization.
+            </div>
         </section>
 
-        <section>
+        <section class="card">
+            <h2>Article 1 (Purpose)</h2>
+            <p>These Terms govern the rights, obligations, and responsibilities between ChronoLab (the "Company") and Members regarding the use of the <strong>ChronoFit</strong> mobile and wearable applications and related services (collectively, the "Service").</p>
+        </section>
+
+        <section class="card">
             <h2>Article 2 (Definitions)</h2>
             <ol>
-                <li><strong>"Service"</strong> means Supsiki and all related services that the Member can use through their device (mobile, tablet, watch, etc.).</li>
-                <li><strong>"Member"</strong> means a customer who agrees to these Terms and uses the Service.</li>
-                <li><strong>"Open Beta"</strong> means a stage operated on a trial basis to verify service stability and improve functions before the official service launch.</li>
+                <li><strong>"Service"</strong> means the ChronoFit application across mobile, tablet, and Wear OS devices and all associated features provided by the Company.</li>
+                <li><strong>"Member"</strong> means an adult user aged 19 or older who agrees to these Terms and the Privacy Policy to use the Service.</li>
+                <li><strong>"Local Data"</strong> means health, fitness, and nutrition records stored on the Member's device and linked Android Health Connect store rather than Company servers.</li>
             </ol>
         </section>
 
-        <section>
-            <h2>Article 3 (Posting and Revision of Terms)</h2>
-            <p>The "Company" posts the content of these Terms where the "Member" can easily find them on the service settings screen, and may revise them within the scope that does not violate relevant laws. Revisions will be announced 7 days prior to the effective date.</p>
+        <section class="card">
+            <h2>Article 3 (Posting and Revision)</h2>
+            <p>The Company makes these Terms accessible inside the app settings and on this webpage, and may revise them in accordance with applicable laws with at least 7 days' advance notice.</p>
         </section>
 
-        <section>
-            <h2>Article 4 (Provision and Content of Service)</h2>
-            <p>The "Company" provides the following services:</p>
+        <section class="card">
+            <h2>Article 4 (Scope of Service)</h2>
             <ul>
-                <li>Diet logging and nutritional analysis service</li>
-                <li>Smartwatch-linked workout coaching service (timer, zone analysis, etc.)</li>
-                <li>Workout data overlay content generation service</li>
-                <li>AI-based daily metabolic report service integrated with diet/exercise data</li>
-                <li>Any other services that the "Company" further develops or provides through partnerships</li>
+                <li>Precision interval workout timer (Basic Interval, EMOM, Superset, Free Workout) with audio and haptic cues.</li>
+                <li>Live heart rate and 5-zone analytics via Wear OS smartwatches, standard BLE sensors/machines, and Galaxy Fit bands (via Samsung Health / Health Connect).</li>
+                <li>Barcode & on-device food label nutrition logging, fasting timer, and daily metabolic & recovery dashboards.</li>
+                <li>Bidirectional Android Health Connect synchronization and workout telemetry overlay exports.</li>
             </ul>
-            <h3>(Special Provision for AI and Operation)</h3>
+        </section>
+
+        <section class="card">
+            <h2>Article 5 (Paid Subscriptions & Billing)</h2>
             <ol>
-                <li>The analysis function of this "Service" utilizes Google's AI models (Gemini, etc.). The provided information is for reference only and may be inaccurate due to technical limitations.</li>
-                <li><strong>(Regional Differentiation)</strong> The "Company" may <strong>restrict or differentiate the provision of AI functions in specific countries or regions</strong> considering the operating costs of the AI model and the general environment (traffic costs, ad efficiency, etc.) of each country.</li>
+                <li>The Company may offer optional paid features such as "ChronoFit Pro" through Google Play Billing. Paid entitlements are tied to your Google Account and preserved across reinstallations.</li>
+                <li>Subscriptions renew automatically at the end of each billing cycle unless canceled via Google Play Subscriptions at least 24 hours prior to renewal.</li>
+                <li>Payment failures follow Google Play's Grace Period and Account Hold policies.</li>
             </ol>
         </section>
 
-        <section>
-            <h2>Article 5 (Use and Payment of Paid Services)</h2>
+        <section class="card">
+            <h2>Article 6 (Cancellation and Refunds)</h2>
             <ol>
-                <li>The "Company" may provide some functions, such as 'Supsiki Pro', for a fee (subscription).</li>
-                <li>The "Member" pays the usage fee through payment methods provided by app market operators (Google Play, etc.).</li>
-            </ol>
-            <h3>(Subscription and Auto-Renewal)</h3>
-            <p>Subscription services are automatically renewed monthly. If the "Member" does not cancel at least 24 hours before expiration, the fee will be charged.</p>
-            <h3>(Payment Failure)</h3>
-            <p>If payment fails due to insufficient balance, etc., service use may be restricted according to the app market policy (Grace Period/Account Hold).</p>
-        </section>
-
-        <section>
-            <h2>Article 6 (Withdrawal of Subscription and Refund)</h2>
-            <ol>
-                <li><strong>(Withdrawal)</strong> The "Member" may withdraw the subscription within 7 days of purchase, provided the content has not been used.</li>
-                <li><strong>(Refund Policy)</strong> Refunds and payment cancellations follow the terms and policies of the respective app market operator (e.g., Google Play).</li>
-                <li><strong>(Cancellation)</strong> Recurring subscriptions can be canceled at any time via the app market's subscription management page.</li>
+                <li>Refunds, withdrawals, and subscription cancellations are governed by Google Play's official billing and refund policies.</li>
+                <li>You may cancel auto-renewal at any time through Google Play's subscription management screen.</li>
             </ol>
         </section>
 
-        <section>
-            <h2>Article 7 (Conclusion of User Agreement)</h2>
-            <p>The user agreement is concluded when the Member logs in and agrees to the terms. Use may be restricted for those under the age of 19.</p>
+        <section class="card">
+            <h2>Article 7 (Eligibility & Agreement)</h2>
+            <p>This agreement takes effect when you accept these Terms and sign in with your Google Account. The Service is restricted to adults aged <strong>19 and older</strong>.</p>
         </section>
 
-        <section>
-            <h2>Article 8 (Privacy Protection)</h2>
-            <p>The "Company" operates on a principle of not collecting "Member" data on servers and endeavors to protect data on the device. Details are subject to the <strong>[Supsiki Privacy Policy]</strong>.</p>
+        <section class="card">
+            <h2>Article 8 (Privacy)</h2>
+            <p>The Company protects your privacy under a Local-First model. Full details are set forth in the <a href="privacy.html">ChronoFit Privacy Policy</a>.</p>
         </section>
 
-        <section>
-            <h2>Article 9 (Member Obligations)</h2>
-            <p>The "Member" must not engage in identity theft, infringement of intellectual property rights, or unauthorized commercial use of the Service.</p>
-        </section>
-
-        <section>
-            <h2>Article 10 (Attribution of Copyright)</h2>
-            <p>Copyright to works created by the "Company" belongs to the "Company." Copyright to content generated by the "Member" belongs to the "Member," but the Company may use it for service operation purposes.</p>
-        </section>
-
-        <section class="disclaimer-box">
-            <h2 class="disclaimer-title">Article 11 (Limitation of Liability and Data Indemnification)</h2>
-            <p style="color:#d32f2f; font-weight: 500;">※ Please read this clause carefully as it is critical due to the nature of local storage.</p>
+        <section class="card">
+            <h2>Article 9 (Member Obligations & Intellectual Property)</h2>
             <ol>
-                <li><strong>(Local Data Storage)</strong> The Company does not collect or store Member data on a central server. Primary responsibility for data preservation lies with the Member.</li>
-                <li><strong>(Update Initialization Indemnification)</strong> During the Open Beta period, app updates for performance improvement may cause <strong>local data initialization due to Database Structure Changes (Schema Migration), and the Company is not responsible for restoring this.</strong></li>
-                <li><strong>(Backup Recommendation)</strong> We recommend linking 'Google Health Connect' to prevent data loss. Linked data can be restored even if the app data is initialized.</li>
-                <li><strong>(Limitation of Information)</strong> Nutrition/exercise analysis provided by the Service is not medical advice, and the Company is not responsible for results arising from blind reliance on it.</li>
+                <li>Members must not impersonate others, reverse-engineer or copy the software, infringe third-party rights, or misuse the Service for unauthorized commercial purposes.</li>
+                <li>All software, UI designs, and trademarks belong to ChronoLab. Members retain ownership of workout routines and overlay content they create.</li>
             </ol>
         </section>
 
-        <section>
-            <h2>Article 12 (Governing Law and Jurisdiction)</h2>
-            <p>Disputes related to these Terms shall be governed by the laws of the Republic of Korea, and suit shall be filed in the competent court.</p>
+        <section class="card warning">
+            <h2>Article 10 (Medical Disclaimer & Limitation of Liability)</h2>
+            <ol>
+                <li><strong>Not Medical Advice:</strong> Heart rate zones, calorie estimates, BMR, nutrition logs, and recovery metrics provided by ChronoFit are for general wellness and fitness reference only and <strong>do not constitute medical advice, diagnosis, or treatment</strong>. Consult a qualified physician before beginning high-intensity exercise or dietary changes.</li>
+                <li><strong>Sensor & Database Variance:</strong> Wearable/BLE sensor telemetry, GPS routes, food nutrition records, and on-device OCR readings may contain inaccuracies due to hardware, environmental, or manufacturer variations.</li>
+                <li><strong>Local Data Preservation:</strong> Because health records are stored locally on your device, the Company is not liable for data loss caused by device loss, damage, OS resets, or app uninstallation. Enabling Android Health Connect sync is strongly recommended.</li>
+            </ol>
         </section>
 
-        <section>
-            <h2>Article 13 (Governing Language)</h2>
-            <p>This English version is provided for convenience only. The original Korean version of these Terms shall govern and prevail in case of any conflict or inconsistency.</p>
+        <section class="card">
+            <h2>Article 11 (Governing Law & Language)</h2>
+            <p>These Terms are governed by the laws of the Republic of Korea, and disputes shall be resolved in the competent courts thereof. This English version is provided for convenience; the Korean version governs in the event of any conflict.</p>
         </section>
-
-    </div>
+    </main>
 
     <footer>
-        <p>© 2025-<span id="current-year"></span> ChronoLab. All rights reserved.</p>
-        <script>
-            document.getElementById('current-year').textContent = new Date().getFullYear();
-        </script>
+        <p>&copy; 2025-<span id="current-year"></span> ChronoLab. All rights reserved.</p>
+        <p>
+            <a href="chronofit.html">ChronoFit Home</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms-kr.html">한국어</a>
+        </p>
     </footer>
-
+    <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
-

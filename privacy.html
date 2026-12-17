@@ -1,294 +1,359 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-   <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-DCW9DPCM02');
+    </script>
 
-  gtag('config', 'G-DCW9DPCM02');
-</script>
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Supsiki</title>
-    
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
-    
+    <title>Privacy Policy — ChronoFit</title>
+    <meta name="description" content="ChronoFit Privacy Policy. Local-first architecture, Android Health Connect Limited Use compliance, and wearable/BLE telemetry privacy disclosures.">
+    <link rel="icon" href="supsiki.png" type="image/png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
     <style>
+        :root {
+            --bg: #070b14;
+            --surface: #0f172a;
+            --surface-soft: #131e36;
+            --border: rgba(148, 163, 184, 0.16);
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --indigo: #6366f1;
+            --cyan: #22d3ee;
+            --emerald: #34d399;
+        }
+        * { box-sizing: border-box; }
         body {
-            font-family: 'Noto Sans KR', sans-serif;
-            background-color: #f5f7fa;
-            color: #333;
-            line-height: 1.7;
-            padding: 20px 0;
+            margin: 0;
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: radial-gradient(circle at 15% 10%, rgba(99, 102, 241, 0.18), transparent 42%),
+                        radial-gradient(circle at 85% 20%, rgba(34, 211, 238, 0.12), transparent 40%),
+                        var(--bg);
+            color: var(--text);
+            line-height: 1.72;
+            -webkit-font-smoothing: antialiased;
         }
-        
-        /* Main Content Box */
-        .policy-container {
-            max-width: 800px;
+        .topbar {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: blur(16px);
+            background: rgba(7, 11, 20, 0.82);
+            border-bottom: 1px solid var(--border);
+        }
+        .topbar-inner {
+            max-width: 880px;
             margin: 0 auto;
-            background: #ffffff;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
         }
-
-        /* Header */
-        header {
-            border-bottom: 2px solid #eee;
-            padding-bottom: 20px;
-            margin-bottom: 30px;
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            font-size: 1.05rem;
         }
-        h1 {
-            font-weight: 700;
-            font-size: 1.8rem;
-            color: #111;
-            margin-bottom: 0.5rem;
+        .brand-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--indigo), var(--cyan));
+            box-shadow: 0 0 12px rgba(34, 211, 238, 0.65);
         }
-        .date {
-            color: #666;
-            font-size: 0.9rem;
-        }
-
-        /* Sections */
-        section {
-            margin-bottom: 40px;
-        }
-        h2 {
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: #222;
-            margin-top: 30px;
-            margin-bottom: 15px;
-            border-left: 4px solid #4f46e5; /* Brand Color */
-            padding-left: 12px;
-        }
-        h3 {
-            font-size: 1rem;
+        .nav-pills { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .pill {
+            font-size: 0.82rem;
             font-weight: 600;
-            color: #444;
-            margin-top: 20px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            text-decoration: none;
+            color: var(--text-muted);
+            border: 1px solid var(--border);
+            background: rgba(15, 23, 42, 0.7);
+            transition: all 0.18s ease;
+        }
+        .pill:hover { color: var(--text); border-color: rgba(34, 211, 238, 0.5); }
+        .pill.active {
+            color: #050811;
+            background: linear-gradient(135deg, var(--cyan), var(--emerald));
+            border-color: transparent;
+        }
+        main { max-width: 880px; margin: 32px auto 64px; padding: 0 20px; }
+        .hero {
+            background: linear-gradient(180deg, rgba(19, 30, 54, 0.92), rgba(15, 23, 42, 0.86));
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 36px 32px;
+            margin-bottom: 24px;
+        }
+        .eyebrow {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--cyan);
             margin-bottom: 10px;
         }
-
-        /* Lists */
-        ol, ul {
-            padding-left: 1.2rem;
-            color: #444;
+        h1 { margin: 0 0 10px; font-size: 1.95rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.25; }
+        .meta { color: var(--text-muted); font-size: 0.9rem; margin: 0 0 22px; }
+        .callout {
+            background: rgba(34, 211, 238, 0.08);
+            border: 1px solid rgba(34, 211, 238, 0.32);
+            border-radius: 16px;
+            padding: 18px 20px;
+            color: #e2f8ff;
+            font-size: 0.95rem;
         }
-        li {
-            margin-bottom: 8px;
+        .callout strong { color: var(--cyan); }
+        .card {
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 28px 30px;
+            margin-bottom: 18px;
         }
-        strong {
-            font-weight: 600;
-            color: #000;
+        h2 {
+            margin: 0 0 14px;
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            gap: 10px;
         }
-
-        /* Local First Box */
-        .local-first-box {
-            background-color: #e8eaf6;
-            border: 1px solid #c5cae9;
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 30px;
+        h2::before {
+            content: "";
+            width: 4px;
+            height: 18px;
+            border-radius: 999px;
+            background: linear-gradient(180deg, var(--indigo), var(--cyan));
+            flex-shrink: 0;
         }
-        .local-first-box p {
-            margin-bottom: 0;
-            color: #1a237e;
-            font-weight: 500;
+        p { margin: 0 0 12px; color: #cbd5e1; font-size: 0.95rem; }
+        ul, ol { margin: 0 0 12px; padding-left: 1.25rem; color: #cbd5e1; font-size: 0.94rem; }
+        li { margin-bottom: 7px; }
+        strong { color: var(--text); font-weight: 600; }
+        .table-wrap { overflow-x: auto; margin: 14px 0 6px; border-radius: 14px; border: 1px solid var(--border); }
+        table { width: 100%; border-collapse: collapse; font-size: 0.88rem; background: rgba(7, 11, 20, 0.55); }
+        th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+        th { color: var(--cyan); font-weight: 700; background: rgba(19, 30, 54, 0.8); white-space: nowrap; }
+        td { color: #cbd5e1; }
+        tr:last-child td { border-bottom: none; }
+        .badge {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 999px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            background: rgba(52, 211, 153, 0.15);
+            color: var(--emerald);
+            border: 1px solid rgba(52, 211, 153, 0.35);
+            white-space: nowrap;
         }
-        
-        .contact-box {
-            background-color: #f8f9fa;
-            border: 1px solid #dee2e6;
-            padding: 20px;
-            border-radius: 8px;
-        }
-
-        /* Mobile Optimization */
-        @media (max-width: 576px) {
-            .policy-container {
-                padding: 25px;
-                margin: 0 10px;
-            }
-            h1 { font-size: 1.5rem; }
-        }
-        
+        .badge.server { background: rgba(99, 102, 241, 0.16); color: #a5b4fc; border-color: rgba(99, 102, 241, 0.38); }
+        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 12px; }
+        .contact-item { background: var(--surface-soft); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; font-size: 0.9rem; }
+        .contact-item span { display: block; font-size: 0.76rem; color: var(--text-muted); margin-bottom: 4px; }
+        a { color: var(--cyan); }
         footer {
+            max-width: 880px;
+            margin: 0 auto 48px;
+            padding: 20px;
             text-align: center;
-            margin-top: 40px;
-            color: #888;
+            color: var(--text-muted);
             font-size: 0.85rem;
+            border-top: 1px solid var(--border);
         }
-        footer a {
-            color: #666;
-            text-decoration: none;
-            margin: 0 10px;
-        }
-        footer a:hover {
-            color: #4f46e5;
+        footer a { color: var(--text-muted); text-decoration: none; margin: 0 10px; }
+        footer a:hover { color: var(--cyan); }
+        @media (max-width: 600px) {
+            .hero, .card { padding: 22px 18px; }
+            h1 { font-size: 1.55rem; }
         }
     </style>
 </head>
 <body>
-
-    <div class="policy-container">
-        <header>
-            <h1>[Supsiki] Privacy Policy</h1>
-            <p class="date">Effective Date: January 6, 2026</p>
-        </header>
-
-        <div class="local-first-box">
-            <p>ChronoLab (the 'Company') values the privacy of its users and complies with the "Personal Information Protection Act" and Google Play developer policies. <br><br>
-            <strong>※ Key Principle: The Company does not transmit or separately store sensitive health information on its servers.</strong></p>
+    <nav class="topbar">
+        <div class="topbar-inner">
+            <a class="brand" href="chronofit.html">
+                <span class="brand-dot"></span>
+                ChronoFit
+            </a>
+            <div class="nav-pills">
+                <a class="pill active" href="privacy.html">Privacy Policy</a>
+                <a class="pill" href="terms.html">Terms</a>
+                <a class="pill" href="privacy-kr.html">KR</a>
+            </div>
         </div>
+    </nav>
 
-        <section>
-            <h2>Article 1 (Purpose of Personal Information Processing)</h2>
-            <ul>
-                <li><strong>Service Use and Member Identification:</strong> Simplified login using a Google Account and member identification (storing minimum identifier on the server).</li>
-                <li><strong>Health Management Service Provision:</strong> Personalized analysis utilizing device-based data and Health Connect data (processing occurs within the device).</li>
-                <li><strong>Community and Service Improvement:</strong> Sharing workout routines, reporting food data errors, and enhancing the service.</li>
-                <li><strong>Advertising Provision:</strong> AdMob tailored advertising (for free users) and service operation.</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Article 2 (Age Restriction)</h2>
-            <p>This Service is intended for adults aged 18 and over. If a user under the age of 18 is found to be a member, the corresponding account and related data will be immediately destroyed. (This complies with relevant laws in the Republic of Korea.)</p>
-        </section>
-
-        <section>
-            <h2>Article 3 (Collected Personal Information and Processing Method)</h2>
-            <ol>
-                <li><strong>Information Processed Only Within the Device (No Server Transmission):</strong>
-                    <p class="mb-1">Sleep, nutrition, weight, body fat, height, heart rate, blood pressure, blood glucose, and all other <strong>health data provided by Health Connect</strong> are processed only within the app and <strong>are not transmitted to the Company's servers.</strong></p>
-                    <p class="text-muted small"><em>※ Data examples: WeightRecord, NutritionRecord, SleepSessionRecord, etc.</em></p>
-                </li>
-                <li><strong>Information Transmitted and Stored on the Server on a Limited Basis:</strong>
-                    <ul>
-                        <li><strong>Google Account Unique Identifier (ID):</strong> Only the minimum identifier is stored for member identification and service usage history management.</li>
-                        <li><strong>Workout Routine Data (Non-Identifiable Measure):</strong> Workout routines and related metadata that the user explicitly selects to <strong>publish</strong>.</li>
-                        <li><strong>Nickname:</strong> Used for identification when sharing routines.</li>
-                        <li><strong>Automatically Collected Information:</strong> Access logs, device information, advertising identifiers (ADID) (processed only in statistical forms).</li>
-                        <li><strong>Firestore Non-Identifiable ID:</strong> Internal identifier for managing user device-server linkage. (Used for internal service management, such as error reports, submissions, and routine publishing).</li>
-                    </ul>
-                </li>
-            </ol>
-        </section>
-
-        <section>
-            <h2>Article 4 (Processing and Protection of Health Connect Data)</h2>
-            <p>Data obtained from Health Connect is processed according to the following principles. This strictly adheres to the Google API Service Terms, Google Play's User Data Policy, and specifically the Health Connect Permission Policy.</p>
-            <ul>
-                <li>It is used only for the purpose of providing functions within the app and personalized information to the user.</li>
-                <li><strong>It is not transmitted to the Company's servers or provided to third parties.</strong></li>
-                <li>It is not used for advertising, marketing, or other services.</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Article 5 (Data Retention and Use Period)</h2>
-            <ul>
-                <li><strong>Google Account Identifier and Server Data:</strong> Retained and used until the user requests membership withdrawal or personal information deletion from the Data Protection Officer, and is destroyed without undue delay upon request.</li>
-                <li><strong>Device Data (Including Health Connect Data):</strong> Access rights are lost or data is destroyed immediately upon app deletion or revoking Health Connect permissions.</li>
-                <li><strong>Exceptional Retention Data (Residual Data):</strong> The following activity records may be retained for service improvement and management purposes after <strong>non-identifiable measures</strong> are taken, but will be destroyed if the <strong>user separately requests deletion according to Article 9.</strong>
-                    <ul>
-                        <li><strong>Published Routine and Nickname:</strong> (For community activity and promotion purposes)</li>
-                        <li><strong>Food Error Report Records and Associated Firestore ID:</strong> (For service quality and internal management purposes)</li>
-                    </ul>
-                </li>
-            </ul>
-            <h3>(Residual Data Destruction Procedure)</h3>
-            <p>Upon receipt of a request for destruction of residual data, all personal information destruction measures will be completed within <strong>7 days</strong> from the date the Company acknowledges the request and completes verification of the user's identity.</p>
-        </section>
-
-        <section>
-            <h2>Article 6 (Provision of Personal Information to Third Parties)</h2>
-            <p>The Company <strong>does not, in principle, provide user personal information to outside parties.</strong> However, exceptions are made in the following cases:</p>
-            <ul>
-                <li>Where the user has given prior consent.</li>
-                <li>Where required by law, or at the request of an investigative agency through procedures and methods stipulated by law for investigation purposes.</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Article 7 (Outsourcing of Personal Information Processing)</h2>
-            <p>The Company outsources personal information processing to the following entities for smooth service provision. The Company ensures compliance with personal information protection laws in the outsourcing contract and supervises the entrusted parties.</p>
-            <div class="contact-box">
-                <ul class="list-unstyled mb-0">
-                    <li><strong>Google LLC:</strong> Firebase (Authentication/DB), Analytics (Analysis)</li>
-                    <li><strong>Google Play:</strong> In-app payment and subscription management</li>
-                    <li><strong>Google AdMob:</strong> Tailored advertising provision</li>
-                </ul>
+    <main>
+        <section class="hero">
+            <span class="eyebrow">ChronoLab Legal · Local-First Privacy</span>
+            <h1>ChronoFit Privacy Policy</h1>
+            <p class="meta">Effective Date: December 17, 2026 &nbsp;|&nbsp; Last Updated: December 17, 2026 (Updated from former "Supsiki" policy)</p>
+            <div class="callout">
+                ChronoLab (the "Company") respects your privacy and strictly complies with applicable data protection laws, Google Play User Data Policy, and the <strong>Google Health Connect Permissions Policy (including Limited Use requirements)</strong>.<br><br>
+                <strong>Core Local-First Principle:</strong> Sensitive health, biometric, GPS workout route, and on-device camera scan data are processed <strong>exclusively on your device</strong>. They are never uploaded to ChronoLab servers, sold to third parties, or used for advertising.
             </div>
         </section>
 
-        <section>
-            <h2>Article 8 (Measures to Secure Personal Information)</h2>
-            <p>The Company takes the following measures to secure the safety of personal information:</p>
+        <section class="card">
+            <h2>Article 1 (Purpose of Data Processing)</h2>
             <ul>
-                <li>Technical Measures: Encryption of personally identifiable information, operation of access control systems.</li>
-                <li>Administrative Measures: Minimization and training of personnel handling personal information.</li>
-                <li>Physical Measures: Access control to servers.</li>
-                <li><strong>Key health data is not stored on the server but securely kept within the user's device via Health Connect.</strong></li>
+                <li><strong>Authentication & Account Identification:</strong> Simplified Google Sign-In and minimal account identifier management.</li>
+                <li><strong>On-Device Fitness & Metabolic Analytics:</strong> Precision interval training, 5-zone heart rate telemetry, nutrition & fasting logs, BMR calibration, and recovery reports (processed strictly on-device).</li>
+                <li><strong>Wearable & Health Platform Sync:</strong> Local synchronization with Wear OS smartwatches, standard BLE fitness sensors, Galaxy Fit bands (via Samsung Health), and Android Health Connect.</li>
+                <li><strong>Community & Data Quality:</strong> Sharing workout routines you explicitly choose to publish and resolving food database accuracy reports.</li>
+                <li><strong>Subscriptions & Free-Tier Ads:</strong> Managing ChronoFit Pro subscriptions via Google Play Billing and displaying Google AdMob ads for non-Pro users.</li>
             </ul>
         </section>
 
-        <section>
-            <h2>Article 9 (User Rights and Exercise Methods)</h2>
-            <p>Users may at any time view or modify their personal information (nickname, date of birth, etc.) and health profile information (height, weight, diet, etc.) through the app's settings screen, and may request service withdrawal and personal information destruction.</p>
-            <ul>
-                <li>Upon membership withdrawal, personal identifiable information and <strong>associated internal identifiers (Firestore ID)</strong> stored on the server are destroyed without undue delay.</li>
-                <li>Health Connect data access permissions can be revoked at any time via the app settings or Android system settings.</li>
-                <li>Users wishing to delete a shared routine must send an email request to the Data Protection Officer.</li>
-            </ul>
+        <section class="card">
+            <h2>Article 2 (Age Requirement)</h2>
+            <p>ChronoFit is intended strictly for adults aged <strong>19 and older</strong>. Date of birth is verified locally during onboarding. If an account belonging to a user under 19 is identified, the account and associated server identifiers are immediately deleted.</p>
         </section>
 
-        <section>
-            <h2>Article 10 (Targeted Advertising)</h2>
-            <p>AdMob may collect advertising identifiers (ADID/GAID) to provide tailored advertising to users. Users may refuse to receive tailored advertising through device settings (e.g., Android Settings > Security & Privacy > Ads > Delete or Reset Advertising ID). <strong>Advertising is disabled by default for Pro subscribers.</strong></p>
-        </section>
-
-        <section>
-            <h2>Article 11 (Matters Concerning Changes to the Privacy Policy)</h2>
-            <p>This Privacy Policy is effective from the effective date and may be changed according to changes in laws, policies, or the Company's service content. Any additions, deletions, or modifications will be notified through a 'Notice' at least 7 days in advance.</p>
-        </section>
-
-        <section>
-            <h2>Article 12 (Chief Data Protection Officer)</h2>
-            <p>The Company designates the following Chief Data Protection Officer to handle user inquiries and complaints regarding personal information:</p>
-            <div class="contact-box">
-                <ul class="list-unstyled mb-0">
-                    <li><strong>Officer:</strong> Jaewook Byun (CEO of ChronoLab)</li>
-                    <li><strong>Email:</strong> <a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a></li>
-                </ul>
+        <section class="card">
+            <h2>Article 3 (Categories of Data & Storage Scope)</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Category</th>
+                            <th>Data Types</th>
+                            <th>Purpose</th>
+                            <th>Storage</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Health & Biometric Data</strong></td>
+                            <td>Heart rate, resting HR, HRV, SpO2, respiratory rate, body/skin temperature, exercise sessions, laps & GPS routes, steps, distance, active/total calories, VO2max, power, speed, elevation, floors climbed, sleep stages, mindfulness, nutrition, hydration, weight, height, body fat, lean/bone/water mass, BMR, blood glucose, blood pressure</td>
+                            <td>On-device fitness/nutrition analytics and bidirectional Health Connect sync</td>
+                            <td><span class="badge">On-Device Only</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Calibration Profile</strong></td>
+                            <td>Nickname, date of birth (19+ check & HRmax), sex, height, macro split, dietary/allergen preferences</td>
+                            <td>Personalized BMR & 5-zone HR calibration</td>
+                            <td><span class="badge">On-Device Only</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Device Sensors</strong></td>
+                            <td>Bluetooth (BLE GATT / Wear OS), Location (outdoor GPS route tracking), Activity Recognition (steps), Camera (on-device barcode & nutrition OCR)</td>
+                            <td>Live heart rate telemetry, workout route mapping, local food scanning</td>
+                            <td><span class="badge">On-Device Only</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Minimal Server Records</strong></td>
+                            <td>Google Account UID (Firebase Auth), user-published workout routines & nickname, food error reports, aggregate diagnostics & Advertising ID (ADID)</td>
+                            <td>Account login, Pro entitlement, routine sharing, app stability, free-tier ads</td>
+                            <td><span class="badge server">Limited Server</span></td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
         </section>
 
-        <section>
-            <h2>Article 13 (Governing Language)</h2>
-            <p>This English version is provided for convenience only. The original Korean version of this Privacy Policy shall govern and prevail in case of any conflict or inconsistency.</p>
+        <section class="card">
+            <h2>Article 4 (Android Health Connect & Limited Use Compliance)</h2>
+            <p>The use of information received from Android Health Connect (including Samsung Health records bridged through Health Connect) adheres strictly to the <strong>Health Connect Permissions Policy, including the Limited Use requirements</strong>:</p>
+            <ul>
+                <li><strong>User-Facing Health Features Only:</strong> Health Connect permissions (including background read and historical read >30 days where granted) are used solely to display your personal analytics, reconcile post-workout heart rate and activity data, and synchronize your own workout/nutrition logs.</li>
+                <li><strong>No Server Transmission or Third-Party Transfer:</strong> Health Connect data is never transmitted to ChronoLab servers, sold, or shared with third parties, data brokers, or external AI models.</li>
+                <li><strong>Zero Advertising Use:</strong> Health Connect and wearable biometric data are never used for personalized advertising, marketing, or credit/insurance eligibility.</li>
+                <li><strong>Revocable at Any Time:</strong> You can grant or revoke individual Health Connect read/write permissions at any time inside ChronoFit Settings or Android System Health Connect settings.</li>
+            </ul>
         </section>
 
-    </div>
+        <section class="card">
+            <h2>Article 5 (Location, Camera, and Bluetooth Permissions)</h2>
+            <ul>
+                <li><strong>Location (GPS):</strong> Collected exclusively during an active outdoor workout when you explicitly enable GPS route tracking, and stopped immediately when the session ends. Routes remain on your device and (if permitted) your own Health Connect store.</li>
+                <li><strong>Camera:</strong> Used solely for on-device barcode scanning and food nutrition label recognition. Camera frames are processed locally in memory and never uploaded to ChronoLab servers.</li>
+                <li><strong>Bluetooth (BLE / Wear OS):</strong> Used exclusively to communicate with your paired Wear OS watch, standard BLE heart rate/fitness sensors, or Galaxy Fit3 GATT characteristics. Bluetooth scanning is declared with <code>neverForLocation</code> and is never used for physical location tracking.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Article 6 (Retention and Deletion)</h2>
+            <ul>
+                <li><strong>On-Device Data:</strong> Permanently removed when you uninstall the app or clear app storage. Records written to Health Connect can be managed or deleted directly in Android Health Connect.</li>
+                <li><strong>Server Account Identifiers (Firebase UID):</strong> Deleted without undue delay upon account withdrawal in Settings or upon email request.</li>
+                <li><strong>Published Routines & Error Reports:</strong> Retained in de-identified form for community or quality maintenance, and completely deleted within <strong>7 days</strong> upon verified user request under Article 9.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Article 7 (Third-Party Processors)</h2>
+            <p>ChronoLab does not sell personal information. Limited technical processing is entrusted solely to the following service providers:</p>
+            <ul>
+                <li><strong>Google LLC (Firebase Authentication / Analytics):</strong> Sign-in authentication and aggregate crash/usage diagnostics.</li>
+                <li><strong>Google Play:</strong> In-app purchase and ChronoFit Pro subscription billing.</li>
+                <li><strong>Google AdMob:</strong> Ad serving for free-tier users (no health data shared; disabled for Pro subscribers).</li>
+                <li><strong>Google Maps Platform:</strong> Rendering workout route maps when viewed by the user.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Article 8 (Security Measures)</h2>
+            <ul>
+                <li><strong>Local-First Architecture:</strong> Keeping sensitive health data exclusively on your device eliminates central health-database breach risks.</li>
+                <li><strong>Encrypted Transport:</strong> All minimal server requests (authentication, routine sharing) use TLS/HTTPS encryption.</li>
+                <li><strong>Least-Privilege Access:</strong> Administrative access to minimal server infrastructure is strictly restricted.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Article 9 (Your Rights)</h2>
+            <ul>
+                <li>You may view, update, or delete your local profile and request account deletion at any time in the app's Settings screen.</li>
+                <li>You may opt out of personalized ads via Android Settings &gt; Google &gt; Ads &gt; Delete or Reset Advertising ID.</li>
+                <li>To request complete deletion of server identifiers or published workout routines, email our Data Protection Officer below. All verified requests are completed within 7 days.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Article 10 (Policy Updates & Data Protection Officer)</h2>
+            <p>Material changes to this Privacy Policy will be announced at least 7 days prior to taking effect via in-app notice or this webpage. In the event of any discrepancy between translations, the Korean version governs.</p>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <span>Data Protection Officer</span>
+                    <strong>Jaewook Byun (Founder, ChronoLab)</strong>
+                </div>
+                <div class="contact-item">
+                    <span>Privacy & Deletion Inquiries</span>
+                    <strong><a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a></strong>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <footer>
-        <p>© 2025-<span id="current-year"></span> ChronoLab. All rights reserved.</p>
+        <p>&copy; 2025-<span id="current-year"></span> ChronoLab. All rights reserved.</p>
         <p>
-            <a href="terms.html">Terms</a> | 
-            <a href="privacy.html">Privacy Policy</a> | 
-            <a href="mailto:chrono.lab.sole@gmail.com">Contact</a>
+            <a href="chronofit.html">ChronoFit Home</a>
+            <a href="terms.html">Terms of Service</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="privacy-kr.html">한국어</a>
         </p>
-        
-        <script>
-            document.getElementById('current-year').textContent = new Date().getFullYear();
-        </script>
     </footer>
-
+    <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

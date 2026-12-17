@@ -1,288 +1,426 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-       <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-DCW9DPCM02');
+    </script>
 
-  gtag('config', 'G-DCW9DPCM02');
-</script>
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>개인정보 처리방침 - 섭식이</title>
-    
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
-    
+    <title>개인정보 처리방침 — ChronoFit (크로노핏)</title>
+    <meta name="description" content="크로노핏(ChronoFit) 개인정보 처리방침. 로컬 우선(Local-First) 원칙 및 Android Health Connect, 웨어러블(Wear OS, BLE) 데이터 보호 정책을 안내합니다.">
+    <link rel="icon" href="supsiki.png" type="image/png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
     <style>
+        :root {
+            --bg: #070b14;
+            --surface: #0f172a;
+            --surface-soft: #131e36;
+            --border: rgba(148, 163, 184, 0.16);
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --indigo: #6366f1;
+            --cyan: #22d3ee;
+            --emerald: #34d399;
+            --amber: #fbbf24;
+        }
+        * { box-sizing: border-box; }
         body {
-            font-family: 'Noto Sans KR', sans-serif;
-            background-color: #f5f7fa;
-            color: #333;
-            line-height: 1.7;
-            padding: 20px 0;
+            margin: 0;
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: radial-gradient(circle at 15% 10%, rgba(99, 102, 241, 0.18), transparent 42%),
+                        radial-gradient(circle at 85% 20%, rgba(34, 211, 238, 0.12), transparent 40%),
+                        var(--bg);
+            color: var(--text);
+            line-height: 1.75;
+            word-break: keep-all;
+            -webkit-font-smoothing: antialiased;
         }
-        
-        /* 메인 컨텐츠 박스 */
-        .policy-container {
-            max-width: 800px;
+        .topbar {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: blur(16px);
+            background: rgba(7, 11, 20, 0.82);
+            border-bottom: 1px solid var(--border);
+        }
+        .topbar-inner {
+            max-width: 880px;
             margin: 0 auto;
-            background: #ffffff;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
         }
-
-        /* 헤더 스타일 */
-        header {
-            border-bottom: 2px solid #eee;
-            padding-bottom: 20px;
-            margin-bottom: 30px;
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            font-size: 1.05rem;
         }
-        h1 {
-            font-weight: 700;
-            font-size: 1.8rem;
-            color: #111;
-            margin-bottom: 0.5rem;
+        .brand-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--indigo), var(--cyan));
+            box-shadow: 0 0 12px rgba(34, 211, 238, 0.65);
         }
-        .date {
-            color: #666;
-            font-size: 0.9rem;
+        .nav-pills {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
         }
-
-        /* 섹션 스타일 */
-        section {
-            margin-bottom: 40px;
-        }
-        h2 {
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: #222;
-            margin-top: 30px;
-            margin-bottom: 15px;
-            border-left: 4px solid #4f46e5; /* 브랜드 컬러 포인트 */
-            padding-left: 12px;
-        }
-        h3 {
-            font-size: 1rem;
+        .pill {
+            font-size: 0.82rem;
             font-weight: 600;
-            color: #444;
-            margin-top: 20px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            text-decoration: none;
+            color: var(--text-muted);
+            border: 1px solid var(--border);
+            background: rgba(15, 23, 42, 0.7);
+            transition: all 0.18s ease;
+        }
+        .pill:hover { color: var(--text); border-color: rgba(34, 211, 238, 0.5); }
+        .pill.active {
+            color: #050811;
+            background: linear-gradient(135deg, var(--cyan), var(--emerald));
+            border-color: transparent;
+        }
+        main {
+            max-width: 880px;
+            margin: 32px auto 64px;
+            padding: 0 20px;
+        }
+        .hero {
+            background: linear-gradient(180deg, rgba(19, 30, 54, 0.92), rgba(15, 23, 42, 0.86));
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 36px 32px;
+            margin-bottom: 24px;
+        }
+        .eyebrow {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--cyan);
             margin-bottom: 10px;
         }
-
-        /* 리스트 스타일 */
-        ol, ul {
-            padding-left: 1.2rem;
-            color: #444;
+        h1 {
+            margin: 0 0 10px;
+            font-size: 1.95rem;
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            line-height: 1.25;
         }
-        li {
-            margin-bottom: 8px;
+        .meta {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            margin: 0 0 22px;
         }
-        strong {
-            font-weight: 600;
-            color: #000;
+        .callout {
+            background: rgba(34, 211, 238, 0.08);
+            border: 1px solid rgba(34, 211, 238, 0.32);
+            border-radius: 16px;
+            padding: 18px 20px;
+            color: #e2f8ff;
+            font-size: 0.95rem;
         }
-
-        /* 강조 박스 (Local First) */
-        .local-first-box {
-            background-color: #e8eaf6; /* 연한 남색 배경 */
-            border: 1px solid #c5cae9;
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 30px;
+        .callout strong { color: var(--cyan); }
+        .card {
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 28px 30px;
+            margin-bottom: 18px;
         }
-        .local-first-box p {
-            margin-bottom: 0;
-            color: #1a237e;
-            font-weight: 500;
+        h2 {
+            margin: 0 0 14px;
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            gap: 10px;
         }
-        .contact-box {
-            background-color: #f8f9fa;
-            border: 1px solid #dee2e6;
-            padding: 20px;
-            border-radius: 8px;
+        h2::before {
+            content: "";
+            width: 4px;
+            height: 18px;
+            border-radius: 999px;
+            background: linear-gradient(180deg, var(--indigo), var(--cyan));
+            flex-shrink: 0;
         }
-
-        /* 모바일 최적화 */
-        @media (max-width: 576px) {
-            .policy-container {
-                padding: 25px;
-                margin: 0 10px;
-            }
-            h1 { font-size: 1.5rem; }
+        h3 {
+            margin: 18px 0 8px;
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: #cbd5e1;
         }
-        
+        p { margin: 0 0 12px; color: #cbd5e1; font-size: 0.95rem; }
+        ul, ol { margin: 0 0 12px; padding-left: 1.25rem; color: #cbd5e1; font-size: 0.94rem; }
+        li { margin-bottom: 7px; }
+        strong { color: var(--text); font-weight: 600; }
+        .table-wrap {
+            overflow-x: auto;
+            margin: 14px 0 6px;
+            border-radius: 14px;
+            border: 1px solid var(--border);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.88rem;
+            background: rgba(7, 11, 20, 0.55);
+        }
+        th, td {
+            text-align: left;
+            padding: 12px 14px;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+        th {
+            color: var(--cyan);
+            font-weight: 700;
+            background: rgba(19, 30, 54, 0.8);
+            white-space: nowrap;
+        }
+        td { color: #cbd5e1; }
+        tr:last-child td { border-bottom: none; }
+        .badge {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 999px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            background: rgba(52, 211, 153, 0.15);
+            color: var(--emerald);
+            border: 1px solid rgba(52, 211, 153, 0.35);
+            white-space: nowrap;
+        }
+        .badge.server {
+            background: rgba(99, 102, 241, 0.16);
+            color: #a5b4fc;
+            border-color: rgba(99, 102, 241, 0.38);
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 12px;
+            margin-top: 12px;
+        }
+        .contact-item {
+            background: var(--surface-soft);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 14px 16px;
+            font-size: 0.9rem;
+        }
+        .contact-item span {
+            display: block;
+            font-size: 0.76rem;
+            color: var(--text-muted);
+            margin-bottom: 4px;
+        }
+        a { color: var(--cyan); }
         footer {
+            max-width: 880px;
+            margin: 0 auto 48px;
+            padding: 20px;
             text-align: center;
-            margin-top: 40px;
-            color: #888;
+            color: var(--text-muted);
             font-size: 0.85rem;
+            border-top: 1px solid var(--border);
         }
-        footer a {
-            color: #666;
-            text-decoration: none;
-            margin: 0 10px;
-        }
-        footer a:hover {
-            color: #4f46e5;
+        footer a { color: var(--text-muted); text-decoration: none; margin: 0 10px; }
+        footer a:hover { color: var(--cyan); }
+        @media (max-width: 600px) {
+            .hero, .card { padding: 22px 18px; }
+            h1 { font-size: 1.55rem; }
         }
     </style>
 </head>
 <body>
-
-    <div class="policy-container">
-        <header>
-            <h1>[섭식이] 개인정보 처리방침</h1>
-            <p class="date">시행일자: 2026년 1월 6일</p>
-        </header>
-
-        <div class="local-first-box">
-            <p>크로노랩(이하 '회사')은 이용자의 개인정보를 중요시하며, "개인정보 보호법" 및 Google Play 개발자 정책을 준수합니다. <br><br>
-            <strong>※ 핵심 원칙: 회사는 민감한 건강 정보를 서버로 전송하거나 별도로 저장하지 않음을 원칙으로 합니다.</strong></p>
+    <nav class="topbar">
+        <div class="topbar-inner">
+            <a class="brand" href="chronofit-kr.html">
+                <span class="brand-dot"></span>
+                ChronoFit
+            </a>
+            <div class="nav-pills">
+                <a class="pill active" href="privacy-kr.html">개인정보 처리방침</a>
+                <a class="pill" href="terms-kr.html">이용약관</a>
+                <a class="pill" href="privacy.html">EN</a>
+            </div>
         </div>
+    </nav>
 
-        <section>
+    <main>
+        <section class="hero">
+            <span class="eyebrow">ChronoLab Legal · Local-First Privacy</span>
+            <h1>크로노핏(ChronoFit) 개인정보 처리방침</h1>
+            <p class="meta">시행일자: 2026년 12월 17일 &nbsp;|&nbsp; 최종 개정: 2026년 12월 17일 (구 '섭식이' 서비스 통합 개정)</p>
+            <div class="callout">
+                크로노랩(ChronoLab, 이하 '회사')은 대한민국 「개인정보 보호법」, Google Play 사용자 데이터 정책 및 <strong>Google Health Connect 권한 정책(제한적 사용 요구사항 포함)</strong>을 엄격히 준수합니다.<br><br>
+                <strong>핵심 원칙 (Local-First):</strong> 이용자의 민감한 건강·생체 데이터(심박수, 수면, 체성분, 식단, 운동 경로, 카메라 스캔 이미지 등)는 <strong>이용자 기기 내부에서만 처리되며 회사의 서버로 전송·저장되거나 광고·제3자 제공에 절대 사용되지 않습니다.</strong>
+            </div>
+        </section>
+
+        <section class="card">
             <h2>제1조 (개인정보의 처리 목적)</h2>
             <ul>
-                <li><strong>서비스 이용 및 회원 식별:</strong> Google 계정을 이용한 간편 로그인 및 회원 식별 (고유 식별자 서버 저장)</li>
-                <li><strong>건강 관리 서비스 제공:</strong> 기기 내 데이터 및 Health Connect 데이터를 활용한 개인 맞춤형 분석 (기기 내 처리)</li>
-                <li><strong>커뮤니티 및 서비스 개선:</strong> 운동 루틴 공유, 식품 정보 오류 신고 및 서비스 개선</li>
-                <li><strong>광고 제공:</strong> AdMob 맞춤형 광고 (무료 이용자 대상) 및 서비스 운영</li>
+                <li><strong>회원 식별 및 인증:</strong> Google 계정을 통한 간편 로그인 및 최소 식별자 관리</li>
+                <li><strong>온디바이스 피트니스 · 대사 분석:</strong> 인터벌 운동 타이머, 실시간 심박 존(5-Zone) 분석, 식단·공복 기록, 기초대사량(BMR) 및 회복 리포트 제공 (전 과정 기기 내 처리)</li>
+                <li><strong>웨어러블 및 헬스 플랫폼 연동:</strong> Wear OS 스마트워치, 표준 BLE 센서(심박계·피트니스 머신), Galaxy Fit 시리즈(Samsung Health 경유), Android Health Connect와의 로컬 데이터 동기화</li>
+                <li><strong>커뮤니티 및 품질 개선:</strong> 이용자가 자발적으로 공개한 운동 루틴 공유, 식품 데이터베이스 오류 신고 처리</li>
+                <li><strong>구독 및 광고 운영:</strong> Google Play 인앱 결제(ChronoFit Pro) 처리 및 무료 이용자 대상 광고(AdMob) 제공</li>
             </ul>
         </section>
 
-        <section>
+        <section class="card">
             <h2>제2조 (이용 연령 제한)</h2>
-            <p>본 서비스는 만 18세 이상의 성인을 대상으로 합니다. 만 18세 미만 이용자의 가입 사실이 확인될 경우 즉시 해당 계정 및 관련 데이터를 파기합니다. (대한민국의 관련 법규를 준수합니다.)</p>
+            <p>크로노핏은 <strong>만 19세 이상의 성인</strong>을 대상으로 하는 건강·운동 관리 서비스입니다. 온보딩 단계에서 생년월일을 통해 연령을 확인하며, 만 19세 미만 이용자의 가입 사실이 확인될 경우 지체 없이 해당 계정 및 관련 데이터를 파기합니다.</p>
         </section>
 
-        <section>
-            <h2>제3조 (수집하는 개인정보의 항목 및 처리 방식)</h2>
-            <ol>
-                <li><strong>기기 내에서만 처리되는 정보 (서버 전송 X):</strong>
-                    <p class="mb-1">수면, 영양, 체중, 체지방, 신장, 심박수, 혈압, 혈당 등 <strong>Health Connect에서 제공하는 모든 건강 데이터</strong>는 앱 내부에서만 처리되며 <strong>회사의 서버로 전송되지 않습니다.</strong></p>
-                    <p class="text-muted small"><em>※ 데이터 예시: WeightRecord, NutritionRecord, SleepSessionRecord 등</em></p>
-                </li>
-                <li><strong>제한적으로 서버에 전송 및 저장되는 정보:</strong>
-                    <ul>
-                        <li><strong>Google 계정 고유 식별자 (ID):</strong> 회원 식별 및 서비스 이용 기록 관리를 위해 최소한의 식별 정보만 저장.</li>
-                        <li><strong>운동 루틴 데이터 (비식별화 조치):</strong> Pro 이용자가 <strong>공개</strong>를 선택한 운동 루틴 및 관련 메타데이터.</li>
-                        <li><strong>닉네임:</strong> 루틴 공유 시 식별을 위해 사용.</li>
-                        <li><strong>자동 수집 정보:</strong> 접속 로그, 기기 정보, 광고 식별자(ADID) (통계적 형태로만 처리)</li>
-                        <li><strong>파이어스토어 비식별 ID:</strong> 사용자 기기-서버 연동 관리를 위한 내부 식별자. (오류 신고, 제보, 운동 루틴 공개 등 내부 서비스 관리 시 사용)</li>
-                    </ul>
-                </li>
-            </ol>
-        </section>
-
-        <section>
-            <h2>제4조 (Health Connect 데이터의 처리 및 보호)</h2>
-            <p>Health Connect로부터 획득한 데이터는 다음 원칙에 따라 처리됩니다. 이는 Google API 서비스 약관을 포함하여 Google Play의 사용자 데이터 정책, 특히 Health Connect 권한 정책을 엄격히 준수합니다.</p>
-            <ul>
-                <li>앱 내에서 기능을 제공하고 이용자에게 개인 맞춤형 정보를 제공하기 위한 목적으로만 사용됩니다.</li>
-                <li><strong>회사의 서버로 전송되거나 제3자에게 제공되지 않습니다.</strong></li>
-                <li>광고, 마케팅 또는 기타 서비스를 위해 사용되지 않습니다.</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>제5조 (데이터의 보유 및 이용 기간)</h2>
-            <ul>
-                <li><strong>Google 계정 식별자 및 서버 저장 데이터:</strong> 회원 탈퇴 요청 시 또는 개인정보 보호책임자에게 별도 요청 시까지 보유 및 이용되며, 요청 시 지체 없이 파기됩니다.</li>
-                <li><strong>기기 내 데이터 (Health Connect 데이터 포함):</strong> 앱 삭제 시 또는 Health Connect 권한 해제 시 즉시 접근 권한이 상실되거나 데이터가 소멸됩니다.</li>
-                <li><strong>예외적 보존 데이터 (잔존 데이터):</strong> 다음의 활동 기록은 <strong>비식별화 조치</strong> 후 서비스 개선 및 관리 목적으로 보존되며, <strong>이용자가 제9조에 따라 별도 삭제를 요청할 경우</strong> 파기됩니다.
-                    <ul>
-                        <li><strong>공개된 운동 루틴 및 닉네임:</strong> (커뮤니티 활동 및 홍보 목적)</li>
-                        <li><strong>식품 정보 오류 신고 기록 및 연계된 파이어스토어 ID:</strong> (서비스 품질 및 내부 관리 목적)</li>
-                    </ul>
-                </li>
-            </ul>
-            <h3>(잔존 데이터 파기 절차)</h3>
-            <p>잔존 데이터 파기 요청이 접수되면, 회사가 요청을 인지하고 본인 확인 절차를 완료한 날로부터 <strong>최대 7일 이내</strong>에 모든 개인정보 파기 조치가 완료됩니다. (제9조 참조)</p>
-        </section>
-
-        <section>
-            <h2>제6조 (개인정보의 제3자 제공)</h2>
-            <p>회사는 이용자의 개인정보를 <strong>원칙적으로 외부에 제공하지 않습니다.</strong> 다만, 다음의 경우는 예외로 합니다.</p>
-            <ul>
-                <li>이용자가 사전에 동의한 경우</li>
-                <li>법령의 규정에 의거하거나, 수사 목적으로 법령에 정해진 절차와 방법에 따라 수사기관의 요청이 있는 경우</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>제7조 (개인정보 처리의 위탁)</h2>
-            <p>회사는 원활한 서비스 제공을 위해 다음과 같이 개인정보 처리 업무를 위탁하고 있습니다.</p>
-            <div class="contact-box">
-                <ul class="list-unstyled mb-0">
-                    <li><strong>Google LLC:</strong> Firebase (인증/DB), Analytics (분석)</li>
-                    <li><strong>Google Play:</strong> 인앱 결제 및 구독 관리</li>
-                    <li><strong>Google AdMob:</strong> 맞춤형 광고 제공</li>
-                </ul>
+        <section class="card">
+            <h2>제3조 (처리하는 개인정보 항목 및 저장 위치)</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>구분</th>
+                            <th>항목</th>
+                            <th>처리 목적</th>
+                            <th>저장 위치</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>건강 · 생체 데이터</strong></td>
+                            <td>심박수, 안정시 심박수, HRV, 산소포화도, 호흡수, 체온, 운동 세션·구간·GPS 경로, 걸음 수, 이동 거리, 소모 칼로리, VO2max, 파워/속도/고도/오른 층수, 수면 단계, 마음챙김, 식단·영양, 수분, 신장, 체중, 체지방, 제지방, 골격/체수분, BMR, 혈당, 혈압</td>
+                            <td>기기 내 운동·식단·회복 분석 및 Health Connect 양방향 동기화</td>
+                            <td><span class="badge">기기 로컬 전용</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>프로필 · 캘리브레이션</strong></td>
+                            <td>닉네임, 생년월일(만 19세 확인 및 HRmax 계산), 성별, 신장, 식단/매크로 비율, 알레르기·채식 설정</td>
+                            <td>개인화 대사량(BMR) 및 5심박존 계산</td>
+                            <td><span class="badge">기기 로컬 전용</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>기기 센서 · 권한</strong></td>
+                            <td>블루투스(BLE GATT / Wear OS 연결), 위치(야외 운동 GPS 경로 추적 시), 신체 활동 인식(걸음 수), 카메라(식품 바코드·영양표 온디바이스 OCR)</td>
+                            <td>실시간 심박 수신, 야외 경로 기록, 오프라인 식품 스캔</td>
+                            <td><span class="badge">기기 로컬 전용</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>계정 · 서버 최소 정보</strong></td>
+                            <td>Google 계정 고유 식별자(Firebase UID), 공개 선택한 운동 루틴 및 닉네임, 식품 오류 제보 기록, 앱 통계 로그 및 광고 식별자(ADID)</td>
+                            <td>로그인 식별, Pro 구독 연동, 루틴 공유, 서비스 안정화 및 무료 버전 광고</td>
+                            <td><span class="badge server">최소 서버 저장</span></td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
         </section>
 
-        <section>
+        <section class="card">
+            <h2>제4조 (Android Health Connect 및 Samsung Health 데이터 보호)</h2>
+            <p>크로노핏이 Android Health Connect API(및 Samsung Health 연동 브리지)를 통해 접근하는 모든 정보는 <strong>Google API 서비스 사용자 데이터 정책 및 Health Connect 제한적 사용(Limited Use) 요구사항</strong>을 준수합니다.</p>
+            <ul>
+                <li><strong>오직 앱 핵심 기능 제공 목적:</strong> 이용자가 명시적으로 허용한 Health Connect 데이터(백그라운드 읽기 및 30일 이상 과거 기록 읽기 포함)는 운동 후 심박/활동 후보정, 일일 대사·회복 대시보드 표시 및 이용자 본인의 기록 동기화에만 사용됩니다.</li>
+                <li><strong>외부 전송 및 제3자 공유 금지:</strong> Health Connect에서 읽은 건강 데이터는 회사의 서버로 전송되지 않으며, 어떠한 제3자·데이터 브로커·외부 AI 서비스에도 제공되지 않습니다.</li>
+                <li><strong>광고 활용 절대 금지:</strong> Health Connect 및 웨어러블 생체 데이터는 맞춤형 광고, 마케팅, 신용/보험 평가 목적에 절대 사용되지 않습니다.</li>
+                <li><strong>이용자 통제권:</strong> 이용자는 언제든지 앱 내 설정 또는 Android 시스템 설정(헬스 커넥트)에서 항목별 읽기/쓰기 권한을 개별 해제할 수 있습니다.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>제5조 (위치, 카메라 및 블루투스 권한 사용)</h2>
+            <ul>
+                <li><strong>위치 정보 (GPS):</strong> 사용자가 야외 운동 모드에서 'GPS 경로 추적'을 명시적으로 활성화하고 운동을 진행하는 동안에만 수집되며, 운동 종료 시 즉시 중단됩니다. 기록된 경로는 기기 내부 및(허용 시) 사용자 본인의 Health Connect에만 저장됩니다.</li>
+                <li><strong>카메라:</strong> 식품 바코드 스캔 및 영양성분표 온디바이스 인식에 사용되며, 촬영된 프레임은 메모리 내에서 즉시 처리되고 회사 서버로 업로드되지 않습니다.</li>
+                <li><strong>블루투스(BLE / Wear OS):</strong> 스마트워치(Wear OS), 표준 BLE 심박계·피트니스 머신, 페어링된 Galaxy Fit3의 GATT 특성 탐색 및 실시간 운동 데이터 수신에만 사용됩니다. 위치 추적 용도로 블루투스 스캔을 사용하지 않습니다(<code>neverForLocation</code>).</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>제6조 (데이터의 보유 · 이용 기간 및 파기 절차)</h2>
+            <ul>
+                <li><strong>기기 내 로컬 데이터:</strong> 앱을 삭제하거나 기기 데이터를 초기화하면 즉시 영구 삭제됩니다. Health Connect에 기록된 데이터는 이용자가 시스템 Health Connect 앱에서 직접 관리·삭제할 수 있습니다.</li>
+                <li><strong>계정 식별자(Firebase UID):</strong> 회원 탈퇴 시 또는 삭제 요청 시 지체 없이 파기합니다.</li>
+                <li><strong>커뮤니티 공개 루틴 및 오류 신고 기록:</strong> 비식별화 상태로 서비스 품질 개선에 보관될 수 있으며, 제9조에 따라 이메일로 삭제를 요청하시면 본인 확인 후 <strong>최대 7일 이내</strong>에 완전히 파기합니다.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>제7조 (개인정보의 제3자 제공 및 처리 위탁)</h2>
+            <p>회사는 원칙적으로 이용자의 개인정보를 외부에 제공하지 않으며(법령상 의무 제외), 서비스 운영을 위해 아래 수탁사에 제한된 업무를 위탁하고 있습니다.</p>
+            <ul>
+                <li><strong>Google LLC (Firebase Authentication / Analytics):</strong> Google 로그인 인증, 비식별 앱 안정성 및 이용 통계</li>
+                <li><strong>Google Play:</strong> 인앱 결제 및 ChronoFit Pro 구독 상태 관리</li>
+                <li><strong>Google AdMob:</strong> 무료 이용자 대상 광고 제공 (건강·생체 데이터 미연동, Pro 구독 시 광고 비활성화)</li>
+                <li><strong>Google Maps Platform:</strong> 야외 운동 경로 지도 시각화(이용자가 지도 화면 조회 시)</li>
+            </ul>
+        </section>
+
+        <section class="card">
             <h2>제8조 (개인정보의 안전성 확보 조치)</h2>
-            <p>회사는 개인정보의 안전성 확보를 위해 다음과 같은 조치를 취하고 있습니다.</p>
             <ul>
-                <li>기술적 조치: 개인 식별 정보의 암호화, 접근 통제 시스템 운영</li>
-                <li>관리적 조치: 개인정보 취급 직원의 최소화 및 교육</li>
-                <li>물리적 조치: 서버 접근 통제</li>
-                <li><strong>주요 건강 데이터는 서버에 저장되지 않고, 이용자 기기 내 Health Connect에 안전하게 보관됩니다.</strong></li>
+                <li><strong>로컬 우선 아키텍처:</strong> 민감 건강 정보를 중앙 서버에 집중 보관하지 않아 대규모 서버 유출 위험을 구조적으로 차단합니다.</li>
+                <li><strong>통신 구간 암호화:</strong> 계정 인증 및 공개 루틴 동기화 등 최소 서버 통신은 전 구간 TLS(HTTPS) 암호화를 적용합니다.</li>
+                <li><strong>접근 통제:</strong> 최소 권한 원칙에 따라 관리 접근을 통제합니다.</li>
             </ul>
         </section>
 
-        <section>
-            <h2>제9조 (이용자의 권리와 행사 방법)</h2>
-            <p>이용자는 언제든지 앱 내 설정 화면을 통해 <strong>회원 정보(닉네임, 생년월일 등)</strong> 및 <strong>건강 프로필 정보(키, 체중, 식단 등)</strong>를 조회하거나 수정할 수 있으며, 서비스 탈퇴 및 개인정보 파기를 요청할 수 있습니다.</p>
+        <section class="card">
+            <h2>제9조 (이용자의 권리 및 행사 방법)</h2>
             <ul>
-                <li>회원 탈퇴 시 서버에 저장된 <strong>개인 식별 정보 및 이에 연계된 내부 식별자(파이어스토어 ID)</strong>는 지체 없이 파기됩니다.</li>
-                <li>Health Connect 데이터 접근 권한은 앱 내 설정 또는 Android 시스템 설정에서 언제든지 해제할 수 있습니다.</li>
-                <li>공유한 루틴의 삭제를 희망하는 경우, 개인정보 보호책임자에게 이메일로 요청해야 합니다.</li>
+                <li>이용자는 앱 내 <strong>설정 화면</strong>에서 프로필(닉네임, 생년월일, 신장, 식단 목표 등)을 언제든지 열람·수정하거나 회원 탈퇴를 진행할 수 있습니다.</li>
+                <li>맞춤형 광고 수신 거부는 Android 설정 &gt; Google &gt; 광고 &gt; 광고 ID 삭제 또는 재설정에서 언제든지 가능합니다.</li>
+                <li>서버에 저장된 계정 식별자 또는 공개 루틴의 완전 삭제는 아래 개인정보 보호책임자 이메일로 요청하실 수 있으며, 7일 이내 처리 결과를 회신합니다.</li>
             </ul>
         </section>
 
-        <section>
-            <h2>제10조 (맞춤형 광고)</h2>
-            <p>AdMob은 광고 식별자(ADID/GAID)를 수집하여 이용자에게 맞춤형 광고를 제공할 수 있습니다. 이용자는 기기 설정(예: Android 설정 > 보안 및 개인정보 보호 > 광고 > 광고 ID 삭제 또는 재설정)에서 맞춤형 광고 수신을 거부할 수 있습니다. <strong>Pro 구독자는 광고가 기본적으로 비활성화됩니다.</strong></p>
-        </section>
-
-        <section>
-            <h2>제11조 (개인정보 처리방침 변경에 관한 사항)</h2>
-            <p>이 개인정보 처리방침은 시행일로부터 적용되며, 내용 추가, 삭제 및 수정 사항이 있을 경우 최소 7일 전에 '공지사항'을 통해 고지할 것입니다.</p>
-        </section>
-
-        <section>
-            <h2>제12조 (개인정보 보호책임자)</h2>
-            <p>회사는 이용자의 개인정보 관련 문의 및 불만 처리를 위해 다음과 같이 개인정보 보호책임자를 지정하고 있습니다.</p>
-            <div class="contact-box">
-                <ul class="list-unstyled mb-0">
-                    <li><strong>책임자:</strong> 변재욱 (크로노랩 대표)</li>
-                    <li><strong>이메일:</strong> <a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a></li>
-                </ul>
+        <section class="card">
+            <h2>제10조 (방침 변경 및 개인정보 보호책임자)</h2>
+            <p>본 방침의 내용이 추가·삭제·수정될 경우 시행 최소 7일 전에 앱 공지 또는 본 웹페이지를 통해 안내합니다.</p>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <span>개인정보 보호책임자</span>
+                    <strong>변재욱 (크로노랩 대표)</strong>
+                </div>
+                <div class="contact-item">
+                    <span>문의 및 데이터 삭제 요청</span>
+                    <strong><a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a></strong>
+                </div>
             </div>
         </section>
-
-    </div>
+    </main>
 
     <footer>
-        <p>© 2025-<span id="current-year"></span> ChronoLab. All rights reserved.</p>
+        <p>&copy; 2025-<span id="current-year"></span> ChronoLab. All rights reserved.</p>
         <p>
-            <a href="terms-kr.html">이용약관</a> | 
-            <a href="privacy-kr.html">개인정보처리방침</a> | 
-            <a href="mailto:chrono.lab.sole@gmail.com">Contact</a>
+            <a href="chronofit-kr.html">ChronoFit 홈</a>
+            <a href="terms-kr.html">서비스 이용약관</a>
+            <a href="privacy-kr.html">개인정보 처리방침</a>
+            <a href="privacy.html">English</a>
         </p>
-        
-        <script>
-            document.getElementById('current-year').textContent = new Date().getFullYear();
-        </script>
     </footer>
-
+    <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
