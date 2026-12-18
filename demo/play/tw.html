@@ -90,20 +90,34 @@
     window.__MC_DEMO_MODE = "mul-flashcard";
     try {
         const params = new URLSearchParams(window.location.search || '');
-        const q = params.get('lang');
-        if (!q) return;
-        const raw = q.trim().toLowerCase().replace('_', '-');
+        const modeRaw = (params.get('mode') || '').trim().toLowerCase().replace('_', '-');
+        const isShape = modeRaw === 'shape-count' || modeRaw === 'shapecount';
+        if (isShape) {
+            window.__MC_DEMO_MODE = "shape-count";
+        }
+        const q = params.get('lang') || window.__MC_DEFAULT_LANG;
+        const raw = (q || 'ko').trim().toLowerCase().replace('_', '-');
         let cfg = null;
         if (raw === 'kr' || raw.startsWith('ko')) {
-            cfg = { lang: 'ko-KR', title: '매쓰고치 구구단 81 플래시카드 · MathCoco Play', head: '매쓰고치', sub: '구구단 81 플래시카드 불러오는 중...' };
+            cfg = isShape
+                ? { lang: 'ko-KR', title: '매쓰고치 도형 세기 Lv.1 · MathCoco Play', head: '매쓰고치', sub: '도형 세기 1분 퀴즈 불러오는 중...' }
+                : { lang: 'ko-KR', title: '매쓰고치 구구단 81 플래시카드 · MathCoco Play', head: '매쓰고치', sub: '구구단 81 플래시카드 불러오는 중...' };
         } else if (raw === 'jp' || raw.startsWith('ja')) {
-            cfg = { lang: 'ja-JP', title: 'マスココ 九九81フラッシュカード · MathCoco Play', head: 'マスココ', sub: '九九81フラッシュカードを じゅんびちゅう...' };
+            cfg = isShape
+                ? { lang: 'ja-JP', title: 'マスココ 図形数え Lv.1 · MathCoco Play', head: 'マスココ', sub: '図形数え 1分クイズを じゅんびちゅう...' }
+                : { lang: 'ja-JP', title: 'マスココ 九九81フラッシュカード · MathCoco Play', head: 'マスココ', sub: '九九81フラッシュカードを じゅんびちゅう...' };
         } else if (raw === 'tw' || raw === 'hk' || raw.startsWith('zh-tw') || raw.startsWith('zh-hk') || raw.startsWith('zh-mo') || raw.includes('hant')) {
-            cfg = { lang: 'zh-TW', title: 'MathCoco 九九81張閃卡競速 · 全球即時排行', head: 'MathCoco', sub: '正在載入九九81張閃卡競速...' };
+            cfg = isShape
+                ? { lang: 'zh-TW', title: 'MathCoco 數圖形 Lv.1 · 全球即時排行', head: 'MathCoco', sub: '正在載入數圖形 1分鐘挑戰...' }
+                : { lang: 'zh-TW', title: 'MathCoco 九九81張閃卡競速 · 全球即時排行', head: 'MathCoco', sub: '正在載入九九81張閃卡競速...' };
         } else if (raw === 'cn' || raw.startsWith('zh')) {
-            cfg = { lang: 'zh-CN', title: 'MathCoco 九九81张闪卡竞速 · 全球实时排行', head: 'MathCoco', sub: '正在加载九九81张闪卡竞速...' };
+            cfg = isShape
+                ? { lang: 'zh-CN', title: 'MathCoco 数图形 Lv.1 · 全球实时排行', head: 'MathCoco', sub: '正在加载数图形 1分钟挑战...' }
+                : { lang: 'zh-CN', title: 'MathCoco 九九81张闪卡竞速 · 全球实时排行', head: 'MathCoco', sub: '正在加载九九81张闪卡竞速...' };
         } else if (raw.startsWith('en')) {
-            cfg = { lang: 'en-US', title: 'MathCoco 81-Card Multiplication SpeedRun · Live Ranking', head: 'MathCoco', sub: 'Loading 81-Card Multiplication SpeedRun...' };
+            cfg = isShape
+                ? { lang: 'en-US', title: 'MathCoco Shape Counting Lv.1 · Live Ranking', head: 'MathCoco', sub: 'Loading Shape Counting Lv.1...' }
+                : { lang: 'en-US', title: 'MathCoco 81-Card Multiplication SpeedRun · Live Ranking', head: 'MathCoco', sub: 'Loading 81-Card Multiplication SpeedRun...' };
         }
         if (cfg) {
             document.documentElement.lang = cfg.lang;
@@ -124,6 +138,6 @@
     </main>
 </noscript>
 <div id="ComposeTarget"></div>
-<script type="application/javascript" src="mathcoco_play.js?v=777c099f56"></script>
+<script type="application/javascript" src="mathcoco_play.js?v=8a42d0815e"></script>
 </body>
 </html>
