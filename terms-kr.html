@@ -1,260 +1,293 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-   <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-DCW9DPCM02');
+    </script>
 
-  gtag('config', 'G-DCW9DPCM02');
-</script>
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>서비스 이용약관 (Open Beta) - 섭식이</title>
-    
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
-    
+    <title>서비스 이용약관 — ChronoFit (크로노핏)</title>
+    <meta name="description" content="크로노핏(ChronoFit) 서비스 이용약관. 로컬 우선 데이터 보관, 유료 구독 및 의학적 면책 조항을 안내합니다.">
+    <link rel="icon" href="supsiki.png" type="image/png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+
     <style>
+        :root {
+            --bg: #070b14;
+            --surface: #0f172a;
+            --surface-soft: #131e36;
+            --border: rgba(148, 163, 184, 0.16);
+            --text: #f8fafc;
+            --text-muted: #94a3b8;
+            --indigo: #6366f1;
+            --cyan: #22d3ee;
+            --emerald: #34d399;
+            --coral: #fb7185;
+        }
+        * { box-sizing: border-box; }
         body {
-            font-family: 'Noto Sans KR', sans-serif;
-            background-color: #f5f7fa; /* 눈이 편안한 연한 회색 배경 */
-            color: #333;
-            line-height: 1.7;
-            padding: 20px 0;
+            margin: 0;
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: radial-gradient(circle at 15% 10%, rgba(99, 102, 241, 0.18), transparent 42%),
+                        radial-gradient(circle at 85% 20%, rgba(34, 211, 238, 0.12), transparent 40%),
+                        var(--bg);
+            color: var(--text);
+            line-height: 1.75;
+            word-break: keep-all;
+            -webkit-font-smoothing: antialiased;
         }
-        
-        /* 메인 컨텐츠 박스 */
-        .policy-container {
-            max-width: 800px;
+        .topbar {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            backdrop-filter: blur(16px);
+            background: rgba(7, 11, 20, 0.82);
+            border-bottom: 1px solid var(--border);
+        }
+        .topbar-inner {
+            max-width: 880px;
             margin: 0 auto;
-            background: #ffffff;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
         }
-
-        /* 헤더 스타일 */
-        header {
-            border-bottom: 2px solid #eee;
-            padding-bottom: 20px;
-            margin-bottom: 30px;
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            font-size: 1.05rem;
         }
-        h1 {
+        .brand-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--indigo), var(--cyan));
+            box-shadow: 0 0 12px rgba(34, 211, 238, 0.65);
+        }
+        .nav-pills { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .pill {
+            font-size: 0.82rem;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 999px;
+            text-decoration: none;
+            color: var(--text-muted);
+            border: 1px solid var(--border);
+            background: rgba(15, 23, 42, 0.7);
+            transition: all 0.18s ease;
+        }
+        .pill:hover { color: var(--text); border-color: rgba(34, 211, 238, 0.5); }
+        .pill.active {
+            color: #050811;
+            background: linear-gradient(135deg, var(--cyan), var(--emerald));
+            border-color: transparent;
+        }
+        main { max-width: 880px; margin: 32px auto 64px; padding: 0 20px; }
+        .hero {
+            background: linear-gradient(180deg, rgba(19, 30, 54, 0.92), rgba(15, 23, 42, 0.86));
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 36px 32px;
+            margin-bottom: 24px;
+        }
+        .eyebrow {
+            display: inline-block;
+            font-size: 0.75rem;
             font-weight: 700;
-            font-size: 1.8rem;
-            color: #111;
-            margin-bottom: 0.5rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--cyan);
+            margin-bottom: 10px;
         }
-        .date {
-            color: #666;
-            font-size: 0.9rem;
+        h1 { margin: 0 0 10px; font-size: 1.95rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.25; }
+        .meta { color: var(--text-muted); font-size: 0.9rem; margin: 0 0 22px; }
+        .callout {
+            background: rgba(99, 102, 241, 0.10);
+            border: 1px solid rgba(99, 102, 241, 0.35);
+            border-radius: 16px;
+            padding: 18px 20px;
+            color: #e0e7ff;
+            font-size: 0.94rem;
         }
-
-        /* 섹션 스타일 */
-        section {
-            margin-bottom: 40px;
+        .card {
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 28px 30px;
+            margin-bottom: 18px;
+        }
+        .card.warning {
+            background: rgba(251, 113, 133, 0.08);
+            border-color: rgba(251, 113, 133, 0.35);
         }
         h2 {
-            font-size: 1.2rem;
+            margin: 0 0 14px;
+            font-size: 1.18rem;
             font-weight: 700;
-            color: #222;
-            margin-top: 30px;
-            margin-bottom: 15px;
-            border-left: 4px solid #4f46e5; /* 브랜드 컬러 포인트 */
-            padding-left: 12px;
+            color: var(--text);
+            display: flex;
+            align-items: center;
+            gap: 10px;
         }
-        h3 {
-            font-size: 1rem;
-            font-weight: 600;
-            color: #444;
-            margin-top: 20px;
-            margin-bottom: 10px;
+        h2::before {
+            content: "";
+            width: 4px;
+            height: 18px;
+            border-radius: 999px;
+            background: linear-gradient(180deg, var(--indigo), var(--cyan));
+            flex-shrink: 0;
         }
-
-        /* 리스트 스타일 */
-        ol, ul {
-            padding-left: 1.2rem;
-            color: #444;
-        }
-        li {
-            margin-bottom: 8px;
-        }
-        strong {
-            font-weight: 600;
-            color: #000;
-        }
-
-        /* 경고/안내 박스 스타일 */
-        .beta-notice {
-            background-color: #fff8e1; /* 연한 노란색 */
-            border: 1px solid #ffe082;
-            border-radius: 8px;
-            padding: 20px;
-            margin-bottom: 40px;
-        }
-        .beta-notice h4 {
-            font-size: 1.1rem;
-            font-weight: 700;
-            color: #f57f17;
-            margin-bottom: 15px;
-        }
-        
-        .disclaimer-box {
-            background-color: #fff5f5; /* 연한 붉은색 */
-            border: 1px solid #ffc9c9;
-            padding: 20px;
-            border-radius: 8px;
-            margin-top: 20px;
-        }
-        .disclaimer-title {
-            color: #c92a2a;
-            font-weight: 700;
-            font-size: 1.2rem;
-            margin-bottom: 10px;
-            border: none; /* 기본 h2 스타일 제거 */
-            padding: 0;
-        }
-
-        /* 모바일 최적화 */
-        @media (max-width: 576px) {
-            .policy-container {
-                padding: 25px;
-                margin: 0 10px;
-            }
-            h1 { font-size: 1.5rem; }
-        }
-        
+        .card.warning h2::before { background: var(--coral); }
+        h3 { margin: 16px 0 8px; font-size: 0.96rem; font-weight: 700; color: #e2e8f0; }
+        p { margin: 0 0 12px; color: #cbd5e1; font-size: 0.95rem; }
+        ul, ol { margin: 0 0 12px; padding-left: 1.25rem; color: #cbd5e1; font-size: 0.94rem; }
+        li { margin-bottom: 7px; }
+        strong { color: var(--text); font-weight: 600; }
+        a { color: var(--cyan); }
         footer {
+            max-width: 880px;
+            margin: 0 auto 48px;
+            padding: 20px;
             text-align: center;
-            margin-top: 40px;
-            color: #888;
+            color: var(--text-muted);
             font-size: 0.85rem;
+            border-top: 1px solid var(--border);
+        }
+        footer a { color: var(--text-muted); text-decoration: none; margin: 0 10px; }
+        footer a:hover { color: var(--cyan); }
+        @media (max-width: 600px) {
+            .hero, .card { padding: 22px 18px; }
+            h1 { font-size: 1.55rem; }
         }
     </style>
 </head>
 <body>
-
-    <div class="policy-container">
-        <header>
-            <h1>[섭식이] 서비스 이용약관 (Open Beta)</h1>
-            <p class="date">시행일자: 2026년 1월 6일</p>
-        </header>
-
-        <div class="beta-notice">
-            <h4>🚀 오픈 베타 서비스(Open Beta) 및 운영 정책 안내</h4>
-            <p style="font-size: 0.95rem;">본 서비스는 정식 출시 전 최종 안정성을 검증하기 위한 <strong>'오픈 베타(Open Beta)'</strong> 단계입니다. 회원은 다음의 특수 사항을 충분히 숙지하고 동의하는 조건으로 서비스를 이용할 수 있습니다.</p>
-            <hr style="opacity: 0.3;">
-            <ul style="font-size: 0.9rem;">
-                <li><strong>1. 로컬 중심(Local First) 데이터 저장:</strong> 프라이버시 보호를 위해 모든 데이터는 회사의 서버가 아닌 <strong>'회원의 단말기'</strong>에만 저장됩니다. 앱 삭제 시 데이터가 소실될 수 있습니다.</li>
-                <li><strong>2. 업데이트와 데이터 호환성:</strong> 베타 기간 중 필수 업데이트 시 내부 데이터 구조 변경으로 인해 <strong>기존 기록이 초기화될 수 있습니다.</strong></li>
-                <li><strong>3. 데이터 복구 (헬스 커넥트):</strong> <strong>'구글 헬스 커넥트(Health Connect)'</strong>와 연동된 데이터는 안전하게 보존되며, 앱 재설치 후 복구가 가능합니다.</li>
-                <li><strong>4. 유료 구매 자격의 영구 보존:</strong> 데이터 초기화와 무관하게 <strong>'Pro 구독 자격' 및 '구매 내역'은 구글 계정에 귀속되어 안전하게 보호</strong>됩니다.</li>
-                <li><strong>5. AI 기능의 운영 정책:</strong> 국가별 운영 환경(비용, 통신망 등)에 따라 <strong>AI 기능 제공이 제한되거나 차등 적용</strong>될 수 있습니다.</li>
-            </ul>
+    <nav class="topbar">
+        <div class="topbar-inner">
+            <a class="brand" href="chronofit-kr.html">
+                <span class="brand-dot"></span>
+                ChronoFit
+            </a>
+            <div class="nav-pills">
+                <a class="pill" href="privacy-kr.html">개인정보 처리방침</a>
+                <a class="pill active" href="terms-kr.html">이용약관</a>
+                <a class="pill" href="terms.html">EN</a>
+            </div>
         </div>
+    </nav>
 
-        <section>
-            <h2>제 1 조 (목적)</h2>
-            <p>이 약관은 크로노랩(이하 "회사")이 제공하는 모바일 애플리케이션 섭식이(오픈 베타 버전) 및 관련 제반 서비스(이하 "서비스")의 이용과 관련하여 회사와 회원 간의 권리, 의무 및 책임사항을 규정함을 목적으로 합니다.</p>
+    <main>
+        <section class="hero">
+            <span class="eyebrow">ChronoLab Legal · Terms of Service</span>
+            <h1>크로노핏(ChronoFit) 서비스 이용약관</h1>
+            <p class="meta">시행일자: 2026년 12월 17일 &nbsp;|&nbsp; 최종 개정: 2026년 12월 17일 (구 '섭식이' 약관 통합 개정)</p>
+            <div class="callout">
+                크로노핏은 이용자 프라이버시 보호를 위해 <strong>로컬 우선(Local-First) 저장 구조</strong>로 운영됩니다. 모든 건강·운동·식단 기록은 이용자의 단말기(및 사용자가 연동한 Android Health Connect)에 보관되며, 앱 삭제 시 단말기 로컬 기록이 소실될 수 있으므로 Health Connect 연동을 권장합니다.
+            </div>
         </section>
 
-        <section>
-            <h2>제 2 조 (용어의 정의)</h2>
+        <section class="card">
+            <h2>제1조 (목적)</h2>
+            <p>이 약관은 크로노랩(ChronoLab, 이하 "회사")이 제공하는 모바일 및 웨어러블 애플리케이션 <strong>크로노핏(ChronoFit)</strong> 및 관련 제반 서비스(이하 "서비스")의 이용과 관련하여 회사와 회원 간의 권리, 의무 및 책임사항을 규정함을 목적으로 합니다.</p>
+        </section>
+
+        <section class="card">
+            <h2>제2조 (용어의 정의)</h2>
             <ol>
-                <li><strong>"서비스"</strong>란 회원이 단말기를 통해 이용할 수 있는 섭식이 및 관련 제반 서비스를 의미합니다.</li>
-                <li><strong>"회원"</strong>이란 본 약관에 동의하고 서비스를 이용하는 이용자를 의미합니다.</li>
-                <li><strong>"오픈 베타"</strong>란 정식 서비스 전, 서비스의 안정성을 점검하고 기능을 개선하기 위해 시범적으로 운영하는 단계를 의미합니다.</li>
+                <li><strong>"서비스"</strong>란 회원이 스마트폰, 태블릿, Wear OS 스마트워치 등 단말기를 통해 이용할 수 있는 크로노핏 및 관련 제반 기능을 의미합니다.</li>
+                <li><strong>"회원"</strong>이란 본 약관과 개인정보 처리방침에 동의하고 서비스를 이용하는 만 19세 이상의 이용자를 의미합니다.</li>
+                <li><strong>"로컬 저장 데이터"</strong>란 회사의 서버가 아닌 회원의 단말기 저장소 및 회원이 연동한 Health Connect에 보관되는 건강·운동·식단 기록을 의미합니다.</li>
             </ol>
         </section>
 
-        <section>
-            <h2>제 3 조 (약관의 게시와 개정)</h2>
-            <p>"회사"는 이 약관의 내용을 "회원"이 서비스 설정 화면 등에서 쉽게 알 수 있도록 게시하며, 관련 법령을 위배하지 않는 범위에서 개정할 수 있습니다. 개정 시 적용일자 7일 전부터 공지합니다.</p>
+        <section class="card">
+            <h2>제3조 (약관의 게시와 개정)</h2>
+            <p>회사는 본 약관을 앱 설정 화면 및 공식 웹페이지에 게시하며, 관련 법령을 위배하지 않는 범위에서 개정할 수 있습니다. 약관을 개정할 경우 적용일자 최소 7일 전부터 공지합니다.</p>
         </section>
 
-        <section>
-            <h2>제 4 조 (서비스의 제공 및 내용)</h2>
-            <p>"회사"는 다음과 같은 서비스를 제공합니다.</p>
+        <section class="card">
+            <h2>제4조 (서비스의 내용)</h2>
+            <p>회사는 다음과 같은 기능을 제공합니다.</p>
             <ul>
-                <li>식단 기록 및 영양 성분 분석 서비스</li>
-                <li>스마트 워치 연동 운동 코칭(타이머, 구간 분석 등) 서비스</li>
-                <li>운동 데이터 오버레이(Overlay) 콘텐츠 생성 서비스</li>
-                <li>AI 기반 식단/운동 통합 일일 대사 리포트 서비스</li>
-                <li>기타 "회사"가 추가 개발하거나 제휴 등을 통해 제공하는 일체의 서비스</li>
+                <li>정밀 인터벌 운동 타이머(기본 인터벌, EMOM, 슈퍼세트, 자유 운동 등) 및 음성·햅틱 가이드</li>
+                <li>Wear OS 스마트워치, 표준 BLE 심박계·피트니스 머신, Galaxy Fit(Samsung Health 경유) 연동 실시간 심박 및 5-Zone 분석</li>
+                <li>바코드·영양표 스캔 기반 식단 기록, 공복 시간 추적 및 일일 대사·영양 리포트</li>
+                <li>Android Health Connect 양방향 건강 데이터 동기화 및 운동 데이터 오버레이 콘텐츠 생성</li>
+                <li>기타 회사가 추가 개발하거나 개선하여 제공하는 피트니스·건강 관리 기능</li>
             </ul>
-            <h3>(AI 및 운영 특약)</h3>
+        </section>
+
+        <section class="card">
+            <h2>제5조 (유료 서비스 및 정기 구독)</h2>
             <ol>
-                <li>본 "서비스"의 분석 기능은 Google의 AI 모델(Gemini 등)을 활용합니다. 제공되는 정보는 참고용이며, 기술적 한계로 인해 부정확할 수 있습니다.</li>
-                <li><strong>(국가별 차등 제공)</strong> "회사"는 <strong>AI 모델의 운영 비용 및 각 국가별 제반 환경(트래픽 비용, 광고 효율 등)을 고려하여, 특정 국가 또는 지역에서의 AI 기능 사용을 제한하거나 차등하여 제공</strong>할 수 있습니다.</li>
+                <li>회사는 'ChronoFit Pro' 등 일부 확장 기능을 유료(정기 구독 또는 인앱 상품)로 제공할 수 있으며, 유료 구매 자격은 회원의 Google Play 계정에 귀속되어 앱 재설치 후에도 보호됩니다.</li>
+                <li>정기 구독은 앱 마켓 결제 수단을 통해 매 결제 주기 자동 갱신되며, 회원이 갱신 24시간 전까지 Google Play 구독 관리에서 해지하지 않을 경우 자동 연장됩니다.</li>
+                <li>결제 실패 시 Google Play 정책에 따른 유예 기간(Grace Period) 및 계정 보류 기간(Account Hold)이 적용될 수 있습니다.</li>
             </ol>
         </section>
 
-        <section>
-            <h2>제 5 조 (유료 서비스의 이용 및 결제)</h2>
+        <section class="card">
+            <h2>제6조 (청약철회 및 환불)</h2>
             <ol>
-                <li>"회사"는 '섭식이 Pro' 등 일부 기능을 유료(구독형)로 제공할 수 있습니다.</li>
-                <li>"회원"은 앱 마켓 사업자가 제공하는 결제 수단을 통하여 이용 요금을 결제합니다.</li>
-            </ol>
-            <h3>(구독 및 자동 갱신)</h3>
-            <p>구독형 서비스는 매월 자동으로 결제 및 갱신됩니다. "회원"이 구독 기간 만료 24시간 전까지 구독을 취소하지 않으면, 구독은 자동으로 연장되며 요금이 청구됩니다.</p>
-            <h3>(결제 실패 및 서비스 제한)</h3>
-            <p>정기 결제 시 잔액 부족, 카드 만료 등의 사유로 결제가 실패할 경우, 앱 마켓 정책에 따른 유예 기간(Grace Period) 및 <strong>계정 보류 기간(Account Hold)</strong>이 적용될 수 있습니다.</p>
-        </section>
-
-        <section>
-            <h2>제 6 조 (청약철회 및 환불)</h2>
-            <ol>
-                <li><strong>(청약철회)</strong> "회원"은 유료 서비스 구매 후 7일 이내에 청약철회를 할 수 있으나, 이미 콘텐츠를 사용하여 효용을 얻은 경우 제한될 수 있습니다.</li>
-                <li><strong>(환불 정책)</strong> 환불 및 결제 취소는 해당 앱 마켓(구글 플레이 등)의 정책에 따릅니다.</li>
-                <li><strong>(구독 해지)</strong> 정기 구독은 언제든지 앱 마켓의 구독 관리 페이지에서 해지할 수 있습니다.</li>
+                <li>유료 서비스의 청약철회, 환불 및 구독 해지는 결제가 이루어진 앱 마켓(Google Play)의 정책과 절차에 따릅니다.</li>
+                <li>회원은 언제든지 Google Play 구독 관리 화면에서 다음 결제 주기 자동 갱신을 해지할 수 있습니다.</li>
             </ol>
         </section>
 
-        <section>
-            <h2>제 7 조 (이용계약의 체결 및 제한)</h2>
-            <p>이용 계약은 회원이 약관에 동의하고 로그인함으로써 체결됩니다. 만 19세 미만의 이용은 제한될 수 있습니다.</p>
+        <section class="card">
+            <h2>제7조 (이용계약의 체결 및 연령 제한)</h2>
+            <p>이용계약은 회원이 본 약관에 동의하고 Google 계정으로 로그인함으로써 체결됩니다. 본 서비스는 <strong>만 19세 이상</strong>을 대상으로 하며, 만 19세 미만 이용자의 사용은 제한됩니다.</p>
         </section>
 
-        <section>
-            <h2>제 8 조 (개인정보보호)</h2>
-            <p>"회사"는 "회원"의 데이터를 서버에 수집하지 않는 것을 원칙으로 하며, 단말기 내 데이터 보호를 위해 노력합니다. 상세 내용은 <strong>[섭식이 개인정보 처리방침]</strong>에 따릅니다.</p>
+        <section class="card">
+            <h2>제8조 (개인정보 보호)</h2>
+            <p>회사는 회원의 민감한 건강 정보를 중앙 서버에 저장하지 않는 로컬 우선 원칙을 따릅니다. 상세 내용은 <a href="privacy-kr.html">크로노핏 개인정보 처리방침</a>에 따릅니다.</p>
         </section>
 
-        <section>
-            <h2>제 9 조 (회원의 의무)</h2>
-            <p>"회원"은 타인의 정보 도용, 지식재산권 침해, 서비스의 무단 상업적 이용을 하여서는 안 됩니다.</p>
-        </section>
-
-        <section>
-            <h2>제 10 조 (저작권의 귀속)</h2>
-            <p>"회사"가 작성한 저작물은 "회사"에 귀속되며, "회원"이 생성한 콘텐츠의 저작권은 "회원"에게 있습니다. 단, 회사는 서비스 운영 목적 범위 내에서 이를 이용할 수 있습니다.</p>
-        </section>
-
-        <section class="disclaimer-box">
-            <h2 class="disclaimer-title">제 11 조 (책임제한 및 데이터 면책)</h2>
-            <p style="color:#d32f2f; font-weight: 500;">※ 본 조항은 로컬 저장 방식의 특성상 중요하므로 필독 바랍니다.</p>
+        <section class="card">
+            <h2>제9조 (회원의 의무 및 저작권)</h2>
             <ol>
-                <li><strong>(데이터의 로컬 저장)</strong> 회사는 회원의 데이터를 중앙 서버에 수집·저장하지 않습니다. 데이터 보존의 책임은 1차적으로 회원 본인에게 있습니다.</li>
-                <li><strong>(업데이트 초기화 면책)</strong> 오픈 베타 기간 중 성능 개선을 위한 앱 업데이트 시, <strong>데이터베이스 구조 변경(Schema Migration)으로 인해 로컬 데이터가 초기화될 수 있으며, 회사는 이에 대한 복구 책임을 지지 않습니다.</strong></li>
-                <li><strong>(백업 권장)</strong> 데이터 유실 방지를 위해 '구글 헬스 커넥트' 연동을 권장합니다. 연동된 데이터는 앱 초기화 시에도 복구가 가능합니다.</li>
-                <li><strong>(정보의 한계)</strong> 서비스가 제공하는 영양/운동 분석은 의학적 조언이 아니며, 회사는 이를 맹신하여 발생한 결과에 책임지지 않습니다.</li>
+                <li>회원은 타인의 정보 도용, 서비스의 역공학·무단 복제, 타인의 권리 침해 또는 부정한 상업적 이용을 하여서는 안 됩니다.</li>
+                <li>회사가 작성한 소프트웨어·디자인·저작물의 저작권은 회사에 귀속되며, 회원이 직접 생성한 운동 루틴 및 오버레이 콘텐츠의 권리는 회원에게 있습니다.</li>
             </ol>
         </section>
 
-        <section>
-            <h2>제 12 조 (준거법 및 재판관할)</h2>
-            <p>본 약관과 관련된 분쟁은 대한민국법을 준거법으로 하며, 관할 법원에 소를 제기합니다.</p>
+        <section class="card warning">
+            <h2>제10조 (의학적 면책 및 데이터 책임 제한)</h2>
+            <ol>
+                <li><strong>비의료 서비스 안내:</strong> 크로노핏이 제공하는 심박 존, 칼로리, 기초대사량(BMR), 영양·식단 분석 및 회복 지표는 일반적인 건강 관리 참고 정보일 뿐 <strong>의학적 진단, 치료 또는 처방을 대체하지 않습니다.</strong> 건강상 이상이 있거나 새로운 고강도 운동을 시작하기 전 반드시 전문 의료진과 상담하시기 바랍니다.</li>
+                <li><strong>측정 및 DB 오차 한계:</strong> 웨어러블·BLE 센서 측정값, GPS 경로, 식품 영양 DB 및 온디바이스 인식 결과는 기기·환경·제조사 변경에 따라 실제와 오차가 발생할 수 있습니다.</li>
+                <li><strong>로컬 데이터 보존 책임:</strong> 건강 기록은 이용자 기기에 저장되므로 기기 분실·파손·앱 삭제 등으로 인한 로컬 데이터 유실에 대해 회사는 복구 책임을 지지 않습니다. 안전한 백업을 위해 Android Health Connect 연동을 권장합니다.</li>
+            </ol>
         </section>
-    </div>
+
+        <section class="card">
+            <h2>제11조 (준거법 및 재판관할)</h2>
+            <p>본 약관과 관련된 분쟁은 대한민국 법률을 준거법으로 하며, 민사소송법상 관할 법원에 소를 제기합니다.</p>
+        </section>
+    </main>
+
     <footer>
-        <p>© 2025-<span id="current-year"></span> ChronoLab. All rights reserved.</p>
-        <script>
-            document.getElementById('current-year').textContent = new Date().getFullYear();
-        </script>
+        <p>&copy; 2025-<span id="current-year"></span> ChronoLab. All rights reserved.</p>
+        <p>
+            <a href="chronofit-kr.html">ChronoFit 홈</a>
+            <a href="terms-kr.html">서비스 이용약관</a>
+            <a href="privacy-kr.html">개인정보 처리방침</a>
+            <a href="terms.html">English</a>
+        </p>
     </footer>
+    <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
