@@ -1129,13 +1129,488 @@
     window.closeResultOverlay = closeResultOverlay;
 
     /* =========================================================================
-       6. GA4 Store Click Tracking & Play Store UTM Referrer Forwarding
+       6. Self-Contained ISO/IEC 18004 QR Code SVG Generator (ECC-M, V1..V10)
        ========================================================================= */
+    const QR_GF_EXP = new Uint8Array(512);
+    const QR_GF_LOG = new Uint8Array(256);
+    (function initQrGalois() {
+        let x = 1;
+        for (let i = 0; i < 255; i++) {
+            QR_GF_EXP[i] = x;
+            QR_GF_LOG[x] = i;
+            x <<= 1;
+            if (x & 0x100) x ^= 0x11d;
+        }
+        for (let i = 255; i < 512; i++) {
+            QR_GF_EXP[i] = QR_GF_EXP[i - 255];
+        }
+    })();
+
+    function qrGfMul(a, b) {
+        if (a === 0 || b === 0) return 0;
+        return QR_GF_EXP[QR_GF_LOG[a] + QR_GF_LOG[b]];
+    }
+
+    function qrRsPoly(ecLen) {
+        let poly = [1];
+        for (let i = 0; i < ecLen; i++) {
+            const next = new Array(poly.length + 1).fill(0);
+            const root = QR_GF_EXP[i];
+            for (let j = 0; j < poly.length; j++) {
+                next[j] ^= poly[j];
+                next[j + 1] ^= qrGfMul(poly[j], root);
+            }
+            poly = next;
+        }
+        return poly;
+    }
+
+    function qrRsRemainder(data, ecLen) {
+        const gen = qrRsPoly(ecLen);
+        const rem = new Array(ecLen).fill(0);
+        for (let i = 0; i < data.length; i++) {
+            const factor = data[i] ^ rem.shift();
+            rem.push(0);
+            if (factor !== 0) {
+                for (let j = 0; j < ecLen; j++) {
+                    rem[j] ^= qrGfMul(gen[j + 1], factor);
+                }
+            }
+        }
+        return rem;
+    }
+
+    // ECC Level M specs for Versions 1..10: [totalDataBytes, ecPerBlock, blocksG1, dataG1, blocksG2, dataG2, alignCoords]
+    const QR_SPECS_M = [
+        null,
+        [16, 10, 1, 16, 0, 0, []],
+        [28, 16, 1, 28, 0, 0, [6, 18]],
+        [44, 26, 1, 44, 0, 0, [6, 22]],
+        [64, 18, 2, 32, 0, 0, [6, 26]],
+        [86, 24, 2, 43, 0, 0, [6, 30]],
+        [108, 16, 4, 27, 0, 0, [6, 34]],
+        [124, 18, 4, 31, 0, 0, [6, 22, 38]],
+        [154, 22, 2, 38, 2, 39, [6, 24, 42]],
+        [182, 22, 3, 36, 2, 37, [6, 26, 46]],
+        [216, 26, 4, 43, 1, 44, [6, 28, 50]]
+    ];
+
+    function qrBchFormat(maskId) {
+        // ECC M = 00 (2 bits), maskId = 0..7 (3 bits) -> 5 data bits
+        const data = (0 << 3) | (maskId & 7);
+        let rem = data << 10;
+        const poly = 0x537;
+        for (let i = 14; i >= 10; i--) {
+            if ((rem >> i) & 1) rem ^= poly << (i - 10);
+        }
+        return ((data << 10) | rem) ^ 0x5412;
+    }
+
+    function qrBchVersion(ver) {
+        let rem = ver << 12;
+        const poly = 0x1f25;
+        for (let i = 17; i >= 12; i--) {
+            if ((rem >> i) & 1) rem ^= poly << (i - 12);
+        }
+        return (ver << 12) | rem;
+    }
+
+    function generateQrMatrix(text) {
+        const bytes = typeof TextEncoder !== 'undefined'
+            ? Array.from(new TextEncoder().encode(text))
+            : Array.from(unescape(encodeURIComponent(text)), (c) => c.charCodeAt(0));
+
+        let ver = 1;
+        while (ver <= 10) {
+            const cap = QR_SPECS_M[ver][0];
+            const countBits = ver <= 9 ? 8 : 16;
+            const neededBytes = Math.ceil((4 + countBits + bytes.length * 8) / 8);
+            if (neededBytes <= cap) break;
+            ver++;
+        }
+        if (ver > 10) return null;
+
+        const [totalDataBytes, ecPerBlock, b1, d1, b2, d2, alignCoords] = QR_SPECS_M[ver];
+        const bits = [];
+        const pushBits = (val, len) => {
+            for (let i = len - 1; i >= 0; i--) bits.push((val >> i) & 1);
+        };
+        pushBits(0b0100, 4); // Byte mode
+        pushBits(bytes.length, ver <= 9 ? 8 : 16);
+        bytes.forEach((b) => pushBits(b, 8));
+
+        const totalDataBits = totalDataBytes * 8;
+        const termLen = Math.min(4, totalDataBits - bits.length);
+        for (let i = 0; i < termLen; i++) bits.push(0);
+        while (bits.length % 8 !== 0) bits.push(0);
+
+        const dataBytes = [];
+        for (let i = 0; i < bits.length; i += 8) {
+            let v = 0;
+            for (let k = 0; k < 8; k++) v = (v << 1) | bits[i + k];
+            dataBytes.push(v);
+        }
+        let padToggle = 0;
+        while (dataBytes.length < totalDataBytes) {
+            dataBytes.push(padToggle === 0 ? 0xEC : 0x11);
+            padToggle ^= 1;
+        }
+
+        const blocks = [];
+        const ecBlocks = [];
+        let offset = 0;
+        for (let i = 0; i < b1; i++) {
+            const blk = dataBytes.slice(offset, offset + d1);
+            offset += d1;
+            blocks.push(blk);
+            ecBlocks.push(qrRsRemainder(blk, ecPerBlock));
+        }
+        for (let i = 0; i < b2; i++) {
+            const blk = dataBytes.slice(offset, offset + d2);
+            offset += d2;
+            blocks.push(blk);
+            ecBlocks.push(qrRsRemainder(blk, ecPerBlock));
+        }
+
+        const interleaved = [];
+        const maxDataLen = Math.max(d1, d2);
+        for (let i = 0; i < maxDataLen; i++) {
+            for (let b = 0; b < blocks.length; b++) {
+                if (i < blocks[b].length) interleaved.push(blocks[b][i]);
+            }
+        }
+        for (let i = 0; i < ecPerBlock; i++) {
+            for (let b = 0; b < ecBlocks.length; b++) {
+                interleaved.push(ecBlocks[b][i]);
+            }
+        }
+
+        const size = ver * 4 + 17;
+        const base = Array.from({ length: size }, () => new Int8Array(size));
+        const isFunc = Array.from({ length: size }, () => new Uint8Array(size));
+
+        const setFunc = (r, c, dark) => {
+            if (r < 0 || r >= size || c < 0 || c >= size) return;
+            base[r][c] = dark ? 1 : 0;
+            isFunc[r][c] = 1;
+        };
+
+        // Finder patterns + separators
+        const placeFinder = (tr, tc) => {
+            for (let dr = -1; dr <= 7; dr++) {
+                for (let dc = -1; dc <= 7; dc++) {
+                    const r = tr + dr;
+                    const c = tc + dc;
+                    if (r < 0 || r >= size || c < 0 || c >= size) continue;
+                    const inOuter = dr >= 0 && dr <= 6 && dc >= 0 && dc <= 6;
+                    const dark = inOuter && (
+                        dr === 0 || dr === 6 || dc === 0 || dc === 6 ||
+                        (dr >= 2 && dr <= 4 && dc >= 2 && dc <= 4)
+                    );
+                    setFunc(r, c, dark);
+                }
+            }
+        };
+        placeFinder(0, 0);
+        placeFinder(0, size - 7);
+        placeFinder(size - 7, 0);
+
+        // Timing patterns
+        for (let i = 8; i < size - 8; i++) {
+            setFunc(6, i, i % 2 === 0);
+            setFunc(i, 6, i % 2 === 0);
+        }
+
+        // Alignment patterns (skip only the 3 finder corners, NOT timing-pattern intersections!)
+        const lastAlign = alignCoords.length - 1;
+        for (let i = 0; i < alignCoords.length; i++) {
+            for (let j = 0; j < alignCoords.length; j++) {
+                if ((i === 0 && j === 0) || (i === 0 && j === lastAlign) || (i === lastAlign && j === 0)) continue;
+                const cr = alignCoords[i];
+                const cc = alignCoords[j];
+                for (let dr = -2; dr <= 2; dr++) {
+                    for (let dc = -2; dc <= 2; dc++) {
+                        const dist = Math.max(Math.abs(dr), Math.abs(dc));
+                        setFunc(cr + dr, cc + dc, dist !== 1);
+                    }
+                }
+            }
+        }
+
+        // Dark module & reserve format info areas
+        setFunc(size - 8, 8, true);
+        for (let i = 0; i < 9; i++) {
+            if (i !== 6) {
+                setFunc(8, i, false);
+                setFunc(i, 8, false);
+            }
+        }
+        for (let i = 0; i < 8; i++) {
+            setFunc(8, size - 1 - i, false);
+            if (i < 7) setFunc(size - 1 - i, 8, false);
+        }
+
+        // Version info for V7..V10
+        if (ver >= 7) {
+            const vBits = qrBchVersion(ver);
+            for (let i = 0; i < 18; i++) {
+                const dark = ((vBits >> i) & 1) === 1;
+                const r = Math.floor(i / 3);
+                const c = size - 11 + (i % 3);
+                setFunc(r, c, dark);
+                setFunc(c, r, dark);
+            }
+        }
+
+        // Place codewords in zigzag columns
+        let bitIdx = 0;
+        const totalBits = interleaved.length * 8;
+        for (let right = size - 1; right >= 1; right -= 2) {
+            if (right === 6) right = 5;
+            const upward = ((right + 1) & 2) === 0;
+            for (let step = 0; step < size; step++) {
+                const r = upward ? (size - 1 - step) : step;
+                for (let dx = 0; dx < 2; dx++) {
+                    const c = right - dx;
+                    if (isFunc[r][c]) continue;
+                    let dark = 0;
+                    if (bitIdx < totalBits) {
+                        dark = (interleaved[bitIdx >> 3] >> (7 - (bitIdx & 7))) & 1;
+                        bitIdx++;
+                    }
+                    base[r][c] = dark;
+                }
+            }
+        }
+
+        const maskFns = [
+            (r, c) => (r + c) % 2 === 0,
+            (r, c) => r % 2 === 0,
+            (r, c) => c % 3 === 0,
+            (r, c) => (r + c) % 3 === 0,
+            (r, c) => (Math.floor(r / 2) + Math.floor(c / 3)) % 2 === 0,
+            (r, c) => ((r * c) % 2) + ((r * c) % 3) === 0,
+            (r, c) => ((((r * c) % 2) + ((r * c) % 3)) % 2) === 0,
+            (r, c) => ((((r + c) % 2) + ((r * c) % 3)) % 2) === 0
+        ];
+
+        const applyFormat = (mat, maskId) => {
+            const fmt = qrBchFormat(maskId);
+            for (let i = 0; i <= 5; i++) mat[8][i] = (fmt >> (14 - i)) & 1;
+            mat[8][7] = (fmt >> 8) & 1;
+            mat[8][8] = (fmt >> 7) & 1;
+            mat[7][8] = (fmt >> 6) & 1;
+            for (let i = 9; i < 15; i++) mat[14 - i][8] = (fmt >> (14 - i)) & 1;
+
+            for (let i = 0; i < 8; i++) mat[8][size - 1 - i] = (fmt >> i) & 1;
+            for (let i = 0; i < 7; i++) mat[size - 1 - i][8] = (fmt >> (14 - i)) & 1;
+            mat[size - 8][8] = 1;
+        };
+
+        const scoreMatrix = (mat) => {
+            let penalty = 0;
+            let darkCount = 0;
+            for (let r = 0; r < size; r++) {
+                let runColor = -1, runLen = 0;
+                for (let c = 0; c < size; c++) {
+                    const v = mat[r][c];
+                    darkCount += v;
+                    if (v === runColor) {
+                        runLen++;
+                        if (runLen === 5) penalty += 3;
+                        else if (runLen > 5) penalty += 1;
+                    } else {
+                        runColor = v;
+                        runLen = 1;
+                    }
+                    if (r < size - 1 && c < size - 1 &&
+                        v === mat[r][c + 1] && v === mat[r + 1][c] && v === mat[r + 1][c + 1]) {
+                        penalty += 3;
+                    }
+                }
+            }
+            for (let c = 0; c < size; c++) {
+                let runColor = -1, runLen = 0;
+                for (let r = 0; r < size; r++) {
+                    const v = mat[r][c];
+                    if (v === runColor) {
+                        runLen++;
+                        if (runLen === 5) penalty += 3;
+                        else if (runLen > 5) penalty += 1;
+                    } else {
+                        runColor = v;
+                        runLen = 1;
+                    }
+                }
+            }
+            const pctDiff = Math.abs((darkCount * 100) / (size * size) - 50);
+            penalty += Math.floor(pctDiff / 5) * 10;
+            return penalty;
+        };
+
+        let bestMat = null;
+        let bestScore = Infinity;
+        for (let m = 0; m < 8; m++) {
+            const mat = base.map((row) => new Int8Array(row));
+            const fn = maskFns[m];
+            for (let r = 0; r < size; r++) {
+                for (let c = 0; c < size; c++) {
+                    if (!isFunc[r][c] && fn(r, c)) mat[r][c] ^= 1;
+                }
+            }
+            applyFormat(mat, m);
+            const sc = scoreMatrix(mat);
+            if (sc < bestScore) {
+                bestScore = sc;
+                bestMat = mat;
+            }
+        }
+        return bestMat;
+    }
+
+    function buildQrSvg(url) {
+        const mat = generateQrMatrix(url);
+        if (!mat) return '';
+        const size = mat.length;
+        const quiet = 4;
+        const full = size + quiet * 2;
+        const parts = [];
+        for (let r = 0; r < size; r++) {
+            for (let c = 0; c < size; c++) {
+                if (mat[r][c]) {
+                    parts.push(`M${c + quiet},${r + quiet}h1v1h-1z`);
+                }
+            }
+        }
+        return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${full} ${full}" shape-rendering="crispEdges" role="img" aria-label="QR Code"><rect width="${full}" height="${full}" fill="#FFFFFF"/><path d="${parts.join('')}" fill="#1E1B4B"/></svg>`;
+    }
+
+    /* =========================================================================
+       7. Smart OS CTA, PC QR Install Modal & Bulletproof GA4 Store Tracking
+       ========================================================================= */
+    function detectClientPlatform() {
+        const ua = navigator.userAgent || navigator.vendor || '';
+        const isIOS = (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) ||
+            (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+        if (isIOS) return 'ios';
+        if (/android/i.test(ua)) return 'android';
+        return 'desktop';
+    }
+
+    function getUiLocaleKey(pageLang) {
+        const l = String(pageLang || '').toLowerCase();
+        if (l.startsWith('ko')) return 'ko';
+        if (l.startsWith('ja')) return 'ja';
+        if (l.includes('tw') || l.includes('hk') || l.includes('hant')) return 'zh-tw';
+        if (l.startsWith('zh')) return 'zh-cn';
+        return 'en';
+    }
+
+    const QR_I18N = {
+        'ko': {
+            btnSub: 'PC에서 보고 계신가요?',
+            btnMain: '폰으로 QR 스캔 설치',
+            btnCompact: '📱 폰으로 QR 설치',
+            androidBadge: 'Android 추천',
+            iosBadge: 'iPhone·iPad 추천',
+            modalBadge: '📱 스마트폰 · 태블릿 간편 설치',
+            modalTitle: '카메라로 QR을 비추면 바로 스토어로 연결됩니다',
+            modalSub: 'iPhone·iPad는 App Store로, Android는 Google Play로 자동 연결됩니다. 7일 무료 체험!',
+            tabSmart: '✨ 자동 연결 (추천)',
+            tabIos: ' App Store',
+            tabAnd: '▶ Google Play',
+            capSmart: '기본 카메라 앱으로 스캔하면 기기에 맞는 스토어가 열립니다',
+            capIos: 'iPhone · iPad (App Store) 전용 QR 코드',
+            capAnd: 'Android (Google Play) 전용 QR 코드',
+            directIos: 'App Store 웹 열기',
+            directAnd: 'Google Play 웹 열기'
+        },
+        'ja': {
+            btnSub: 'PCでご覧ですか？',
+            btnMain: 'スマホでQRインストール',
+            btnCompact: '📱 スマホでQR導入',
+            androidBadge: 'Android おすすめ',
+            iosBadge: 'iPhone・iPad おすすめ',
+            modalBadge: '📱 スマホ・タブレット かんたん導入',
+            modalTitle: 'カメラで読み取ると自動でストアが開きます',
+            modalSub: 'iPhone・iPadはApp Store、AndroidはGoogle Playへ自動案内。7日間無料トライアル！',
+            tabSmart: '✨ 自動判定 (おすすめ)',
+            tabIos: ' App Store',
+            tabAnd: '▶ Google Play',
+            capSmart: '標準カメラで読み取るとお使いの端末のストアが開きます',
+            capIos: 'iPhone・iPad (App Store) 専用QRコード',
+            capAnd: 'Android (Google Play) 専用QRコード',
+            directIos: 'App Storeを開く',
+            directAnd: 'Google Playを開く'
+        },
+        'zh-tw': {
+            btnSub: '正在使用電腦瀏覽？',
+            btnMain: '手機掃描 QR 安裝',
+            btnCompact: '📱 手機掃碼安裝',
+            androidBadge: 'Android 推薦',
+            iosBadge: 'iPhone・iPad 推薦',
+            modalBadge: '📱 手機・平板快速安裝',
+            modalTitle: '用手機相機掃描，立即開啟商店下載',
+            modalSub: 'iPhone／iPad 自動前往 App Store，Android 自動前往 Google Play，享 7 天免費試用！',
+            tabSmart: '✨ 智慧導向 (推薦)',
+            tabIos: ' App Store',
+            tabAnd: '▶ Google Play',
+            capSmart: '開啟相機掃描即可依您的裝置自動前往對應商店',
+            capIos: 'iPhone・iPad (App Store) 專用 QR Code',
+            capAnd: 'Android (Google Play) 專用 QR Code',
+            directIos: '開啟 App Store 網頁',
+            directAnd: '開啟 Google Play 網頁'
+        },
+        'zh-cn': {
+            btnSub: '正在使用电脑浏览？',
+            btnMain: '手机扫码安装',
+            btnCompact: '📱 手机扫码安装',
+            androidBadge: 'Android 推荐',
+            iosBadge: 'iPhone・iPad 推荐',
+            modalBadge: '📱 手机・平板快速安装',
+            modalTitle: '用手机相机扫码，立即前往应用商店',
+            modalSub: 'iPhone／iPad 自动跳转 App Store，Android 自动跳转 Google Play，享 7 天免费试用！',
+            tabSmart: '✨ 智能跳转 (推荐)',
+            tabIos: ' App Store',
+            tabAnd: '▶ Google Play',
+            capSmart: '打开手机相机扫码即可按设备自动前往对应商店',
+            capIos: 'iPhone・iPad (App Store) 专用二维码',
+            capAnd: 'Android (Google Play) 专用二维码',
+            directIos: '打开 App Store 网页',
+            directAnd: '打开 Google Play 网页'
+        },
+        'en': {
+            btnSub: 'Browsing on Desktop?',
+            btnMain: 'Scan QR on Phone',
+            btnCompact: '📱 Scan QR on Phone',
+            androidBadge: 'Best for Android',
+            iosBadge: 'Best for iOS',
+            modalBadge: '📱 Instant Mobile & Tablet Install',
+            modalTitle: 'Scan with your phone camera to install',
+            modalSub: 'Auto-routes iPhone & iPad to App Store and Android to Google Play. Includes a 7-day free trial!',
+            tabSmart: '✨ Auto-Detect',
+            tabIos: ' App Store',
+            tabAnd: '▶ Google Play',
+            capSmart: 'Point your phone camera here to open the right store automatically',
+            capIos: 'Direct App Store QR for iPhone & iPad',
+            capAnd: 'Direct Google Play QR for Android',
+            directIos: 'Open App Store Web',
+            directAnd: 'Open Google Play Web'
+        }
+    };
+
     function initStoreClickTracking() {
         const params = new URLSearchParams(window.location.search || '');
-        const pageLang = (document.documentElement && document.documentElement.lang) || 'unknown';
-        const utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+        const pageLang = (document.documentElement && document.documentElement.lang) || 'en';
+        const localeKey = getUiLocaleKey(pageLang);
+        const ui = QR_I18N[localeKey] || QR_I18N.en;
+        const clientPlatform = detectClientPlatform();
 
+        if (document.body) {
+            document.body.classList.add(`mc-os-${clientPlatform}`);
+        }
+
+        const utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
         const utmObj = {};
         const refParts = [];
         utmKeys.forEach((key) => {
@@ -1146,15 +1621,19 @@
             }
         });
 
+        const rawMedium = utmObj.utm_medium || '(none)';
+        const normMedium = rawMedium === 'vvc' ? 'paid_video' : rawMedium;
         const referrerPayload = refParts.length > 0
             ? refParts.join('&')
-            : `utm_source=website&utm_medium=landing&utm_campaign=mathcoco_${encodeURIComponent(pageLang.toLowerCase())}`;
+            : `utm_source=website&utm_medium=landing&utm_campaign=mathcoco_${encodeURIComponent(localeKey)}`;
 
-        const storeLinks = document.querySelectorAll('a[href*="apps.apple.com"], a[href*="play.google.com/store/apps"]');
-        let appStoreIdx = 0;
-        let playStoreIdx = 0;
+        let lastClickKey = '';
+        let lastClickTs = 0;
 
-        storeLinks.forEach((linkEl) => {
+        function bindStoreLink(linkEl, buttonPosition) {
+            if (!linkEl || linkEl.dataset.mcTracked === '1') return;
+            linkEl.dataset.mcTracked = '1';
+
             const rawHref = linkEl.getAttribute('href') || '';
             const isAppStore = rawHref.includes('apps.apple.com');
             const isPlayStore = rawHref.includes('play.google.com/store/apps');
@@ -1165,25 +1644,227 @@
                 linkEl.setAttribute('href', `${rawHref}${sep}referrer=${encodeURIComponent(referrerPayload)}`);
             }
 
-            const idx = isAppStore ? ++appStoreIdx : ++playStoreIdx;
-            const isHero = linkEl.classList.contains('btn-appstore') || linkEl.classList.contains('btn-googleplay');
-            const buttonPosition = isHero ? 'hero' : `section_${idx}`;
-
             linkEl.addEventListener('click', () => {
+                const now = Date.now();
+                const key = `${isAppStore ? 'ios' : 'and'}:${buttonPosition}`;
+                if (key === lastClickKey && now - lastClickTs < 400) return;
+                lastClickKey = key;
+                lastClickTs = now;
+
                 if (typeof window.gtag !== 'function') return;
                 const eventName = isAppStore ? 'app_store_click' : 'play_store_click';
                 window.gtag('event', eventName, {
                     store_platform: isAppStore ? 'app_store' : 'google_play',
                     button_position: buttonPosition,
                     page_lang: pageLang,
+                    client_platform: clientPlatform,
                     utm_source: utmObj.utm_source || '(direct)',
-                    utm_medium: utmObj.utm_medium || '(none)',
+                    utm_medium: normMedium,
+                    utm_medium_raw: rawMedium,
                     utm_campaign: utmObj.utm_campaign || '(none)',
                     link_url: linkEl.href,
                     transport_type: 'beacon'
                 });
             });
+        }
+
+        // 1. OS-aware button ordering inside every store CTA container
+        const storeLinks = Array.from(document.querySelectorAll('a[href*="apps.apple.com"], a[href*="play.google.com/store/apps"]'));
+        const ctaGroups = new Set();
+        let appStoreIdx = 0;
+        let playStoreIdx = 0;
+        let primaryAppStoreHref = 'https://apps.apple.com/app/id6806621843';
+        let primaryPlayStoreHref = 'https://play.google.com/store/apps/details?id=com.chronolab.wooagong';
+
+        storeLinks.forEach((linkEl) => {
+            const rawHref = linkEl.getAttribute('href') || '';
+            const isAppStore = rawHref.includes('apps.apple.com');
+            const isPlayStore = rawHref.includes('play.google.com/store/apps');
+            if (!isAppStore && !isPlayStore) return;
+
+            const idx = isAppStore ? ++appStoreIdx : ++playStoreIdx;
+            const isHero = linkEl.classList.contains('btn-appstore') || linkEl.classList.contains('btn-googleplay');
+            const buttonPosition = isHero ? 'hero' : `section_${idx}`;
+            bindStoreLink(linkEl, buttonPosition);
+
+            if (isAppStore && appStoreIdx === 1) primaryAppStoreHref = linkEl.href;
+            if (isPlayStore && playStoreIdx === 1) primaryPlayStoreHref = linkEl.href;
+            if (linkEl.parentElement) ctaGroups.add(linkEl.parentElement);
         });
+
+        ctaGroups.forEach((groupEl) => {
+            const iosBtn = groupEl.querySelector('a[href*="apps.apple.com"]');
+            const andBtn = groupEl.querySelector('a[href*="play.google.com/store/apps"]');
+            if (!iosBtn || !andBtn) return;
+
+            const isHeroGroup = iosBtn.classList.contains('btn-appstore');
+            if (clientPlatform === 'android') {
+                // Move Google Play first on Android so users never mis-tap App Store
+                groupEl.insertBefore(andBtn, iosBtn);
+                if (isHeroGroup) {
+                    const titleDiv = andBtn.querySelector('div > div:last-child');
+                    if (titleDiv && !titleDiv.querySelector('.mc-os-rec-badge')) {
+                        const badge = document.createElement('span');
+                        badge.className = 'mc-os-rec-badge';
+                        badge.textContent = ui.androidBadge;
+                        titleDiv.appendChild(badge);
+                    }
+                }
+            } else if (clientPlatform === 'ios' && isHeroGroup) {
+                const titleDiv = iosBtn.querySelector('div > div:last-child');
+                if (titleDiv && !titleDiv.querySelector('.mc-os-rec-badge')) {
+                    const badge = document.createElement('span');
+                    badge.className = 'mc-os-rec-badge';
+                    badge.textContent = ui.iosBadge;
+                    titleDiv.appendChild(badge);
+                }
+            }
+        });
+
+        // 2. Desktop PC QR Install Modal (bridges 49%+ desktop visitors to phone install)
+        if (clientPlatform === 'desktop' && ctaGroups.size > 0) {
+            const qrUtmParts = refParts.length > 0
+                ? refParts.slice()
+                : [`utm_source=website`, `utm_medium=pc_qr`, `utm_campaign=mathcoco_${encodeURIComponent(localeKey)}`];
+            const smartQrUrl = `https://www.chronolaboratory.com/go.html?lang=${encodeURIComponent(localeKey)}&${qrUtmParts.join('&')}`;
+            const qrUrls = {
+                smart: smartQrUrl,
+                ios: primaryAppStoreHref,
+                android: primaryPlayStoreHref
+            };
+            const qrCaptions = {
+                smart: ui.capSmart,
+                ios: ui.capIos,
+                android: ui.capAnd
+            };
+
+            let modalBackdrop = null;
+            let activeQrMode = 'smart';
+
+            function ensureQrModal() {
+                if (modalBackdrop) return modalBackdrop;
+                modalBackdrop = document.createElement('div');
+                modalBackdrop.className = 'mc-qr-backdrop';
+                modalBackdrop.setAttribute('role', 'dialog');
+                modalBackdrop.setAttribute('aria-modal', 'true');
+                modalBackdrop.setAttribute('aria-label', ui.modalTitle);
+                modalBackdrop.innerHTML = `
+                    <div class="mc-qr-dialog">
+                        <button type="button" class="mc-qr-close" aria-label="Close">&times;</button>
+                        <div class="mc-qr-badge">${ui.modalBadge}</div>
+                        <h3 class="mc-qr-title">${ui.modalTitle}</h3>
+                        <p class="mc-qr-subtitle">${ui.modalSub}</p>
+                        <div class="mc-qr-tabs" role="tablist">
+                            <button type="button" class="mc-qr-tab is-active" data-qr-mode="smart" role="tab" aria-selected="true">${ui.tabSmart}</button>
+                            <button type="button" class="mc-qr-tab" data-qr-mode="ios" role="tab" aria-selected="false">${ui.tabIos}</button>
+                            <button type="button" class="mc-qr-tab" data-qr-mode="android" role="tab" aria-selected="false">${ui.tabAnd}</button>
+                        </div>
+                        <div class="mc-qr-frame" id="mc-qr-svg-box"></div>
+                        <div class="mc-qr-caption" id="mc-qr-caption-text">${ui.capSmart}</div>
+                        <div class="mc-qr-direct-links">
+                            <a href="${escapeAttr(primaryAppStoreHref)}" target="_blank" rel="noopener noreferrer" class="mc-qr-direct-ios">
+                                <i class="bi bi-apple"></i> ${ui.directIos}
+                            </a>
+                            <a href="${escapeAttr(primaryPlayStoreHref)}" target="_blank" rel="noopener noreferrer" class="mc-qr-direct-and">
+                                <i class="bi bi-google-play" style="color:#00B894;"></i> ${ui.directAnd}
+                            </a>
+                        </div>
+                    </div>
+                `;
+                document.body.appendChild(modalBackdrop);
+
+                const closeBtn = modalBackdrop.querySelector('.mc-qr-close');
+                const svgBox = modalBackdrop.querySelector('#mc-qr-svg-box');
+                const capText = modalBackdrop.querySelector('#mc-qr-caption-text');
+                const tabBtns = modalBackdrop.querySelectorAll('.mc-qr-tab');
+
+                function renderMode(mode) {
+                    activeQrMode = mode;
+                    svgBox.innerHTML = buildQrSvg(qrUrls[mode] || smartQrUrl);
+                    capText.textContent = qrCaptions[mode] || ui.capSmart;
+                    tabBtns.forEach((b) => {
+                        const on = b.dataset.qrMode === mode;
+                        b.classList.toggle('is-active', on);
+                        b.setAttribute('aria-selected', on ? 'true' : 'false');
+                    });
+                }
+                renderMode('smart');
+
+                tabBtns.forEach((btn) => {
+                    btn.addEventListener('click', () => {
+                        const mode = btn.dataset.qrMode || 'smart';
+                        if (mode !== activeQrMode) {
+                            renderMode(mode);
+                            if (typeof window.gtag === 'function') {
+                                window.gtag('event', 'pc_qr_tab_switch', {
+                                    qr_mode: mode,
+                                    page_lang: pageLang,
+                                    transport_type: 'beacon'
+                                });
+                            }
+                        }
+                    });
+                });
+
+                const closeModal = () => {
+                    modalBackdrop.classList.remove('is-open');
+                };
+                closeBtn.addEventListener('click', closeModal);
+                modalBackdrop.addEventListener('click', (e) => {
+                    if (e.target === modalBackdrop) closeModal();
+                });
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape' && modalBackdrop.classList.contains('is-open')) closeModal();
+                });
+
+                modalBackdrop.querySelectorAll('a[href*="apps.apple.com"], a[href*="play.google.com/store/apps"]').forEach((a) => {
+                    bindStoreLink(a, 'pc_qr_modal');
+                });
+                return modalBackdrop;
+            }
+
+            function openQrModal(triggerPos) {
+                const modal = ensureQrModal();
+                modal.classList.add('is-open');
+                if (typeof window.gtag === 'function') {
+                    window.gtag('event', 'pc_qr_modal_open', {
+                        trigger_position: triggerPos,
+                        page_lang: pageLang,
+                        client_platform: clientPlatform,
+                        utm_source: utmObj.utm_source || '(direct)',
+                        utm_medium: normMedium,
+                        utm_campaign: utmObj.utm_campaign || '(none)',
+                        transport_type: 'beacon'
+                    });
+                }
+            }
+
+            let groupIdx = 0;
+            ctaGroups.forEach((groupEl) => {
+                const iosBtn = groupEl.querySelector('a[href*="apps.apple.com"]');
+                const andBtn = groupEl.querySelector('a[href*="play.google.com/store/apps"]');
+                if (!iosBtn || !andBtn) return;
+                groupIdx++;
+                const isHeroGroup = iosBtn.classList.contains('btn-appstore');
+                const qrBtn = document.createElement('button');
+                qrBtn.type = 'button';
+                if (isHeroGroup) {
+                    qrBtn.className = 'btn btn-clay btn-qr-trigger';
+                    qrBtn.innerHTML = `
+                        <i class="bi bi-qr-code-scan fs-4"></i>
+                        <div class="text-start" style="line-height: 1.15;">
+                            <div style="font-size: 0.68rem; opacity: 0.88;">${ui.btnSub}</div>
+                            <div style="font-size: 1.0rem; font-weight: 800;">${ui.btnMain}</div>
+                        </div>
+                    `;
+                } else {
+                    qrBtn.className = 'btn-qr-trigger-sm';
+                    qrBtn.textContent = ui.btnCompact;
+                }
+                qrBtn.addEventListener('click', () => openQrModal(isHeroGroup ? 'hero' : `section_${groupIdx}`));
+                groupEl.appendChild(qrBtn);
+            });
+        }
     }
 
     // Initialize

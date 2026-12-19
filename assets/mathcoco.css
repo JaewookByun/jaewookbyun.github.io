@@ -1460,3 +1460,281 @@ html[lang^="zh-Hans"] body {
     color: #DC2626;
     font-size: 0.88rem;
 }
+
+/* =====================================================================
+   Smart OS CTA, PC QR Code Modal & v2.1.0 Geometry Spotlight
+   ===================================================================== */
+.btn-qr-trigger {
+    background: linear-gradient(135deg, #6C5CE7 0%, #4834D4 100%);
+    color: #FFFFFF !important;
+    padding: 10px 22px;
+    box-shadow: 0 5px 0 #372A99, 0 10px 22px rgba(108, 92, 231, 0.28);
+    min-height: 52px;
+    cursor: pointer;
+}
+.btn-qr-trigger:hover {
+    background: linear-gradient(135deg, #7C6EF0 0%, #5844E0 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 0 #372A99, 0 14px 26px rgba(108, 92, 231, 0.36);
+}
+.btn-qr-trigger:active {
+    box-shadow: 0 2px 0 #372A99 !important;
+}
+.btn-qr-trigger-sm {
+    background: linear-gradient(135deg, #6C5CE7 0%, #4834D4 100%);
+    color: #FFFFFF !important;
+    border: none;
+    border-radius: 50px;
+    padding: 5px 14px;
+    font-size: 0.82rem;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 3px 8px rgba(108, 92, 231, 0.25);
+    cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.btn-qr-trigger-sm:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 12px rgba(108, 92, 231, 0.34);
+}
+
+/* Android OS-detected primary swap: promote Google Play, soften App Store */
+body.mc-os-android .btn-googleplay {
+    background: #1E1B4B !important;
+    color: #FFFFFF !important;
+    border: none !important;
+    box-shadow: 0 5px 0 #0F0E26, 0 10px 20px rgba(0,0,0,0.16) !important;
+}
+body.mc-os-android .btn-googleplay div {
+    color: #FFFFFF !important;
+}
+body.mc-os-android .btn-googleplay div:first-child {
+    opacity: 0.85;
+}
+body.mc-os-android .btn-googleplay:hover {
+    background: #2D276D !important;
+}
+body.mc-os-android .btn-appstore {
+    background: #FFFFFF !important;
+    color: #1E1B4B !important;
+    border: 2px solid #E2E8F0 !important;
+    box-shadow: 0 5px 0 #CBD5E1, 0 10px 20px rgba(0,0,0,0.08) !important;
+}
+body.mc-os-android .btn-appstore:hover {
+    background: #F8FAFC !important;
+}
+.mc-os-rec-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 0.65rem;
+    font-weight: 800;
+    background: #00B894;
+    color: #FFFFFF !important;
+    margin-left: 6px;
+    vertical-align: middle;
+}
+
+/* PC QR Install Modal */
+.mc-qr-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.62);
+    backdrop-filter: blur(6px);
+    z-index: 2050;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+.mc-qr-backdrop.is-open {
+    display: flex;
+    animation: mcQrFadeIn 0.18s ease-out;
+}
+@keyframes mcQrFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.mc-qr-dialog {
+    position: relative;
+    width: 100%;
+    max-width: 430px;
+    background: #FFFFFF;
+    border-radius: 30px;
+    padding: 28px 24px 24px;
+    box-shadow: 0 28px 64px rgba(15, 23, 42, 0.34), 0 6px 0 #DDD6FE;
+    border: 2px solid #EDE9FE;
+    text-align: center;
+}
+.mc-qr-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1.5px solid #E2E8F0;
+    background: #F8FAFC;
+    color: #475569;
+    font-size: 1.15rem;
+    font-weight: 800;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.mc-qr-close:hover {
+    background: #EDE9FE;
+    color: #4C1D95;
+}
+.mc-qr-badge {
+    display: inline-block;
+    background: #EDE9FE;
+    color: #5B21B6;
+    font-size: 0.76rem;
+    font-weight: 800;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+}
+.mc-qr-title {
+    font-size: 1.25rem;
+    font-weight: 900;
+    color: #1E1B4B;
+    margin: 0 0 6px;
+}
+.mc-qr-subtitle {
+    font-size: 0.86rem;
+    color: #64748B;
+    margin: 0 0 16px;
+    line-height: 1.5;
+}
+.mc-qr-tabs {
+    display: flex;
+    gap: 6px;
+    background: #F1F5F9;
+    padding: 4px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+}
+.mc-qr-tab {
+    flex: 1;
+    border: none;
+    background: transparent;
+    color: #475569;
+    font-size: 0.78rem;
+    font-weight: 800;
+    padding: 7px 8px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    white-space: nowrap;
+}
+.mc-qr-tab.is-active {
+    background: #FFFFFF;
+    color: #4C1D95;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.10);
+}
+.mc-qr-frame {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    background: #FFFFFF;
+    border-radius: 22px;
+    border: 2px solid #E2E8F0;
+    box-shadow: 0 10px 26px rgba(108, 92, 231, 0.12);
+    margin-bottom: 12px;
+}
+.mc-qr-frame svg {
+    width: 212px;
+    height: 212px;
+    display: block;
+}
+.mc-qr-caption {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #475569;
+    margin-bottom: 16px;
+}
+.mc-qr-direct-links {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.mc-qr-direct-links a {
+    flex: 1;
+    min-width: 145px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 9px 14px;
+    border-radius: 999px;
+    font-size: 0.82rem;
+    font-weight: 800;
+    text-decoration: none;
+    transition: transform 0.15s ease;
+}
+.mc-qr-direct-links a:hover {
+    transform: translateY(-1px);
+}
+.mc-qr-direct-ios {
+    background: #1E1B4B;
+    color: #FFFFFF !important;
+}
+.mc-qr-direct-and {
+    background: #F1F5F9;
+    color: #1E1B4B !important;
+    border: 1.5px solid #CBD5E1;
+}
+
+/* v2.1.0 Geometry & Worksheet Spotlight Banner */
+.v21-spotlight-card {
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #EEF2FF 0%, #FAF5FF 52%, #ECFEFF 100%);
+    border: 2px solid #C4B5FD;
+    border-radius: 28px;
+    padding: 28px 28px;
+    margin-bottom: 28px;
+    box-shadow: 0 16px 36px rgba(108, 92, 231, 0.12), 0 5px 0 #DDD6FE;
+    text-align: left;
+}
+.v21-spotlight-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: linear-gradient(135deg, #6C5CE7 0%, #EC4899 100%);
+    color: #FFFFFF;
+    font-size: 0.78rem;
+    font-weight: 900;
+    padding: 5px 13px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 10px rgba(108, 92, 231, 0.24);
+}
+.v21-pill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+}
+.v21-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: #FFFFFF;
+    border: 1.5px solid #DDD6FE;
+    color: #312E81;
+    font-size: 0.82rem;
+    font-weight: 800;
+    padding: 6px 13px;
+    border-radius: 999px;
+    box-shadow: 0 2px 6px rgba(108, 92, 231, 0.06);
+}

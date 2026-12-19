@@ -3,16 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>매쓰고치 (MathCoco) - 스토어 이동 중...</title>
+    <title>MathCoco (매쓰고치) — Opening Store...</title>
     <link rel="icon" href="mathcoco/icon-192.png" type="image/png">
     <link rel="shortcut icon" href="favicon.ico">
     <link rel="apple-touch-icon" href="mathcoco/icon-512.png">
 
-    <!-- SNS 공유 시 깔끔하게 노출되는 Open Graph 태그 -->
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.chronolaboratory.com/go.html">
-    <meta property="og:title" content="매쓰고치 (MathCoco) 2.0 - 시계·달력·3D 천문대 & 사칙연산 원리 수학">
-    <meta property="og:description" content="보고·듣고·만지며 원리를 깨치는 수학 앱! 시계·달력·3D 천문대, 16종 CPA 교구, 필기 세로셈, 무제한 PDF 문제은행! App Store & Google Play 7일 무료 체험">
+    <meta property="og:title" content="매쓰고치 (MathCoco) 2.1 - 도형·시계·달력·3D 천문대 & 사칙연산 원리 수학">
+    <meta property="og:description" content="보고·듣고·만지며 원리를 깨치는 수학 앱! 칠교판·3D 쌓기나무·시계·달력·3D 천문대, 16종 CPA 교구, 필기 세로셈, 시험지 채점 PDF 문제은행! App Store & Google Play 7일 무료 체험">
     <meta property="og:image" content="https://www.chronolaboratory.com/mathcoco/hero_v2_kr.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://www.chronolaboratory.com/mathcoco/hero_v2_kr.jpg">
@@ -26,26 +26,114 @@
         gtag('config', 'G-DCW9DPCM02');
 
         (function() {
-            var ua = navigator.userAgent || navigator.vendor || window.opera;
+            var ua = navigator.userAgent || navigator.vendor || window.opera || "";
             var isIOS = (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) ||
                         (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
             var isAndroid = /android/i.test(ua);
 
-            var queryParams = window.location.search || "";
-            var defaultReferrer = "utm_source=smart_link&utm_medium=redirect&utm_campaign=mathcoco";
+            var params = new URLSearchParams(window.location.search || "");
+            var rawLang = (params.get('lang') || navigator.language || 'en').toLowerCase().replace('_', '-');
 
-            var targetPlatform = "web_pc";
-            var targetUrl = "https://www.chronolaboratory.com/index-kr.html" + queryParams;
+            var localeKey = 'en';
+            if (rawLang === 'kr' || rawLang.indexOf('ko') === 0) {
+                localeKey = 'ko';
+            } else if (rawLang === 'jp' || rawLang.indexOf('ja') === 0) {
+                localeKey = 'ja';
+            } else if (rawLang === 'tw' || rawLang === 'hk' || rawLang.indexOf('zh-tw') === 0 || rawLang.indexOf('zh-hk') === 0 || rawLang.indexOf('zh-hant') === 0) {
+                localeKey = 'zh-tw';
+            } else if (rawLang === 'cn' || rawLang.indexOf('zh') === 0) {
+                localeKey = 'zh-cn';
+            }
+
+            var LOCALE_CFG = {
+                'ko': {
+                    htmlLang: 'ko',
+                    appStoreUrl: 'https://apps.apple.com/kr/app/id6806621843',
+                    playHl: 'ko',
+                    webUrl: 'https://www.chronolaboratory.com/index-kr.html',
+                    title: '매쓰고치 (MathCoco) - 스토어 이동 중...',
+                    heading: '매쓰고치 (MathCoco) 스토어로 이동 중입니다...',
+                    sub: '잠시만 기다려 주세요.',
+                    manualBtn: '페이지가 안 넘어가면 여기를 누르세요'
+                },
+                'ja': {
+                    htmlLang: 'ja',
+                    appStoreUrl: 'https://apps.apple.com/jp/app/id6806621843',
+                    playHl: 'ja',
+                    webUrl: 'https://www.chronolaboratory.com/index-jp.html',
+                    title: 'マスココ (MathCoco) - ストアへ移動中...',
+                    heading: 'マスココ (MathCoco) ストアへ移動しています...',
+                    sub: '少々お待ちください。',
+                    manualBtn: '移動しない場合はこちらをタップ'
+                },
+                'zh-tw': {
+                    htmlLang: 'zh-Hant-TW',
+                    appStoreUrl: 'https://apps.apple.com/tw/app/id6806621843',
+                    playHl: 'zh_TW',
+                    webUrl: 'https://www.chronolaboratory.com/index-tw.html',
+                    title: 'MathCoco - 正在前往商店...',
+                    heading: '正在前往 MathCoco 應用程式商店...',
+                    sub: '請稍候片刻。',
+                    manualBtn: '若未自動跳轉，請點此繼續'
+                },
+                'zh-cn': {
+                    htmlLang: 'zh-Hans',
+                    appStoreUrl: 'https://apps.apple.com/app/id6806621843',
+                    playHl: 'zh_CN',
+                    webUrl: 'https://www.chronolaboratory.com/index-cn.html',
+                    title: 'MathCoco - 正在前往应用商店...',
+                    heading: '正在前往 MathCoco 应用商店...',
+                    sub: '请稍候片刻。',
+                    manualBtn: '若未自动跳转，请点此继续'
+                },
+                'en': {
+                    htmlLang: 'en',
+                    appStoreUrl: 'https://apps.apple.com/us/app/id6806621843',
+                    playHl: 'en',
+                    webUrl: 'https://www.chronolaboratory.com/index.html',
+                    title: 'MathCoco - Opening Store...',
+                    heading: 'Opening the MathCoco App Store page...',
+                    sub: 'Please wait a moment.',
+                    manualBtn: 'Tap here if you are not redirected'
+                }
+            };
+
+            var cfg = LOCALE_CFG[localeKey] || LOCALE_CFG.en;
+            document.documentElement.lang = cfg.htmlLang;
+            document.title = cfg.title;
+            window.__mcGoLocaleCfg = cfg;
+
+            var utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+            var utmObj = {};
+            var refParts = [];
+            utmKeys.forEach(function(k) {
+                var val = params.get(k);
+                if (val) {
+                    utmObj[k] = val;
+                    refParts.push(k + '=' + encodeURIComponent(val));
+                }
+            });
+
+            var rawMedium = utmObj.utm_medium || 'redirect';
+            var normMedium = rawMedium === 'vvc' ? 'paid_video' : rawMedium;
+            var defaultReferrer = 'utm_source=smart_link&utm_medium=redirect&utm_campaign=mathcoco_' + localeKey;
+            var referrerPayload = refParts.length > 0 ? refParts.join('&') : defaultReferrer;
+
+            var forwardQuery = refParts.length > 0 ? ('?' + refParts.join('&')) : '';
+            var targetPlatform = 'web_pc';
+            var targetUrl = cfg.webUrl + forwardQuery;
+            var storeEventName = null;
 
             if (isIOS) {
-                targetPlatform = "ios_appstore";
-                targetUrl = "https://apps.apple.com/kr/app/id6806621843";
+                targetPlatform = 'ios_appstore';
+                targetUrl = cfg.appStoreUrl;
+                storeEventName = 'app_store_click';
             } else if (isAndroid) {
-                targetPlatform = "android_playstore";
-                var playStoreBase = "https://play.google.com/store/apps/details?id=com.chronolab.wooagong";
-                var cleanParams = queryParams.startsWith('?') ? queryParams.substring(1) : queryParams;
-                var referrerPayload = cleanParams || defaultReferrer;
-                targetUrl = playStoreBase + "&referrer=" + encodeURIComponent(referrerPayload);
+                targetPlatform = 'android_playstore';
+                targetUrl = 'https://play.google.com/store/apps/details?id=com.chronolab.wooagong&hl=' +
+                            encodeURIComponent(cfg.playHl) +
+                            '&referrer=' + encodeURIComponent(referrerPayload);
+                storeEventName = 'play_store_click';
             }
 
             window.__mathcocoTargetUrl = targetUrl;
@@ -61,9 +149,27 @@
             // 네트워크 지연 시 최대 0.6초 뒤 강제 이동
             setTimeout(doRedirect, 600);
 
+            if (storeEventName) {
+                gtag('event', storeEventName, {
+                    'store_platform': isIOS ? 'app_store' : 'google_play',
+                    'button_position': 'go_smart_redirect',
+                    'page_lang': cfg.htmlLang,
+                    'client_platform': isIOS ? 'ios' : 'android',
+                    'utm_source': utmObj.utm_source || 'smart_link',
+                    'utm_medium': normMedium,
+                    'utm_campaign': utmObj.utm_campaign || ('mathcoco_' + localeKey),
+                    'link_url': targetUrl,
+                    'transport_type': 'beacon'
+                });
+            }
+
             gtag('event', 'store_redirect', {
                 'destination_platform': targetPlatform,
                 'destination_url': targetUrl,
+                'page_lang': cfg.htmlLang,
+                'utm_source': utmObj.utm_source || 'smart_link',
+                'utm_medium': normMedium,
+                'transport_type': 'beacon',
                 'event_callback': doRedirect
             });
         })();
@@ -115,16 +221,20 @@
     </style>
 </head>
 <body>
-    <img src="mathcoco/icon-192.png" alt="매쓰고치 (MathCoco)" class="app-icon">
+    <img src="mathcoco/icon-192.png" alt="MathCoco" class="app-icon">
     <div class="loader"></div>
-    <div style="font-weight: 800; font-size: 16px;">매쓰고치 (MathCoco) 스토어로 이동 중입니다...</div>
-    <div style="font-size: 13px; color: #64748B; margin-top: 6px;">잠시만 기다려 주세요.</div>
+    <div id="go-heading" style="font-weight: 800; font-size: 16px;">매쓰고치 (MathCoco) 스토어로 이동 중입니다...</div>
+    <div id="go-sub" style="font-size: 13px; color: #64748B; margin-top: 6px;">잠시만 기다려 주세요.</div>
 
-    <!-- 인앱 브라우저 등에서 자동 이동이 막힐 때 목적지 스토어 또는 홈페이지로 직접 이동 -->
     <a id="manual-link" href="https://www.chronolaboratory.com/index-kr.html" class="manual-btn">
         페이지가 안 넘어가면 여기를 누르세요
     </a>
     <script>
+        if (window.__mcGoLocaleCfg) {
+            document.getElementById('go-heading').textContent = window.__mcGoLocaleCfg.heading;
+            document.getElementById('go-sub').textContent = window.__mcGoLocaleCfg.sub;
+            document.getElementById('manual-link').textContent = window.__mcGoLocaleCfg.manualBtn;
+        }
         if (window.__mathcocoTargetUrl) {
             document.getElementById('manual-link').href = window.__mathcocoTargetUrl;
         }
