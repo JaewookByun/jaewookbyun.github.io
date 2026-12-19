@@ -10,11 +10,14 @@
     window.__mcDemoStoreBridgeInstalled = true;
 
     const path = (window.location && window.location.pathname) || '';
+    const modeParam = (new URLSearchParams(window.location.search || '').get('mode') || '').trim().toLowerCase().replace(/[^a-z0-9_-]/g, '');
     const demoName = path.includes('observatory')
         ? 'observatory'
-        : path.includes('addition')
-            ? 'addition_lv1'
-            : 'web_demo';
+        : path.includes('/play')
+            ? (modeParam ? `play_${modeParam}` : 'play_hub')
+            : path.includes('addition')
+                ? 'addition_lv1'
+                : 'web_demo';
 
     function detectPlatform() {
         const ua = navigator.userAgent || navigator.vendor || '';
