@@ -170,6 +170,27 @@
             display: block;
         }
 
+        /* Official Promo Film Section */
+        .promo-film-section {
+            background: linear-gradient(180deg, #060a18 0%, #0b1126 100%);
+            padding: 84px 0;
+            color: #f8fafc;
+        }
+        .promo-film-shell {
+            max-width: 960px;
+            margin: 0 auto;
+            border-radius: 24px;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(56, 189, 248, 0.28);
+            box-shadow: 0 28px 64px -16px rgba(0, 0, 0, 0.65);
+        }
+        .promo-film-frame {
+            border-radius: 16px;
+            overflow: hidden;
+            background: #000;
+        }
+
         /* Desktop Sticky Layout (992px and up) */
         @media (min-width: 992px) {
             .sticky-container { position: relative; padding: 100px 0; }
@@ -348,6 +369,9 @@
                         <a href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki" target="_blank" class="btn btn-brand btn-lg d-flex align-items-center justify-content-center">
                             <i class="bi bi-google-play me-2"></i> Google Play
                         </a>
+                        <a href="#promo-film" class="btn btn-outline-primary btn-lg rounded-pill px-4 text-center">
+                            <i class="bi bi-play-circle-fill me-2"></i>Watch 2.0 Film
+                        </a>
                         <a href="#features" class="btn btn-outline-dark btn-lg rounded-pill px-4 text-center">
                             Explore Features
                         </a>
@@ -358,6 +382,24 @@
                     <div class="phone-frame">
                         <img src="screenshot10.jpg" alt="ChronoFit Main Preview" class="hero-preview-img">
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ChronoFit 2.0 Official Promo Film Section -->
+    <section id="promo-film" class="promo-film-section">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="badge rounded-pill px-3 py-2 mb-3" style="background: rgba(56, 189, 248, 0.14); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.35);">OFFICIAL LAUNCH FILM · 1080p</span>
+                <h2 class="display-6 fw-bold mb-3">Experience ChronoFit 2.0 in 60 Seconds</h2>
+                <p class="lead mb-0" style="color: #94a3b8; font-size: 1.05rem;">
+                    0ms Wear OS Watch Sync · 3D Stereo Metronome · Ghost Pace · Custom Bento Layouts · 60fps Video HUD Overlay
+                </p>
+            </div>
+            <div class="promo-film-shell" data-aos="zoom-in" data-aos-delay="100">
+                <div class="ratio ratio-16x9 promo-film-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/gWe97BtPdM0?rel=0&modestbranding=1" title="ChronoFit 2.0 Official Launch Film" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
                 </div>
             </div>
         </div>
