@@ -1,5 +1,5 @@
 /* MathCoco 3D Mini Observatory (v2.3) — Service Worker for persistent WASM / Texture / Audio / Font caching */
-const CACHE_NAME = 'mathcoco-obs-wasm-v23';
+const CACHE_NAME = 'mathcoco-obs-wasm-v23-perf4';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
@@ -20,7 +20,7 @@ self.addEventListener('activate', (event) => {
 function isCacheableAsset(url) {
   const p = url.pathname;
   if (p.endsWith('.wasm')) return true;
-  if (p.includes('/celestial/') && p.endsWith('.webp')) return true;
+  if (p.includes('/celestial/') && (p.endsWith('.webp') || p.endsWith('.png'))) return true;
   if (p.includes('/cosmic_audio/') && (p.endsWith('.m4a') || p.endsWith('.wav'))) return true;
   if (p.includes('/composeResources/')) return true;
   if (p.endsWith('/mc_observatory.js')) return true;

@@ -169,10 +169,12 @@
           this.coreReady = true;
           this._emit();
 
-          // 5. After core engine is ready, silently warm Tier-1 Earth 4K + Far Atlas textures!
+          // 5. After core engine is ready, gently stagger Tier-1 LUT + Earth 4K textures so network/UI never spikes
           const texList = Array.isArray(m.preloadTextures) ? m.preloadTextures : [];
-          texList.forEach((relPath) => {
-            this._fetchBuffer(resolveAbsUrl(relPath), false).catch(() => {});
+          texList.forEach((relPath, idx) => {
+            global.setTimeout(() => {
+              this._fetchBuffer(resolveAbsUrl(relPath), false).catch(() => {});
+            }, idx * 70);
           });
         });
       });

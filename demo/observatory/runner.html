@@ -82,7 +82,7 @@
             return bufPromise.then((buf) => {
               const contentType = urlStr.includes('.wasm')
                 ? 'application/wasm'
-                : (urlStr.includes('.webp') ? 'image/webp' : 'application/octet-stream');
+                : (urlStr.includes('.webp') ? 'image/webp' : (urlStr.includes('.png') ? 'image/png' : 'application/octet-stream'));
               const resp = new Response(buf.slice(0), {
                 status: 200,
                 headers: { 'Content-Type': contentType }

@@ -1,6 +1,6 @@
 {
   "version": "2.3.0",
-  "build": "20261222-80067470",
+  "build": "20261222-44e51d71",
   "skiko": {
     "url": "../play/shared/6c56c39d16176f79727d.wasm",
     "file": "6c56c39d16176f79727d.wasm",
@@ -9,18 +9,20 @@
   },
   "app": {
     "js": "mc_observatory.js",
-    "wasm": "80067470dda15a3bf311.wasm",
-    "bytes": 3077198,
-    "gzipBytes": 992476
+    "wasm": "44e51d71d295971f91c6.wasm",
+    "bytes": 3074180,
+    "gzipBytes": 990606
   },
   "preloadTextures": [
+    "celestial/earth_atmo_trans_lut.png",
+    "celestial/earth_atmo_ms_lut.png",
     "celestial/earth_albedo_4k.webp",
-    "celestial/earth_clouds_4k.webp",
-    "celestial/earth_night_4k.webp",
     "celestial/earth_sdf_4k.webp",
+    "celestial/earth_clouds_4k.webp",
     "celestial/earth_dem_2k.webp",
+    "celestial/earth_night_4k.webp",
     "celestial/planets_far_atlas.webp"
   ],
-  "celestialCount": 25,
-  "celestialBytes": 12832652
+  "celestialCount": 27,
+  "celestialBytes": 12848243
 }
