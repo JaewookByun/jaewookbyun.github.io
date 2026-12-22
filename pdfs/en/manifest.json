@@ -1,11 +1,11 @@
 {
-  "version": "2.0",
+  "version": "2.3",
   "lang": "en",
   "paper": "US Letter",
   "paperSlug": "letter",
   "orientation": "portrait",
   "problemCount": 10,
-  "generatedAt": "2026-12-08",
+  "generatedAt": "2026-12-22",
   "quizzes": [
     {
       "id": "add",
@@ -16,84 +16,204 @@
           "level": 1,
           "label": "Single Digits (No Regrouping)",
           "items": [
-            {"opt":"c-mix","label":"Concrete · All Mix","file":"add/add_lv01__c-mix_letter_p10.pdf"},
-            {"opt":"c-watermelon","label":"Concrete · Watermelons","file":"add/add_lv01__c-watermelon_letter_p10.pdf"},
-            {"opt":"p-mix","label":"Pictorial (CPA) · All Mix","file":"add/add_lv01__p-mix_letter_p10.pdf"},
-            {"opt":"p-space","label":"Pictorial (CPA) · 3D Cubes","file":"add/add_lv01__p-space_letter_p10.pdf"},
-            {"opt":"v-plain","label":"Vertical · Standard","file":"add/add_lv01__v-plain_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"add/add_lv01__h_letter_p10.pdf"}
+            {
+              "opt": "c-mix",
+              "label": "Concrete · All Mix",
+              "file": "add/add_lv01__c-mix_letter_p10.pdf"
+            },
+            {
+              "opt": "c-watermelon",
+              "label": "Concrete · Watermelons",
+              "file": "add/add_lv01__c-watermelon_letter_p10.pdf"
+            },
+            {
+              "opt": "p-mix",
+              "label": "Pictorial (CPA) · All Mix",
+              "file": "add/add_lv01__p-mix_letter_p10.pdf"
+            },
+            {
+              "opt": "p-space",
+              "label": "Pictorial (CPA) · 3D Cubes",
+              "file": "add/add_lv01__p-space_letter_p10.pdf"
+            },
+            {
+              "opt": "v-plain",
+              "label": "Vertical · Standard",
+              "file": "add/add_lv01__v-plain_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "add/add_lv01__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 2,
           "label": "Make a 10 (Single Digits)",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"add/add_lv02__v-carry_letter_p10.pdf"},
-            {"opt":"v-aid-circle","label":"Vertical · Circle Visual Aid","file":"add/add_lv02__v-aid-circle_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"add/add_lv02__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "add/add_lv02__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "v-aid-circle",
+              "label": "Vertical · Circle Visual Aid",
+              "file": "add/add_lv02__v-aid-circle_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "add/add_lv02__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 3,
           "label": "2-Digit Addition (No Regrouping)",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"add/add_lv03__v-carry_letter_p10.pdf"},
-            {"opt":"v-carry-guide","label":"Vertical · Place-Value Guide","file":"add/add_lv03__v-carry-guide_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"add/add_lv03__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "add/add_lv03__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "v-carry-guide",
+              "label": "Vertical · Place-Value Guide",
+              "file": "add/add_lv03__v-carry-guide_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "add/add_lv03__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 4,
           "label": "2-Digit Addition (With Regrouping)",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"add/add_lv04__v-carry_letter_p10.pdf"},
-            {"opt":"v-carry-help","label":"Vertical · Carry + Step Guide","file":"add/add_lv04__v-carry-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"add/add_lv04__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "add/add_lv04__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "v-carry-help",
+              "label": "Vertical · Carry + Step Guide",
+              "file": "add/add_lv04__v-carry-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "add/add_lv04__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 5,
           "label": "3-Digit Column Addition",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"add/add_lv05__v-carry_letter_p10.pdf"},
-            {"opt":"v-carry-help","label":"Vertical · Carry + Step Guide","file":"add/add_lv05__v-carry-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"add/add_lv05__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "add/add_lv05__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "v-carry-help",
+              "label": "Vertical · Carry + Step Guide",
+              "file": "add/add_lv05__v-carry-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "add/add_lv05__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 6,
           "label": "Adding Three Single Digits",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"add/add_lv06__v-carry_letter_p10.pdf"},
-            {"opt":"v-carry-help","label":"Vertical · Carry + Step Guide","file":"add/add_lv06__v-carry-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"add/add_lv06__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "add/add_lv06__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "v-carry-help",
+              "label": "Vertical · Carry + Step Guide",
+              "file": "add/add_lv06__v-carry-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "add/add_lv06__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 7,
           "label": "Adding Three 2-Digit Numbers",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"add/add_lv07__v-carry_letter_p10.pdf"},
-            {"opt":"v-carry-help","label":"Vertical · Carry + Step Guide","file":"add/add_lv07__v-carry-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"add/add_lv07__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "add/add_lv07__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "v-carry-help",
+              "label": "Vertical · Carry + Step Guide",
+              "file": "add/add_lv07__v-carry-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "add/add_lv07__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 8,
           "label": "Adding Three 3-Digit Numbers",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"add/add_lv08__v-carry_letter_p10.pdf"},
-            {"opt":"v-carry-help","label":"Vertical · Carry + Step Guide","file":"add/add_lv08__v-carry-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"add/add_lv08__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "add/add_lv08__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "v-carry-help",
+              "label": "Vertical · Carry + Step Guide",
+              "file": "add/add_lv08__v-carry-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "add/add_lv08__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 9,
           "label": "Ultimate Addition Master",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"add/add_lv09__v-carry_letter_p10.pdf"},
-            {"opt":"v-carry-help","label":"Vertical · Carry + Step Guide","file":"add/add_lv09__v-carry-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"add/add_lv09__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "add/add_lv09__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "v-carry-help",
+              "label": "Vertical · Carry + Step Guide",
+              "file": "add/add_lv09__v-carry-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "add/add_lv09__h_letter_p10.pdf"
+            }
           ]
         }
       ]
@@ -107,93 +227,225 @@
           "level": 1,
           "label": "Single Digits (No Regrouping)",
           "items": [
-            {"opt":"c-mix","label":"Concrete · All Mix","file":"sub/sub_lv01__c-mix_letter_p10.pdf"},
-            {"opt":"c-watermelon","label":"Concrete · Watermelons","file":"sub/sub_lv01__c-watermelon_letter_p10.pdf"},
-            {"opt":"p-mix","label":"Pictorial (CPA) · All Mix","file":"sub/sub_lv01__p-mix_letter_p10.pdf"},
-            {"opt":"p-space","label":"Pictorial (CPA) · 3D Cubes","file":"sub/sub_lv01__p-space_letter_p10.pdf"},
-            {"opt":"v-plain","label":"Vertical · Standard","file":"sub/sub_lv01__v-plain_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"sub/sub_lv01__h_letter_p10.pdf"}
+            {
+              "opt": "c-mix",
+              "label": "Concrete · All Mix",
+              "file": "sub/sub_lv01__c-mix_letter_p10.pdf"
+            },
+            {
+              "opt": "c-watermelon",
+              "label": "Concrete · Watermelons",
+              "file": "sub/sub_lv01__c-watermelon_letter_p10.pdf"
+            },
+            {
+              "opt": "p-mix",
+              "label": "Pictorial (CPA) · All Mix",
+              "file": "sub/sub_lv01__p-mix_letter_p10.pdf"
+            },
+            {
+              "opt": "p-space",
+              "label": "Pictorial (CPA) · 3D Cubes",
+              "file": "sub/sub_lv01__p-space_letter_p10.pdf"
+            },
+            {
+              "opt": "v-plain",
+              "label": "Vertical · Standard",
+              "file": "sub/sub_lv01__v-plain_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "sub/sub_lv01__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 2,
           "label": "Subtract from 10",
           "items": [
-            {"opt":"v-borrow","label":"Vertical · Borrow Boxes","file":"sub/sub_lv02__v-borrow_letter_p10.pdf"},
-            {"opt":"v-aid-circle","label":"Vertical · Circle Visual Aid","file":"sub/sub_lv02__v-aid-circle_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"sub/sub_lv02__h_letter_p10.pdf"}
+            {
+              "opt": "v-borrow",
+              "label": "Vertical · Borrow Boxes",
+              "file": "sub/sub_lv02__v-borrow_letter_p10.pdf"
+            },
+            {
+              "opt": "v-aid-circle",
+              "label": "Vertical · Circle Visual Aid",
+              "file": "sub/sub_lv02__v-aid-circle_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "sub/sub_lv02__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 3,
           "label": "Two Digits (No Regrouping)",
           "items": [
-            {"opt":"v-borrow","label":"Vertical · Borrow Boxes","file":"sub/sub_lv03__v-borrow_letter_p10.pdf"},
-            {"opt":"v-borrow-guide","label":"Vertical · Place-Value Guide","file":"sub/sub_lv03__v-borrow-guide_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"sub/sub_lv03__h_letter_p10.pdf"}
+            {
+              "opt": "v-borrow",
+              "label": "Vertical · Borrow Boxes",
+              "file": "sub/sub_lv03__v-borrow_letter_p10.pdf"
+            },
+            {
+              "opt": "v-borrow-guide",
+              "label": "Vertical · Place-Value Guide",
+              "file": "sub/sub_lv03__v-borrow-guide_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "sub/sub_lv03__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 4,
           "label": "Subtract from Teens (Get to 10)",
           "items": [
-            {"opt":"v-borrow","label":"Vertical · Borrow Boxes","file":"sub/sub_lv04__v-borrow_letter_p10.pdf"},
-            {"opt":"v-borrow-help","label":"Vertical · Borrow + Step Guide","file":"sub/sub_lv04__v-borrow-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"sub/sub_lv04__h_letter_p10.pdf"}
+            {
+              "opt": "v-borrow",
+              "label": "Vertical · Borrow Boxes",
+              "file": "sub/sub_lv04__v-borrow_letter_p10.pdf"
+            },
+            {
+              "opt": "v-borrow-help",
+              "label": "Vertical · Borrow + Step Guide",
+              "file": "sub/sub_lv04__v-borrow-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "sub/sub_lv04__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 5,
           "label": "Two Digits − One Digit (Regrouping)",
           "items": [
-            {"opt":"v-borrow","label":"Vertical · Borrow Boxes","file":"sub/sub_lv05__v-borrow_letter_p10.pdf"},
-            {"opt":"v-borrow-help","label":"Vertical · Borrow + Step Guide","file":"sub/sub_lv05__v-borrow-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"sub/sub_lv05__h_letter_p10.pdf"}
+            {
+              "opt": "v-borrow",
+              "label": "Vertical · Borrow Boxes",
+              "file": "sub/sub_lv05__v-borrow_letter_p10.pdf"
+            },
+            {
+              "opt": "v-borrow-help",
+              "label": "Vertical · Borrow + Step Guide",
+              "file": "sub/sub_lv05__v-borrow-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "sub/sub_lv05__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 6,
           "label": "Two Digits minus Two Digits",
           "items": [
-            {"opt":"v-borrow","label":"Vertical · Borrow Boxes","file":"sub/sub_lv06__v-borrow_letter_p10.pdf"},
-            {"opt":"v-borrow-help","label":"Vertical · Borrow + Step Guide","file":"sub/sub_lv06__v-borrow-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"sub/sub_lv06__h_letter_p10.pdf"}
+            {
+              "opt": "v-borrow",
+              "label": "Vertical · Borrow Boxes",
+              "file": "sub/sub_lv06__v-borrow_letter_p10.pdf"
+            },
+            {
+              "opt": "v-borrow-help",
+              "label": "Vertical · Borrow + Step Guide",
+              "file": "sub/sub_lv06__v-borrow-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "sub/sub_lv06__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 7,
           "label": "Three-Digit Column Subtraction",
           "items": [
-            {"opt":"v-borrow","label":"Vertical · Borrow Boxes","file":"sub/sub_lv07__v-borrow_letter_p10.pdf"},
-            {"opt":"v-borrow-help","label":"Vertical · Borrow + Step Guide","file":"sub/sub_lv07__v-borrow-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"sub/sub_lv07__h_letter_p10.pdf"}
+            {
+              "opt": "v-borrow",
+              "label": "Vertical · Borrow Boxes",
+              "file": "sub/sub_lv07__v-borrow_letter_p10.pdf"
+            },
+            {
+              "opt": "v-borrow-help",
+              "label": "Vertical · Borrow + Step Guide",
+              "file": "sub/sub_lv07__v-borrow-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "sub/sub_lv07__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 8,
           "label": "Four-Digit Subtraction",
           "items": [
-            {"opt":"v-borrow","label":"Vertical · Borrow Boxes","file":"sub/sub_lv08__v-borrow_letter_p10.pdf"},
-            {"opt":"v-borrow-help","label":"Vertical · Borrow + Step Guide","file":"sub/sub_lv08__v-borrow-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"sub/sub_lv08__h_letter_p10.pdf"}
+            {
+              "opt": "v-borrow",
+              "label": "Vertical · Borrow Boxes",
+              "file": "sub/sub_lv08__v-borrow_letter_p10.pdf"
+            },
+            {
+              "opt": "v-borrow-help",
+              "label": "Vertical · Borrow + Step Guide",
+              "file": "sub/sub_lv08__v-borrow-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "sub/sub_lv08__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 9,
           "label": "Five-Digit Subtraction",
           "items": [
-            {"opt":"v-borrow","label":"Vertical · Borrow Boxes","file":"sub/sub_lv09__v-borrow_letter_p10.pdf"},
-            {"opt":"v-borrow-help","label":"Vertical · Borrow + Step Guide","file":"sub/sub_lv09__v-borrow-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"sub/sub_lv09__h_letter_p10.pdf"}
+            {
+              "opt": "v-borrow",
+              "label": "Vertical · Borrow Boxes",
+              "file": "sub/sub_lv09__v-borrow_letter_p10.pdf"
+            },
+            {
+              "opt": "v-borrow-help",
+              "label": "Vertical · Borrow + Step Guide",
+              "file": "sub/sub_lv09__v-borrow-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "sub/sub_lv09__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 10,
           "label": "Ultimate Subtraction Master",
           "items": [
-            {"opt":"v-borrow","label":"Vertical · Borrow Boxes","file":"sub/sub_lv10__v-borrow_letter_p10.pdf"},
-            {"opt":"v-borrow-help","label":"Vertical · Borrow + Step Guide","file":"sub/sub_lv10__v-borrow-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"sub/sub_lv10__h_letter_p10.pdf"}
+            {
+              "opt": "v-borrow",
+              "label": "Vertical · Borrow Boxes",
+              "file": "sub/sub_lv10__v-borrow_letter_p10.pdf"
+            },
+            {
+              "opt": "v-borrow-help",
+              "label": "Vertical · Borrow + Step Guide",
+              "file": "sub/sub_lv10__v-borrow-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "sub/sub_lv10__h_letter_p10.pdf"
+            }
           ]
         }
       ]
@@ -207,83 +459,199 @@
           "level": 1,
           "label": "Single Digits (Times Tables)",
           "items": [
-            {"opt":"c-mix","label":"Concrete · All Mix","file":"mul/mul_lv01__c-mix_letter_p10.pdf"},
-            {"opt":"c-hippo","label":"Concrete · Hippo & Melons","file":"mul/mul_lv01__c-hippo_letter_p10.pdf"},
-            {"opt":"p-mix","label":"Pictorial (CPA) · All Mix","file":"mul/mul_lv01__p-mix_letter_p10.pdf"},
-            {"opt":"p-line","label":"Pictorial (CPA) · Crossing Lines","file":"mul/mul_lv01__p-line_letter_p10.pdf"},
-            {"opt":"v-plain","label":"Vertical · Standard","file":"mul/mul_lv01__v-plain_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"mul/mul_lv01__h_letter_p10.pdf"}
+            {
+              "opt": "c-mix",
+              "label": "Concrete · All Mix",
+              "file": "mul/mul_lv01__c-mix_letter_p10.pdf"
+            },
+            {
+              "opt": "c-hippo",
+              "label": "Concrete · Hippo & Melons",
+              "file": "mul/mul_lv01__c-hippo_letter_p10.pdf"
+            },
+            {
+              "opt": "p-mix",
+              "label": "Pictorial (CPA) · All Mix",
+              "file": "mul/mul_lv01__p-mix_letter_p10.pdf"
+            },
+            {
+              "opt": "p-line",
+              "label": "Pictorial (CPA) · Crossing Lines",
+              "file": "mul/mul_lv01__p-line_letter_p10.pdf"
+            },
+            {
+              "opt": "v-plain",
+              "label": "Vertical · Standard",
+              "file": "mul/mul_lv01__v-plain_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "mul/mul_lv01__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 2,
           "label": "2-Digit × 1-Digit (No Regrouping)",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"mul/mul_lv02__v-carry_letter_p10.pdf"},
-            {"opt":"v-carry-help","label":"Vertical · Carry + Step Guide","file":"mul/mul_lv02__v-carry-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"mul/mul_lv02__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "mul/mul_lv02__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "v-carry-help",
+              "label": "Vertical · Carry + Step Guide",
+              "file": "mul/mul_lv02__v-carry-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "mul/mul_lv02__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 3,
           "label": "2-Digit × 1-Digit (With Regrouping)",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"mul/mul_lv03__v-carry_letter_p10.pdf"},
-            {"opt":"v-carry-help","label":"Vertical · Carry + Step Guide","file":"mul/mul_lv03__v-carry-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"mul/mul_lv03__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "mul/mul_lv03__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "v-carry-help",
+              "label": "Vertical · Carry + Step Guide",
+              "file": "mul/mul_lv03__v-carry-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "mul/mul_lv03__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 4,
           "label": "3-Digit × 1-Digit",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"mul/mul_lv04__v-carry_letter_p10.pdf"},
-            {"opt":"v-carry-help","label":"Vertical · Carry + Step Guide","file":"mul/mul_lv04__v-carry-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"mul/mul_lv04__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "mul/mul_lv04__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "v-carry-help",
+              "label": "Vertical · Carry + Step Guide",
+              "file": "mul/mul_lv04__v-carry-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "mul/mul_lv04__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 5,
           "label": "2-Digit × Tens",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"mul/mul_lv05__v-carry_letter_p10.pdf"},
-            {"opt":"v-carry-help","label":"Vertical · Carry + Step Guide","file":"mul/mul_lv05__v-carry-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"mul/mul_lv05__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "mul/mul_lv05__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "v-carry-help",
+              "label": "Vertical · Carry + Step Guide",
+              "file": "mul/mul_lv05__v-carry-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "mul/mul_lv05__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 6,
           "label": "2-Digit × 2-Digit (Expanded Form)",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"mul/mul_lv06__v-carry_letter_p10.pdf"},
-            {"opt":"v-carry-help","label":"Vertical · Carry + Step Guide","file":"mul/mul_lv06__v-carry-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"mul/mul_lv06__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "mul/mul_lv06__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "v-carry-help",
+              "label": "Vertical · Carry + Step Guide",
+              "file": "mul/mul_lv06__v-carry-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "mul/mul_lv06__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 7,
           "label": "2-Digit × 2-Digit (Standard Algorithm)",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"mul/mul_lv07__v-carry_letter_p10.pdf"},
-            {"opt":"v-carry-help","label":"Vertical · Carry + Step Guide","file":"mul/mul_lv07__v-carry-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"mul/mul_lv07__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "mul/mul_lv07__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "v-carry-help",
+              "label": "Vertical · Carry + Step Guide",
+              "file": "mul/mul_lv07__v-carry-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "mul/mul_lv07__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 8,
           "label": "3-Digit × 2-Digit",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"mul/mul_lv08__v-carry_letter_p10.pdf"},
-            {"opt":"v-carry-help","label":"Vertical · Carry + Step Guide","file":"mul/mul_lv08__v-carry-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"mul/mul_lv08__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "mul/mul_lv08__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "v-carry-help",
+              "label": "Vertical · Carry + Step Guide",
+              "file": "mul/mul_lv08__v-carry-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "mul/mul_lv08__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 9,
           "label": "Ultimate Multiplication Master",
           "items": [
-            {"opt":"v-carry","label":"Vertical · Carry Boxes","file":"mul/mul_lv09__v-carry_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"mul/mul_lv09__h_letter_p10.pdf"}
+            {
+              "opt": "v-carry",
+              "label": "Vertical · Carry Boxes",
+              "file": "mul/mul_lv09__v-carry_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "mul/mul_lv09__h_letter_p10.pdf"
+            }
           ]
         }
       ]
@@ -297,65 +665,367 @@
           "level": 1,
           "label": "Single Digits (Times Tables Division)",
           "items": [
-            {"opt":"c-mix","label":"Concrete · All Mix","file":"div/div_lv01__c-mix_letter_p10.pdf"},
-            {"opt":"c-watermelon","label":"Concrete · Watermelons","file":"div/div_lv01__c-watermelon_letter_p10.pdf"},
-            {"opt":"p-mix","label":"Pictorial (CPA) · All Mix","file":"div/div_lv01__p-mix_letter_p10.pdf"},
-            {"opt":"p-plane","label":"Pictorial (CPA) · Area Grid","file":"div/div_lv01__p-plane_letter_p10.pdf"},
-            {"opt":"v-plain","label":"Vertical · Standard","file":"div/div_lv01__v-plain_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"div/div_lv01__h_letter_p10.pdf"}
+            {
+              "opt": "c-mix",
+              "label": "Concrete · All Mix",
+              "file": "div/div_lv01__c-mix_letter_p10.pdf"
+            },
+            {
+              "opt": "c-watermelon",
+              "label": "Concrete · Watermelons",
+              "file": "div/div_lv01__c-watermelon_letter_p10.pdf"
+            },
+            {
+              "opt": "p-mix",
+              "label": "Pictorial (CPA) · All Mix",
+              "file": "div/div_lv01__p-mix_letter_p10.pdf"
+            },
+            {
+              "opt": "p-plane",
+              "label": "Pictorial (CPA) · Area Grid",
+              "file": "div/div_lv01__p-plane_letter_p10.pdf"
+            },
+            {
+              "opt": "v-plain",
+              "label": "Vertical · Standard",
+              "file": "div/div_lv01__v-plain_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "div/div_lv01__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 2,
           "label": "2 Digits ÷ 1 Digit (No Regrouping)",
           "items": [
-            {"opt":"v-plain","label":"Vertical · Standard","file":"div/div_lv02__v-plain_letter_p10.pdf"},
-            {"opt":"v-help","label":"Vertical · Estimation Guide","file":"div/div_lv02__v-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"div/div_lv02__h_letter_p10.pdf"}
+            {
+              "opt": "v-plain",
+              "label": "Vertical · Standard",
+              "file": "div/div_lv02__v-plain_letter_p10.pdf"
+            },
+            {
+              "opt": "v-help",
+              "label": "Vertical · Estimation Guide",
+              "file": "div/div_lv02__v-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "div/div_lv02__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 3,
           "label": "2 Digits ÷ 1 Digit (With Regrouping)",
           "items": [
-            {"opt":"v-plain","label":"Vertical · Standard","file":"div/div_lv03__v-plain_letter_p10.pdf"},
-            {"opt":"v-help","label":"Vertical · Estimation Guide","file":"div/div_lv03__v-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"div/div_lv03__h_letter_p10.pdf"}
+            {
+              "opt": "v-plain",
+              "label": "Vertical · Standard",
+              "file": "div/div_lv03__v-plain_letter_p10.pdf"
+            },
+            {
+              "opt": "v-help",
+              "label": "Vertical · Estimation Guide",
+              "file": "div/div_lv03__v-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "div/div_lv03__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 4,
           "label": "3 Digits ÷ 1 Digit (2-Digit Quotient)",
           "items": [
-            {"opt":"v-plain","label":"Vertical · Standard","file":"div/div_lv04__v-plain_letter_p10.pdf"},
-            {"opt":"v-help","label":"Vertical · Estimation Guide","file":"div/div_lv04__v-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"div/div_lv04__h_letter_p10.pdf"}
+            {
+              "opt": "v-plain",
+              "label": "Vertical · Standard",
+              "file": "div/div_lv04__v-plain_letter_p10.pdf"
+            },
+            {
+              "opt": "v-help",
+              "label": "Vertical · Estimation Guide",
+              "file": "div/div_lv04__v-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "div/div_lv04__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 5,
           "label": "Dividing by 2 Digits ① (1-Digit Quotient)",
           "items": [
-            {"opt":"v-plain","label":"Vertical · Standard","file":"div/div_lv05__v-plain_letter_p10.pdf"},
-            {"opt":"v-help","label":"Vertical · Estimation Guide","file":"div/div_lv05__v-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"div/div_lv05__h_letter_p10.pdf"}
+            {
+              "opt": "v-plain",
+              "label": "Vertical · Standard",
+              "file": "div/div_lv05__v-plain_letter_p10.pdf"
+            },
+            {
+              "opt": "v-help",
+              "label": "Vertical · Estimation Guide",
+              "file": "div/div_lv05__v-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "div/div_lv05__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 6,
           "label": "Dividing by 2 Digits ② (2-Digit Quotient)",
           "items": [
-            {"opt":"v-plain","label":"Vertical · Standard","file":"div/div_lv06__v-plain_letter_p10.pdf"},
-            {"opt":"v-help","label":"Vertical · Estimation Guide","file":"div/div_lv06__v-help_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"div/div_lv06__h_letter_p10.pdf"}
+            {
+              "opt": "v-plain",
+              "label": "Vertical · Standard",
+              "file": "div/div_lv06__v-plain_letter_p10.pdf"
+            },
+            {
+              "opt": "v-help",
+              "label": "Vertical · Estimation Guide",
+              "file": "div/div_lv06__v-help_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "div/div_lv06__h_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 7,
           "label": "Ultimate Division Master",
           "items": [
-            {"opt":"v-plain","label":"Vertical · Standard","file":"div/div_lv07__v-plain_letter_p10.pdf"},
-            {"opt":"h","label":"Horizontal · Mental Math","file":"div/div_lv07__h_letter_p10.pdf"}
+            {
+              "opt": "v-plain",
+              "label": "Vertical · Standard",
+              "file": "div/div_lv07__v-plain_letter_p10.pdf"
+            },
+            {
+              "opt": "h",
+              "label": "Horizontal · Mental Math",
+              "file": "div/div_lv07__h_letter_p10.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flash-anzan",
+      "category": "arithmetic",
+      "label": "Flash Anzan",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Vertical Abacus Worksheet · Soroban Start (20-Kyu)",
+          "items": [
+            {
+              "opt": "add-only",
+              "label": "Addition Only",
+              "file": "flash-anzan/flash-anzan_lv01__add-only_letter_p10.pdf"
+            },
+            {
+              "opt": "add-sub",
+              "label": "Mixed Add & Subtract",
+              "file": "flash-anzan/flash-anzan_lv01__add-sub_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "label": "Vertical Abacus Worksheet · Basics (18-Kyu)",
+          "items": [
+            {
+              "opt": "add-only",
+              "label": "Addition Only",
+              "file": "flash-anzan/flash-anzan_lv02__add-only_letter_p10.pdf"
+            },
+            {
+              "opt": "add-sub",
+              "label": "Mixed Add & Subtract",
+              "file": "flash-anzan/flash-anzan_lv02__add-sub_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "label": "Vertical Abacus Worksheet · 1-Digit Flow (16-Kyu)",
+          "items": [
+            {
+              "opt": "add-only",
+              "label": "Addition Only",
+              "file": "flash-anzan/flash-anzan_lv03__add-only_letter_p10.pdf"
+            },
+            {
+              "opt": "add-sub",
+              "label": "Mixed Add & Subtract",
+              "file": "flash-anzan/flash-anzan_lv03__add-sub_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "label": "Vertical Abacus Worksheet · 2-Digit Start (9-Kyu)",
+          "items": [
+            {
+              "opt": "add-only",
+              "label": "Addition Only",
+              "file": "flash-anzan/flash-anzan_lv04__add-only_letter_p10.pdf"
+            },
+            {
+              "opt": "add-sub",
+              "label": "Mixed Add & Subtract",
+              "file": "flash-anzan/flash-anzan_lv04__add-sub_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "label": "Vertical Abacus Worksheet · 2-Digit Basics (7-Kyu)",
+          "items": [
+            {
+              "opt": "add-only",
+              "label": "Addition Only",
+              "file": "flash-anzan/flash-anzan_lv05__add-only_letter_p10.pdf"
+            },
+            {
+              "opt": "add-sub",
+              "label": "Mixed Add & Subtract",
+              "file": "flash-anzan/flash-anzan_lv05__add-sub_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "label": "Vertical Abacus Worksheet · 2-Digit Pro (3-Kyu)",
+          "items": [
+            {
+              "opt": "add-only",
+              "label": "Addition Only",
+              "file": "flash-anzan/flash-anzan_lv06__add-only_letter_p10.pdf"
+            },
+            {
+              "opt": "add-sub",
+              "label": "Mixed Add & Subtract",
+              "file": "flash-anzan/flash-anzan_lv06__add-sub_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 7,
+          "label": "Vertical Abacus Worksheet · 2-Digit Turbo (1-Kyu)",
+          "items": [
+            {
+              "opt": "add-only",
+              "label": "Addition Only",
+              "file": "flash-anzan/flash-anzan_lv07__add-only_letter_p10.pdf"
+            },
+            {
+              "opt": "add-sub",
+              "label": "Mixed Add & Subtract",
+              "file": "flash-anzan/flash-anzan_lv07__add-sub_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 8,
+          "label": "Vertical Abacus Worksheet · 3-Digit Start (3-Dan)",
+          "items": [
+            {
+              "opt": "add-only",
+              "label": "Addition Only",
+              "file": "flash-anzan/flash-anzan_lv08__add-only_letter_p10.pdf"
+            },
+            {
+              "opt": "add-sub",
+              "label": "Mixed Add & Subtract",
+              "file": "flash-anzan/flash-anzan_lv08__add-sub_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 9,
+          "label": "Vertical Abacus Worksheet · 3-Digit Blitz (8-Dan)",
+          "items": [
+            {
+              "opt": "add-only",
+              "label": "Addition Only",
+              "file": "flash-anzan/flash-anzan_lv09__add-only_letter_p10.pdf"
+            },
+            {
+              "opt": "add-sub",
+              "label": "Mixed Add & Subtract",
+              "file": "flash-anzan/flash-anzan_lv09__add-sub_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 10,
+          "label": "Vertical Abacus Worksheet · 4-Digit Contest",
+          "items": [
+            {
+              "opt": "add-only",
+              "label": "Addition Only",
+              "file": "flash-anzan/flash-anzan_lv10__add-only_letter_p10.pdf"
+            },
+            {
+              "opt": "add-sub",
+              "label": "Mixed Add & Subtract",
+              "file": "flash-anzan/flash-anzan_lv10__add-sub_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 11,
+          "label": "Vertical Abacus Worksheet · 4-Digit Pro",
+          "items": [
+            {
+              "opt": "add-only",
+              "label": "Addition Only",
+              "file": "flash-anzan/flash-anzan_lv11__add-only_letter_p10.pdf"
+            },
+            {
+              "opt": "add-sub",
+              "label": "Mixed Add & Subtract",
+              "file": "flash-anzan/flash-anzan_lv11__add-sub_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 12,
+          "label": "Vertical Abacus Worksheet · 5-Digit Top Difficulty",
+          "items": [
+            {
+              "opt": "add-only",
+              "label": "Addition Only",
+              "file": "flash-anzan/flash-anzan_lv12__add-only_letter_p10.pdf"
+            },
+            {
+              "opt": "add-sub",
+              "label": "Mixed Add & Subtract",
+              "file": "flash-anzan/flash-anzan_lv12__add-sub_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 13,
+          "label": "Vertical Abacus Worksheet · Official Tournament Master 🏆",
+          "items": [
+            {
+              "opt": "add-sub",
+              "label": "Mixed Add & Subtract",
+              "file": "flash-anzan/flash-anzan_lv13__add-sub_letter_p10.pdf"
+            }
           ]
         }
       ]
@@ -369,56 +1039,112 @@
           "level": 1,
           "label": "On the Hour",
           "items": [
-            {"opt":"read-clock","label":"Read Clock → Write Time","file":"clock/clock_lv01__read-clock_letter_p10.pdf"},
-            {"opt":"draw-hands","label":"Read Time → Draw Hands","file":"clock/clock_lv01__draw-hands_letter_p10.pdf"}
+            {
+              "opt": "read-clock",
+              "label": "Read Clock → Write Time",
+              "file": "clock/clock_lv01__read-clock_letter_p10.pdf"
+            },
+            {
+              "opt": "draw-hands",
+              "label": "Read Time → Draw Hands",
+              "file": "clock/clock_lv01__draw-hands_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 2,
           "label": "Half Past",
           "items": [
-            {"opt":"read-clock","label":"Read Clock → Write Time","file":"clock/clock_lv02__read-clock_letter_p10.pdf"},
-            {"opt":"draw-hands","label":"Read Time → Draw Hands","file":"clock/clock_lv02__draw-hands_letter_p10.pdf"}
+            {
+              "opt": "read-clock",
+              "label": "Read Clock → Write Time",
+              "file": "clock/clock_lv02__read-clock_letter_p10.pdf"
+            },
+            {
+              "opt": "draw-hands",
+              "label": "Read Time → Draw Hands",
+              "file": "clock/clock_lv02__draw-hands_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 3,
           "label": "5-Minute Steps",
           "items": [
-            {"opt":"read-clock","label":"Read Clock → Write Time","file":"clock/clock_lv03__read-clock_letter_p10.pdf"},
-            {"opt":"draw-hands","label":"Read Time → Draw Hands","file":"clock/clock_lv03__draw-hands_letter_p10.pdf"}
+            {
+              "opt": "read-clock",
+              "label": "Read Clock → Write Time",
+              "file": "clock/clock_lv03__read-clock_letter_p10.pdf"
+            },
+            {
+              "opt": "draw-hands",
+              "label": "Read Time → Draw Hands",
+              "file": "clock/clock_lv03__draw-hands_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 4,
           "label": "To the Minute",
           "items": [
-            {"opt":"read-clock","label":"Read Clock → Write Time","file":"clock/clock_lv04__read-clock_letter_p10.pdf"},
-            {"opt":"draw-hands","label":"Read Time → Draw Hands","file":"clock/clock_lv04__draw-hands_letter_p10.pdf"}
+            {
+              "opt": "read-clock",
+              "label": "Read Clock → Write Time",
+              "file": "clock/clock_lv04__read-clock_letter_p10.pdf"
+            },
+            {
+              "opt": "draw-hands",
+              "label": "Read Time → Draw Hands",
+              "file": "clock/clock_lv04__draw-hands_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 5,
           "label": "Clock with No Numbers",
           "items": [
-            {"opt":"read-clock","label":"Read Clock → Write Time","file":"clock/clock_lv05__read-clock_letter_p10.pdf"},
-            {"opt":"draw-hands","label":"Read Time → Draw Hands","file":"clock/clock_lv05__draw-hands_letter_p10.pdf"}
+            {
+              "opt": "read-clock",
+              "label": "Read Clock → Write Time",
+              "file": "clock/clock_lv05__read-clock_letter_p10.pdf"
+            },
+            {
+              "opt": "draw-hands",
+              "label": "Read Time → Draw Hands",
+              "file": "clock/clock_lv05__draw-hands_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 6,
           "label": "Quarter Hours & Minutes To",
           "items": [
-            {"opt":"read-clock","label":"Read Clock → Write Time","file":"clock/clock_lv06__read-clock_letter_p10.pdf"},
-            {"opt":"draw-hands","label":"Read Time → Draw Hands","file":"clock/clock_lv06__draw-hands_letter_p10.pdf"}
+            {
+              "opt": "read-clock",
+              "label": "Read Clock → Write Time",
+              "file": "clock/clock_lv06__read-clock_letter_p10.pdf"
+            },
+            {
+              "opt": "draw-hands",
+              "label": "Read Time → Draw Hands",
+              "file": "clock/clock_lv06__draw-hands_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 7,
           "label": "Ultimate Clock Master",
           "items": [
-            {"opt":"read-clock","label":"Read Clock → Write Time","file":"clock/clock_lv07__read-clock_letter_p10.pdf"},
-            {"opt":"draw-hands","label":"Read Time → Draw Hands","file":"clock/clock_lv07__draw-hands_letter_p10.pdf"}
+            {
+              "opt": "read-clock",
+              "label": "Read Clock → Write Time",
+              "file": "clock/clock_lv07__read-clock_letter_p10.pdf"
+            },
+            {
+              "opt": "draw-hands",
+              "label": "Read Time → Draw Hands",
+              "file": "clock/clock_lv07__draw-hands_letter_p10.pdf"
+            }
           ]
         }
       ]
@@ -432,88 +1158,176 @@
           "level": 1,
           "label": "Level 1: Exact Hours Elapsed",
           "items": [
-            {"opt":"aid-on","label":"Visual Aid ON","file":"duration/duration_lv01__aid-on_letter_p10.pdf"},
-            {"opt":"aid-off","label":"Visual Aid OFF (Practice)","file":"duration/duration_lv01__aid-off_letter_p10.pdf"}
+            {
+              "opt": "aid-on",
+              "label": "Visual Aid ON",
+              "file": "duration/duration_lv01__aid-on_letter_p10.pdf"
+            },
+            {
+              "opt": "aid-off",
+              "label": "Visual Aid OFF (Practice)",
+              "file": "duration/duration_lv01__aid-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 2,
           "label": "Level 2: Half-Hour Intervals",
           "items": [
-            {"opt":"aid-on","label":"Visual Aid ON","file":"duration/duration_lv02__aid-on_letter_p10.pdf"},
-            {"opt":"aid-off","label":"Visual Aid OFF (Practice)","file":"duration/duration_lv02__aid-off_letter_p10.pdf"}
+            {
+              "opt": "aid-on",
+              "label": "Visual Aid ON",
+              "file": "duration/duration_lv02__aid-on_letter_p10.pdf"
+            },
+            {
+              "opt": "aid-off",
+              "label": "Visual Aid OFF (Practice)",
+              "file": "duration/duration_lv02__aid-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 3,
           "label": "Level 3: 5-Minute Intervals",
           "items": [
-            {"opt":"aid-on","label":"Visual Aid ON","file":"duration/duration_lv03__aid-on_letter_p10.pdf"},
-            {"opt":"aid-off","label":"Visual Aid OFF (Practice)","file":"duration/duration_lv03__aid-off_letter_p10.pdf"}
+            {
+              "opt": "aid-on",
+              "label": "Visual Aid ON",
+              "file": "duration/duration_lv03__aid-on_letter_p10.pdf"
+            },
+            {
+              "opt": "aid-off",
+              "label": "Visual Aid OFF (Practice)",
+              "file": "duration/duration_lv03__aid-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 4,
           "label": "Level 4: 1-Minute Precision",
           "items": [
-            {"opt":"aid-on","label":"Visual Aid ON","file":"duration/duration_lv04__aid-on_letter_p10.pdf"},
-            {"opt":"aid-off","label":"Visual Aid OFF (Practice)","file":"duration/duration_lv04__aid-off_letter_p10.pdf"}
+            {
+              "opt": "aid-on",
+              "label": "Visual Aid ON",
+              "file": "duration/duration_lv04__aid-on_letter_p10.pdf"
+            },
+            {
+              "opt": "aid-off",
+              "label": "Visual Aid OFF (Practice)",
+              "file": "duration/duration_lv04__aid-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 5,
           "label": "Level 5: Today AM → Today PM",
           "items": [
-            {"opt":"aid-on","label":"Visual Aid ON","file":"duration/duration_lv05__aid-on_letter_p10.pdf"},
-            {"opt":"aid-off","label":"Visual Aid OFF (Practice)","file":"duration/duration_lv05__aid-off_letter_p10.pdf"}
+            {
+              "opt": "aid-on",
+              "label": "Visual Aid ON",
+              "file": "duration/duration_lv05__aid-on_letter_p10.pdf"
+            },
+            {
+              "opt": "aid-off",
+              "label": "Visual Aid OFF (Practice)",
+              "file": "duration/duration_lv05__aid-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 6,
           "label": "Level 6: Today PM → Tomorrow AM",
           "items": [
-            {"opt":"aid-on","label":"Visual Aid ON","file":"duration/duration_lv06__aid-on_letter_p10.pdf"},
-            {"opt":"aid-off","label":"Visual Aid OFF (Practice)","file":"duration/duration_lv06__aid-off_letter_p10.pdf"}
+            {
+              "opt": "aid-on",
+              "label": "Visual Aid ON",
+              "file": "duration/duration_lv06__aid-on_letter_p10.pdf"
+            },
+            {
+              "opt": "aid-off",
+              "label": "Visual Aid OFF (Practice)",
+              "file": "duration/duration_lv06__aid-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 7,
           "label": "Level 7: Today AM → Tomorrow AM",
           "items": [
-            {"opt":"aid-on","label":"Visual Aid ON","file":"duration/duration_lv07__aid-on_letter_p10.pdf"},
-            {"opt":"aid-off","label":"Visual Aid OFF (Practice)","file":"duration/duration_lv07__aid-off_letter_p10.pdf"}
+            {
+              "opt": "aid-on",
+              "label": "Visual Aid ON",
+              "file": "duration/duration_lv07__aid-on_letter_p10.pdf"
+            },
+            {
+              "opt": "aid-off",
+              "label": "Visual Aid OFF (Practice)",
+              "file": "duration/duration_lv07__aid-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 8,
           "label": "Level 8: Today PM → Tomorrow PM",
           "items": [
-            {"opt":"aid-on","label":"Visual Aid ON","file":"duration/duration_lv08__aid-on_letter_p10.pdf"},
-            {"opt":"aid-off","label":"Visual Aid OFF (Practice)","file":"duration/duration_lv08__aid-off_letter_p10.pdf"}
+            {
+              "opt": "aid-on",
+              "label": "Visual Aid ON",
+              "file": "duration/duration_lv08__aid-on_letter_p10.pdf"
+            },
+            {
+              "opt": "aid-off",
+              "label": "Visual Aid OFF (Practice)",
+              "file": "duration/duration_lv08__aid-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 9,
           "label": "Level 9: Today AM → Tomorrow PM",
           "items": [
-            {"opt":"aid-on","label":"Visual Aid ON","file":"duration/duration_lv09__aid-on_letter_p10.pdf"},
-            {"opt":"aid-off","label":"Visual Aid OFF (Practice)","file":"duration/duration_lv09__aid-off_letter_p10.pdf"}
+            {
+              "opt": "aid-on",
+              "label": "Visual Aid ON",
+              "file": "duration/duration_lv09__aid-on_letter_p10.pdf"
+            },
+            {
+              "opt": "aid-off",
+              "label": "Visual Aid OFF (Practice)",
+              "file": "duration/duration_lv09__aid-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 10,
           "label": "Level 10: Today → Day After (+2d)",
           "items": [
-            {"opt":"aid-on","label":"Visual Aid ON","file":"duration/duration_lv10__aid-on_letter_p10.pdf"},
-            {"opt":"aid-off","label":"Visual Aid OFF (Practice)","file":"duration/duration_lv10__aid-off_letter_p10.pdf"}
+            {
+              "opt": "aid-on",
+              "label": "Visual Aid ON",
+              "file": "duration/duration_lv10__aid-on_letter_p10.pdf"
+            },
+            {
+              "opt": "aid-off",
+              "label": "Visual Aid OFF (Practice)",
+              "file": "duration/duration_lv10__aid-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 11,
           "label": "Level 11: Ultimate Time Master",
           "items": [
-            {"opt":"aid-on","label":"Visual Aid ON","file":"duration/duration_lv11__aid-on_letter_p10.pdf"},
-            {"opt":"aid-off","label":"Visual Aid OFF (Practice)","file":"duration/duration_lv11__aid-off_letter_p10.pdf"}
+            {
+              "opt": "aid-on",
+              "label": "Visual Aid ON",
+              "file": "duration/duration_lv11__aid-on_letter_p10.pdf"
+            },
+            {
+              "opt": "aid-off",
+              "label": "Visual Aid OFF (Practice)",
+              "file": "duration/duration_lv11__aid-off_letter_p10.pdf"
+            }
           ]
         }
       ]
@@ -527,63 +1341,147 @@
           "level": 1,
           "label": "Level 1: Hours After & Before",
           "items": [
-            {"opt":"clk-on-carry-on","label":"Clock ON · Carry Boxes ON","file":"timeop/timeop_lv01__clk-on-carry-on_letter_p10.pdf"},
-            {"opt":"clk-on-carry-off","label":"Clock ON · Carry Boxes OFF","file":"timeop/timeop_lv01__clk-on-carry-off_letter_p10.pdf"},
-            {"opt":"clk-off-carry-on","label":"Clock OFF · Vertical Only","file":"timeop/timeop_lv01__clk-off-carry-on_letter_p10.pdf"}
+            {
+              "opt": "clk-on-carry-on",
+              "label": "Clock ON · Carry Boxes ON",
+              "file": "timeop/timeop_lv01__clk-on-carry-on_letter_p10.pdf"
+            },
+            {
+              "opt": "clk-on-carry-off",
+              "label": "Clock ON · Carry Boxes OFF",
+              "file": "timeop/timeop_lv01__clk-on-carry-off_letter_p10.pdf"
+            },
+            {
+              "opt": "clk-off-carry-on",
+              "label": "Clock OFF · Vertical Only",
+              "file": "timeop/timeop_lv01__clk-off-carry-on_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 2,
           "label": "Level 2: Hours & Minutes (No Regrouping)",
           "items": [
-            {"opt":"clk-on-carry-on","label":"Clock ON · Carry Boxes ON","file":"timeop/timeop_lv02__clk-on-carry-on_letter_p10.pdf"},
-            {"opt":"clk-on-carry-off","label":"Clock ON · Carry Boxes OFF","file":"timeop/timeop_lv02__clk-on-carry-off_letter_p10.pdf"},
-            {"opt":"clk-off-carry-on","label":"Clock OFF · Vertical Only","file":"timeop/timeop_lv02__clk-off-carry-on_letter_p10.pdf"}
+            {
+              "opt": "clk-on-carry-on",
+              "label": "Clock ON · Carry Boxes ON",
+              "file": "timeop/timeop_lv02__clk-on-carry-on_letter_p10.pdf"
+            },
+            {
+              "opt": "clk-on-carry-off",
+              "label": "Clock ON · Carry Boxes OFF",
+              "file": "timeop/timeop_lv02__clk-on-carry-off_letter_p10.pdf"
+            },
+            {
+              "opt": "clk-off-carry-on",
+              "label": "Clock OFF · Vertical Only",
+              "file": "timeop/timeop_lv02__clk-off-carry-on_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 3,
           "label": "Level 3: Hours & Minutes (With Regrouping)",
           "items": [
-            {"opt":"clk-on-carry-on","label":"Clock ON · Carry Boxes ON","file":"timeop/timeop_lv03__clk-on-carry-on_letter_p10.pdf"},
-            {"opt":"clk-on-carry-off","label":"Clock ON · Carry Boxes OFF","file":"timeop/timeop_lv03__clk-on-carry-off_letter_p10.pdf"},
-            {"opt":"clk-off-carry-on","label":"Clock OFF · Vertical Only","file":"timeop/timeop_lv03__clk-off-carry-on_letter_p10.pdf"}
+            {
+              "opt": "clk-on-carry-on",
+              "label": "Clock ON · Carry Boxes ON",
+              "file": "timeop/timeop_lv03__clk-on-carry-on_letter_p10.pdf"
+            },
+            {
+              "opt": "clk-on-carry-off",
+              "label": "Clock ON · Carry Boxes OFF",
+              "file": "timeop/timeop_lv03__clk-on-carry-off_letter_p10.pdf"
+            },
+            {
+              "opt": "clk-off-carry-on",
+              "label": "Clock OFF · Vertical Only",
+              "file": "timeop/timeop_lv03__clk-off-carry-on_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 4,
           "label": "Level 4: Time Math (AM / PM Changes)",
           "items": [
-            {"opt":"clk-on-carry-on","label":"Clock ON · Carry Boxes ON","file":"timeop/timeop_lv04__clk-on-carry-on_letter_p10.pdf"},
-            {"opt":"clk-on-carry-off","label":"Clock ON · Carry Boxes OFF","file":"timeop/timeop_lv04__clk-on-carry-off_letter_p10.pdf"},
-            {"opt":"clk-off-carry-on","label":"Clock OFF · Vertical Only","file":"timeop/timeop_lv04__clk-off-carry-on_letter_p10.pdf"}
+            {
+              "opt": "clk-on-carry-on",
+              "label": "Clock ON · Carry Boxes ON",
+              "file": "timeop/timeop_lv04__clk-on-carry-on_letter_p10.pdf"
+            },
+            {
+              "opt": "clk-on-carry-off",
+              "label": "Clock ON · Carry Boxes OFF",
+              "file": "timeop/timeop_lv04__clk-on-carry-off_letter_p10.pdf"
+            },
+            {
+              "opt": "clk-off-carry-on",
+              "label": "Clock OFF · Vertical Only",
+              "file": "timeop/timeop_lv04__clk-off-carry-on_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 5,
           "label": "Level 5: Time Math (Midnight Crossing)",
           "items": [
-            {"opt":"clk-on-carry-on","label":"Clock ON · Carry Boxes ON","file":"timeop/timeop_lv05__clk-on-carry-on_letter_p10.pdf"},
-            {"opt":"clk-on-carry-off","label":"Clock ON · Carry Boxes OFF","file":"timeop/timeop_lv05__clk-on-carry-off_letter_p10.pdf"},
-            {"opt":"clk-off-carry-on","label":"Clock OFF · Vertical Only","file":"timeop/timeop_lv05__clk-off-carry-on_letter_p10.pdf"}
+            {
+              "opt": "clk-on-carry-on",
+              "label": "Clock ON · Carry Boxes ON",
+              "file": "timeop/timeop_lv05__clk-on-carry-on_letter_p10.pdf"
+            },
+            {
+              "opt": "clk-on-carry-off",
+              "label": "Clock ON · Carry Boxes OFF",
+              "file": "timeop/timeop_lv05__clk-on-carry-off_letter_p10.pdf"
+            },
+            {
+              "opt": "clk-off-carry-on",
+              "label": "Clock OFF · Vertical Only",
+              "file": "timeop/timeop_lv05__clk-off-carry-on_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 6,
           "label": "Level 6: Time Math (Crossing Days)",
           "items": [
-            {"opt":"clk-on-carry-on","label":"Clock ON · Carry Boxes ON","file":"timeop/timeop_lv06__clk-on-carry-on_letter_p10.pdf"},
-            {"opt":"clk-on-carry-off","label":"Clock ON · Carry Boxes OFF","file":"timeop/timeop_lv06__clk-on-carry-off_letter_p10.pdf"},
-            {"opt":"clk-off-carry-on","label":"Clock OFF · Vertical Only","file":"timeop/timeop_lv06__clk-off-carry-on_letter_p10.pdf"}
+            {
+              "opt": "clk-on-carry-on",
+              "label": "Clock ON · Carry Boxes ON",
+              "file": "timeop/timeop_lv06__clk-on-carry-on_letter_p10.pdf"
+            },
+            {
+              "opt": "clk-on-carry-off",
+              "label": "Clock ON · Carry Boxes OFF",
+              "file": "timeop/timeop_lv06__clk-on-carry-off_letter_p10.pdf"
+            },
+            {
+              "opt": "clk-off-carry-on",
+              "label": "Clock OFF · Vertical Only",
+              "file": "timeop/timeop_lv06__clk-off-carry-on_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 7,
           "label": "Level 7: Time Math Master",
           "items": [
-            {"opt":"clk-on-carry-on","label":"Clock ON · Carry Boxes ON","file":"timeop/timeop_lv07__clk-on-carry-on_letter_p10.pdf"},
-            {"opt":"clk-on-carry-off","label":"Clock ON · Carry Boxes OFF","file":"timeop/timeop_lv07__clk-on-carry-off_letter_p10.pdf"},
-            {"opt":"clk-off-carry-on","label":"Clock OFF · Vertical Only","file":"timeop/timeop_lv07__clk-off-carry-on_letter_p10.pdf"}
+            {
+              "opt": "clk-on-carry-on",
+              "label": "Clock ON · Carry Boxes ON",
+              "file": "timeop/timeop_lv07__clk-on-carry-on_letter_p10.pdf"
+            },
+            {
+              "opt": "clk-on-carry-off",
+              "label": "Clock ON · Carry Boxes OFF",
+              "file": "timeop/timeop_lv07__clk-on-carry-off_letter_p10.pdf"
+            },
+            {
+              "opt": "clk-off-carry-on",
+              "label": "Clock OFF · Vertical Only",
+              "file": "timeop/timeop_lv07__clk-off-carry-on_letter_p10.pdf"
+            }
           ]
         }
       ]
@@ -597,48 +1495,96 @@
           "level": 1,
           "label": "Period Calculation Worksheet - Lv.1 Same Month (Within 1 Week)",
           "items": [
-            {"opt":"cal-on","label":"Mini Calendar ON","file":"cal-period/cal-period_lv01__cal-on_letter_p10.pdf"},
-            {"opt":"cal-off","label":"Mini Calendar OFF (Practice)","file":"cal-period/cal-period_lv01__cal-off_letter_p10.pdf"}
+            {
+              "opt": "cal-on",
+              "label": "Mini Calendar ON",
+              "file": "cal-period/cal-period_lv01__cal-on_letter_p10.pdf"
+            },
+            {
+              "opt": "cal-off",
+              "label": "Mini Calendar OFF (Practice)",
+              "file": "cal-period/cal-period_lv01__cal-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 2,
           "label": "Period Calculation Worksheet - Lv.2 Same Month (Over 1 Week)",
           "items": [
-            {"opt":"cal-on","label":"Mini Calendar ON","file":"cal-period/cal-period_lv02__cal-on_letter_p10.pdf"},
-            {"opt":"cal-off","label":"Mini Calendar OFF (Practice)","file":"cal-period/cal-period_lv02__cal-off_letter_p10.pdf"}
+            {
+              "opt": "cal-on",
+              "label": "Mini Calendar ON",
+              "file": "cal-period/cal-period_lv02__cal-on_letter_p10.pdf"
+            },
+            {
+              "opt": "cal-off",
+              "label": "Mini Calendar OFF (Practice)",
+              "file": "cal-period/cal-period_lv02__cal-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 3,
           "label": "Period Calculation Worksheet - Lv.3 Same Month (To Month End)",
           "items": [
-            {"opt":"cal-on","label":"Mini Calendar ON","file":"cal-period/cal-period_lv03__cal-on_letter_p10.pdf"},
-            {"opt":"cal-off","label":"Mini Calendar OFF (Practice)","file":"cal-period/cal-period_lv03__cal-off_letter_p10.pdf"}
+            {
+              "opt": "cal-on",
+              "label": "Mini Calendar ON",
+              "file": "cal-period/cal-period_lv03__cal-on_letter_p10.pdf"
+            },
+            {
+              "opt": "cal-off",
+              "label": "Mini Calendar OFF (Practice)",
+              "file": "cal-period/cal-period_lv03__cal-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 4,
           "label": "Period Calculation Worksheet - Lv.4 Across Next Month",
           "items": [
-            {"opt":"cal-on","label":"Mini Calendar ON","file":"cal-period/cal-period_lv04__cal-on_letter_p10.pdf"},
-            {"opt":"cal-off","label":"Mini Calendar OFF (Practice)","file":"cal-period/cal-period_lv04__cal-off_letter_p10.pdf"}
+            {
+              "opt": "cal-on",
+              "label": "Mini Calendar ON",
+              "file": "cal-period/cal-period_lv04__cal-on_letter_p10.pdf"
+            },
+            {
+              "opt": "cal-off",
+              "label": "Mini Calendar OFF (Practice)",
+              "file": "cal-period/cal-period_lv04__cal-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 5,
           "label": "Period Calculation Worksheet - Lv.5 Across Two Months",
           "items": [
-            {"opt":"cal-on","label":"Mini Calendar ON","file":"cal-period/cal-period_lv05__cal-on_letter_p10.pdf"},
-            {"opt":"cal-off","label":"Mini Calendar OFF (Practice)","file":"cal-period/cal-period_lv05__cal-off_letter_p10.pdf"}
+            {
+              "opt": "cal-on",
+              "label": "Mini Calendar ON",
+              "file": "cal-period/cal-period_lv05__cal-on_letter_p10.pdf"
+            },
+            {
+              "opt": "cal-off",
+              "label": "Mini Calendar OFF (Practice)",
+              "file": "cal-period/cal-period_lv05__cal-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 6,
           "label": "Period Calculation Worksheet - Lv.6 Period Master",
           "items": [
-            {"opt":"cal-on","label":"Mini Calendar ON","file":"cal-period/cal-period_lv06__cal-on_letter_p10.pdf"},
-            {"opt":"cal-off","label":"Mini Calendar OFF (Practice)","file":"cal-period/cal-period_lv06__cal-off_letter_p10.pdf"}
+            {
+              "opt": "cal-on",
+              "label": "Mini Calendar ON",
+              "file": "cal-period/cal-period_lv06__cal-on_letter_p10.pdf"
+            },
+            {
+              "opt": "cal-off",
+              "label": "Mini Calendar OFF (Practice)",
+              "file": "cal-period/cal-period_lv06__cal-off_letter_p10.pdf"
+            }
           ]
         }
       ]
@@ -652,40 +1598,80 @@
           "level": 1,
           "label": "Date Calculation Worksheet - Lv.1 Same Month (±1–6 Days)",
           "items": [
-            {"opt":"cal-on","label":"Mini Calendar ON","file":"cal-datecalc/cal-datecalc_lv01__cal-on_letter_p10.pdf"},
-            {"opt":"cal-off","label":"Mini Calendar OFF (Practice)","file":"cal-datecalc/cal-datecalc_lv01__cal-off_letter_p10.pdf"}
+            {
+              "opt": "cal-on",
+              "label": "Mini Calendar ON",
+              "file": "cal-datecalc/cal-datecalc_lv01__cal-on_letter_p10.pdf"
+            },
+            {
+              "opt": "cal-off",
+              "label": "Mini Calendar OFF (Practice)",
+              "file": "cal-datecalc/cal-datecalc_lv01__cal-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 2,
           "label": "Date Calculation Worksheet - Lv.2 Same Month (±7+ Days)",
           "items": [
-            {"opt":"cal-on","label":"Mini Calendar ON","file":"cal-datecalc/cal-datecalc_lv02__cal-on_letter_p10.pdf"},
-            {"opt":"cal-off","label":"Mini Calendar OFF (Practice)","file":"cal-datecalc/cal-datecalc_lv02__cal-off_letter_p10.pdf"}
+            {
+              "opt": "cal-on",
+              "label": "Mini Calendar ON",
+              "file": "cal-datecalc/cal-datecalc_lv02__cal-on_letter_p10.pdf"
+            },
+            {
+              "opt": "cal-off",
+              "label": "Mini Calendar OFF (Practice)",
+              "file": "cal-datecalc/cal-datecalc_lv02__cal-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 3,
           "label": "Date Calculation Worksheet - Lv.3 Adjacent Month",
           "items": [
-            {"opt":"cal-on","label":"Mini Calendar ON","file":"cal-datecalc/cal-datecalc_lv03__cal-on_letter_p10.pdf"},
-            {"opt":"cal-off","label":"Mini Calendar OFF (Practice)","file":"cal-datecalc/cal-datecalc_lv03__cal-off_letter_p10.pdf"}
+            {
+              "opt": "cal-on",
+              "label": "Mini Calendar ON",
+              "file": "cal-datecalc/cal-datecalc_lv03__cal-on_letter_p10.pdf"
+            },
+            {
+              "opt": "cal-off",
+              "label": "Mini Calendar OFF (Practice)",
+              "file": "cal-datecalc/cal-datecalc_lv03__cal-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 4,
           "label": "Date Calculation Worksheet - Lv.4 Across Two Months",
           "items": [
-            {"opt":"cal-on","label":"Mini Calendar ON","file":"cal-datecalc/cal-datecalc_lv04__cal-on_letter_p10.pdf"},
-            {"opt":"cal-off","label":"Mini Calendar OFF (Practice)","file":"cal-datecalc/cal-datecalc_lv04__cal-off_letter_p10.pdf"}
+            {
+              "opt": "cal-on",
+              "label": "Mini Calendar ON",
+              "file": "cal-datecalc/cal-datecalc_lv04__cal-on_letter_p10.pdf"
+            },
+            {
+              "opt": "cal-off",
+              "label": "Mini Calendar OFF (Practice)",
+              "file": "cal-datecalc/cal-datecalc_lv04__cal-off_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 5,
           "label": "Date Calculation Worksheet - Lv.5 Date Calc Master",
           "items": [
-            {"opt":"cal-on","label":"Mini Calendar ON","file":"cal-datecalc/cal-datecalc_lv05__cal-on_letter_p10.pdf"},
-            {"opt":"cal-off","label":"Mini Calendar OFF (Practice)","file":"cal-datecalc/cal-datecalc_lv05__cal-off_letter_p10.pdf"}
+            {
+              "opt": "cal-on",
+              "label": "Mini Calendar ON",
+              "file": "cal-datecalc/cal-datecalc_lv05__cal-on_letter_p10.pdf"
+            },
+            {
+              "opt": "cal-off",
+              "label": "Mini Calendar OFF (Practice)",
+              "file": "cal-datecalc/cal-datecalc_lv05__cal-off_letter_p10.pdf"
+            }
           ]
         }
       ]
@@ -699,28 +1685,337 @@
           "level": 1,
           "label": "Date Finder Worksheet - Lv.1 Same Month (Within 6 Days)",
           "items": [
-            {"opt":"default","label":"Standard Calendar Sheet","file":"cal-datefind/cal-datefind_lv01__default_letter_p10.pdf"}
+            {
+              "opt": "default",
+              "label": "Standard Calendar Sheet",
+              "file": "cal-datefind/cal-datefind_lv01__default_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 2,
           "label": "Date Finder Worksheet - Lv.2 Same Month (7+ Day Jumps)",
           "items": [
-            {"opt":"default","label":"Standard Calendar Sheet","file":"cal-datefind/cal-datefind_lv02__default_letter_p10.pdf"}
+            {
+              "opt": "default",
+              "label": "Standard Calendar Sheet",
+              "file": "cal-datefind/cal-datefind_lv02__default_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 3,
           "label": "Date Finder Worksheet - Lv.3 Adjacent Month",
           "items": [
-            {"opt":"default","label":"Standard Calendar Sheet","file":"cal-datefind/cal-datefind_lv03__default_letter_p10.pdf"}
+            {
+              "opt": "default",
+              "label": "Standard Calendar Sheet",
+              "file": "cal-datefind/cal-datefind_lv03__default_letter_p10.pdf"
+            }
           ]
         },
         {
           "level": 4,
           "label": "Date Finder Worksheet - Lv.4 Date Finder Master",
           "items": [
-            {"opt":"default","label":"Standard Calendar Sheet","file":"cal-datefind/cal-datefind_lv04__default_letter_p10.pdf"}
+            {
+              "opt": "default",
+              "label": "Standard Calendar Sheet",
+              "file": "cal-datefind/cal-datefind_lv04__default_letter_p10.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cubes",
+      "category": "geometry",
+      "label": "Stacking Cubes",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Cube Counting · 1-Layer Quick Count",
+          "items": [
+            {
+              "opt": "floor-on",
+              "label": "Answer Key Floor Map ON",
+              "file": "cubes/cubes_lv01__floor-on_letter_p10.pdf"
+            },
+            {
+              "opt": "floor-off",
+              "label": "Answer Key Floor Map OFF",
+              "file": "cubes/cubes_lv01__floor-off_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "label": "Cube Counting · 2-Layer Visible Cubes",
+          "items": [
+            {
+              "opt": "floor-on",
+              "label": "Answer Key Floor Map ON",
+              "file": "cubes/cubes_lv02__floor-on_letter_p10.pdf"
+            },
+            {
+              "opt": "floor-off",
+              "label": "Answer Key Floor Map OFF",
+              "file": "cubes/cubes_lv02__floor-off_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "label": "Cube Counting · 2-Layer Hidden Base",
+          "items": [
+            {
+              "opt": "floor-on",
+              "label": "Answer Key Floor Map ON",
+              "file": "cubes/cubes_lv03__floor-on_letter_p10.pdf"
+            },
+            {
+              "opt": "floor-off",
+              "label": "Answer Key Floor Map OFF",
+              "file": "cubes/cubes_lv03__floor-off_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "label": "Cube Counting · 3-Layer Towers & Stairs",
+          "items": [
+            {
+              "opt": "floor-on",
+              "label": "Answer Key Floor Map ON",
+              "file": "cubes/cubes_lv04__floor-on_letter_p10.pdf"
+            },
+            {
+              "opt": "floor-off",
+              "label": "Answer Key Floor Map OFF",
+              "file": "cubes/cubes_lv04__floor-off_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "label": "Cube Counting · 3D Cube Master Mix",
+          "items": [
+            {
+              "opt": "floor-on",
+              "label": "Answer Key Floor Map ON",
+              "file": "cubes/cubes_lv05__floor-on_letter_p10.pdf"
+            },
+            {
+              "opt": "floor-off",
+              "label": "Answer Key Floor Map OFF",
+              "file": "cubes/cubes_lv05__floor-off_letter_p10.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "triview",
+      "category": "geometry",
+      "label": "Tri-View Cubes",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Tri-View Cubes · 2-Layer Combo Intro",
+          "items": [
+            {
+              "opt": "map-on",
+              "label": "Answer Key Solved Grid ON",
+              "file": "triview/triview_lv01__map-on_letter_p10.pdf"
+            },
+            {
+              "opt": "map-off",
+              "label": "Answer Key Solved Grid OFF",
+              "file": "triview/triview_lv01__map-off_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "label": "Tri-View Cubes · 2-Layer Peak Finder",
+          "items": [
+            {
+              "opt": "map-on",
+              "label": "Answer Key Solved Grid ON",
+              "file": "triview/triview_lv02__map-on_letter_p10.pdf"
+            },
+            {
+              "opt": "map-off",
+              "label": "Answer Key Solved Grid OFF",
+              "file": "triview/triview_lv02__map-off_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "label": "Tri-View Cubes · 2-Layer Cross Deduction",
+          "items": [
+            {
+              "opt": "map-on",
+              "label": "Answer Key Solved Grid ON",
+              "file": "triview/triview_lv03__map-on_letter_p10.pdf"
+            },
+            {
+              "opt": "map-off",
+              "label": "Answer Key Solved Grid OFF",
+              "file": "triview/triview_lv03__map-off_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "label": "Tri-View Cubes · 3-Layer Spatial Logic",
+          "items": [
+            {
+              "opt": "map-on",
+              "label": "Answer Key Solved Grid ON",
+              "file": "triview/triview_lv04__map-on_letter_p10.pdf"
+            },
+            {
+              "opt": "map-off",
+              "label": "Answer Key Solved Grid OFF",
+              "file": "triview/triview_lv04__map-off_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "label": "Tri-View Cubes · 4×4 Extended Tri-View",
+          "items": [
+            {
+              "opt": "map-on",
+              "label": "Answer Key Solved Grid ON",
+              "file": "triview/triview_lv05__map-on_letter_p10.pdf"
+            },
+            {
+              "opt": "map-off",
+              "label": "Answer Key Solved Grid OFF",
+              "file": "triview/triview_lv05__map-off_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "label": "Tri-View Cubes · Tri-View Master Mix",
+          "items": [
+            {
+              "opt": "map-on",
+              "label": "Answer Key Solved Grid ON",
+              "file": "triview/triview_lv06__map-on_letter_p10.pdf"
+            },
+            {
+              "opt": "map-off",
+              "label": "Answer Key Solved Grid OFF",
+              "file": "triview/triview_lv06__map-off_letter_p10.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shapecount",
+      "category": "geometry",
+      "label": "Shape Counting",
+      "levels": [
+        {
+          "level": 1,
+          "label": "Shape Counting · Basic Squares & Triangles",
+          "items": [
+            {
+              "opt": "guide-on",
+              "label": "Answer Key Breakdown ON",
+              "file": "shapecount/shapecount_lv01__guide-on_letter_p10.pdf"
+            },
+            {
+              "opt": "guide-off",
+              "label": "Answer Key Breakdown OFF",
+              "file": "shapecount/shapecount_lv01__guide-off_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "label": "Shape Counting · Grids & 3-Row Pyramids",
+          "items": [
+            {
+              "opt": "guide-on",
+              "label": "Answer Key Breakdown ON",
+              "file": "shapecount/shapecount_lv02__guide-on_letter_p10.pdf"
+            },
+            {
+              "opt": "guide-off",
+              "label": "Answer Key Breakdown OFF",
+              "file": "shapecount/shapecount_lv02__guide-off_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "label": "Shape Counting · Overlapping & Diagonal Cuts",
+          "items": [
+            {
+              "opt": "guide-on",
+              "label": "Answer Key Breakdown ON",
+              "file": "shapecount/shapecount_lv03__guide-on_letter_p10.pdf"
+            },
+            {
+              "opt": "guide-off",
+              "label": "Answer Key Breakdown OFF",
+              "file": "shapecount/shapecount_lv03__guide-off_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "label": "Shape Counting · Holey Grids, Rhombuses & Trapezoids",
+          "items": [
+            {
+              "opt": "guide-on",
+              "label": "Answer Key Breakdown ON",
+              "file": "shapecount/shapecount_lv04__guide-on_letter_p10.pdf"
+            },
+            {
+              "opt": "guide-off",
+              "label": "Answer Key Breakdown OFF",
+              "file": "shapecount/shapecount_lv04__guide-off_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 5,
+          "label": "Shape Counting · Tilted Squares & Star Polygons",
+          "items": [
+            {
+              "opt": "guide-on",
+              "label": "Answer Key Breakdown ON",
+              "file": "shapecount/shapecount_lv05__guide-on_letter_p10.pdf"
+            },
+            {
+              "opt": "guide-off",
+              "label": "Answer Key Breakdown OFF",
+              "file": "shapecount/shapecount_lv05__guide-off_letter_p10.pdf"
+            }
+          ]
+        },
+        {
+          "level": 6,
+          "label": "Shape Counting · Shape Counting Master",
+          "items": [
+            {
+              "opt": "guide-on",
+              "label": "Answer Key Breakdown ON",
+              "file": "shapecount/shapecount_lv06__guide-on_letter_p10.pdf"
+            },
+            {
+              "opt": "guide-off",
+              "label": "Answer Key Breakdown OFF",
+              "file": "shapecount/shapecount_lv06__guide-off_letter_p10.pdf"
+            }
           ]
         }
       ]

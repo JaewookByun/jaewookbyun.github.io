@@ -425,8 +425,17 @@
             dotEl.setAttribute('aria-selected', isActive ? 'true' : 'false');
         });
 
+        const dotsWrap = document.getElementById('shorts-carousel-dots');
+        const activeDot = shortsDotEls[currentShortsIdx];
+        if (dotsWrap && activeDot && dotsWrap.scrollWidth > dotsWrap.clientWidth) {
+            const targetLeft = activeDot.offsetLeft - (dotsWrap.clientWidth / 2) + (activeDot.offsetWidth / 2);
+            dotsWrap.scrollTo({ left: Math.max(0, targetLeft), behavior: 'smooth' });
+        }
+
         const currentItem = activeShortsList[currentShortsIdx];
-        if (activeLabelEl) activeLabelEl.textContent = currentItem.label;
+        if (activeLabelEl) {
+            activeLabelEl.textContent = `[${currentShortsIdx + 1}/${total}] ${currentItem.label}`;
+        }
         if (ytExternalEl) ytExternalEl.href = currentItem.url;
     }
 

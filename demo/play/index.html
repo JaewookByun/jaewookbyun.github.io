@@ -16,7 +16,7 @@
     <meta name="theme-color" content="#FFF5F0">
 
     <title>MathCoco Play — 14 Free Interactive Math Quizzes & Live Global Ranking | ChronoLab</title>
-    <meta name="description" content="Play 14 free math quizzes in your browser with zero install or login! 81-card Times Tables, 4 Operations, 6 Clock & Calendar challenges, Shape Counting, 3D Stacking Cubes & Tri-View with AI handwriting and live rankings.">
+    <meta name="description" content="Play 14 free math quizzes in your browser with zero install or login! 81-card Times Tables, 4 Operations, 6 Clock & Calendar challenges, Shape Counting, 3D Stacking Cubes & Tri-View with handwriting and live rankings.">
     <meta name="keywords" content="MathCoco, ChronoLab, shape counting quiz, stacking cubes 3D, multiplication flashcards, times tables game, clock quiz, live math leaderboard, free kids math web app">
     <meta name="author" content="ChronoLab">
 
@@ -32,7 +32,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.chronolaboratory.com/demo/play/">
     <meta property="og:title" content="MathCoco Play — 14 Free Math Quizzes & Live Global Ranking">
-    <meta property="og:description" content="Zero install or login! Try 14 interactive Arithmetic, Time, and 3D Geometry quizzes with AI handwriting and live global rankings.">
+    <meta property="og:description" content="Zero install or login! Try 14 interactive Arithmetic, Time, and 3D Geometry quizzes with handwriting and live global rankings.">
     <meta property="og:image" content="https://www.chronolaboratory.com/mathcoco/hero_v2_en.jpg">
     <meta property="og:locale" content="en_US">
     <meta property="og:site_name" content="ChronoLab">
@@ -41,7 +41,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://www.chronolaboratory.com/demo/play/">
     <meta name="twitter:title" content="MathCoco Play — 14 Free Math Quizzes & Live Global Ranking">
-    <meta name="twitter:description" content="Zero install or login! Try 14 interactive Arithmetic, Time, and 3D Geometry quizzes with AI handwriting and live global rankings.">
+    <meta name="twitter:description" content="Zero install or login! Try 14 interactive Arithmetic, Time, and 3D Geometry quizzes with handwriting and live global rankings.">
     <meta name="twitter:image" content="https://www.chronolaboratory.com/mathcoco/hero_v2_en.jpg">
 
     <link rel="icon" href="../../mathcoco/icon-192.png" type="image/png">
@@ -59,7 +59,7 @@
   "browserRequirements": "Requires WebAssembly and JavaScript",
   "isAccessibleForFree": true,
   "inLanguage": "en",
-  "description": "Play 14 free math quizzes in your browser with zero install or login! 81-card Times Tables, 4 Operations, 6 Clock & Calendar challenges, Shape Counting, 3D Stacking Cubes & Tri-View with AI handwriting and live rankings.",
+  "description": "Play 14 free math quizzes in your browser with zero install or login! 81-card Times Tables, 4 Operations, 6 Clock & Calendar challenges, Shape Counting, 3D Stacking Cubes & Tri-View with handwriting and live rankings.",
   "image": "https://www.chronolaboratory.com/mathcoco/hero_v2_en.jpg",
   "author": {
     "@type": "Organization",
@@ -74,15 +74,62 @@
 }
     </script>
 
-    <link rel="stylesheet" href="styles.css?v=8e325431">
+    <link rel="stylesheet" href="styles.css?v=20261222">
 </head>
 <body>
 <div id="loading-overlay" aria-live="polite">
     <div class="loader-card">
-        <div class="loader-spinner"></div>
-        <div class="loader-title" id="loader-title">MathCoco</div>
-        <div class="loader-sub" id="loader-sub">Loading MathCoco Play (14 Free Quizzes)...</div>
+        <div class="loader-brand-row">
+            <img class="loader-icon" src="../../mathcoco/icon-192.png" alt="MathCoco" width="52" height="52">
+            <div class="loader-brand-text">
+                <div class="loader-title" id="loader-title">MathCoco Play</div>
+                <div class="loader-tagline">14 Free Interactive Math Quizzes</div>
+            </div>
+        </div>
+        <div class="loader-chips">
+            <span class="loader-chip">5 Arithmetic</span>
+            <span class="loader-chip">6 Clock & Calendar</span>
+            <span class="loader-chip">3 Geometry 3D</span>
+        </div>
+        <div class="loader-progress-wrap">
+            <div class="loader-progress-track"><div class="loader-progress-fill" id="loader-progress-fill"></div></div>
+            <div class="loader-status-row">
+                <div class="loader-spinner"></div>
+                <div class="loader-sub" id="loader-sub">Preparing interactive quiz engine...</div>
+            </div>
+        </div>
+        <div class="loader-divider"></div>
+        <div class="loader-store-hint">Want instant offline play + 24 full units? Get the app:</div>
+        <div class="loader-store-row">
+            <a class="loader-store-btn loader-store-ios" href="https://apps.apple.com/us/app/id6806621843" target="_blank" rel="noopener noreferrer"> App Store</a>
+            <a class="loader-store-btn loader-store-android" href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer">▶ Google Play</a>
+        </div>
+        <a class="loader-home-link" href="../../index.html">Explore MathCoco 2.3 Homepage →</a>
     </div>
+</div>
+<script>
+(() => {
+    const fill = document.getElementById("loader-progress-fill");
+    const sub = document.getElementById("loader-sub");
+    const overlay = document.getElementById("loading-overlay");
+    if (!fill) return;
+    let pct = 16;
+    const t = setInterval(() => {
+        if (!overlay || overlay.classList.contains("hidden")) { clearInterval(t); return; }
+        pct = pct < 65 ? pct + 7 : (pct < 88 ? pct + 3 : Math.min(95, pct + 1));
+        fill.style.width = pct + "%";
+        if (pct >= 88 && sub && !sub.dataset.almostDone) {
+            sub.dataset.almostDone = "1";
+            const lang = (document.documentElement.lang || "").toLowerCase();
+            if (lang.startsWith("ko")) sub.textContent = "거의 완료되었습니다! 곧 시작합니다...";
+            else if (lang.startsWith("ja")) sub.textContent = "まもなく準備が完了します...";
+            else if (lang.includes("tw") || lang.includes("hant")) sub.textContent = "即將載入完成，請稍候...";
+            else if (lang.startsWith("zh")) sub.textContent = "即将加载完成，请稍候...";
+            else sub.textContent = "Almost ready — starting quiz...";
+        }
+    }, 450);
+})();
+</script>
 </div>
 <script>
 (() => {

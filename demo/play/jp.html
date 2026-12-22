@@ -16,7 +16,7 @@
     <meta name="theme-color" content="#FFF5F0">
 
     <title>マスココ プレイ · 14種の無料算数クイズ & 世界リアルタイムランキング | ChronoLab</title>
-    <meta name="description" content="インストール・ログイン不要で今すぐ遊べる14種の算数クイズ！図形かぞえ・3D積み木・三面図、九九81スピードラン・四則計算、時計・カレンダーまでAI手書きで解いて世界ランキングに挑戦しよう。">
+    <meta name="description" content="インストール・ログイン不要で今すぐ遊べる14種の算数クイズ！図形かぞえ・3D積み木・三面図、九九81スピードラン・四則計算、時計・カレンダーまで手書きで解いて世界ランキングに挑戦しよう。">
     <meta name="keywords" content="マスココ, MathCoco, 図形かぞえ, 積み木クイズ, 三面図, 九九フラッシュカード, 算数ゲーム, 時計クイズ, オンラインランキング, 無料算数練習, ChronoLab">
     <meta name="author" content="ChronoLab">
 
@@ -59,7 +59,7 @@
   "browserRequirements": "Requires WebAssembly and JavaScript",
   "isAccessibleForFree": true,
   "inLanguage": "ja",
-  "description": "インストール・ログイン不要で今すぐ遊べる14種の算数クイズ！図形かぞえ・3D積み木・三面図、九九81スピードラン・四則計算、時計・カレンダーまでAI手書きで解いて世界ランキングに挑戦しよう。",
+  "description": "インストール・ログイン不要で今すぐ遊べる14種の算数クイズ！図形かぞえ・3D積み木・三面図、九九81スピードラン・四則計算、時計・カレンダーまで手書きで解いて世界ランキングに挑戦しよう。",
   "image": "https://www.chronolaboratory.com/mathcoco/hero_v2_jp.jpg",
   "author": {
     "@type": "Organization",
@@ -74,15 +74,62 @@
 }
     </script>
 
-    <link rel="stylesheet" href="styles.css?v=8e325431">
+    <link rel="stylesheet" href="styles.css?v=20261222">
 </head>
 <body>
 <div id="loading-overlay" aria-live="polite">
     <div class="loader-card">
-        <div class="loader-spinner"></div>
-        <div class="loader-title" id="loader-title">マスココ</div>
-        <div class="loader-sub" id="loader-sub">マスココ 無料クイズ体験（全14種）じゅんびちゅう...</div>
+        <div class="loader-brand-row">
+            <img class="loader-icon" src="../../mathcoco/icon-192.png" alt="MathCoco" width="52" height="52">
+            <div class="loader-brand-text">
+                <div class="loader-title" id="loader-title">マスココ プレイ</div>
+                <div class="loader-tagline">全14種の無料インタラクティブ算数クイズ</div>
+            </div>
+        </div>
+        <div class="loader-chips">
+            <span class="loader-chip">四則計算 5種</span>
+            <span class="loader-chip">時計・暦 6種</span>
+            <span class="loader-chip">図形・3D 3種</span>
+        </div>
+        <div class="loader-progress-wrap">
+            <div class="loader-progress-track"><div class="loader-progress-fill" id="loader-progress-fill"></div></div>
+            <div class="loader-status-row">
+                <div class="loader-spinner"></div>
+                <div class="loader-sub" id="loader-sub">Webクイズエンジンを準備しています...</div>
+            </div>
+        </div>
+        <div class="loader-divider"></div>
+        <div class="loader-store-hint">待ち時間なし＆全24単元オフライン学習はアプリで：</div>
+        <div class="loader-store-row">
+            <a class="loader-store-btn loader-store-ios" href="https://apps.apple.com/jp/app/id6806621843" target="_blank" rel="noopener noreferrer"> App Store</a>
+            <a class="loader-store-btn loader-store-android" href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer">▶ Google Play</a>
+        </div>
+        <a class="loader-home-link" href="../../index-jp.html">マスココ 2.3 公式サイトを見る →</a>
     </div>
+</div>
+<script>
+(() => {
+    const fill = document.getElementById("loader-progress-fill");
+    const sub = document.getElementById("loader-sub");
+    const overlay = document.getElementById("loading-overlay");
+    if (!fill) return;
+    let pct = 16;
+    const t = setInterval(() => {
+        if (!overlay || overlay.classList.contains("hidden")) { clearInterval(t); return; }
+        pct = pct < 65 ? pct + 7 : (pct < 88 ? pct + 3 : Math.min(95, pct + 1));
+        fill.style.width = pct + "%";
+        if (pct >= 88 && sub && !sub.dataset.almostDone) {
+            sub.dataset.almostDone = "1";
+            const lang = (document.documentElement.lang || "").toLowerCase();
+            if (lang.startsWith("ko")) sub.textContent = "거의 완료되었습니다! 곧 시작합니다...";
+            else if (lang.startsWith("ja")) sub.textContent = "まもなく準備が完了します...";
+            else if (lang.includes("tw") || lang.includes("hant")) sub.textContent = "即將載入完成，請稍候...";
+            else if (lang.startsWith("zh")) sub.textContent = "即将加载完成，请稍候...";
+            else sub.textContent = "Almost ready — starting quiz...";
+        }
+    }, 450);
+})();
+</script>
 </div>
 <script>
 (() => {

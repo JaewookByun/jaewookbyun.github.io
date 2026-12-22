@@ -16,7 +16,7 @@
     <meta name="theme-color" content="#FFF5F0">
 
     <title>MathCoco Play · 14 款免费数学测验 & 全球实时排行榜（免安装） | ChronoLab</title>
-    <meta name="description" content="免安装、免登录即可在浏览器畅玩 14 款免费数学测验！图形计数、3D 积木与三视图、乘法口诀 81 题、四则运算、时钟与日历，支持 AI 手写识别与全球实时排行榜。">
+    <meta name="description" content="免安装、免登录即可在浏览器畅玩 14 款免费数学测验！图形计数、3D 积木与三视图、乘法口诀 81 题、四则运算、时钟与日历，支持 手写识别与全球实时排行榜。">
     <meta name="keywords" content="MathCoco, 图形计数, 3D积木, 三视图, 乘法口诀闪卡, 四则运算, 时钟测验, 小学数学网页体验, 全球实时排行, ChronoLab">
     <meta name="author" content="ChronoLab">
 
@@ -32,7 +32,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.chronolaboratory.com/demo/play/cn.html">
     <meta property="og:title" content="MathCoco Play · 14 款免费数学测验 & 全球实时排行榜">
-    <meta property="og:description" content="免安装、免登录立刻开玩！14 款四则运算、时钟日历与 3D 几何测验，支持 AI 手写并实时登上全球排行榜。">
+    <meta property="og:description" content="免安装、免登录立刻开玩！14 款四则运算、时钟日历与 3D 几何测验，支持 手写并实时登上全球排行榜。">
     <meta property="og:image" content="https://www.chronolaboratory.com/mathcoco/hero_v2_cn.jpg">
     <meta property="og:locale" content="zh_CN">
     <meta property="og:site_name" content="ChronoLab">
@@ -41,7 +41,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://www.chronolaboratory.com/demo/play/cn.html">
     <meta name="twitter:title" content="MathCoco Play · 14 款免费数学测验 & 全球实时排行榜">
-    <meta name="twitter:description" content="免安装、免登录立刻开玩！14 款四则运算、时钟日历与 3D 几何测验，支持 AI 手写并实时登上全球排行榜。">
+    <meta name="twitter:description" content="免安装、免登录立刻开玩！14 款四则运算、时钟日历与 3D 几何测验，支持 手写并实时登上全球排行榜。">
     <meta name="twitter:image" content="https://www.chronolaboratory.com/mathcoco/hero_v2_cn.jpg">
 
     <link rel="icon" href="../../mathcoco/icon-192.png" type="image/png">
@@ -59,7 +59,7 @@
   "browserRequirements": "Requires WebAssembly and JavaScript",
   "isAccessibleForFree": true,
   "inLanguage": "zh-Hans",
-  "description": "免安装、免登录即可在浏览器畅玩 14 款免费数学测验！图形计数、3D 积木与三视图、乘法口诀 81 题、四则运算、时钟与日历，支持 AI 手写识别与全球实时排行榜。",
+  "description": "免安装、免登录即可在浏览器畅玩 14 款免费数学测验！图形计数、3D 积木与三视图、乘法口诀 81 题、四则运算、时钟与日历，支持 手写识别与全球实时排行榜。",
   "image": "https://www.chronolaboratory.com/mathcoco/hero_v2_cn.jpg",
   "author": {
     "@type": "Organization",
@@ -74,15 +74,62 @@
 }
     </script>
 
-    <link rel="stylesheet" href="styles.css?v=8e325431">
+    <link rel="stylesheet" href="styles.css?v=20261222">
 </head>
 <body>
 <div id="loading-overlay" aria-live="polite">
     <div class="loader-card">
-        <div class="loader-spinner"></div>
-        <div class="loader-title" id="loader-title">MathCoco</div>
-        <div class="loader-sub" id="loader-sub">正在加载 MathCoco 免费数学挑战（14款测验）...</div>
+        <div class="loader-brand-row">
+            <img class="loader-icon" src="../../mathcoco/icon-192.png" alt="MathCoco" width="52" height="52">
+            <div class="loader-brand-text">
+                <div class="loader-title" id="loader-title">MathCoco Play</div>
+                <div class="loader-tagline">14 款免费互动数学测验</div>
+            </div>
+        </div>
+        <div class="loader-chips">
+            <span class="loader-chip">四则运算 5 款</span>
+            <span class="loader-chip">时钟・日历 6 款</span>
+            <span class="loader-chip">几何・3D 3 款</span>
+        </div>
+        <div class="loader-progress-wrap">
+            <div class="loader-progress-track"><div class="loader-progress-fill" id="loader-progress-fill"></div></div>
+            <div class="loader-status-row">
+                <div class="loader-spinner"></div>
+                <div class="loader-sub" id="loader-sub">正在加载互动测验引擎...</div>
+            </div>
+        </div>
+        <div class="loader-divider"></div>
+        <div class="loader-store-hint">免等待、离线畅玩全 24 单元？立即安装 App：</div>
+        <div class="loader-store-row">
+            <a class="loader-store-btn loader-store-ios" href="https://apps.apple.com/app/id6806621843" target="_blank" rel="noopener noreferrer"> App Store</a>
+            <a class="loader-store-btn loader-store-android" href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer">▶ Google Play</a>
+        </div>
+        <a class="loader-home-link" href="../../index-cn.html">前往 MathCoco 2.3 官方网站 →</a>
     </div>
+</div>
+<script>
+(() => {
+    const fill = document.getElementById("loader-progress-fill");
+    const sub = document.getElementById("loader-sub");
+    const overlay = document.getElementById("loading-overlay");
+    if (!fill) return;
+    let pct = 16;
+    const t = setInterval(() => {
+        if (!overlay || overlay.classList.contains("hidden")) { clearInterval(t); return; }
+        pct = pct < 65 ? pct + 7 : (pct < 88 ? pct + 3 : Math.min(95, pct + 1));
+        fill.style.width = pct + "%";
+        if (pct >= 88 && sub && !sub.dataset.almostDone) {
+            sub.dataset.almostDone = "1";
+            const lang = (document.documentElement.lang || "").toLowerCase();
+            if (lang.startsWith("ko")) sub.textContent = "거의 완료되었습니다! 곧 시작합니다...";
+            else if (lang.startsWith("ja")) sub.textContent = "まもなく準備が完了します...";
+            else if (lang.includes("tw") || lang.includes("hant")) sub.textContent = "即將載入完成，請稍候...";
+            else if (lang.startsWith("zh")) sub.textContent = "即将加载完成，请稍候...";
+            else sub.textContent = "Almost ready — starting quiz...";
+        }
+    }, 450);
+})();
+</script>
 </div>
 <script>
 (() => {

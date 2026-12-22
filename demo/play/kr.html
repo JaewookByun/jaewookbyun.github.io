@@ -16,7 +16,7 @@
     <meta name="theme-color" content="#FFF5F0">
 
     <title>매쓰고치 플레이 · 14종 무료 수학 퀴즈 & 실시간 글로벌 랭킹 (무설치) | ChronoLab</title>
-    <meta name="description" content="설치·로그인 없이 브라우저에서 바로 도전하는 매쓰고치 14종 수학 퀴즈! 도형 세기·3D 쌓기나무·삼면도, 구구단 81 스피드런·사칙연산, 시계·달력 퀴즈까지 AI 손글씨로 풀고 실시간 글로벌 랭킹을 겨뤄보세요.">
+    <meta name="description" content="설치·로그인 없이 브라우저에서 바로 도전하는 매쓰고치 14종 수학 퀴즈! 도형 세기·3D 쌓기나무·삼면도, 구구단 81 스피드런·사칙연산, 시계·달력 퀴즈까지 손글씨로 풀고 실시간 글로벌 랭킹을 겨뤄보세요.">
     <meta name="keywords" content="매쓰고치, MathCoco, 도형 세기, 삼각형 세기, 쌓기나무, 삼면도, 구구단 플래시카드, 사칙연산 게임, 시계 읽기 퀴즈, 온라인 랭킹, 무료 수학 게임, ChronoLab">
     <meta name="author" content="ChronoLab">
 
@@ -59,7 +59,7 @@
   "browserRequirements": "Requires WebAssembly and JavaScript",
   "isAccessibleForFree": true,
   "inLanguage": "ko",
-  "description": "설치·로그인 없이 브라우저에서 바로 도전하는 매쓰고치 14종 수학 퀴즈! 도형 세기·3D 쌓기나무·삼면도, 구구단 81 스피드런·사칙연산, 시계·달력 퀴즈까지 AI 손글씨로 풀고 실시간 글로벌 랭킹을 겨뤄보세요.",
+  "description": "설치·로그인 없이 브라우저에서 바로 도전하는 매쓰고치 14종 수학 퀴즈! 도형 세기·3D 쌓기나무·삼면도, 구구단 81 스피드런·사칙연산, 시계·달력 퀴즈까지 손글씨로 풀고 실시간 글로벌 랭킹을 겨뤄보세요.",
   "image": "https://www.chronolaboratory.com/mathcoco/hero_v2_kr.jpg",
   "author": {
     "@type": "Organization",
@@ -74,15 +74,62 @@
 }
     </script>
 
-    <link rel="stylesheet" href="styles.css?v=8e325431">
+    <link rel="stylesheet" href="styles.css?v=20261222">
 </head>
 <body>
 <div id="loading-overlay" aria-live="polite">
     <div class="loader-card">
-        <div class="loader-spinner"></div>
-        <div class="loader-title" id="loader-title">매쓰고치</div>
-        <div class="loader-sub" id="loader-sub">매쓰고치 무료 웹 체험 (14종 퀴즈) 불러오는 중...</div>
+        <div class="loader-brand-row">
+            <img class="loader-icon" src="../../mathcoco/icon-192.png" alt="MathCoco" width="52" height="52">
+            <div class="loader-brand-text">
+                <div class="loader-title" id="loader-title">매쓰고치 플레이</div>
+                <div class="loader-tagline">14종 무료 인터랙티브 수학 퀴즈</div>
+            </div>
+        </div>
+        <div class="loader-chips">
+            <span class="loader-chip">사칙연산 5종</span>
+            <span class="loader-chip">시계·달력 6종</span>
+            <span class="loader-chip">도형·3D 3종</span>
+        </div>
+        <div class="loader-progress-wrap">
+            <div class="loader-progress-track"><div class="loader-progress-fill" id="loader-progress-fill"></div></div>
+            <div class="loader-status-row">
+                <div class="loader-spinner"></div>
+                <div class="loader-sub" id="loader-sub">웹 퀴즈 엔진을 준비하고 있습니다...</div>
+            </div>
+        </div>
+        <div class="loader-divider"></div>
+        <div class="loader-store-hint">기다림 없이 오프라인 24개 전 단원을 바로 풀려면 앱 설치:</div>
+        <div class="loader-store-row">
+            <a class="loader-store-btn loader-store-ios" href="https://apps.apple.com/kr/app/id6806621843" target="_blank" rel="noopener noreferrer"> App Store</a>
+            <a class="loader-store-btn loader-store-android" href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer">▶ Google Play</a>
+        </div>
+        <a class="loader-home-link" href="../../index-kr.html">매쓰고치 2.3 공식 홈페이지 보기 →</a>
     </div>
+</div>
+<script>
+(() => {
+    const fill = document.getElementById("loader-progress-fill");
+    const sub = document.getElementById("loader-sub");
+    const overlay = document.getElementById("loading-overlay");
+    if (!fill) return;
+    let pct = 16;
+    const t = setInterval(() => {
+        if (!overlay || overlay.classList.contains("hidden")) { clearInterval(t); return; }
+        pct = pct < 65 ? pct + 7 : (pct < 88 ? pct + 3 : Math.min(95, pct + 1));
+        fill.style.width = pct + "%";
+        if (pct >= 88 && sub && !sub.dataset.almostDone) {
+            sub.dataset.almostDone = "1";
+            const lang = (document.documentElement.lang || "").toLowerCase();
+            if (lang.startsWith("ko")) sub.textContent = "거의 완료되었습니다! 곧 시작합니다...";
+            else if (lang.startsWith("ja")) sub.textContent = "まもなく準備が完了します...";
+            else if (lang.includes("tw") || lang.includes("hant")) sub.textContent = "即將載入完成，請稍候...";
+            else if (lang.startsWith("zh")) sub.textContent = "即将加载完成，请稍候...";
+            else sub.textContent = "Almost ready — starting quiz...";
+        }
+    }, 450);
+})();
+</script>
 </div>
 <script>
 (() => {

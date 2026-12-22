@@ -336,16 +336,24 @@ body {
 .shorts-dots {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
     background: #FFFFFF;
-    padding: 7px 14px;
+    padding: 7px 12px;
     border-radius: 50px;
     border: 1.5px solid #EDE9FE;
     box-shadow: 0 4px 12px rgba(108, 92, 231, 0.08);
+    max-width: min(340px, 66vw);
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+.shorts-dots::-webkit-scrollbar {
+    display: none;
 }
 .shorts-dot-btn {
-    width: 9px;
-    height: 9px;
+    flex: 0 0 auto;
+    width: 8px;
+    height: 8px;
     border-radius: 50%;
     border: none;
     background: #CBD5E1;
@@ -354,7 +362,7 @@ body {
     transition: all 0.25s ease;
 }
 .shorts-dot-btn.active {
-    width: 26px;
+    width: 22px;
     border-radius: 10px;
     background: var(--brand-purple);
 }
