@@ -1,130 +1,167 @@
 <!DOCTYPE html>
 <html lang="zh-Hans">
 <head>
-    <!-- Google Analytics (GA4) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-DCW9DPCM02');
-    </script>
+  <!-- Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DCW9DPCM02');
+  </script>
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#020617">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#02040A">
 
-    <title>MathCoco 3D 迷你天文台 — 1 分钟宇宙互动体验 (免安装网页试玩) | ChronoLab</title>
-    <meta name="description" content="免安装、免登录即可在浏览器体验 MathCoco 3D 迷你天文台！360° 旋转地球与月球、寻找 Coco 位置、实时月相与太阳系八大行星公转，还能一次预览卫星 HD 与哑光黏土双重风格。">
-    <meta name="keywords" content="MathCoco, ChronoLab, 3D 迷你天文台, 太阳系 3D, 月相变化, 地球自转公转, 儿童天文探索, 网页试玩, WebAssembly 3D">
-    <meta name="author" content="ChronoLab">
+  <title>MathCoco 3D 迷你天文台 — 1 分钟宇宙网页体验 (免安装) | ChronoLab</title>
+  <meta name="description" content="免安装、免登录即可在浏览器体验 MathCoco v2.3 3D 迷你天文台。360° 旋转地球与月球、真实 100% 物理大气散射、冥王星与 12 大主要卫星公转，并于 1 分钟内自动对比高清 4K 与 2K 卫星画质。正式 App 支持真实卫星影像飞行模式。">
+  <meta name="keywords" content="MathCoco, ChronoLab, 3D 迷你天文台, 太阳系 3D, 月相变化, 地球大气, 冥王星轨道, 儿童天文探索, 网页试玩, WebAssembly 3D">
+  <meta name="author" content="ChronoLab">
 
-    <link rel="canonical" href="https://www.chronolaboratory.com/demo/observatory/cn.html">
-    <link rel="alternate" hreflang="en" href="https://www.chronolaboratory.com/demo/observatory/" />
-    <link rel="alternate" hreflang="ko" href="https://www.chronolaboratory.com/demo/observatory/kr.html" />
-    <link rel="alternate" hreflang="ja" href="https://www.chronolaboratory.com/demo/observatory/jp.html" />
-    <link rel="alternate" hreflang="zh-Hant" href="https://www.chronolaboratory.com/demo/observatory/tw.html" />
-    <link rel="alternate" hreflang="zh-Hans" href="https://www.chronolaboratory.com/demo/observatory/cn.html" />
-    <link rel="alternate" hreflang="x-default" href="https://www.chronolaboratory.com/demo/observatory/" />
+  <link rel="canonical" href="https://www.chronolaboratory.com/demo/observatory/cn.html">
+  <link rel="alternate" hreflang="en" href="https://www.chronolaboratory.com/demo/observatory/" />
+  <link rel="alternate" hreflang="ko" href="https://www.chronolaboratory.com/demo/observatory/kr.html" />
+  <link rel="alternate" hreflang="ja" href="https://www.chronolaboratory.com/demo/observatory/jp.html" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://www.chronolaboratory.com/demo/observatory/tw.html" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://www.chronolaboratory.com/demo/observatory/cn.html" />
+  <link rel="alternate" hreflang="x-default" href="https://www.chronolaboratory.com/demo/observatory/" />
 
-    <!-- Open Graph (Social Sharing) -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.chronolaboratory.com/demo/observatory/cn.html">
-    <meta property="og:title" content="MathCoco 3D 迷你天文台 — 1 分钟宇宙互动体验">
-    <meta property="og:description" content="免安装免登录！在浏览器 360° 探索地球与月球、观看实时月相与太阳系运转，30 秒后自动变身哑光黏土风格。">
-    <meta property="og:image" content="https://www.chronolaboratory.com/mathcoco/hero_v2_cn.jpg">
-    <meta property="og:locale" content="zh_CN">
-    <meta property="og:site_name" content="ChronoLab">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.chronolaboratory.com/demo/observatory/cn.html">
+  <meta property="og:title" content="MathCoco 3D 迷你天文台 — 1 分钟宇宙网页体验">
+  <meta property="og:description" content="免安装免登录，在浏览器 360° 探索地球与月球、真实 100% 物理大气、冥王星与 12 大卫星，以及 4K 与 2K 卫星画质对比。">
+  <meta property="og:image" content="https://www.chronolaboratory.com/mathcoco/hero_v2_cn.jpg">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:site_name" content="ChronoLab">
 
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://www.chronolaboratory.com/demo/observatory/cn.html">
-    <meta name="twitter:title" content="MathCoco 3D 迷你天文台 — 1 分钟宇宙互动体验">
-    <meta name="twitter:description" content="免安装免登录！在浏览器 360° 探索地球与月球、观看实时月相与太阳系运转，30 秒后自动变身哑光黏土风格。">
-    <meta name="twitter:image" content="https://www.chronolaboratory.com/mathcoco/hero_v2_cn.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://www.chronolaboratory.com/demo/observatory/cn.html">
+  <meta name="twitter:title" content="MathCoco 3D 迷你天文台 — 1 分钟宇宙网页体验">
+  <meta name="twitter:description" content="免安装免登录，在浏览器 360° 探索地球与月球、真实 100% 物理大气、冥王星与 12 大卫星，以及 4K 与 2K 卫星画质对比。">
+  <meta name="twitter:image" content="https://www.chronolaboratory.com/mathcoco/hero_v2_cn.jpg">
 
-    <link rel="icon" href="../../mathcoco/icon-192.png" type="image/png">
-    <link rel="shortcut icon" href="../../favicon.ico">
-    <link rel="apple-touch-icon" href="../../mathcoco/icon-512.png">
+  <link rel="icon" href="../../mathcoco/icon-192.png" type="image/png">
+  <link rel="shortcut icon" href="../../favicon.ico">
+  <link rel="apple-touch-icon" href="../../mathcoco/icon-512.png">
 
-    <!-- Structured Data (Schema.org WebApplication) -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebApplication",
-      "name": "MathCoco 3D 迷你天文台 — 1 分钟宇宙互动体验",
-      "url": "https://www.chronolaboratory.com/demo/observatory/cn.html",
-      "applicationCategory": "EducationalApplication",
-      "operatingSystem": "Web, iOS, iPadOS, Android, macOS",
-      "browserRequirements": "Requires WebAssembly and JavaScript",
-      "isAccessibleForFree": true,
-      "inLanguage": "zh-Hans",
-      "description": "免安装、免登录即可在浏览器体验 MathCoco 3D 迷你天文台！360° 旋转地球与月球、寻找 Coco 位置、实时月相与太阳系八大行星公转，还能一次预览卫星 HD 与哑光黏土双重风格。",
-      "image": "https://www.chronolaboratory.com/mathcoco/hero_v2_cn.jpg",
-      "author": {
-            "@type": "Organization",
-            "name": "ChronoLab",
-            "url": "https://www.chronolaboratory.com/"
-      },
-      "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "CNY"
-      }
-    }
-    </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "MathCoco 3D 迷你天文台 — 1 分钟宇宙网页体验",
+  "url": "https://www.chronolaboratory.com/demo/observatory/cn.html",
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Web, iOS, iPadOS, Android, macOS",
+  "browserRequirements": "Requires WebAssembly and JavaScript",
+  "isAccessibleForFree": true,
+  "inLanguage": "zh-Hans",
+  "description": "免安装、免登录即可在浏览器体验 MathCoco v2.3 3D 迷你天文台。360° 旋转地球与月球、真实 100% 物理大气散射、冥王星与 12 大主要卫星公转，并于 1 分钟内自动对比高清 4K 与 2K 卫星画质。正式 App 支持真实卫星影像飞行模式。",
+  "image": "https://www.chronolaboratory.com/mathcoco/hero_v2_cn.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "ChronoLab",
+    "url": "https://www.chronolaboratory.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "CNY"
+  }
+}
+  </script>
 
-    <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="obs-hub.css?v=20261222-80067470">
 </head>
 <body>
-<div id="loading-overlay" aria-live="polite">
-    <div class="loader-card">
-        <div class="loader-spinner"></div>
-        <div class="loader-title" id="loader-title">MathCoco 3D 天文台</div>
-        <div class="loader-sub" id="loader-sub">正在加载 3D 迷你天文台...</div>
-    </div>
-</div>
-<script>
-(() => {
-    window.__MC_DEFAULT_LANG = "zh-cn";
-    try {
-        const params = new URLSearchParams(window.location.search || '');
-        const q = params.get('lang');
-        if (!q) return;
-        const raw = q.trim().toLowerCase().replace('_', '-');
-        let cfg = null;
-        if (raw === 'kr' || raw.startsWith('ko')) {
-            cfg = { lang: 'ko-KR', title: '매쓰코코 3D 미니 천문대 체험 · MathCoco', head: '매쓰코코 3D 천문대', sub: '3D 미니 천문대 불러오는 중...' };
-        } else if (raw === 'jp' || raw.startsWith('ja')) {
-            cfg = { lang: 'ja-JP', title: 'マスココ 3D ミニてんもんだい たいけん · MathCoco', head: 'マスココ 3D てんもんだい', sub: '3D ミニてんもんだいを じゅんびちゅう...' };
-        } else if (raw === 'tw' || raw === 'hk' || raw.startsWith('zh-tw') || raw.startsWith('zh-hk') || raw.startsWith('zh-mo') || raw.includes('hant')) {
-            cfg = { lang: 'zh-TW', title: 'MathCoco 3D 迷你天文台體驗', head: 'MathCoco 3D 天文台', sub: '正在載入 3D 迷你天文台...' };
-        } else if (raw === 'cn' || raw.startsWith('zh')) {
-            cfg = { lang: 'zh-CN', title: 'MathCoco 3D 迷你天文台体验', head: 'MathCoco 3D 天文台', sub: '正在加载 3D 迷你天文台...' };
-        } else if (raw.startsWith('en')) {
-            cfg = { lang: 'en-US', title: 'MathCoco 3D Mini Observatory Preview', head: 'MathCoco 3D Observatory', sub: 'Loading 3D Mini Observatory...' };
-        }
-        if (cfg) {
-            document.documentElement.lang = cfg.lang;
-            document.title = cfg.title;
-            const t = document.getElementById('loader-title');
-            const sub = document.getElementById('loader-sub');
-            if (t) t.textContent = cfg.head;
-            if (sub) sub.textContent = cfg.sub;
-        }
-    } catch (_) {}
-})();
-</script>
-<noscript>
-    <main style="max-width:680px;margin:48px auto;padding:24px;font-family:sans-serif;line-height:1.7;color:#e2e8f0;background:#020617;">
-        <h1>MathCoco — 3D 迷你天文台 1 分钟网页互动体验</h1>
-        <p>360° 旋转探索地球与月球、寻找地球上的 Coco、观看实时月相与太阳系八大行星公转，并预览卫星 HD 与哑光黏土风格。请开启 JavaScript 与 WebAssembly 以启动互动体验。</p>
-        <p><a href="../../index-cn.html" style="color:#7dd3fc;">前往 MathCoco 官方介绍页</a></p>
+  <canvas id="obs-bg-canvas" aria-hidden="true"></canvas>
+
+  <div class="obs-shell">
+    <header class="obs-topbar">
+      <nav class="obs-nav-links" aria-label="Navigation">
+        <a id="obs-home-link" class="obs-nav-pill" href="../../index-cn.html">MathCoco</a>
+        <a id="obs-demos-link" class="obs-nav-pill" href="../play/cn.html">Demos</a>
+      </nav>
+      <div id="obs-lang-strip" class="obs-lang-strip" role="group" aria-label="Language"></div>
+    </header>
+
+    <main class="obs-main">
+      <section class="obs-card" aria-labelledby="obs-headline">
+        <div class="obs-hero-top">
+          <span id="obs-badge" class="obs-badge">MathCoco v2.3 · 免安装 1 分钟网页预览</span>
+          <span id="obs-cache-pill" class="obs-cache-pill" aria-live="polite">
+            <span class="obs-cache-dot" aria-hidden="true"></span>
+            <span id="obs-cache-text">...</span>
+          </span>
+        </div>
+
+        <div class="obs-hero-header">
+          <img class="obs-app-icon" src="../../mathcoco/icon-192.png" alt="MathCoco" width="58" height="58">
+          <div>
+            <p id="obs-brand-title" class="obs-brand-kicker">MathCoco 3D 迷你天文台</p>
+            <h1 id="obs-headline" class="obs-headline">真实天文计算与物理大气呈现的 3D 太阳系</h1>
+          </div>
+        </div>
+
+        <p id="obs-subtitle" class="obs-subtitle">在浏览器中 360° 转动地球与月球，观察真实 100% 地球大气散射，以及冥王星与 12 大主要卫星的实时公转。</p>
+
+        <div class="obs-cta-row">
+          <button id="obs-start-btn" class="obs-start-btn" type="button">
+            <span id="obs-start-label">开始 1 分钟宇宙探索</span>
+          </button>
+          <div class="obs-progress-track" aria-hidden="true">
+            <div id="obs-progress-bar" class="obs-progress-bar"></div>
+          </div>
+        </div>
+
+        <div id="obs-tiles" class="obs-tiles"></div>
+
+        <div class="obs-note-box">
+          <h2 id="obs-note-title" class="obs-note-title"></h2>
+          <p id="obs-note-body" class="obs-note-body"></p>
+        </div>
+
+        <div class="obs-store-row">
+          <div class="obs-store-btns">
+            <a id="obs-ios-btn" class="obs-store-link ios" href="https://apps.apple.com/app/id6806621843" target="_blank" rel="noopener noreferrer">App Store</a>
+            <a id="obs-android-btn" class="obs-store-link android" href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer">Google Play</a>
+          </div>
+          <span id="obs-trial-note" class="obs-trial-note"></span>
+        </div>
+      </section>
     </main>
-</noscript>
-<div id="ComposeTarget"></div>
-<script src="../../assets/demo-store-bridge.js"></script>
-<script type="application/javascript" src="mathcoco_mul_lv1.js"></script>
+  </div>
+
+  <div id="obs-runner-overlay" class="obs-runner-overlay" role="dialog" aria-modal="true" aria-label="MathCoco 3D Mini Observatory">
+    <iframe id="obs-runner-frame" class="obs-runner-frame" title="MathCoco 3D Mini Observatory" allow="autoplay"></iframe>
+    <div id="obs-runner-veil" class="obs-runner-veil">
+      <div id="obs-veil-spinner" class="obs-spinner" aria-hidden="true"></div>
+      <p id="obs-veil-title" class="obs-veil-title"></p>
+      <p id="obs-veil-sub" class="obs-veil-sub"></p>
+      <div class="obs-veil-actions">
+        <button id="obs-veil-retry" class="obs-veil-btn primary" type="button" style="display:none;"></button>
+        <button id="obs-veil-back" class="obs-veil-btn" type="button"></button>
+      </div>
+    </div>
+  </div>
+
+  <noscript>
+    <main style="max-width:680px;margin:48px auto;padding:24px;font-family:sans-serif;line-height:1.7;color:#e2e8f0;background:#020617;">
+      <h1>MathCoco 3D 迷你天文台</h1>
+      <p>360° 旋转探索地球与月球、观察真实物理大气与冥王星及 12 大卫星公转，并体验 4K 与 2K 卫星画质对比。正式 App 支持真实卫星影像飞行模式。请开启 JavaScript 与 WebAssembly 以启动互动体验。</p>
+      <p><a href="../../index-cn.html" style="color:#7dd3fc;">前往 MathCoco 官方介绍页</a></p>
+    </main>
+  </noscript>
+
+  <script>
+    window.__MC_DEFAULT_LANG = "zh-cn";
+    window.__MC_OBS_MANIFEST_V = "20261222-80067470";
+  </script>
+  <script src="../../assets/demo-store-bridge.js"></script>
+  <script src="obs-catalog.js?v=20261222-80067470"></script>
+  <script src="obs-canvas.js?v=20261222-80067470"></script>
+  <script src="obs-preloader.js?v=20261222-80067470"></script>
+  <script src="obs-hub.js?v=20261222-80067470"></script>
 </body>
 </html>

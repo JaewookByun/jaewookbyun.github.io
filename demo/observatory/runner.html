@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>MathCoco 3D Mini Observatory Runner</title>
+  <style>
+    html, body, #ComposeTarget {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: #02040A;
+      touch-action: none;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    #loading-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #02040A;
+      transition: opacity 0.22s ease;
+    }
+    #loading-overlay.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .runner-spin {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 3px solid rgba(56, 189, 248, 0.22);
+      border-top-color: #38BDF8;
+      animation: r-spin 0.75s linear infinite;
+    }
+    @keyframes r-spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+<div id="loading-overlay"><div class="runner-spin"></div></div>
+<div id="ComposeTarget"></div>
+<script>
+(() => {
+  'use strict';
+  const params = new URLSearchParams(window.location.search || '');
+  const lang = (params.get('lang') || 'ko').trim().toLowerCase();
+  window.__MC_DEFAULT_LANG = lang;
+  document.documentElement.lang = lang;
+
+  // Forward GA4 events from WASM iframe to parent gtag
+  try {
+    if (window.parent && window.parent !== window && typeof window.parent.gtag === 'function') {
+      window.gtag = function () {
+        return window.parent.gtag.apply(window.parent, arguments);
+      };
+    }
+  } catch (_) {}
+
+  // Same-origin parent preloader bridge (0ms network + 0ms Kotlin/Wasm compile when cached!)
+  let preload = null;
+  try {
+    if (window.parent && window.parent !== window && window.parent.__MC_OBS_PRELOAD) {
+      preload = window.parent.__MC_OBS_PRELOAD;
+    }
+  } catch (_) {}
+
+  if (preload) {
+    // 1. Intercept fetch() for pre-cached WASM binaries & celestial WebP textures
+    const origFetch = window.fetch.bind(window);
+    window.fetch = function (input, init) {
+      try {
+        const urlStr = typeof input === 'string' ? input : (input && input.url ? input.url : '');
+        if (urlStr && (urlStr.endsWith('.wasm') || urlStr.includes('.wasm?') || urlStr.includes('/celestial/') || urlStr.startsWith('celestial/'))) {
+          const bufPromise = preload.getBufferPromise(urlStr);
+          if (bufPromise) {
+            return bufPromise.then((buf) => {
+              const contentType = urlStr.includes('.wasm')
+                ? 'application/wasm'
+                : (urlStr.includes('.webp') ? 'image/webp' : 'application/octet-stream');
+              const resp = new Response(buf.slice(0), {
+                status: 200,
+                headers: { 'Content-Type': contentType }
+              });
+              try { resp.__mcPreloadedUrl = urlStr; } catch (_) {}
+              return resp;
+            });
+          }
+        }
+      } catch (_) {}
+      return origFetch(input, init);
+    };
+
+    // 2. Intercept WebAssembly.instantiateStreaming:
+    //    - Kotlin/Wasm app binary (has compileOptions.builtins): reuse parent's pre-compiled WebAssembly.Module (0ms net + 0ms compile)
+    //    - Skiko WASM (Emscripten checks `module instanceof window.WebAssembly.Module`): instantiate in iframe realm from parent RAM buffer (0ms net)
+    if (typeof WebAssembly !== 'undefined' && typeof WebAssembly.instantiateStreaming === 'function') {
+      const origInstantiateStreaming = WebAssembly.instantiateStreaming.bind(WebAssembly);
+      WebAssembly.instantiateStreaming = async function (source, importObject, compileOptions) {
+        try {
+          const resp = await source;
+          const reqUrl = (resp && (resp.__mcPreloadedUrl || resp.url)) || '';
+          const isKotlinAppWasm = Boolean(compileOptions && compileOptions.builtins);
+          if (reqUrl) {
+            if (isKotlinAppWasm) {
+              const modPromise = preload.getCompiledModulePromise(reqUrl);
+              if (modPromise) {
+                const compiledMod = await modPromise;
+                if (compiledMod) {
+                  try {
+                    const instance = await WebAssembly.instantiate(compiledMod, importObject);
+                    return { module: compiledMod, instance };
+                  } catch (_) {}
+                }
+              }
+            }
+            const bufPromise = preload.getBufferPromise(reqUrl);
+            if (bufPromise) {
+              const buf = await bufPromise;
+              return compileOptions
+                ? WebAssembly.instantiate(buf.slice(0), importObject, compileOptions)
+                : WebAssembly.instantiate(buf.slice(0), importObject);
+            }
+          }
+          if (resp && resp.__mcPreloadedUrl) {
+            const buf = await resp.arrayBuffer();
+            return compileOptions
+              ? WebAssembly.instantiate(buf, importObject, compileOptions)
+              : WebAssembly.instantiate(buf, importObject);
+          }
+          return origInstantiateStreaming(Promise.resolve(resp), importObject, compileOptions);
+        } catch (_) {
+          return origInstantiateStreaming(source, importObject, compileOptions);
+        }
+      };
+    }
+  }
+
+  function loadBundleScript(jsUrl) {
+    const s = document.createElement('script');
+    s.type = 'application/javascript';
+    s.src = jsUrl;
+    s.onerror = () => {
+      try {
+        if (window.parent && typeof window.parent.__mcOnObsError === 'function') {
+          window.parent.__mcOnObsError('Failed to load observatory bundle');
+        }
+      } catch (_) {}
+    };
+    document.body.appendChild(s);
+  }
+
+  const manifestReady = preload && preload.manifest
+    ? Promise.resolve(preload.manifest)
+    : fetch('./manifest.json', { cache: 'no-cache' }).then((r) => r.json());
+
+  manifestReady.then((m) => {
+    const jsUrl = (m && m.app && m.app.js) || 'mc_observatory.js';
+    loadBundleScript(jsUrl);
+  }).catch((err) => {
+    try {
+      if (window.parent && typeof window.parent.__mcOnObsError === 'function') {
+        window.parent.__mcOnObsError(String(err));
+      }
+    } catch (_) {}
+  });
+})();
+</script>
+<script src="../../assets/demo-store-bridge.js"></script>
+</body>
+</html>

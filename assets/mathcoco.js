@@ -1879,8 +1879,10 @@
     function initWebPlayPrefetch() {
         try {
             if (navigator.connection && navigator.connection.saveData) return;
-            const triggerEl = document.querySelector('.btn-web-taste-launch, a[href*="demo/play/"]');
-            if (!triggerEl) return;
+            const triggers = Array.from(
+                document.querySelectorAll('.btn-web-taste-launch, a[href*="demo/play/"], a[href*="demo/observatory/"]')
+            );
+            if (triggers.length === 0) return;
             let prefetched = false;
             const warm = () => {
                 if (prefetched) return;
@@ -1899,8 +1901,10 @@
                     })
                     .catch(() => {});
             };
-            triggerEl.addEventListener('pointerenter', warm, { once: true, passive: true });
-            triggerEl.addEventListener('touchstart', warm, { once: true, passive: true });
+            triggers.forEach((el) => {
+                el.addEventListener('pointerenter', warm, { once: true, passive: true });
+                el.addEventListener('touchstart', warm, { once: true, passive: true });
+            });
             if ('IntersectionObserver' in window) {
                 const io = new IntersectionObserver((entries) => {
                     if (entries.some((e) => e.isIntersecting)) {
@@ -1908,7 +1912,7 @@
                         warm();
                     }
                 }, { rootMargin: '240px 0px' });
-                io.observe(triggerEl);
+                triggers.forEach((el) => io.observe(el));
             }
         } catch (_) {}
     }

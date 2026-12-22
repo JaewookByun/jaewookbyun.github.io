@@ -1,0 +1,26 @@
+{
+  "version": "2.3.0",
+  "build": "20261222-80067470",
+  "skiko": {
+    "url": "../play/shared/6c56c39d16176f79727d.wasm",
+    "file": "6c56c39d16176f79727d.wasm",
+    "bytes": 7414882,
+    "sharedWithPlay": true
+  },
+  "app": {
+    "js": "mc_observatory.js",
+    "wasm": "80067470dda15a3bf311.wasm",
+    "bytes": 3077198,
+    "gzipBytes": 992476
+  },
+  "preloadTextures": [
+    "celestial/earth_albedo_4k.webp",
+    "celestial/earth_clouds_4k.webp",
+    "celestial/earth_night_4k.webp",
+    "celestial/earth_sdf_4k.webp",
+    "celestial/earth_dem_2k.webp",
+    "celestial/planets_far_atlas.webp"
+  ],
+  "celestialCount": 25,
+  "celestialBytes": 12832652
+}
