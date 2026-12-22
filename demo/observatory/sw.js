@@ -1,5 +1,5 @@
 /* MathCoco 3D Mini Observatory (v2.3) — Service Worker for persistent WASM / Texture / Audio / Font caching */
-const CACHE_NAME = 'mathcoco-obs-wasm-v23-perf4';
+const CACHE_NAME = 'mathcoco-obs-wasm-v23-lite2k-v1';
 
 self.addEventListener('install', () => {
   self.skipWaiting();

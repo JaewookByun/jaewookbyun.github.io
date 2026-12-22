@@ -3,7 +3,7 @@
  *   1. Shared Skiko WASM (../play/shared/<skiko>.wasm) as RAM ArrayBuffer (instantiated inside iframe realm)
  *   2. Standalone Observatory WASM (mc_observatory) as pre-compiled WebAssembly.Module
  *   3. Primary UI fonts (Pretendard Medium/Bold + active CJK font)
- *   4. Tier-1 Earth 4K + SDF + DEM textures so Earth renders in sharp 4K on frame 1
+ *   4. Tier-1 Earth 2K + SDF + DEM textures so Earth renders smoothly on frame 1 across all devices
  */
 (function (global) {
   'use strict';
@@ -169,7 +169,7 @@
           this.coreReady = true;
           this._emit();
 
-          // 5. After core engine is ready, gently stagger Tier-1 LUT + Earth 4K textures so network/UI never spikes
+          // 5. After core engine is ready, gently stagger Tier-1 Earth 2K textures so network/UI never spikes
           const texList = Array.isArray(m.preloadTextures) ? m.preloadTextures : [];
           texList.forEach((relPath, idx) => {
             global.setTimeout(() => {
