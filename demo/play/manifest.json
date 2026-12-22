@@ -1,0 +1,111 @@
+{
+  "version": 2,
+  "generatedAt": "2026-12-22T07:03:05.220Z",
+  "skiko": {
+    "url": "./shared/6c56c39d16176f79727d.wasm",
+    "bytes": 7414882,
+    "gzBytes": 3043746
+  },
+  "cnnUrl": "./mathcoco_digit_cnn.fp16.bin",
+  "modules": {
+    "mul-flashcard": {
+      "js": "./modules/mul-flashcard/mc_mul_flashcard.js?v=8984908983",
+      "wasm": "./modules/mul-flashcard/31684350666dbe4606fc.wasm",
+      "wasmBytes": 4926058,
+      "wasmGzBytes": 1616629,
+      "jsGzBytes": 150030
+    },
+    "addition": {
+      "js": "./modules/addition/mc_addition.js?v=1deebf46d4",
+      "wasm": "./modules/addition/45be13d57c20fa58c92f.wasm",
+      "wasmBytes": 7038103,
+      "wasmGzBytes": 2185341,
+      "jsGzBytes": 151371
+    },
+    "subtraction": {
+      "js": "./modules/subtraction/mc_subtraction.js?v=9dee446c88",
+      "wasm": "./modules/subtraction/508f539343b6c8ee51fe.wasm",
+      "wasmBytes": 6873766,
+      "wasmGzBytes": 2145803,
+      "jsGzBytes": 151373
+    },
+    "multiplication": {
+      "js": "./modules/multiplication/mc_multiplication.js?v=ec6a3253f1",
+      "wasm": "./modules/multiplication/902cb0b035f075b18340.wasm",
+      "wasmBytes": 7766961,
+      "wasmGzBytes": 2369344,
+      "jsGzBytes": 151381
+    },
+    "division": {
+      "js": "./modules/division/mc_division.js?v=78565427b0",
+      "wasm": "./modules/division/63bf4a11319422fd9bef.wasm",
+      "wasmBytes": 6775166,
+      "wasmGzBytes": 2118894,
+      "jsGzBytes": 151374
+    },
+    "clock": {
+      "js": "./modules/clock/mc_clock.js?v=be8962dfe1",
+      "wasm": "./modules/clock/f50f54b8f8c689f8dd03.wasm",
+      "wasmBytes": 6221087,
+      "wasmGzBytes": 1999594,
+      "jsGzBytes": 151392
+    },
+    "time-operation": {
+      "js": "./modules/time-operation/mc_time_operation.js?v=1b6dab1a4e",
+      "wasm": "./modules/time-operation/32278d5e968ef56a98b3.wasm",
+      "wasmBytes": 6505898,
+      "wasmGzBytes": 2065406,
+      "jsGzBytes": 151383
+    },
+    "time-duration": {
+      "js": "./modules/time-duration/mc_time_duration.js?v=587aff23d5",
+      "wasm": "./modules/time-duration/02eb894d7fea8d861c4a.wasm",
+      "wasmBytes": 7482720,
+      "wasmGzBytes": 2272781,
+      "jsGzBytes": 151384
+    },
+    "calendar-find": {
+      "js": "./modules/calendar-find/mc_calendar_find.js?v=5c36810c14",
+      "wasm": "./modules/calendar-find/cffcec3c1e0cd5fa4c0c.wasm",
+      "wasmBytes": 5633415,
+      "wasmGzBytes": 1814627,
+      "jsGzBytes": 150462
+    },
+    "calendar-calc": {
+      "js": "./modules/calendar-calc/mc_calendar_calc.js?v=8180046a37",
+      "wasm": "./modules/calendar-calc/15d67f435b76c1f1d1be.wasm",
+      "wasmBytes": 6176821,
+      "wasmGzBytes": 1984158,
+      "jsGzBytes": 151408
+    },
+    "calendar-period": {
+      "js": "./modules/calendar-period/mc_calendar_period.js?v=a5771f6689",
+      "wasm": "./modules/calendar-period/e070f6fa199585721efe.wasm",
+      "wasmBytes": 6231813,
+      "wasmGzBytes": 2001320,
+      "jsGzBytes": 151412
+    },
+    "shape-count": {
+      "js": "./modules/shape-count/mc_shape_count.js?v=a13c27ffe4",
+      "wasm": "./modules/shape-count/a38107ce90cb4f82dc67.wasm",
+      "wasmBytes": 6109367,
+      "wasmGzBytes": 1966250,
+      "jsGzBytes": 151335
+    },
+    "stacking-cubes": {
+      "js": "./modules/stacking-cubes/mc_stacking_cubes.js?v=7cc659cd4f",
+      "wasm": "./modules/stacking-cubes/6048f1d20d6aa76e3db4.wasm",
+      "wasmBytes": 6024491,
+      "wasmGzBytes": 1941302,
+      "jsGzBytes": 151342
+    },
+    "triview": {
+      "js": "./modules/triview/mc_triview.js?v=877a295fdd",
+      "wasm": "./modules/triview/3c77f4926e66b7fe7746.wasm",
+      "wasmBytes": 6023325,
+      "wasmGzBytes": 1940511,
+      "jsGzBytes": 151202
+    }
+  },
+  "buildHash": "65541fc318"
+}

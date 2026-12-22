@@ -1876,6 +1876,43 @@
         }
     }
 
+    function initWebPlayPrefetch() {
+        try {
+            if (navigator.connection && navigator.connection.saveData) return;
+            const triggerEl = document.querySelector('.btn-web-taste-launch, a[href*="demo/play/"]');
+            if (!triggerEl) return;
+            let prefetched = false;
+            const warm = () => {
+                if (prefetched) return;
+                prefetched = true;
+                fetch('demo/play/manifest.json', { cache: 'no-cache' })
+                    .then((r) => (r.ok ? r.json() : null))
+                    .then((m) => {
+                        if (!m || !m.skiko || !m.skiko.url) return;
+                        const skikoUrl = new URL(m.skiko.url, new URL('demo/play/', window.location.href)).href;
+                        const link = document.createElement('link');
+                        link.rel = 'prefetch';
+                        link.as = 'fetch';
+                        link.crossOrigin = 'anonymous';
+                        link.href = skikoUrl;
+                        document.head.appendChild(link);
+                    })
+                    .catch(() => {});
+            };
+            triggerEl.addEventListener('pointerenter', warm, { once: true, passive: true });
+            triggerEl.addEventListener('touchstart', warm, { once: true, passive: true });
+            if ('IntersectionObserver' in window) {
+                const io = new IntersectionObserver((entries) => {
+                    if (entries.some((e) => e.isIntersecting)) {
+                        io.disconnect();
+                        warm();
+                    }
+                }, { rootMargin: '240px 0px' });
+                io.observe(triggerEl);
+            }
+        } catch (_) {}
+    }
+
     // Initialize
     initShortsShowroom();
     resizeSkyCanvas();
@@ -1883,4 +1920,5 @@
     renderClock();
     initPdfLibrary();
     initStoreClickTracking();
+    initWebPlayPrefetch();
 })();

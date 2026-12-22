@@ -16,7 +16,7 @@
     <meta name="theme-color" content="#FFF5F0">
 
     <title>MathCoco Play · 14 款免費數學測驗 & 全球即時排行榜（免安裝） | ChronoLab</title>
-    <meta name="description" content="免安裝、免登入即可在瀏覽器暢玩 14 款免費數學測驗！圖形計數、3D 積木與三視圖、九九乘法 81 題、四則運算、時鐘與月曆，支援 手寫辨識與全球即時排行榜。">
+    <meta name="description" content="免安裝、免登入即可在瀏覽器暢玩 14 款免費數學測驗。圖形計數、3D 積木與三視圖、九九乘法 81 題、四則運算、時鐘與月曆，支援本機手寫辨識與全球即時排行榜。">
     <meta name="keywords" content="MathCoco, 圖形計數, 3D積木, 三視圖, 九九乘法閃卡, 四則運算, 時鐘測驗, 國小數學網頁體驗, 全球即時排行, ChronoLab">
     <meta name="author" content="ChronoLab">
 
@@ -32,7 +32,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.chronolaboratory.com/demo/play/tw.html">
     <meta property="og:title" content="MathCoco Play · 14 款免費數學測驗 & 全球即時排行榜">
-    <meta property="og:description" content="免安裝、免登入立刻開玩！14 款四則運算、時鐘月曆與 3D 幾何測驗，支援 手寫並即時登上全球排行榜。">
+    <meta property="og:description" content="免安裝、免登入立刻開始。14 款四則運算、時鐘月曆與 3D 幾何測驗，支援本機手寫並即時登上全球排行榜。">
     <meta property="og:image" content="https://www.chronolaboratory.com/mathcoco/hero_v2_tw.jpg">
     <meta property="og:locale" content="zh_TW">
     <meta property="og:site_name" content="ChronoLab">
@@ -41,12 +41,13 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://www.chronolaboratory.com/demo/play/tw.html">
     <meta name="twitter:title" content="MathCoco Play · 14 款免費數學測驗 & 全球即時排行榜">
-    <meta name="twitter:description" content="免安裝、免登入立刻開玩！14 款四則運算、時鐘月曆與 3D 幾何測驗，支援 手寫並即時登上全球排行榜。">
+    <meta name="twitter:description" content="免安裝、免登入立刻開始。14 款四則運算、時鐘月曆與 3D 幾何測驗，支援本機手寫並即時登上全球排行榜。">
     <meta name="twitter:image" content="https://www.chronolaboratory.com/mathcoco/hero_v2_tw.jpg">
 
     <link rel="icon" href="../../mathcoco/icon-192.png" type="image/png">
     <link rel="shortcut icon" href="../../favicon.ico">
     <link rel="apple-touch-icon" href="../../mathcoco/icon-512.png">
+    <link rel="prefetch" href="./shared/6c56c39d16176f79727d.wasm" as="fetch" crossorigin="anonymous">
 
     <script type="application/ld+json">
 {
@@ -59,7 +60,7 @@
   "browserRequirements": "Requires WebAssembly and JavaScript",
   "isAccessibleForFree": true,
   "inLanguage": "zh-Hant",
-  "description": "免安裝、免登入即可在瀏覽器暢玩 14 款免費數學測驗！圖形計數、3D 積木與三視圖、九九乘法 81 題、四則運算、時鐘與月曆，支援 手寫辨識與全球即時排行榜。",
+  "description": "免安裝、免登入即可在瀏覽器暢玩 14 款免費數學測驗。圖形計數、3D 積木與三視圖、九九乘法 81 題、四則運算、時鐘與月曆，支援本機手寫辨識與全球即時排行榜。",
   "image": "https://www.chronolaboratory.com/mathcoco/hero_v2_tw.jpg",
   "author": {
     "@type": "Organization",
@@ -74,98 +75,21 @@
 }
     </script>
 
-    <link rel="stylesheet" href="styles.css?v=20261222">
+    <link rel="stylesheet" href="play-hub.css?v=b3b53c3d99">
 </head>
 <body>
-<div id="loading-overlay" aria-live="polite">
-    <div class="loader-card">
-        <div class="loader-brand-row">
-            <img class="loader-icon" src="../../mathcoco/icon-192.png" alt="MathCoco" width="52" height="52">
-            <div class="loader-brand-text">
-                <div class="loader-title" id="loader-title">MathCoco Play</div>
-                <div class="loader-tagline">14 款免費互動數學測驗</div>
-            </div>
-        </div>
-        <div class="loader-chips">
-            <span class="loader-chip">四則運算 5 款</span>
-            <span class="loader-chip">時鐘・月曆 6 款</span>
-            <span class="loader-chip">幾何・3D 3 款</span>
-        </div>
-        <div class="loader-progress-wrap">
-            <div class="loader-progress-track"><div class="loader-progress-fill" id="loader-progress-fill"></div></div>
-            <div class="loader-status-row">
-                <div class="loader-spinner"></div>
-                <div class="loader-sub" id="loader-sub">正在載入互動測驗引擎...</div>
-            </div>
-        </div>
-        <div class="loader-divider"></div>
-        <div class="loader-store-hint">免等待、離線暢玩全 24 單元？立即安裝 App：</div>
-        <div class="loader-store-row">
-            <a class="loader-store-btn loader-store-ios" href="https://apps.apple.com/tw/app/id6806621843" target="_blank" rel="noopener noreferrer"> App Store</a>
-            <a class="loader-store-btn loader-store-android" href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer">▶ Google Play</a>
-        </div>
-        <a class="loader-home-link" href="../../index-tw.html">前往 MathCoco 2.3 官方網站 →</a>
+<canvas id="hub-bg-canvas" aria-hidden="true"></canvas>
+<div id="hub-root"></div>
+<div id="ranking-modal-root"></div>
+
+<div id="quiz-stage-overlay" aria-hidden="true">
+    <div id="quiz-stage-loading">
+        <div class="stage-spinner"></div>
+        <div class="stage-status-text" id="quiz-stage-status">Loading...</div>
     </div>
+    <div id="quiz-iframe-host"></div>
 </div>
-<script>
-(() => {
-    const fill = document.getElementById("loader-progress-fill");
-    const sub = document.getElementById("loader-sub");
-    const overlay = document.getElementById("loading-overlay");
-    if (!fill) return;
-    let pct = 16;
-    const t = setInterval(() => {
-        if (!overlay || overlay.classList.contains("hidden")) { clearInterval(t); return; }
-        pct = pct < 65 ? pct + 7 : (pct < 88 ? pct + 3 : Math.min(95, pct + 1));
-        fill.style.width = pct + "%";
-        if (pct >= 88 && sub && !sub.dataset.almostDone) {
-            sub.dataset.almostDone = "1";
-            const lang = (document.documentElement.lang || "").toLowerCase();
-            if (lang.startsWith("ko")) sub.textContent = "거의 완료되었습니다! 곧 시작합니다...";
-            else if (lang.startsWith("ja")) sub.textContent = "まもなく準備が完了します...";
-            else if (lang.includes("tw") || lang.includes("hant")) sub.textContent = "即將載入完成，請稍候...";
-            else if (lang.startsWith("zh")) sub.textContent = "即将加载完成，请稍候...";
-            else sub.textContent = "Almost ready — starting quiz...";
-        }
-    }, 450);
-})();
-</script>
-</div>
-<script>
-(() => {
-    window.__MC_DEFAULT_LANG = "zh-tw";
-    window.__MC_DEMO_MODE = "mul-flashcard";
-    try {
-        const params = new URLSearchParams(window.location.search || '');
-        const modeRaw = (params.get('mode') || '').trim().toLowerCase().replace(/_/g, '-');
-        if (modeRaw) {
-            window.__MC_DEMO_MODE = modeRaw;
-        }
-        const q = params.get('lang') || window.__MC_DEFAULT_LANG;
-        const raw = (q || 'ko').trim().toLowerCase().replace(/_/g, '-');
-        let cfg = null;
-        if (raw === 'kr' || raw.startsWith('ko')) {
-            cfg = { lang: 'ko-KR', title: '매쓰고치 무료 웹 퀴즈 · MathCoco Play', head: '매쓰고치', sub: '매쓰고치 무료 웹 체험 (14종 퀴즈) 불러오는 중...' };
-        } else if (raw === 'jp' || raw.startsWith('ja')) {
-            cfg = { lang: 'ja-JP', title: 'マスココ 無料クイズ体験 · MathCoco Play', head: 'マスココ', sub: 'マスココ 無料クイズ体験（全14種）じゅんびちゅう...' };
-        } else if (raw === 'tw' || raw === 'hk' || raw.startsWith('zh-tw') || raw.startsWith('zh-hk') || raw.startsWith('zh-mo') || raw.includes('hant')) {
-            cfg = { lang: 'zh-TW', title: 'MathCoco 免費數學體驗 · 全球即時排行', head: 'MathCoco', sub: '正在載入 MathCoco 免費數學挑戰（14款測驗）...' };
-        } else if (raw === 'cn' || raw.startsWith('zh')) {
-            cfg = { lang: 'zh-CN', title: 'MathCoco 免费数学体验 · 全球实时排行', head: 'MathCoco', sub: '正在加载 MathCoco 免费数学挑战（14款测验）...' };
-        } else if (raw.startsWith('en')) {
-            cfg = { lang: 'en-US', title: 'MathCoco Play — 14 Free Math Quizzes & Live Ranking', head: 'MathCoco', sub: 'Loading MathCoco Play (14 Free Quizzes)...' };
-        }
-        if (cfg) {
-            document.documentElement.lang = cfg.lang;
-            document.title = cfg.title;
-            const t = document.getElementById('loader-title');
-            const sub = document.getElementById('loader-sub');
-            if (t) t.textContent = cfg.head;
-            if (sub) sub.textContent = cfg.sub;
-        }
-    } catch (_) {}
-})();
-</script>
+
 <noscript>
     <main style="max-width:680px;margin:48px auto;padding:24px;font-family:sans-serif;line-height:1.7;color:#1e293b;">
         <h1>MathCoco Play — 14 款免費數學測驗網頁體驗</h1>
@@ -173,8 +97,16 @@
         <p><a href="../../index-tw.html">前往 MathCoco 官方首頁</a></p>
     </main>
 </noscript>
-<div id="ComposeTarget"></div>
+
+<script>
+window.__MC_DEFAULT_LANG = "zh-tw";
+window.__MC_DEMO_MODE = "mul-flashcard";
+window.__MC_PLAY_MANIFEST_V = "65541fc318";
+</script>
 <script src="../../assets/demo-store-bridge.js"></script>
-<script type="application/javascript" src="mathcoco_play.js?v=53a943d50c"></script>
+<script src="play-catalog.js?v=057018aa3f"></script>
+<script src="play-preloader.js?v=88f064058e"></script>
+<script src="play-canvas.js?v=ceb98aeb02"></script>
+<script src="play-hub.js?v=f6a248d07e"></script>
 </body>
 </html>
