@@ -229,6 +229,38 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.chronolaboratory.com/demo/observatory/" />
   </url>
 
+  <!-- MathCoco Free Printable English PDF Worksheets Hub (US/UK/CA/AU/SG SEO) -->
+  <url>
+    <loc>https://www.chronolaboratory.com/worksheets/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.chronolaboratory.com/worksheets/stacking-cubes.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.chronolaboratory.com/worksheets/telling-time.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.chronolaboratory.com/worksheets/singapore-math-addition.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.chronolaboratory.com/worksheets/abacus-flash-anzan.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.chronolaboratory.com/worksheets/shape-counting.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.9</priority>
+  </url>
+
   <!-- MathCoco Legal -->
   <url>
     <loc>https://www.chronolaboratory.com/terms-mathcoco.html</loc>
