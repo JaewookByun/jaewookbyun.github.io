@@ -18,6 +18,51 @@
     } catch (_) {}
   }
 
+  function getOrCreateFunnelSessionId() {
+    try {
+      const key = 'mathcoco_funnel_sid_v1';
+      let sid = global.sessionStorage.getItem(key);
+      if (!sid) {
+        sid = (global.crypto && global.crypto.randomUUID)
+          ? global.crypto.randomUUID()
+          : ('s-' + Date.now() + '-' + Math.random().toString(36).slice(2, 10));
+        global.sessionStorage.setItem(key, sid);
+      }
+      return sid;
+    } catch (_) {
+      return '';
+    }
+  }
+
+  function reportFunnelEvent(eventType, mode, langKey, opts) {
+    try {
+      if (!mode) return;
+      const extra = opts || {};
+      const payload = JSON.stringify({
+        eventType: eventType,
+        unitId: mode.unitId || mode.slug,
+        boardKey: extra.boardKey || mode.boardKey || 'L1',
+        levelNum: Number(mode.levelNum || 1),
+        elapsedSec: Math.max(0, Math.min(3600, Math.round(extra.elapsedSec || 0))),
+        answeredCount: Math.max(0, Math.min(300, Math.round(extra.answeredCount || 0))),
+        correctCount: Math.max(0, Math.min(300, Math.round(extra.correctCount || 0))),
+        lang: langKey || 'ko',
+        detail: String(extra.detail || '').slice(0, 40),
+        sessionId: getOrCreateFunnelSessionId()
+      });
+      const url = 'https://mathcoco-flash-ranking.mathcoco-chronolab.workers.dev/v1/events';
+      if (typeof global.fetch === 'function') {
+        global.fetch(url, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: payload,
+          keepalive: true,
+          mode: 'cors'
+        }).catch(function () {});
+      }
+    } catch (_) {}
+  }
+
   function escapeHtml(s) {
     return String(s == null ? '' : s)
       .replace(/&/g, '&amp;')
@@ -182,6 +227,10 @@
       };
 
       global.__mcOnQuizExit = () => {
+        const elapsedSec = this._quizStartedAtMs ? Math.round((Date.now() - this._quizStartedAtMs) / 1000) : 0;
+        this._quizStartedAtMs = 0;
+        trackGa('web_play_early_exit', this.activeMode.slug, this.langKey, elapsedSec + 's');
+        reportFunnelEvent('EARLY_EXIT', this.activeMode, this.langKey, { elapsedSec: elapsedSec, detail: 'exit' });
         this._teardownQuizOverlay();
         this.profile = loadOrCreateProfile(this.langKey);
         this.stage = 'HUB';
@@ -190,6 +239,7 @@
       };
 
       global.__mcOnQuizComplete = (payloadJson) => {
+        this._quizStartedAtMs = 0;
         this._teardownQuizOverlay();
         this.profile = loadOrCreateProfile(this.langKey);
         try {
@@ -201,6 +251,14 @@
         this._render();
         this._fetchTop5();
       };
+
+      global.addEventListener('pagehide', () => {
+        if (this.stage === 'PLAYING' && this._quizStartedAtMs > 0) {
+          const elapsedSec = Math.round((Date.now() - this._quizStartedAtMs) / 1000);
+          this._quizStartedAtMs = 0;
+          reportFunnelEvent('EARLY_EXIT', this.activeMode, this.langKey, { elapsedSec: elapsedSec, detail: 'pagehide' });
+        }
+      });
 
       global.__mcOnQuizError = (slug, msg) => {
         this._teardownQuizOverlay();
@@ -229,7 +287,9 @@
 
     startActiveQuiz(source) {
       const mode = this.activeMode;
+      this._quizStartedAtMs = Date.now();
       trackGa('web_play_start', mode.slug, this.langKey, source || 'hub');
+      reportFunnelEvent('START', mode, this.langKey, { detail: source || 'hub' });
       // Ensure preloader is triggered even if Save-Data skipped auto-prefetch
       PRELOAD.warmModule(mode.slug, true);
 
@@ -269,6 +329,7 @@
       this.modalBoardKey = this.activeMode.boardKey;
       updateUrlParams(clean);
       trackGa('web_play_mode_switch', clean, this.langKey, 'tab');
+      reportFunnelEvent('MODE_SWITCH', this.activeMode, this.langKey, { detail: 'tab' });
       PRELOAD.warmModule(clean, false);
       this._render();
       this._fetchTop5();
@@ -747,6 +808,19 @@
           trackGa('web_play_home_click', this.activeSlug, this.langKey, this.stage.toLowerCase());
         });
       }
+
+      root.querySelectorAll('a[href*="apps.apple.com"], a[href*="play.google.com"]').forEach((link) => {
+        link.addEventListener('click', () => {
+          const href = String(link.getAttribute('href') || '');
+          const isIos = href.indexOf('apps.apple.com') >= 0;
+          const storeKey = isIos ? 'APP_STORE' : 'GOOGLE_PLAY';
+          trackGa('web_play_store_click', this.activeSlug, this.langKey, isIos ? 'app_store' : 'google_play');
+          reportFunnelEvent('STORE_CLICK', this.activeMode, this.langKey, {
+            boardKey: storeKey,
+            detail: this.stage.toLowerCase()
+          });
+        });
+      });
 
       const bgmBtn = document.getElementById('hub-bgm-btn');
       if (bgmBtn) bgmBtn.addEventListener('click', () => this.toggleBgm());

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-22T07:03:05.220Z",
+  "generatedAt": "2026-12-24T15:39:56.720Z",
   "skiko": {
     "url": "./shared/6c56c39d16176f79727d.wasm",
     "bytes": 7414882,
@@ -107,5 +107,5 @@
       "jsGzBytes": 151202
     }
   },
-  "buildHash": "65541fc318"
+  "buildHash": "5b5f11ccec"
 }
