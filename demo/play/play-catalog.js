@@ -1,4 +1,4 @@
-/* MathCoco Play — 14-Quiz Split-WASM Catalog, 5-Language Copy & Alias Engine */
+/* MathCoco Play — 20-Quiz Split-WASM Catalog, 5-Language Copy & Alias Engine */
 (function (global) {
   'use strict';
 
@@ -9,6 +9,7 @@
   const BGM_STORAGE_KEY = 'mathcoco_web_play_bgm_pref_v1';
 
   const CATEGORIES = [
+    { id: 'number-sense', accent: '#EC4899', accentDark: '#BE185D' },
     { id: 'arithmetic', accent: '#E11D48', accentDark: '#BE123C' },
     { id: 'time', accent: '#4F46E5', accentDark: '#3730A3' },
     { id: 'geometry', accent: '#0D9488', accentDark: '#0F766E' }
@@ -16,18 +17,104 @@
 
   const MODES = [
     {
+      slug: 'number-counting',
+      category: 'number-sense',
+      unitId: 'STUDY_NUMBER_COUNTING_QUIZ',
+      levelNum: 1,
+      maxLevels: 6,
+      isSpeedRun: false,
+      scoreKind: 'SPEED_QUIZ',
+      boardKey: 'L1',
+      accent: '#EC4899',
+      accentDark: '#BE185D',
+      tint: '#FDF2F8',
+      border: '#FBCFE8',
+      icon: 'icon_cray_number_counting.webp',
+      fruitIcon: 'icon_cray_peach.webp',
+      boxIcon: 'icon_cray_peach.webp'
+    },
+    {
+      slug: 'pair-pop',
+      category: 'number-sense',
+      unitId: 'STUDY_PAIR_POP',
+      levelNum: 1,
+      maxLevels: 1,
+      isSpeedRun: false,
+      scoreKind: 'SCORE_TASTE_20S',
+      boardKey: 'ALL',
+      accent: '#E11D48',
+      accentDark: '#BE123C',
+      tint: '#FFF1F2',
+      border: '#FECDD3',
+      icon: 'icon_cray_pair_pop.webp',
+      fruitIcon: 'icon_cray_peach.webp',
+      boxIcon: 'icon_cray_peach.webp'
+    },
+    {
+      slug: 'order-counting',
+      category: 'number-sense',
+      unitId: 'STUDY_ORDER_COUNTING',
+      levelNum: 1,
+      maxLevels: 1,
+      isSpeedRun: false,
+      scoreKind: 'SCORE_TASTE_20S',
+      boardKey: 'ALL',
+      accent: '#0284C7',
+      accentDark: '#0369A1',
+      tint: '#F0F9FF',
+      border: '#BAE6FD',
+      icon: 'icon_cray_number_sense.webp',
+      fruitIcon: 'icon_cray_peach.webp',
+      boxIcon: 'icon_cray_peach.webp'
+    },
+    {
+      slug: 'number-bonds',
+      category: 'arithmetic',
+      unitId: 'STUDY_NUMBER_BONDS_QUIZ',
+      levelNum: 1,
+      maxLevels: 5,
+      isSpeedRun: false,
+      scoreKind: 'SPEED_QUIZ',
+      boardKey: 'L1',
+      accent: '#4F46E5',
+      accentDark: '#3730A3',
+      tint: '#EEF2FF',
+      border: '#C7D2FE',
+      icon: 'icon_cray_number_bonds.webp',
+      fruitIcon: 'icon_cray_watermelon.webp',
+      boxIcon: 'icon_cray_watermelon_box.webp'
+    },
+    {
       slug: 'mul-flashcard',
       category: 'arithmetic',
       unitId: 'STUDY_MULTIPLICATION',
       levelNum: 1,
       maxLevels: 1,
       isSpeedRun: true,
+      scoreKind: 'SPEED_RUN_81',
       boardKey: 'SPEEDRUN_81',
       accent: '#E11D48',
       accentDark: '#BE123C',
       tint: '#FFF1F2',
       border: '#FECDD3',
       icon: 'icon_cray_multiplication_flash_card.webp',
+      fruitIcon: 'icon_cray_watermelon.webp',
+      boxIcon: 'icon_cray_watermelon_box.webp'
+    },
+    {
+      slug: 'flash-anzan',
+      category: 'arithmetic',
+      unitId: 'STUDY_FLASH_ANZAN',
+      levelNum: 1,
+      maxLevels: 13,
+      isSpeedRun: false,
+      scoreKind: 'FLASH_ANZAN_5',
+      boardKey: 'L1_P5_S0',
+      accent: '#D97706',
+      accentDark: '#B45309',
+      tint: '#FFFBEB',
+      border: '#FDE68A',
+      icon: 'icon_cray_flash_anzan.webp',
       fruitIcon: 'icon_cray_watermelon.webp',
       boxIcon: 'icon_cray_watermelon_box.webp'
     },
@@ -198,11 +285,29 @@
       levelNum: 1,
       maxLevels: 6,
       isSpeedRun: false,
+      scoreKind: 'SPEED_QUIZ',
       boardKey: 'L1',
       accent: '#0D9488',
       accentDark: '#0F766E',
       tint: '#F0FDFA',
       border: '#99F6E4',
+      icon: 'icon_cray_geometry.webp',
+      fruitIcon: 'icon_cray_grape.webp',
+      boxIcon: 'icon_cray_grape.webp'
+    },
+    {
+      slug: 'free-shape-count',
+      category: 'geometry',
+      unitId: 'STUDY_FREE_SHAPE_COUNTING_QUIZ',
+      levelNum: 1,
+      maxLevels: 6,
+      isSpeedRun: false,
+      scoreKind: 'SPEED_QUIZ',
+      boardKey: 'L1',
+      accent: '#4F46E5',
+      accentDark: '#3730A3',
+      tint: '#EEF2FF',
+      border: '#C7D2FE',
       icon: 'icon_cray_geometry.webp',
       fruitIcon: 'icon_cray_grape.webp',
       boxIcon: 'icon_cray_grape.webp'
@@ -242,6 +347,24 @@
   ];
 
   const MODE_ALIASES = {
+    'count': 'number-counting',
+    'counting': 'number-counting',
+    'number-counting-lv1': 'number-counting',
+    'pairpop': 'pair-pop',
+    'pair-pop-20s': 'pair-pop',
+    'make10': 'pair-pop',
+    'order': 'order-counting',
+    'order-counting-20s': 'order-counting',
+    'number-breaker': 'order-counting',
+    'bonds': 'number-bonds',
+    'number-bonds-lv1': 'number-bonds',
+    'flash': 'flash-anzan',
+    'anzan': 'flash-anzan',
+    'abacus': 'flash-anzan',
+    'flash-anzan-lv1': 'flash-anzan',
+    'free-shape': 'free-shape-count',
+    'free-shape-counting': 'free-shape-count',
+    'free-shape-count-lv1': 'free-shape-count',
     'add': 'addition',
     'addition-lv1': 'addition',
     'sub': 'subtraction',
@@ -323,8 +446,10 @@
       homeBtn: '홈',
       bgmOn: 'BGM 켜짐',
       bgmOff: 'BGM 꺼짐',
-      cat: { arithmetic: '사칙연산 (5)', time: '시간공부방 (6)', geometry: '도형·3D (3)' },
+      cat: { 'number-sense': '수 탐험 (3)', arithmetic: '연산 (7)', time: '시간·달력 (6)', geometry: '도형·3D (4)' },
       startCta: '퀴즈 시작하기',
+      startTaste20sCta: '20초 맛보기 시작',
+      startFlashAnzanCta: '주산암산 5문제 시작',
       startReady: '준비 완료 · 즉시 시작',
       startWarming: '엔진 캐싱 중',
       launching: '퀴즈 화면을 여는 중...',
@@ -346,7 +471,7 @@
       closeBtn: '닫기',
       youBadge: '나',
       outroTitle: '매쓰고치 앱에서 24개 전 단원을 7일간 무료로 체험해 보세요',
-      outroSub: '주산 플래시암산 13단계 · 3D 도형 6종 · 14종 퀴즈 · 종이 문제지 PDF · 4K 천문대',
+      outroSub: '주산 플래시암산 13단계 · 3D 도형 6종 · 20종 퀴즈 · 종이 문제지 PDF · 4K 천문대',
       outroReplay: '다시 도전',
       outroBackHub: '다른 퀴즈 고르기',
       outroCompleteLabel: '도전 완료',
@@ -357,11 +482,17 @@
       features: [
         { title: '주산 플래시암산 13단계', desc: '1~5자리 암산과 대회급 Lv.13 실전 훈련' },
         { title: '3D 도형 탐험 6종', desc: '칠교, 쌓기나무, 삼면도, 도형 세기, 프랙탈' },
-        { title: '14종 퀴즈와 종이 PDF', desc: '105단계 체계적 레벨과 인쇄용 빨간펜 풀이집' },
+        { title: '20종 퀴즈와 종이 PDF', desc: '105단계 체계적 레벨과 인쇄용 빨간펜 풀이집' },
         { title: '부모 목소리 응원 · BLE 공유', desc: '녹음 보이스 응원과 오프라인 미션 공유' },
         { title: '4K 태양계 천문대 · 펫 성장', desc: '학습 보상으로 행성을 탐험하고 펫을 성장' }
       ],
       modes: {
+        'number-counting': { doc: '매쓰고치 수 세기 1분 퀴즈 Lv.1 · MathCoco Play', tab: '수 세기', title: '수 세기 1분 퀴즈 · Lv.1', sub: '구체물과 교구로 0~9 개수를 세고 초대형 손글씨 칸에 숫자를 직접 써서 맞힙니다.', rule: '60초 퀴즈 · Lv.1', input: '초대형 손글씨 · 키보드' },
+        'pair-pop': { doc: '매쓰고치 짝꿍 터뜨리기 20초 맛보기 · MathCoco Play', tab: '짝꿍 터뜨리기', title: '짝꿍 터뜨리기 · 20초 맛보기', sub: '더해서 10이 되는 숫자 짝꿍을 빠르게 터뜨리며 20초 동안 보드를 돌파합니다.', rule: '20초 맛보기', input: '타일 터치' },
+        'order-counting': { doc: '매쓰고치 차례대로 세기 20초 맛보기 · MathCoco Play', tab: '차례대로 세기', title: '차례대로 세기 · 20초 맛보기', sub: '작은 수부터 큰 수까지 순서대로 타일을 깨뜨리며 20초 동안 수 감각을 겨룹니다.', rule: '20초 맛보기', input: '타일 터치' },
+        'number-bonds': { doc: '매쓰고치 가르기모으기 1분 퀴즈 Lv.1 · MathCoco Play', tab: '가르기모으기', title: '가르기모으기 1분 퀴즈 · Lv.1', sub: '물방울을 올가미로 모아 합을 만드는 직관적 체험으로 수의 합성을 익힙니다.', rule: '60초 퀴즈 · Lv.1', input: '올가미 드래그' },
+        'flash-anzan': { doc: '매쓰고치 주산암산 Lv.1 (5문제) · MathCoco Play', tab: '주산암산', title: '주산암산 플래시 · Lv.1 (5문제)', sub: '화면에서 반짝이는 한 자리 수 3개를 머릿속 주판으로 더하고 손글씨로 답합니다.', rule: 'Lv.1 · 5문제', input: '손글씨 · 키보드' },
+        'free-shape-count': { doc: '매쓰고치 자유 도형 세기 Lv.1 · MathCoco Play', tab: '자유도형세기', title: '자유 도형 세기 1분 퀴즈 · Lv.1', sub: '비대칭 분할 도형 위에 직접 선을 그어 표시하며 겹친 조각과 숨은 도형을 셉니다.', rule: '60초 퀴즈 · Lv.1', input: '자유 메모 · 키패드 · 손글씨' },
         'mul-flashcard': { doc: '매쓰고치 구구단 81 플래시카드 · MathCoco Play', tab: '구구단 81', title: '구구단 81 플래시카드', sub: '1×1부터 9×9까지 81장을 완주하고 전 세계 기록과 비교해 보세요.', rule: '81카드 스피드런', input: '키보드 · 터치' },
         'addition': { doc: '매쓰고치 덧셈 1분 퀴즈 Lv.1 · MathCoco Play', tab: '덧셈', title: '덧셈 1분 퀴즈 · Lv.1', sub: '한 자리 덧셈을 빠르게 풀며 손글씨와 키패드로 기록을 세워 보세요.', rule: '60초 퀴즈 · Lv.1', input: '손글씨 · 키패드' },
         'subtraction': { doc: '매쓰고치 뺄셈 1분 퀴즈 Lv.1 · MathCoco Play', tab: '뺄셈', title: '뺄셈 1분 퀴즈 · Lv.1', sub: '한 자리 뺄셈을 1분 동안 연속으로 풀고 주간 랭킹에 도전합니다.', rule: '60초 퀴즈 · Lv.1', input: '손글씨 · 키패드' },
@@ -384,8 +515,10 @@
       homeBtn: 'Home',
       bgmOn: 'BGM On',
       bgmOff: 'BGM Off',
-      cat: { arithmetic: 'Arithmetic (5)', time: 'Time & Cal (6)', geometry: 'Geometry 3D (3)' },
+      cat: { 'number-sense': 'Numbers (3)', arithmetic: 'Arithmetic (7)', time: 'Time & Cal (6)', geometry: 'Geometry (4)' },
       startCta: 'Start Quiz',
+      startTaste20sCta: 'Start 20s Preview',
+      startFlashAnzanCta: 'Start 5-Problem Flash',
       startReady: 'Cached · Instant Start',
       startWarming: 'Caching engine',
       launching: 'Opening quiz...',
@@ -407,7 +540,7 @@
       closeBtn: 'Close',
       youBadge: 'YOU',
       outroTitle: 'Try All 24 MathCoco Units Free for 7 Days',
-      outroSub: '13-Level Flash Anzan · 6 3D Geometry Labs · 14 Quizzes · Vector PDFs · 4K Observatory',
+      outroSub: '13-Level Flash Anzan · 6 3D Geometry Labs · 20 Quizzes · Vector PDFs · 4K Observatory',
       outroReplay: 'Play Again',
       outroBackHub: 'Choose Another Quiz',
       outroCompleteLabel: 'Run Complete',
@@ -418,11 +551,17 @@
       features: [
         { title: '13-Level Flash Anzan', desc: '1 to 5-digit mental math with Lv.13 exam mode' },
         { title: '6 3D Geometry Labs', desc: 'Tangram, Stacking Cubes, Tri-View, Shape Counting, Fractals' },
-        { title: '14 Quizzes & Vector PDFs', desc: '105 structured levels with printable red-pen keys' },
+        { title: '20 Quizzes & Vector PDFs', desc: '105 structured levels with printable red-pen keys' },
         { title: 'Parent Voice & BLE Share', desc: 'Recorded parent cheers and offline mission sharing' },
         { title: '4K Observatory & Pets', desc: 'Explore the solar system and evolve math pets' }
       ],
       modes: {
+        'number-counting': { doc: 'MathCoco Number Counting Lv.1 · Live Ranking', tab: 'Counting', title: 'Number Counting · Lv.1', sub: 'Count visual 0-9 objects and write the numeral directly on the large handwriting pad.', rule: '60s Quiz · Lv.1', input: 'Handwriting · Keyboard' },
+        'pair-pop': { doc: 'MathCoco Make-10 Pair Pop 20s Preview · Live Ranking', tab: 'Pair Pop', title: 'Make-10 Pair Pop · 20s Preview', sub: 'Tap pairs that add up to 10 across colorful waves in a brisk 20-second arcade preview.', rule: '20s Preview', input: 'Tile Tap' },
+        'order-counting': { doc: 'MathCoco Order Counting 20s Preview · Live Ranking', tab: 'Order Count', title: 'Order Counting · 20s Preview', sub: 'Break numbered tiles from smallest to largest in a crisp 20-second rhythm preview.', rule: '20s Preview', input: 'Tile Tap' },
+        'number-bonds': { doc: 'MathCoco Number Bonds Lv.1 · Live Ranking', tab: 'Num Bonds', title: 'Number Bonds · Lv.1', sub: 'Lasso and merge droplets to build sums visually and sharpen early addition intuition.', rule: '60s Quiz · Lv.1', input: 'Lasso Drag' },
+        'flash-anzan': { doc: 'MathCoco Flash Anzan Lv.1 (5 Problems) · Live Ranking', tab: 'Flash Anzan', title: 'Flash Anzan · Lv.1 (5 Problems)', sub: 'Add 3 flashing 1-digit numbers mentally on an imagined abacus and write your answers.', rule: 'Lv.1 · 5 Problems', input: 'Handwriting · Keyboard' },
+        'free-shape-count': { doc: 'MathCoco Free Shape Counting Lv.1 · Live Ranking', tab: 'Free Shapes', title: 'Free Shape Counting · Lv.1', sub: 'Sketch directly on asymmetric split figures to find every hidden triangle and quadrilateral.', rule: '60s Quiz · Lv.1', input: 'Sketch · Keypad · Ink' },
         'mul-flashcard': { doc: 'MathCoco 81-Card Multiplication · Live Ranking', tab: '81 Cards', title: '81-Card Multiplication', sub: 'Clear 1×1 through 9×9 as fast as you can and rank globally.', rule: '81-Card SpeedRun', input: 'Keyboard · Touch' },
         'addition': { doc: 'MathCoco Addition Lv.1 · Live Ranking', tab: 'Addition', title: 'Addition Quiz · Lv.1', sub: 'Solve single-digit addition at speed with handwriting or keypad.', rule: '60s Quiz · Lv.1', input: 'Handwriting · Keypad' },
         'subtraction': { doc: 'MathCoco Subtraction Lv.1 · Live Ranking', tab: 'Subtraction', title: 'Subtraction Quiz · Lv.1', sub: 'Build clean subtraction combos in 60 seconds and climb the board.', rule: '60s Quiz · Lv.1', input: 'Handwriting · Keypad' },
@@ -445,8 +584,10 @@
       homeBtn: 'ホーム',
       bgmOn: 'BGM ON',
       bgmOff: 'BGM OFF',
-      cat: { arithmetic: '四則演算 (5)', time: '時計・暦 (6)', geometry: '図形・3D (3)' },
+      cat: { 'number-sense': 'かず探検 (3)', arithmetic: '計算 (7)', time: '時計・暦 (6)', geometry: '図形・3D (4)' },
       startCta: 'クイズを始める',
+      startTaste20sCta: '20秒おためし開始',
+      startFlashAnzanCta: '暗算5問をスタート',
       startReady: '準備完了 · すぐ開始',
       startWarming: 'キャッシュ中',
       launching: 'クイズ画面を開いています...',
@@ -468,7 +609,7 @@
       closeBtn: '閉じる',
       youBadge: '自分',
       outroTitle: 'マスココアプリで全24単元を7日間無料体験',
-      outroSub: 'フラッシュ暗算13段階 · 3D図形6種 · 14種クイズ · 印刷PDF · 4K天文台',
+      outroSub: 'フラッシュ暗算13段階 · 3D図形6種 · 20種クイズ · 印刷PDF · 4K天文台',
       outroReplay: 'もう一回',
       outroBackHub: '別のクイズを選ぶ',
       outroCompleteLabel: 'チャレンジ完了',
@@ -479,11 +620,17 @@
       features: [
         { title: 'フラッシュ暗算 13段階', desc: '1〜5桁暗算と大会レベル Lv.13 対策' },
         { title: '3D図形ラボ 6種', desc: 'タングラム・積み木・三面図・図形数え・フラクタル' },
-        { title: '14種クイズ＆印刷PDF', desc: '105段階の体系レベルと赤ペン解答プリント' },
+        { title: '20種クイズ＆印刷PDF', desc: '105段階の体系レベルと赤ペン解答プリント' },
         { title: '親の声応援・BLE共有', desc: '録音ボイス応援とオフライン課題シェア' },
         { title: '4K天文台・ペット育成', desc: 'ごほうびで太陽系を探検しペットを育成' }
       ],
       modes: {
+        'number-counting': { doc: 'マスココ かずかぞえ Lv.1 · 世界ランキング', tab: 'かずかぞえ', title: 'かずかぞえ 1分クイズ · Lv.1', sub: '具体物を見て0〜9の数をかぞえ、大きな手書き枠に数字を書いて答えます。', rule: '60秒クイズ · Lv.1', input: '手書き・キーボード' },
+        'pair-pop': { doc: 'マスココ 10のペア消し 20秒おためし · 世界ランキング', tab: '10のペア', title: '10のペア消し · 20秒おためし', sub: 'たして10になるペアを次々タップして20秒間でコンボをつなげます。', rule: '20秒おためし', input: 'タイルタップ' },
+        'order-counting': { doc: 'マスココ じゅんばん数え 20秒おためし · 世界ランキング', tab: 'じゅんばん', title: 'じゅんばん数え · 20秒おためし', sub: '小さい数から順番にタイルを割っていく20秒間のリズム数感ゲームです。', rule: '20秒おためし', input: 'タイルタップ' },
+        'number-bonds': { doc: 'マスココ いくつといくつ Lv.1 · 世界ランキング', tab: 'いくつといくつ', title: 'いくつといくつ 1分クイズ · Lv.1', sub: 'しずくをなぞって合わせて数の合成を直感的に身につける1分クイズです。', rule: '60秒クイズ · Lv.1', input: 'なぞり操作' },
+        'flash-anzan': { doc: 'マスココ フラッシュ暗算 Lv.1 (5問) · 世界ランキング', tab: 'フラッシュ暗算', title: 'フラッシュ暗算 · Lv.1（5問）', sub: '画面に光る1けたの数字3つを頭の中のそろばんでたして手書きで答えます。', rule: 'Lv.1 · 5問', input: '手書き・キーボード' },
+        'free-shape-count': { doc: 'マスココ 自由図形数え Lv.1 · 世界ランキング', tab: '自由図形', title: '自由図形数え 1分クイズ · Lv.1', sub: '非対称に分割された図形にメモを書きながら隠れた三角形や四角形を数えます。', rule: '60秒クイズ · Lv.1', input: '自由メモ・キーパッド・手書き' },
         'mul-flashcard': { doc: 'マスココ 九九81フラッシュカード · 世界ランキング', tab: '九九81枚', title: '九九 81フラッシュカード', sub: '1×1〜9×9の全81問をスピード攻略して世界タイムを競います。', rule: '81枚スピードラン', input: 'キーボード・タッチ' },
         'addition': { doc: 'マスココ たし算 1分クイズ Lv.1 · 世界ランキング', tab: 'たし算', title: 'たし算 1分クイズ · Lv.1', sub: '1けたのたし算を手書きやキーパッドでテンポよく解きます。', rule: '60秒クイズ · Lv.1', input: '手書き・キーパッド' },
         'subtraction': { doc: 'マスココ ひき算 1分クイズ Lv.1 · 世界ランキング', tab: 'ひき算', title: 'ひき算 1分クイズ · Lv.1', sub: '1けたのひき算を1分間連続で解き、週間ランキングに挑戦します。', rule: '60秒クイズ · Lv.1', input: '手書き・キーパッド' },
@@ -506,8 +653,10 @@
       homeBtn: '首頁',
       bgmOn: '音樂開',
       bgmOff: '音樂關',
-      cat: { arithmetic: '四則運算 (5)', time: '時間月曆 (6)', geometry: '幾何 3D (3)' },
+      cat: { 'number-sense': '數感探索 (3)', arithmetic: '運算 (7)', time: '時間月曆 (6)', geometry: '幾何 3D (4)' },
       startCta: '開始測驗',
+      startTaste20sCta: '開始 20 秒試玩',
+      startFlashAnzanCta: '開始 5 題閃電心算',
       startReady: '已快取 · 立即開始',
       startWarming: '背景快取中',
       launching: '正在開啟測驗...',
@@ -529,7 +678,7 @@
       closeBtn: '關閉',
       youBadge: '我',
       outroTitle: '下載 MathCoco App 免費試用 7 天全部 24 單元',
-      outroSub: '13級珠心算閃卡 · 6大3D幾何 · 14款測驗 · 向量PDF試卷 · 4K天文台',
+      outroSub: '13級珠心算閃卡 · 6大3D幾何 · 20款測驗 · 向量PDF試卷 · 4K天文台',
       outroReplay: '再挑戰一次',
       outroBackHub: '選擇其他測驗',
       outroCompleteLabel: '挑戰完成',
@@ -540,11 +689,17 @@
       features: [
         { title: '13 級珠心算閃卡', desc: '1~5 位數閃卡心算與大賽級 Lv.13 訓練' },
         { title: '3D 幾何 6 大單元', desc: '七巧板、積木、三視圖、圖形計數與碎形' },
-        { title: '14 款測驗與向量 PDF', desc: '105 關分級訓練與紅筆詳解列印試卷' },
+        { title: '20 款測驗與向量 PDF', desc: '105 關分級訓練與紅筆詳解列印試卷' },
         { title: '爸媽語音與藍牙分享', desc: '錄音加油鼓勵與離線任務傳輸' },
         { title: '4K 天文台與寵物成長', desc: '用學習獎勵探索太陽系並培育寵物' }
       ],
       modes: {
+        'number-counting': { doc: 'MathCoco 數數 1分鐘挑戰 Lv.1 · 全球即時排行', tab: '數數', title: '數數 1分鐘挑戰 · Lv.1', sub: '透過教具與具體物數出 0~9 數量，並在超大書寫框直接手寫作答。', rule: '60秒競速 · Lv.1', input: '手寫・鍵盤' },
+        'pair-pop': { doc: 'MathCoco 湊10好朋友 20秒試玩 · 全球即時排行', tab: '湊10消消樂', title: '湊10好朋友 · 20秒試玩', sub: '在 20 秒內快速點選相加為 10 的數字配對，感受爽快連擊節奏。', rule: '20秒試玩', input: '方塊點選' },
+        'order-counting': { doc: 'MathCoco 照順序數 20秒試玩 · 全球即時排行', tab: '照順序數', title: '照順序數 · 20秒試玩', sub: '由小到大依序點破數字方塊，在 20 秒內鍛鍊數序感與反應力。', rule: '20秒試玩', input: '方塊點選' },
+        'number-bonds': { doc: 'MathCoco 分與合 1分鐘挑戰 Lv.1 · 全球即時排行', tab: '分與合', title: '分與合 1分鐘挑戰 · Lv.1', sub: '用套索把水滴合起來湊出總數，直覺建立數的合成概念。', rule: '60秒競速 · Lv.1', input: '套索拖曳' },
+        'flash-anzan': { doc: 'MathCoco 閃電珠心算 Lv.1 (5題) · 全球即時排行', tab: '閃電珠心算', title: '閃電珠心算 · Lv.1（5題）', sub: '記住閃現的 3 個個位數並用心算珠盤相加，完成 5 題即刻參加排行。', rule: 'Lv.1 · 5題', input: '手寫・鍵盤' },
+        'free-shape-count': { doc: 'MathCoco 自由數圖形 Lv.1 · 全球即時排行', tab: '自由數圖形', title: '自由數圖形 1分鐘挑戰 · Lv.1', sub: '在非對稱分割圖形上畫記號，找出所有重疊與隱藏的多邊形。', rule: '60秒競速 · Lv.1', input: '自由畫記・按鍵・手寫' },
         'mul-flashcard': { doc: 'MathCoco 九九81張閃卡 · 全球即時排行', tab: '九九81張', title: '九九 81張閃卡競速', sub: '一口氣完成 1×1 到 9×9 全部 81 題並與全球玩家比拚速度。', rule: '81張極速挑戰', input: '鍵盤・觸控' },
         'addition': { doc: 'MathCoco 加法 1分鐘挑戰 Lv.1 · 全球即時排行', tab: '加法', title: '加法 1分鐘挑戰 · Lv.1', sub: '使用手寫或按鍵快速心算一位數加法，挑戰全球排行。', rule: '60秒競速 · Lv.1', input: '手寫・按鍵' },
         'subtraction': { doc: 'MathCoco 減法 1分鐘挑戰 Lv.1 · 全球即時排行', tab: '減法', title: '減法 1分鐘挑戰 · Lv.1', sub: '60 秒連續完成一位數減法，刷新本週最佳紀錄。', rule: '60秒競速 · Lv.1', input: '手寫・按鍵' },
@@ -567,8 +722,10 @@
       homeBtn: '首页',
       bgmOn: '音乐开',
       bgmOff: '音乐关',
-      cat: { arithmetic: '四则运算 (5)', time: '时间日历 (6)', geometry: '几何 3D (3)' },
+      cat: { 'number-sense': '数感探索 (3)', arithmetic: '运算 (7)', time: '时间日历 (6)', geometry: '几何 3D (4)' },
       startCta: '开始测验',
+      startTaste20sCta: '开始 20 秒试玩',
+      startFlashAnzanCta: '开始 5 题闪电心算',
       startReady: '已缓存 · 立即开始',
       startWarming: '后台缓存中',
       launching: '正在打开测验...',
@@ -590,7 +747,7 @@
       closeBtn: '关闭',
       youBadge: '我',
       outroTitle: '下载 MathCoco App 免费试用 7 天全部 24 单元',
-      outroSub: '13级珠心算闪卡 · 6大3D几何 · 14款测验 · 矢量PDF试卷 · 4K天文台',
+      outroSub: '13级珠心算闪卡 · 6大3D几何 · 20款测验 · 矢量PDF试卷 · 4K天文台',
       outroReplay: '再挑战一次',
       outroBackHub: '选择其他测验',
       outroCompleteLabel: '挑战完成',
@@ -601,11 +758,17 @@
       features: [
         { title: '13 级珠心算闪卡', desc: '1~5 位数闪卡心算与大赛级 Lv.13 训练' },
         { title: '3D 几何 6 大单元', desc: '七巧板、积木、三视图、图形计数与分形' },
-        { title: '14 款测验与矢量 PDF', desc: '105 关分级训练与红笔详解打印试卷' },
+        { title: '20 款测验与矢量 PDF', desc: '105 关分级训练与红笔详解打印试卷' },
         { title: '爸妈语音与蓝牙分享', desc: '录音加油鼓励与离线任务传输' },
         { title: '4K 天文台与宠物成长', desc: '用学习奖励探索太阳系并培育宠物' }
       ],
       modes: {
+        'number-counting': { doc: 'MathCoco 数数 1分钟挑战 Lv.1 · 全球实时排行', tab: '数数', title: '数数 1分钟挑战 · Lv.1', sub: '通过教具与具体物数出 0~9 数量，并在超大书写框直接手写作答。', rule: '60秒竞速 · Lv.1', input: '手写・键盘' },
+        'pair-pop': { doc: 'MathCoco 凑10好朋友 20秒试玩 · 全球实时排行', tab: '凑10消消乐', title: '凑10好朋友 · 20秒试玩', sub: '在 20 秒内快速点选相加为 10 的数字配对，体验畅快连击节奏。', rule: '20秒试玩', input: '方块点选' },
+        'order-counting': { doc: 'MathCoco 按顺序数 20秒试玩 · 全球实时排行', tab: '按顺序数', title: '按顺序数 · 20秒试玩', sub: '由小到大依次点破数字方块，在 20 秒内锻炼数序感与反应力。', rule: '20秒试玩', input: '方块点选' },
+        'number-bonds': { doc: 'MathCoco 分与合 1分钟挑战 Lv.1 · 全球实时排行', tab: '分与合', title: '分与合 1分钟挑战 · Lv.1', sub: '用套索把水滴合起来凑出总数，直观建立数的合成概念。', rule: '60秒竞速 · Lv.1', input: '套索拖拽' },
+        'flash-anzan': { doc: 'MathCoco 闪电珠心算 Lv.1 (5题) · 全球实时排行', tab: '闪电珠心算', title: '闪电珠心算 · Lv.1（5题）', sub: '记住闪现的 3 个个位数并用心算珠盘相加，完成 5 题即可参与排行。', rule: 'Lv.1 · 5题', input: '手写・键盘' },
+        'free-shape-count': { doc: 'MathCoco 自由数图形 Lv.1 · 全球实时排行', tab: '自由数图形', title: '自由数图形 1分钟挑战 · Lv.1', sub: '在非对称分割图形上画记号，找出所有重叠与隐藏的多边形。', rule: '60秒竞速 · Lv.1', input: '自由画记・按键・手写' },
         'mul-flashcard': { doc: 'MathCoco 九九81张闪卡 · 全球实时排行', tab: '九九81张', title: '九九 81张闪卡竞速', sub: '一口气完成 1×1 到 9×9 全部 81 题并与全球玩家比拼速度。', rule: '81张极速挑战', input: '键盘・触控' },
         'addition': { doc: 'MathCoco 加法 1分钟挑战 Lv.1 · 全球实时排行', tab: '加法', title: '加法 1分钟挑战 · Lv.1', sub: '使用手写或按键快速口算一位数加法，挑战全球排行。', rule: '60秒竞速 · Lv.1', input: '手写・按键' },
         'subtraction': { doc: 'MathCoco 减法 1分钟挑战 Lv.1 · 全球实时排行', tab: '减法', title: '减法 1分钟挑战 · Lv.1', sub: '60 秒连续完成一位数减法，刷新本周最佳记录。', rule: '60秒竞速 · Lv.1', input: '手写・按键' },
@@ -710,6 +873,11 @@
     return `${Math.floor(safe / 10)}.${safe % 10}${suffix || ''}`;
   }
 
+  function formatIntegerScore(score, suffix) {
+    const safe = Math.max(0, Math.round(Number(score) || 0));
+    return `${safe.toLocaleString('en-US')}${suffix || ''}`;
+  }
+
   global.MC_PLAY_CATALOG = {
     RANKING_API_BASE,
     APP_STORE_URL,
@@ -730,6 +898,7 @@
     generateAliasCode,
     formatLocalizedAlias,
     formatElapsedCompact,
-    formatScoreX10
+    formatScoreX10,
+    formatIntegerScore
   };
 })(window);

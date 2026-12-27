@@ -205,7 +205,7 @@
       ctx.fill();
 
       const slug = this.activeSlug;
-      if (slug === 'shape-count') {
+      if (slug === 'shape-count' || slug === 'free-shape-count') {
         this._drawShapeCountPreview(ctx, w, h, t, rgb);
       } else if (slug === 'stacking-cubes' || slug === 'triview') {
         this._drawCubesPreview(ctx, w, h, t, rgb, slug === 'triview');
@@ -213,9 +213,122 @@
         this._drawClockPreview(ctx, w, h, t, rgb, slug);
       } else if (slug.startsWith('calendar-')) {
         this._drawCalendarPreview(ctx, w, h, t, rgb);
+      } else if (slug === 'pair-pop' || slug === 'order-counting') {
+        this._drawArcadeTilesPreview(ctx, w, h, t, rgb, slug === 'pair-pop');
+      } else if (slug === 'number-counting' || slug === 'number-bonds') {
+        this._drawNumberSensePreview(ctx, w, h, t, rgb, slug === 'number-bonds');
+      } else if (slug === 'flash-anzan') {
+        this._drawFlashAnzanPreview(ctx, w, h, t, rgb);
       } else {
         this._drawArithmeticPreview(ctx, w, h, t, rgb, slug);
       }
+    }
+
+    _drawArcadeTilesPreview(ctx, w, h, t, rgb, isPairPop) {
+      const vals = isPairPop ? [3, 7, 4, 6, 2, 8] : [1, 2, 3, 4, 5, 6];
+      const cols = 3;
+      const rows = 2;
+      const cw = 36;
+      const ch = 30;
+      const gap = 8;
+      const totalW = cols * cw + (cols - 1) * gap;
+      const totalH = rows * ch + (rows - 1) * gap;
+      const x0 = (w - totalW) * 0.5;
+      const y0 = (h - totalH) * 0.5;
+      const step = Math.floor(t * 1.4) % (isPairPop ? 3 : 6);
+
+      ctx.save();
+      for (let i = 0; i < 6; i++) {
+        const r = Math.floor(i / cols);
+        const c = i % cols;
+        const x = x0 + c * (cw + gap);
+        const y = y0 + r * (ch + gap);
+        const active = isPairPop ? Math.floor(i / 2) === step : i === step;
+        ctx.fillStyle = active ? rgba(rgb, 0.92) : '#FFFFFF';
+        ctx.strokeStyle = active ? rgba(rgb, 1) : rgba(rgb, 0.35);
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.roundRect(x, y, cw, ch, 9);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = active ? '#FFFFFF' : '#0F172A';
+        ctx.font = '900 15px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(String(vals[i]), x + cw * 0.5, y + ch * 0.5 + 1);
+      }
+      ctx.restore();
+    }
+
+    _drawNumberSensePreview(ctx, w, h, t, rgb, isBonds) {
+      ctx.save();
+      if (isBonds) {
+        const a = 4;
+        const b = 3;
+        const pulse = Math.sin(t * 2.5) * 3;
+        const drawBubble = (cx, cy, r, txt, filled) => {
+          ctx.fillStyle = filled ? rgba(rgb, 0.9) : '#FFFFFF';
+          ctx.strokeStyle = rgba(rgb, 0.7);
+          ctx.lineWidth = 2.4;
+          ctx.beginPath();
+          ctx.arc(cx, cy, r, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+          ctx.fillStyle = filled ? '#FFFFFF' : '#0F172A';
+          ctx.font = '900 16px -apple-system, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(txt, cx, cy + 1);
+        };
+        ctx.strokeStyle = rgba(rgb, 0.45);
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(w * 0.5, h * 0.28);
+        ctx.lineTo(w * 0.30, h * 0.72);
+        ctx.moveTo(w * 0.5, h * 0.28);
+        ctx.lineTo(w * 0.70, h * 0.72);
+        ctx.stroke();
+        drawBubble(w * 0.5, h * 0.28 + pulse * 0.3, 20, '7', true);
+        drawBubble(w * 0.30, h * 0.72, 17, String(a), false);
+        drawBubble(w * 0.70, h * 0.72, 17, String(b), false);
+      } else {
+        const activeCount = 3 + (Math.floor(t * 0.9) % 4);
+        const startX = w * 0.5 - ((activeCount - 1) * 24) * 0.5;
+        for (let i = 0; i < activeCount; i++) {
+          const cx = startX + i * 24;
+          const cy = h * 0.48 + Math.sin(t * 3 + i * 0.6) * 3;
+          ctx.fillStyle = rgba(rgb, 0.85);
+          ctx.beginPath();
+          ctx.arc(cx, cy, 8.5, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = 'rgba(255,255,255,0.5)';
+          ctx.beginPath();
+          ctx.arc(cx - 2.5, cy - 2.5, 2.5, 0, Math.PI * 2);
+          ctx.fill();
+        }
+      }
+      ctx.restore();
+    }
+
+    _drawFlashAnzanPreview(ctx, w, h, t, rgb) {
+      const nums = ['3', '5', '2', '= ?'];
+      const idx = Math.floor(t * 1.4) % nums.length;
+      ctx.save();
+      ctx.fillStyle = '#0F172A';
+      ctx.strokeStyle = rgba(rgb, 0.65);
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      ctx.roundRect(w * 0.5 - 66, h * 0.5 - 32, 132, 64, 16);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.fillStyle = idx === 3 ? '#FDE047' : '#38BDF8';
+      ctx.font = '900 32px ui-monospace, SFMono-Regular, Menlo, monospace';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(nums[idx], w * 0.5, h * 0.5 + 2);
+      ctx.restore();
     }
 
     _drawArithmeticPreview(ctx, w, h, t, rgb, slug) {

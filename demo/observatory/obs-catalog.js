@@ -1,4 +1,4 @@
-/* MathCoco 3D Mini Observatory (v2.3) — 5-Language Landing Copy Catalog
+/* MathCoco 3D Mini Observatory (v2.4) — 5-Language Landing Copy Catalog
  * Plain, grounded human tone, zero decorative emojis, official Korean brand: 매쓰고치.
  */
 (function (global) {
@@ -22,7 +22,7 @@
       pageTitle: '매쓰고치 3D 미니 천문대 — 1분 우주 웹 체험 | ChronoLab',
       homeLink: '매쓰고치 홈',
       otherDemosLink: '수학 퀴즈 체험',
-      badge: 'MathCoco v2.3 · 설치·로그인 없는 경량 2K 웹 체험',
+      badge: 'MathCoco v2.4 · 설치·로그인 없는 경량 2K 웹 체험',
       brandTitle: '매쓰고치 3D 미니 천문대',
       headline: '실제 천문 계산으로 직접 돌려보는 3D 태양계',
       subtitle: '지구와 달을 360° 돌려보고, 명왕성과 12대 주요 위성의 실시간 공전을 브라우저에서 가볍게 체험해 보세요. 처음 30초는 2K 위성 그래픽으로, 이후 30초는 무광 클레이 스타일로 전환됩니다. 4K 초고화질과 물리 다중산란 대기는 모바일 정식 앱에서 지원합니다.',
@@ -69,7 +69,7 @@
       pageTitle: 'MathCoco 3D Mini Observatory — 1-Minute Interactive Space Preview | ChronoLab',
       homeLink: 'MathCoco Home',
       otherDemosLink: 'Math Quiz Demos',
-      badge: 'MathCoco v2.3 · Lightweight 2K Web Preview (No Install)',
+      badge: 'MathCoco v2.4 · Lightweight 2K Web Preview (No Install)',
       brandTitle: 'MathCoco 3D Mini Observatory',
       headline: 'Interactive 3D Solar System Powered by Real Astronomy',
       subtitle: 'Spin Earth and the Moon 360° and watch Pluto and 12 major moons orbit smoothly in your browser. The preview runs in lightweight 2K satellite mode for 30 seconds, then morphs into Matte Clay style. Native 4K textures and physical multi-scattering atmosphere are supported in the mobile app.',
@@ -116,7 +116,7 @@
       pageTitle: 'マスココ 3D ミニてんもんだい — 1ぷんかん うちゅう Web体験 | ChronoLab',
       homeLink: 'マスココ ホーム',
       otherDemosLink: 'さんすうクイズ体験',
-      badge: 'MathCoco v2.3 · インストール不要の軽量2K Web体験',
+      badge: 'MathCoco v2.4 · インストール不要の軽量2K Web体験',
       brandTitle: 'マスココ 3D ミニてんもんだい',
       headline: '実際の天文計算で回してみる 3D太陽系',
       subtitle: '地球と月を360°回転し、冥王星と12大衛星の公転をブラウザで軽快に観察できます。最初の30秒は軽量2K衛星モード、後半30秒はクレイ表現へ切り替わります。4K高画質と物理多重散乱大気はモバイル正式アプリで対応しています。',
@@ -163,7 +163,7 @@
       pageTitle: 'MathCoco 3D 迷你天文台 — 1 分鐘宇宙網頁體驗 | ChronoLab',
       homeLink: 'MathCoco 首頁',
       otherDemosLink: '數學測驗體驗',
-      badge: 'MathCoco v2.3 · 免安裝輕量 2K 網頁預覽',
+      badge: 'MathCoco v2.4 · 免安裝輕量 2K 網頁預覽',
       brandTitle: 'MathCoco 3D 迷你天文台',
       headline: '依真實天文計算打造的 3D 太陽系',
       subtitle: '在瀏覽器中流暢 360° 轉動地球與月球，觀察冥王星與 12 大主要衛星的即時公轉。前 30 秒以輕量 2K 衛星模式呈現，後 30 秒自動切換為無光黏土風格。高清 4K 與物理多重散射大氣僅於手機正式 App 支援。',
@@ -210,7 +210,7 @@
       pageTitle: 'MathCoco 3D 迷你天文台 — 1 分钟宇宙网页体验 | ChronoLab',
       homeLink: 'MathCoco 首页',
       otherDemosLink: '数学测验体验',
-      badge: 'MathCoco v2.3 · 免安装轻量 2K 网页预览',
+      badge: 'MathCoco v2.4 · 免安装轻量 2K 网页预览',
       brandTitle: 'MathCoco 3D 迷你天文台',
       headline: '依真实天文计算打造的 3D 太阳系',
       subtitle: '在浏览器中流畅 360° 转动地球与月球，观察冥王星与 12 大主要卫星的实时公转。前 30 秒以轻量 2K 卫星模式呈现，后 30 秒自动切换为哑光黏土风格。高清 4K 与物理多重散射大气仅在手机正式 App 中支持。',

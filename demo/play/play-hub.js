@@ -154,6 +154,7 @@
       this.profile = loadOrCreateProfile(this.langKey);
       this.stage = 'HUB'; // 'HUB' | 'PLAYING' | 'OUTRO'
       this.lastModeByCategory = {
+        'number-sense': 'number-counting',
         arithmetic: 'mul-flashcard',
         time: 'clock',
         geometry: 'shape-count'
@@ -374,15 +375,38 @@
       this.profile.onlineRankingNicknameCode = newCode;
       saveProfile(this.profile);
       this._render();
-      fetch(`${CAT.RANKING_API_BASE}/v1/ranking/nickname`, {
+      const bodyStr = JSON.stringify({
+        playerId: this.profile.onlineRankingPlayerId,
+        playerToken: this.profile.onlineRankingPlayerToken,
+        nicknameCode: newCode
+      });
+      const opts = {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          playerId: this.profile.onlineRankingPlayerId,
-          playerToken: this.profile.onlineRankingPlayerToken,
-          nicknameCode: newCode
-        })
-      }).then(() => this._fetchTop5()).catch(() => {});
+        body: bodyStr
+      };
+      Promise.allSettled([
+        fetch(`${CAT.RANKING_API_BASE}/v1/ranking/nickname`, opts),
+        fetch(`${CAT.RANKING_API_BASE}/v1/flash-anzan/nickname`, opts)
+      ]).then(() => this._fetchTop5()).catch(() => {});
+    }
+
+    _buildLeaderboardUrl(mode, boardKey, period) {
+      if (mode.scoreKind === 'FLASH_ANZAN_5') {
+        const qs = new URLSearchParams({
+          board: boardKey || mode.boardKey,
+          period: period || 'WEEK',
+          playerId: this.profile.onlineRankingPlayerId || ''
+        });
+        return `${CAT.RANKING_API_BASE}/v1/flash-anzan/leaderboard?${qs.toString()}`;
+      }
+      const qs = new URLSearchParams({
+        unitId: mode.unitId,
+        board: boardKey || mode.boardKey,
+        period: period || 'WEEK',
+        playerId: this.profile.onlineRankingPlayerId || ''
+      });
+      return `${CAT.RANKING_API_BASE}/v1/ranking/leaderboard?${qs.toString()}`;
     }
 
     _fetchTop5() {
@@ -392,13 +416,7 @@
       this.leaderboard = null;
       this._renderLeaderboardOnly();
 
-      const qs = new URLSearchParams({
-        unitId: mode.unitId,
-        board: mode.boardKey,
-        period: 'WEEK',
-        playerId: this.profile.onlineRankingPlayerId || ''
-      });
-      fetch(`${CAT.RANKING_API_BASE}/v1/ranking/leaderboard?${qs.toString()}`)
+      fetch(this._buildLeaderboardUrl(mode, mode.boardKey, 'WEEK'))
         .then((r) => (r.ok ? r.json() : null))
         .then((data) => {
           if (seq !== this.leaderboardReqSeq) return;
@@ -432,13 +450,7 @@
       this.modalLoading = true;
       this._renderModal();
       const mode = this.activeMode;
-      const qs = new URLSearchParams({
-        unitId: mode.unitId,
-        board: this.modalBoardKey,
-        period: this.modalPeriod,
-        playerId: this.profile.onlineRankingPlayerId || ''
-      });
-      fetch(`${CAT.RANKING_API_BASE}/v1/ranking/leaderboard?${qs.toString()}`)
+      fetch(this._buildLeaderboardUrl(mode, this.modalBoardKey, this.modalPeriod))
         .then((r) => (r.ok ? r.json() : null))
         .then((data) => {
           this.modalLoading = false;
@@ -455,6 +467,12 @@
     _formatEntryValue(entry, mode) {
       if (!entry) return '';
       if (mode.isSpeedRun) return CAT.formatElapsedCompact(entry.elapsedMs);
+      if (mode.scoreKind === 'FLASH_ANZAN_5') {
+        return CAT.formatIntegerScore(entry.scorePoints != null ? entry.scorePoints : entry.rankMetric, this.strings.scoreSuffix);
+      }
+      if (mode.scoreKind === 'SCORE_TASTE_20S') {
+        return CAT.formatIntegerScore(entry.rankMetric != null ? entry.rankMetric : entry.rawScoreX10, this.strings.scoreSuffix);
+      }
       return CAT.formatScoreX10(entry.rawScoreX10, this.strings.scoreSuffix);
     }
 
@@ -581,11 +599,22 @@
       const myRec = (this.profile.unitRecords && this.profile.unitRecords[mode.unitId]) || null;
       let myBestHtml = '';
       if (myRec && myRec.bestScore > 0) {
-        const valStr = mode.isSpeedRun
-          ? CAT.formatElapsedCompact(Math.round(myRec.bestScore * 1000))
-          : CAT.formatScoreX10(Math.round(myRec.bestScore * 10), s.scoreSuffix);
+        let valStr;
+        if (mode.isSpeedRun) {
+          valStr = CAT.formatElapsedCompact(Math.round(myRec.bestScore * 1000));
+        } else if (mode.scoreKind === 'SCORE_TASTE_20S' || mode.scoreKind === 'FLASH_ANZAN_5') {
+          valStr = CAT.formatIntegerScore(Math.round(myRec.bestScore), s.scoreSuffix);
+        } else {
+          valStr = CAT.formatScoreX10(Math.round(myRec.bestScore * 10), s.scoreSuffix);
+        }
         myBestHtml = `<span class="meta-badge best">${escapeHtml(s.myBestFmt.replace('{v}', valStr))}</span>`;
       }
+
+      const startBtnLabel = mode.scoreKind === 'SCORE_TASTE_20S'
+        ? (s.startTaste20sCta || s.startCta)
+        : mode.scoreKind === 'FLASH_ANZAN_5'
+          ? (s.startFlashAnzanCta || s.startCta)
+          : s.startCta;
 
       const iosUrl = getStoreUrl('ios', this.langKey);
       const gpUrl = getStoreUrl('android', this.langKey);
@@ -624,7 +653,7 @@
             </div>
           </div>
 
-          <button type="button" class="clay-cta" id="hub-start-btn">${escapeHtml(s.startCta)}</button>
+          <button type="button" class="clay-cta" id="hub-start-btn">${escapeHtml(startBtnLabel)}</button>
         </main>
 
         <section class="lb-card">
@@ -653,9 +682,15 @@
       const mode = this.activeMode;
       const res = this.lastResult || {};
       const sub = res.submit || null;
-      const metricText = mode.isSpeedRun
-        ? (res.elapsedMs ? CAT.formatElapsedCompact(res.elapsedMs) : '')
-        : (res.scoreX10 != null ? CAT.formatScoreX10(res.scoreX10, s.scoreSuffix) : '');
+      let metricText = '';
+      if (mode.isSpeedRun) {
+        metricText = res.elapsedMs ? CAT.formatElapsedCompact(res.elapsedMs) : '';
+      } else if (mode.scoreKind === 'SCORE_TASTE_20S' || mode.scoreKind === 'FLASH_ANZAN_5') {
+        const raw = res.rawScore != null ? res.rawScore : (res.score != null ? Math.round(res.score) : res.scoreX10);
+        metricText = raw != null ? CAT.formatIntegerScore(raw, s.scoreSuffix) : '';
+      } else {
+        metricText = res.scoreX10 != null ? CAT.formatScoreX10(res.scoreX10, s.scoreSuffix) : '';
+      }
       const rankNum = (this.leaderboard && this.leaderboard.myEntry && this.leaderboard.myEntry.rank) || (sub && sub.weeklyRank);
       const totalPlayers = (this.leaderboard && this.leaderboard.totalPlayers) || (sub && sub.weeklyTotalPlayers) || 0;
       const detailLine = !mode.isSpeedRun && res.correctCount != null
@@ -723,13 +758,26 @@
       }
       const s = this.strings;
       const mode = this.activeMode;
-      const boardButtons = mode.isSpeedRun
-        ? ''
-        : ['ALL', ...Array.from({ length: mode.maxLevels }, (_, i) => `L${i + 1}`)].map((b) => `
+      let boardButtons = '';
+      if (mode.scoreKind === 'FLASH_ANZAN_5') {
+        const flashBoards = [
+          { key: 'ALL', label: s.boardAll },
+          { key: 'L1_P5_S0', label: 'Lv.1 · 5Q' },
+          { key: 'L1_P10_S0', label: 'Lv.1 · 10Q' },
+          { key: 'L13_P20_S1', label: 'Lv.13' }
+        ];
+        boardButtons = flashBoards.map((b) => `
+          <button type="button" class="mini-btn${this.modalBoardKey === b.key ? ' on' : ''}" data-mboard="${b.key}">
+            ${escapeHtml(b.label)}
+          </button>
+        `).join('');
+      } else if (!mode.isSpeedRun && mode.scoreKind !== 'SCORE_TASTE_20S') {
+        boardButtons = ['ALL', ...Array.from({ length: mode.maxLevels }, (_, i) => `L${i + 1}`)].map((b) => `
             <button type="button" class="mini-btn${this.modalBoardKey === b ? ' on' : ''}" data-mboard="${b}">
               ${escapeHtml(b === 'ALL' ? s.boardAll : `Lv.${b.slice(1)}`)}
             </button>
           `).join('');
+      }
 
       host.innerHTML = `
         <div class="modal-backdrop" id="modal-backdrop">

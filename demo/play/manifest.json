@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-24T15:39:56.720Z",
+  "generatedAt": "2026-12-27T09:38:33.110Z",
   "skiko": {
     "url": "./shared/6c56c39d16176f79727d.wasm",
     "bytes": 7414882,
@@ -8,12 +8,47 @@
   },
   "cnnUrl": "./mathcoco_digit_cnn.fp16.bin",
   "modules": {
+    "number-counting": {
+      "js": "./modules/number-counting/mc_number_counting.js?v=3f5acaa744",
+      "wasm": "./modules/number-counting/46b87bd8e7c323003132.wasm",
+      "wasmBytes": 5498448,
+      "wasmGzBytes": 1778256,
+      "jsGzBytes": 149684
+    },
+    "pair-pop": {
+      "js": "./modules/pair-pop/mc_pair_pop.js?v=db3e172fd3",
+      "wasm": "./modules/pair-pop/5275a4b11517bf6d7d5f.wasm",
+      "wasmBytes": 4303310,
+      "wasmGzBytes": 1425267,
+      "jsGzBytes": 149170
+    },
+    "order-counting": {
+      "js": "./modules/order-counting/mc_order_counting.js?v=ac32f98fe6",
+      "wasm": "./modules/order-counting/1ca260f2197524dee300.wasm",
+      "wasmBytes": 4296448,
+      "wasmGzBytes": 1423544,
+      "jsGzBytes": 149177
+    },
+    "number-bonds": {
+      "js": "./modules/number-bonds/mc_number_bonds.js?v=763ea8596f",
+      "wasm": "./modules/number-bonds/de3b9ed5c588ca9a2403.wasm",
+      "wasmBytes": 5375079,
+      "wasmGzBytes": 1742033,
+      "jsGzBytes": 149653
+    },
     "mul-flashcard": {
       "js": "./modules/mul-flashcard/mc_mul_flashcard.js?v=8984908983",
       "wasm": "./modules/mul-flashcard/31684350666dbe4606fc.wasm",
       "wasmBytes": 4926058,
       "wasmGzBytes": 1616629,
       "jsGzBytes": 150030
+    },
+    "flash-anzan": {
+      "js": "./modules/flash-anzan/mc_flash_anzan.js?v=b22849ed98",
+      "wasm": "./modules/flash-anzan/5d514c1874dfdd3bc577.wasm",
+      "wasmBytes": 5466740,
+      "wasmGzBytes": 1783439,
+      "jsGzBytes": 150566
     },
     "addition": {
       "js": "./modules/addition/mc_addition.js?v=1deebf46d4",
@@ -92,6 +127,13 @@
       "wasmGzBytes": 1966250,
       "jsGzBytes": 151335
     },
+    "free-shape-count": {
+      "js": "./modules/free-shape-count/mc_free_shape_count.js?v=20b3be31e5",
+      "wasm": "./modules/free-shape-count/4e0237bdb75a84d3e0d0.wasm",
+      "wasmBytes": 6268989,
+      "wasmGzBytes": 2013196,
+      "jsGzBytes": 151696
+    },
     "stacking-cubes": {
       "js": "./modules/stacking-cubes/mc_stacking_cubes.js?v=7cc659cd4f",
       "wasm": "./modules/stacking-cubes/6048f1d20d6aa76e3db4.wasm",
@@ -107,5 +149,5 @@
       "jsGzBytes": 151202
     }
   },
-  "buildHash": "5b5f11ccec"
+  "buildHash": "cf25051d2a"
 }
