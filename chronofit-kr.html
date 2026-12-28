@@ -13,7 +13,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>크로노핏(ChronoFit) 2.0 — 워치 연동 인터벌 운동과 바코드 식단을 하나로</title>
-    <meta name="description" content="기상부터 취침까지 식단, 운동, 휴식을 하나로 묶는 피트니스 플랫폼. Wear OS 워치·스마트TV·태블릿·폴드·플립 다중 뷰 콕핏, 실시간 심박 존·GPS 이동거리, 바코드 식단과 로컬 우선 프라이버시.">
+    <meta name="description" content="기상부터 취침까지 식단, 운동, 휴식을 하나로 묶는 피트니스 플랫폼. Wear OS 워치·스마트TV·태블릿·폴드·휴대폰·플립 다중 뷰 콕핏, 실시간 심박 존·GPS 이동거리, 바코드 식단과 로컬 우선 프라이버시.">
     <meta name="keywords" content="크로노핏, ChronoFit, 워치 연동 인터벌, 인터벌 타이머, HIIT, 바코드 식단, 서킷 트레이닝, EMOM, 슈퍼세트, Wear OS, 갤럭시 워치, 갤럭시 폴드, 갤럭시 플립, 태블릿, 안드로이드 TV, BLE 심박계, 헬스 커넥트, Health Connect, 오운완 오버레이">
     <meta name="author" content="ChronoLab">
     <link rel="canonical" href="https://www.chronolaboratory.com/chronofit-kr.html">
@@ -25,7 +25,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.chronolaboratory.com/chronofit-kr.html">
     <meta property="og:title" content="크로노핏(ChronoFit) 2.0 — 워치 연동 인터벌 운동과 바코드 식단을 하나로">
-    <meta property="og:description" content="기상부터 취침까지 식단, 운동, 휴식을 하나로 묶는 피트니스 플랫폼. Wear OS 워치와 스마트TV·태블릿·폴드·플립 다중 뷰 실시간 심박·GPS 콕핏.">
+    <meta property="og:description" content="기상부터 취침까지 식단, 운동, 휴식을 하나로 묶는 피트니스 플랫폼. Wear OS 워치와 스마트TV·태블릿·폴드·휴대폰·플립 다중 뷰 실시간 심박·GPS 콕핏.">
     <meta property="og:image" content="https://i.ytimg.com/vi/3d8Moa9TjdM/maxresdefault.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="크로노핏(ChronoFit) 2.0 — 워치 연동 인터벌 운동과 바코드 식단을 하나로">
@@ -99,7 +99,8 @@
         a { color: inherit; text-decoration: none; }
         img { max-width: 100%; display: block; }
         .tnum { font-variant-numeric: tabular-nums; }
-        .container { max-width: 1220px; margin: 0 auto; padding: 0 22px; }
+        .ic-gap { margin-right: 6px; }
+        .container { max-width: 1240px; margin: 0 auto; padding: 0 22px; }
 
         /* Sticky Header */
         header.topbar {
@@ -132,8 +133,8 @@
         .mobile-drawer a { display: block; padding: 10px 0; font-size: 0.96rem; font-weight: 600; color: var(--text-secondary); border-bottom: 1px solid rgba(148, 163, 184, 0.08); }
 
         /* Hero Head */
-        .hero-section { padding: 42px 0 36px; }
-        .hero-head { text-align: center; max-width: 860px; margin: 0 auto 28px; }
+        .hero-section { padding: 40px 0 36px; }
+        .hero-head { text-align: center; max-width: 860px; margin: 0 auto 26px; }
         .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cyan); padding: 6px 14px; border-radius: 999px; background: rgba(34, 211, 238, 0.10); border: 1px solid rgba(34, 211, 238, 0.30); margin-bottom: 14px; }
         .live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald); box-shadow: 0 0 10px var(--emerald); }
         h1.hero-title { margin: 0 0 12px; font-size: clamp(2.05rem, 4.2vw, 3.3rem); font-weight: 800; line-height: 1.17; letter-spacing: -0.035em; color: var(--text); }
@@ -143,29 +144,28 @@
         .hero-cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 
         /* ==============================================================
-           HERO DIORAMA STAGE: TOP WATCH + LEFT SQUAT MAN + RIGHT BIG TV
+           HERO DIORAMA STAGE: TOP WATCH + LEFT ANATOMY ATHLETE + RIGHT 6 DEVICES
            ============================================================== */
         .stage-shell {
             background:
-                radial-gradient(620px 340px at 18% 68%, rgba(99, 102, 241, 0.16), transparent 65%),
+                radial-gradient(620px 360px at 18% 68%, rgba(99, 102, 241, 0.16), transparent 65%),
                 radial-gradient(680px 420px at 78% 55%, rgba(34, 211, 238, 0.15), transparent 65%),
                 linear-gradient(180deg, rgba(14, 22, 42, 0.94), rgba(7, 11, 22, 0.98));
             border: 1px solid rgba(148, 163, 184, 0.22);
             border-radius: 30px;
-            padding: 20px 24px 20px;
+            padding: 18px 24px 20px;
             box-shadow: 0 36px 100px rgba(2, 6, 23, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.08);
             position: relative;
             overflow: hidden;
         }
-        /* Subtle studio floor perspective grid */
         .stage-shell::after {
             content: "";
             position: absolute;
             left: 0; right: 0; bottom: 56px;
-            height: 150px;
+            height: 145px;
             background:
-                linear-gradient(180deg, rgba(34, 211, 238, 0.0) 0%, rgba(34, 211, 238, 0.045) 100%),
-                repeating-linear-gradient(90deg, rgba(148, 163, 184, 0.05) 0 1px, transparent 1px 64px);
+                linear-gradient(180deg, rgba(34, 211, 238, 0.0) 0%, rgba(34, 211, 238, 0.04) 100%),
+                repeating-linear-gradient(90deg, rgba(148, 163, 184, 0.045) 0 1px, transparent 1px 64px);
             mask-image: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.9));
             -webkit-mask-image: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.9));
             pointer-events: none;
@@ -184,8 +184,8 @@
         .device-tabs {
             display: flex;
             flex-wrap: wrap;
-            gap: 6px;
-            background: rgba(6, 9, 18, 0.76);
+            gap: 5px;
+            background: rgba(6, 9, 18, 0.78);
             padding: 5px;
             border-radius: 999px;
             border: 1px solid var(--border);
@@ -193,13 +193,13 @@
         .device-tab {
             display: inline-flex;
             align-items: center;
-            gap: 7px;
-            padding: 8px 14px;
+            gap: 6px;
+            padding: 7px 12px;
             border-radius: 999px;
             border: 1px solid transparent;
             background: transparent;
             color: var(--text-muted);
-            font-size: 0.82rem;
+            font-size: 0.8rem;
             font-weight: 700;
             cursor: pointer;
             transition: all 0.2s ease;
@@ -211,6 +211,11 @@
             background: linear-gradient(135deg, var(--cyan), var(--emerald));
             box-shadow: 0 4px 18px rgba(34, 211, 238, 0.32);
         }
+        .tab-mode-dot {
+            font-size: 0.65rem;
+            opacity: 0.78;
+            font-weight: 700;
+        }
         .stage-live-pills { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
         .live-pill {
             display: inline-flex;
@@ -218,7 +223,7 @@
             gap: 6px;
             padding: 6px 11px;
             border-radius: 999px;
-            font-size: 0.77rem;
+            font-size: 0.76rem;
             font-weight: 700;
             background: rgba(15, 23, 42, 0.88);
             border: 1px solid var(--border);
@@ -230,7 +235,7 @@
         .heart-beat-icon { display: inline-block; transition: transform 0.12s ease; }
         .heart-beat-icon.pulse { transform: scale(1.34); }
 
-        /* TOP CENTER: HORIZONTAL SMARTWATCH WITH REALISTIC RIBBED STRAPS */
+        /* TOP CENTER: HORIZONTAL SMARTWATCH WITH STRAPS */
         .top-watch-showcase {
             display: flex;
             flex-direction: column;
@@ -238,17 +243,12 @@
             justify-content: center;
             position: relative;
             z-index: 4;
-            margin: 2px auto 10px;
+            margin: 0 auto 8px;
         }
-        .watch-horizontal-assembly {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            position: relative;
-        }
+        .watch-horizontal-assembly { display: flex; align-items: center; justify-content: center; position: relative; }
         .h-strap {
             width: 148px;
-            height: 60px;
+            height: 58px;
             position: relative;
             display: flex;
             align-items: center;
@@ -277,165 +277,90 @@
             padding-right: 18px;
             gap: 10px;
         }
-        .strap-buckle {
-            width: 24px;
-            height: 44px;
-            border-radius: 7px;
-            border: 3px solid #64748b;
-            background: rgba(15, 23, 42, 0.5);
-            position: relative;
-        }
-        .strap-buckle::after {
-            content: "";
-            position: absolute;
-            left: 50%;
-            top: 50%;
-            transform: translate(-50%, -50%);
-            width: 14px;
-            height: 3px;
-            border-radius: 2px;
-            background: #94a3b8;
-        }
-        .strap-keeper {
-            width: 12px;
-            height: 64px;
-            border-radius: 5px;
-            background: linear-gradient(180deg, #334155, #1e293b);
-            border: 1px solid rgba(148, 163, 184, 0.28);
-            margin-left: 14px;
-        }
-        .strap-hole {
-            width: 9px;
-            height: 9px;
-            border-radius: 50%;
-            background: #060912;
-            border: 1px solid rgba(148, 163, 184, 0.22);
-            box-shadow: inset 0 1px 2px rgba(0,0,0,0.8);
-        }
-        .watch-lug {
-            width: 16px;
-            height: 78px;
-            background: linear-gradient(180deg, #475569, #1e293b 50%, #334155);
-            border-radius: 6px;
-            z-index: 2;
-        }
+        .strap-buckle { width: 24px; height: 42px; border-radius: 7px; border: 3px solid #64748b; background: rgba(15, 23, 42, 0.5); position: relative; }
+        .strap-buckle::after { content: ""; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 14px; height: 3px; border-radius: 2px; background: #94a3b8; }
+        .strap-keeper { width: 12px; height: 62px; border-radius: 5px; background: linear-gradient(180deg, #334155, #1e293b); border: 1px solid rgba(148, 163, 184, 0.28); margin-left: 14px; }
+        .strap-hole { width: 9px; height: 9px; border-radius: 50%; background: #060912; border: 1px solid rgba(148, 163, 184, 0.22); box-shadow: inset 0 1px 2px rgba(0,0,0,0.8); }
+        .watch-lug { width: 16px; height: 76px; background: linear-gradient(180deg, #475569, #1e293b 50%, #334155); border-radius: 6px; z-index: 2; }
         .watch-lug.left { margin-right: -12px; }
         .watch-lug.right { margin-left: -12px; }
 
         .top-watch-body {
-            width: 164px;
-            height: 164px;
+            width: 158px;
+            height: 158px;
             border-radius: 50%;
             background: radial-gradient(circle at 50% 42%, #182644, #050811 72%);
             border: 7px solid #334155;
-            box-shadow:
-                0 18px 48px rgba(0, 0, 0, 0.78),
-                0 0 0 2px rgba(148, 163, 184, 0.28),
-                0 0 42px rgba(34, 211, 238, 0.18);
+            box-shadow: 0 18px 48px rgba(0, 0, 0, 0.78), 0 0 0 2px rgba(148, 163, 184, 0.28), 0 0 42px rgba(34, 211, 238, 0.18);
             position: relative;
             z-index: 3;
             display: flex;
             align-items: center;
             justify-content: center;
         }
-        .top-watch-crown {
-            position: absolute;
-            top: -12px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 28px;
-            height: 7px;
-            border-radius: 4px;
-            background: linear-gradient(90deg, #fb923c, #ea580c);
-            box-shadow: 0 0 12px rgba(251, 146, 60, 0.55);
-        }
-        .top-watch-body svg {
-            position: absolute;
-            inset: 5px;
-            width: calc(100% - 10px);
-            height: calc(100% - 10px);
-            transform: rotate(-90deg);
-        }
-        .top-watch-face {
-            position: relative;
-            z-index: 2;
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
+        .top-watch-crown { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); width: 28px; height: 7px; border-radius: 4px; background: linear-gradient(90deg, #fb923c, #ea580c); box-shadow: 0 0 12px rgba(251, 146, 60, 0.55); }
+        .top-watch-body svg { position: absolute; inset: 5px; width: calc(100% - 10px); height: calc(100% - 10px); transform: rotate(-90deg); }
+        .top-watch-face { position: relative; z-index: 2; text-align: center; display: flex; flex-direction: column; align-items: center; }
         .watch-phase { font-size: 0.6rem; font-weight: 800; letter-spacing: 0.12em; color: var(--cyan); }
         .watch-phase.rest { color: var(--emerald); }
-        .watch-clock { font-size: 1.82rem; font-weight: 800; line-height: 1.04; letter-spacing: -0.04em; margin: 2px 0; }
+        .watch-clock { font-size: 1.78rem; font-weight: 800; line-height: 1.04; letter-spacing: -0.04em; margin: 2px 0; }
         .watch-bpm-row { display: inline-flex; align-items: center; gap: 4px; font-size: 0.78rem; font-weight: 800; color: #fda4af; }
         .watch-sub-row { font-size: 0.62rem; color: var(--text-muted); margin-top: 2px; font-weight: 700; }
-
         .top-watch-sync-tag {
             display: inline-flex;
             align-items: center;
-            gap: 8px;
+            gap: 7px;
             margin-top: 8px;
             padding: 4px 12px;
             border-radius: 999px;
             font-size: 0.7rem;
             font-weight: 800;
-            letter-spacing: 0.06em;
+            letter-spacing: 0.05em;
             color: var(--cyan);
             background: rgba(34, 211, 238, 0.10);
             border: 1px solid rgba(34, 211, 238, 0.28);
         }
 
-        /* MAIN DIORAMA ROW: LEFT SQUATTING ATHLETE + RIGHT HUGE ANGLED TV */
+        /* MAIN DIORAMA ROW: LEFT ANATOMICAL ATHLETE + RIGHT COMPANION DEVICE */
         .diorama-main {
             display: grid;
-            grid-template-columns: 295px minmax(0, 1fr);
+            grid-template-columns: 315px minmax(0, 1fr);
             gap: 18px;
             align-items: center;
             position: relative;
             z-index: 3;
-            padding: 4px 0 18px;
+            padding: 2px 0 18px;
         }
-
-        /* LEFT: VECTOR SQUATTING ATHLETE */
         .athlete-zone {
             position: relative;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: flex-end;
-            min-height: 360px;
+            min-height: 365px;
         }
         .athlete-svg {
-            width: 280px;
-            height: 332px;
+            width: 306px;
+            height: 340px;
             overflow: visible;
-            filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.55));
+            filter: drop-shadow(0 22px 28px rgba(0, 0, 0, 0.58));
         }
         .athlete-badge-bar {
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            padding: 6px 13px;
+            padding: 6px 14px;
             border-radius: 999px;
-            background: rgba(15, 23, 42, 0.88);
+            background: rgba(15, 23, 42, 0.90);
             border: 1px solid rgba(34, 211, 238, 0.28);
-            font-size: 0.74rem;
+            font-size: 0.75rem;
             font-weight: 700;
             color: var(--text-secondary);
             margin-top: -6px;
         }
         .athlete-badge-bar strong { color: var(--emerald); }
 
-        @keyframes wristBeacon {
-            0% { r: 5; opacity: 0.85; }
-            70% { r: 16; opacity: 0.1; }
-            100% { r: 18; opacity: 0; }
-        }
-        #wrist-sensor-pulse { animation: wristBeacon 1.2s ease-out infinite; }
-        @keyframes syncFlow { to { stroke-dashoffset: -28; } }
-        .telemetry-arc { stroke-dasharray: 6 8; animation: syncFlow 1.1s linear infinite; }
-
-        /* RIGHT: HUGE 3D PERSPECTIVE-ANGLED SMART TV (+ 4 OTHER MORPHABLE DEVICES) */
+        /* RIGHT: 6 MORPHABLE COMPANION CHASSIS */
         .device-viewport {
             min-width: 0;
             display: flex;
@@ -456,14 +381,13 @@
             transform-style: preserve-3d;
         }
 
-        /* SMART TV: HUGE, BOLD, SUBTLY ANGLED IN 3D PERSPECTIVE! */
+        /* 1. SMART TV: HUGE & SUBTLY 3D ANGLED */
         .device-chassis[data-device="tv"] {
-            max-width: 830px;
+            max-width: 845px;
             border-radius: 16px;
             border: 5px solid #384963;
-            padding: 18px 20px 18px;
+            padding: 18px 20px;
             transform: rotateY(-8.5deg) rotateX(1.2deg);
-            transform-origin: center center;
             box-shadow:
                 22px 30px 75px rgba(0, 0, 0, 0.84),
                 -4px 0 0 1px #475569,
@@ -477,27 +401,22 @@
             background: linear-gradient(115deg, rgba(255,255,255,0.06) 0%, transparent 32%, transparent 72%, rgba(34,211,238,0.04) 100%);
             pointer-events: none;
         }
-        .tv-stand {
-            display: none;
-            flex-direction: column;
-            align-items: center;
-            transform: rotateY(-8.5deg);
-            margin-top: -2px;
-        }
+        .tv-stand { display: none; flex-direction: column; align-items: center; transform: rotateY(-8.5deg); margin-top: -2px; }
         .device-viewport[data-device="tv"] .tv-stand { display: flex; }
         .tv-neck { width: 84px; height: 18px; background: linear-gradient(180deg, #334155, #1e293b); border-left: 1px solid rgba(148,163,184,0.22); border-right: 1px solid rgba(148,163,184,0.22); }
         .tv-base { width: 248px; height: 9px; border-radius: 999px; background: linear-gradient(90deg, #1e293b, #64748b, #1e293b); box-shadow: 0 10px 26px rgba(0,0,0,0.7); }
 
-        /* Other 4 Adaptive Form Factors */
+        /* 2. TABLET */
         .device-chassis[data-device="tablet"] {
-            max-width: 760px;
+            max-width: 770px;
             border-radius: 22px;
             border-width: 7px;
             padding: 16px;
             transform: rotateY(-4deg);
         }
+        /* 3. FOLD UNFOLDED */
         .device-chassis[data-device="fold-open"] {
-            max-width: 570px;
+            max-width: 580px;
             border-radius: 24px;
             padding: 15px;
             transform: rotateY(-3deg);
@@ -510,42 +429,74 @@
             background: linear-gradient(180deg, transparent, rgba(255,255,255,0.16), transparent);
             pointer-events: none;
         }
+        /* 4. FOLD CLOSED (Slim 21:9 Cover) */
         .device-chassis[data-device="fold-closed"] {
             max-width: 256px;
             border-radius: 28px;
-            padding: 14px 11px;
+            padding: 13px 11px;
             transform: none;
         }
-        .device-chassis[data-device="flip"] {
-            max-width: 344px;
-            border-radius: 30px;
-            padding: 14px 12px;
+        /* 5. STANDARD SMARTPHONE */
+        .device-chassis[data-device="phone"] {
+            max-width: 312px;
+            border-radius: 34px;
+            border-width: 6px;
+            padding: 14px 13px;
             transform: none;
         }
-        .device-chassis[data-device="flip"]::after {
-            content: "";
+        /* 6. FLIP CLOSED (Compact Square FlexWindow Cover Screen!) */
+        .device-chassis[data-device="flip-closed"] {
+            max-width: 346px;
+            border-radius: 34px;
+            border-width: 7px;
+            border-color: #36455e;
+            padding: 14px 14px 36px;
+            transform: none;
+            box-shadow: 0 24px 62px rgba(0, 0, 0, 0.8), inset 0 2px 0 rgba(255,255,255,0.12);
+        }
+        .flip-cam-bar {
+            display: none;
             position: absolute;
-            left: 0; right: 0; top: 51%;
-            height: 2px;
-            background: linear-gradient(90deg, transparent, rgba(34,211,238,0.3), rgba(255,255,255,0.22), rgba(34,211,238,0.3), transparent);
-            pointer-events: none;
+            left: 16px;
+            bottom: 9px;
+            align-items: center;
+            gap: 10px;
+            z-index: 4;
         }
+        .device-chassis[data-device="flip-closed"] .flip-cam-bar { display: flex; }
+        .cam-lens {
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 35%, #334155, #020617 70%);
+            border: 2px solid #475569;
+            box-shadow: inset 0 0 4px rgba(34, 211, 238, 0.35);
+        }
+        .cam-flash { width: 7px; height: 7px; border-radius: 50%; background: #fde68a; opacity: 0.7; }
 
         .device-meta-caption { margin-top: 10px; font-size: 0.78rem; font-weight: 600; color: var(--text-muted); text-align: center; }
         .device-meta-caption strong { color: var(--cyan); }
 
-        /* Inside Companion Device Screen */
+        /* Inside Companion Screen Grid */
         .screen-top-status { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 0.7rem; font-weight: 700; color: var(--text-muted); margin-bottom: 10px; padding: 0 2px; }
+        .screen-status-left { display: inline-flex; align-items: center; gap: 6px; }
         .screen-grid { display: grid; gap: 11px; }
-        .device-chassis[data-device="tv"] .screen-grid { grid-template-columns: 1.05fr 1.24fr 1.05fr; }
+
+        .device-chassis[data-device="tv"] .screen-grid { grid-template-columns: 1.04fr 1.24fr 1.04fr; }
         .device-chassis[data-device="tablet"] .screen-grid { grid-template-columns: 0.94fr 1.14fr 1.02fr; }
         .device-chassis[data-device="fold-open"] .screen-grid { grid-template-columns: 1fr 1fr; }
         .device-chassis[data-device="fold-open"] .w-panel.w-timer { grid-row: span 2; justify-content: center; }
-        .device-chassis[data-device="fold-closed"] .screen-grid { grid-template-columns: 1fr; }
-        .device-chassis[data-device="flip"] .screen-grid { grid-template-columns: 1fr 1fr; }
-        .device-chassis[data-device="flip"] .w-panel.w-timer { grid-column: span 2; }
-        .device-chassis[data-device="flip"] .hr-big-num { font-size: 1.35rem; }
-        .device-chassis[data-device="flip"] .gps-m .mv { font-size: 0.78rem; }
+        .device-chassis[data-device="fold-closed"] .screen-grid,
+        .device-chassis[data-device="phone"] .screen-grid { grid-template-columns: 1fr; }
+        .device-chassis[data-device="flip-closed"] .screen-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+        .device-chassis[data-device="flip-closed"] .w-panel.w-gps { grid-column: span 2; }
+        .device-chassis[data-device="flip-closed"] .w-stats-row { display: none; }
+        .device-chassis[data-device="flip-closed"] .mini-dial { width: 96px; height: 96px; margin: 0 auto; }
+        .device-chassis[data-device="flip-closed"] .mini-dial-time { font-size: 1.25rem; }
+        .device-chassis[data-device="flip-closed"] .hr-big-num { font-size: 1.45rem; }
+        .device-chassis[data-device="flip-closed"] .hr-chart-box { height: 52px; }
+        .device-chassis[data-device="flip-closed"] .gps-map-box { height: 74px; }
+        .device-chassis[data-device="flip-closed"] .ghost-legend { display: none; }
 
         .w-panel {
             background: rgba(15, 23, 42, 0.86);
@@ -557,35 +508,37 @@
             justify-content: space-between;
             min-width: 0;
         }
-        .w-label { display: flex; align-items: center; justify-content: space-between; font-size: 0.67rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 8px; }
-        .w-tag { padding: 2px 8px; border-radius: 999px; font-size: 0.65rem; font-weight: 800; background: rgba(34, 211, 238, 0.14); color: var(--cyan); }
+        .w-label { display: flex; align-items: center; justify-content: space-between; gap: 6px; font-size: 0.67rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 8px; }
+        .w-label-left { display: inline-flex; align-items: center; gap: 5px; }
+        .w-tag { padding: 2px 8px; border-radius: 999px; font-size: 0.65rem; font-weight: 800; background: rgba(34, 211, 238, 0.14); color: var(--cyan); white-space: nowrap; }
         .w-tag.rest { background: rgba(52, 211, 153, 0.16); color: var(--emerald); }
 
-        .mini-dial { position: relative; width: 136px; height: 136px; margin: 2px auto 8px; }
-        .device-chassis[data-device="tv"] .mini-dial { width: 168px; height: 168px; }
-        .device-chassis[data-device="fold-closed"] .mini-dial { width: 112px; height: 112px; }
+        .mini-dial { position: relative; width: 134px; height: 134px; margin: 2px auto 8px; }
+        .device-chassis[data-device="tv"] .mini-dial { width: 166px; height: 166px; }
+        .device-chassis[data-device="fold-closed"] .mini-dial,
+        .device-chassis[data-device="phone"] .mini-dial { width: 112px; height: 112px; }
         .mini-dial svg { width: 100%; height: 100%; transform: rotate(-90deg); }
         .mini-dial-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
-        .mini-dial-phase { font-size: 0.64rem; font-weight: 800; letter-spacing: 0.12em; color: var(--cyan); }
+        .mini-dial-phase { font-size: 0.62rem; font-weight: 800; letter-spacing: 0.1em; color: var(--cyan); }
         .mini-dial-phase.rest { color: var(--emerald); }
-        .mini-dial-time { font-size: 1.75rem; font-weight: 800; line-height: 1.05; letter-spacing: -0.04em; }
-        .device-chassis[data-device="tv"] .mini-dial-time { font-size: 2.35rem; }
-        .mini-dial-sub { font-size: 0.68rem; color: var(--emerald); font-weight: 800; margin-top: 2px; }
+        .mini-dial-time { font-size: 1.72rem; font-weight: 800; line-height: 1.05; letter-spacing: -0.04em; }
+        .device-chassis[data-device="tv"] .mini-dial-time { font-size: 2.3rem; }
+        .mini-dial-sub { font-size: 0.67rem; color: var(--emerald); font-weight: 800; margin-top: 2px; }
 
         .w-stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 6px; }
-        .w-stat { background: rgba(6, 9, 18, 0.68); border-radius: 10px; padding: 6px 5px; text-align: center; }
-        .w-stat .sk { font-size: 0.59rem; color: var(--text-muted); font-weight: 600; }
-        .w-stat .sv { font-size: 0.82rem; font-weight: 800; color: var(--text); }
+        .w-stat { background: rgba(6, 9, 18, 0.68); border-radius: 10px; padding: 6px 4px; text-align: center; }
+        .w-stat .sk { font-size: 0.58rem; color: var(--text-muted); font-weight: 600; white-space: nowrap; }
+        .w-stat .sv { font-size: 0.86rem; font-weight: 800; color: var(--text); white-space: nowrap; }
 
         .hr-hero-line { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
         .hr-big-num { font-size: 2.05rem; font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
         .device-chassis[data-device="tv"] .hr-big-num { font-size: 2.65rem; }
-        .hr-zone-chip { padding: 3px 9px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; color: #040812; background: var(--orange); }
+        .hr-zone-chip { padding: 3px 9px; border-radius: 999px; font-size: 0.7rem; font-weight: 800; color: #040812; background: var(--orange); white-space: nowrap; }
         .hr-chart-box { width: 100%; height: 108px; border-radius: 11px; background: rgba(6, 9, 18, 0.74); border: 1px solid rgba(148, 163, 184, 0.12); overflow: hidden; }
         .device-chassis[data-device="tv"] .hr-chart-box { height: 146px; }
         .device-chassis[data-device="tablet"] .hr-chart-box { height: 132px; }
-        .device-chassis[data-device="flip"] .hr-chart-box,
-        .device-chassis[data-device="fold-closed"] .hr-chart-box { height: 68px; }
+        .device-chassis[data-device="fold-closed"] .hr-chart-box,
+        .device-chassis[data-device="phone"] .hr-chart-box { height: 68px; }
         .hr-chart-box svg { width: 100%; height: 100%; display: block; }
         .zone-bars { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; margin-top: 8px; }
         .z-bar { height: 7px; border-radius: 999px; opacity: 0.28; transition: opacity 0.2s, transform 0.2s; }
@@ -597,11 +550,12 @@
         .z-bar.z5 { background: #fb7185; }
         .ghost-legend { display: flex; align-items: center; justify-content: space-between; font-size: 0.63rem; color: var(--text-muted); margin-top: 6px; }
 
+        /* Panel 3: Dual-Mode (Outdoor GPS Radar OR Indoor Muscle Load & Rep Telemetry) */
         .gps-map-box { width: 100%; height: 124px; border-radius: 12px; background: #050a16; border: 1px solid rgba(34, 211, 238, 0.22); overflow: hidden; position: relative; }
         .device-chassis[data-device="tv"] .gps-map-box { height: 156px; }
         .device-chassis[data-device="tablet"] .gps-map-box { height: 142px; }
-        .device-chassis[data-device="flip"] .gps-map-box,
-        .device-chassis[data-device="fold-closed"] .gps-map-box { height: 78px; }
+        .device-chassis[data-device="fold-closed"] .gps-map-box,
+        .device-chassis[data-device="phone"] .gps-map-box { height: 84px; }
         .gps-map-box svg { width: 100%; height: 100%; display: block; }
         @keyframes radarPing { 0% { r: 6; opacity: 0.55; } 70% { r: 15; opacity: 0.05; } 100% { r: 16; opacity: 0; } }
         #gps-runner-pulse { animation: radarPing 1.8s ease-out infinite; }
@@ -609,8 +563,30 @@
         .gps-metrics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin-top: 8px; }
         .gps-m { background: rgba(6, 9, 18, 0.68); border-radius: 10px; padding: 7px 8px; }
         .gps-m .mk { font-size: 0.6rem; color: var(--text-muted); font-weight: 600; }
-        .gps-m .mv { font-size: 0.96rem; font-weight: 800; color: var(--text); }
-        .device-chassis[data-device="tv"] .gps-m .mv { font-size: 1.2rem; }
+        .gps-m .mv { font-size: 0.96rem; font-weight: 800; color: var(--text); white-space: nowrap; }
+        .device-chassis[data-device="tv"] .gps-m .mv { font-size: 1.18rem; }
+
+        /* Indoor Strength Muscle Load Box (shown during Squat / Push-up) */
+        .muscle-panel-box {
+            display: none;
+            flex-direction: column;
+            gap: 8px;
+            background: rgba(6, 9, 18, 0.72);
+            border: 1px solid rgba(99, 102, 241, 0.26);
+            border-radius: 12px;
+            padding: 12px;
+            flex: 1;
+            justify-content: center;
+        }
+        .w-panel.w-gps[data-mode="indoor"] .gps-map-box { display: none; }
+        .w-panel.w-gps[data-mode="indoor"] .muscle-panel-box { display: flex; }
+        .m-row { display: flex; flex-direction: column; gap: 4px; }
+        .m-row-head { display: flex; justify-content: space-between; font-size: 0.72rem; font-weight: 700; color: var(--text-secondary); }
+        .m-track { width: 100%; height: 8px; border-radius: 999px; background: rgba(148, 163, 184, 0.14); overflow: hidden; }
+        .m-fill { height: 100%; border-radius: 999px; transition: width 0.14s linear; }
+        .m-fill.primary { background: linear-gradient(90deg, var(--cyan), var(--coral)); }
+        .m-fill.secondary { background: linear-gradient(90deg, var(--indigo), var(--cyan)); }
+        .m-fill.core { background: linear-gradient(90deg, var(--emerald), var(--cyan)); }
 
         /* Stage Controls Bar */
         .stage-footer { position: relative; z-index: 4; padding-top: 14px; border-top: 1px solid var(--border); }
@@ -633,7 +609,7 @@
         .trust-chip i { color: var(--cyan); font-size: 1.15rem; flex-shrink: 0; }
         .trust-chip strong { color: var(--text); display: block; font-size: 0.86rem; }
 
-        /* Section Common */
+        /* Rest of page sections */
         section.band { padding: 54px 0; }
         .section-head { max-width: 740px; margin: 0 auto 34px; text-align: center; }
         .section-eyebrow { display: inline-block; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cyan); margin-bottom: 10px; }
@@ -722,11 +698,10 @@
         .footer-links a:hover { color: var(--cyan); }
         .disclaimer { font-size: 0.8rem; color: #64748b; margin-top: 14px; line-height: 1.6; }
 
-        /* Responsive */
         @media (max-width: 1080px) {
             .diorama-main { grid-template-columns: 1fr; gap: 16px; }
-            .athlete-zone { min-height: 290px; }
-            .athlete-svg { width: 240px; height: 280px; }
+            .athlete-zone { min-height: 295px; }
+            .athlete-svg { width: 260px; height: 292px; }
             .device-chassis[data-device="tv"],
             .device-chassis[data-device="tablet"],
             .device-chassis[data-device="fold-open"] { transform: none; }
@@ -738,9 +713,9 @@
             .mobile-menu-btn { display: inline-flex; }
         }
         @media (max-width: 720px) {
-            .h-strap { width: 82px; height: 48px; }
-            .top-watch-body { width: 142px; height: 142px; }
-            .watch-clock { font-size: 1.55rem; }
+            .h-strap { width: 78px; height: 46px; }
+            .top-watch-body { width: 138px; height: 138px; }
+            .watch-clock { font-size: 1.5rem; }
             .device-chassis[data-device="tv"] .screen-grid,
             .device-chassis[data-device="tablet"] .screen-grid,
             .device-chassis[data-device="fold-open"] .screen-grid { grid-template-columns: 1fr; }
@@ -748,7 +723,7 @@
             .device-chassis[data-device="fold-open"]::after { display: none; }
             .stage-shell { padding: 16px 14px; border-radius: 22px; }
             .device-tabs { border-radius: 18px; width: 100%; justify-content: center; }
-            .device-tab { padding: 7px 11px; font-size: 0.76rem; }
+            .device-tab { padding: 6px 10px; font-size: 0.74rem; }
             .trust-strip, .grid-3, .grid-2, .day-arc-grid, .hub-sources { grid-template-columns: 1fr; }
             .nav-actions .btn-primary.sm { display: none; }
             .bento-card { padding: 22px 18px; }
@@ -787,7 +762,7 @@
             </div>
         </div>
         <div id="mobile-drawer" class="mobile-drawer">
-            <a href="#multiview">워치 + 스마트TV 라이브 씬</a>
+            <a href="#multiview">워치 + 6대 기기 라이브 씬</a>
             <a href="#promo-film">60초 공식 영상</a>
             <a href="#features">정밀 인터벌 타이머 엔진</a>
             <a href="#wearables">Wear OS &amp; BLE 심박계</a>
@@ -801,18 +776,18 @@
     </header>
 
     <main>
-        <!-- HERO + LIVE HOME-GYM DIORAMA (TOP WATCH + LEFT SQUATTING MAN + RIGHT HUGE ANGLED TV) -->
+        <!-- HERO + LIVE ANATOMICAL ATHLETE & MULTI-DEVICE STAGE -->
         <section id="multiview" class="hero-section">
             <div class="container">
                 <div class="hero-head">
-                    <div class="eyebrow"><span class="live-dot"></span>CHRONOFIT 2.0.1 LIVE · WEAR OS · TV · TABLET · FOLD · FLIP</div>
+                    <div class="eyebrow"><span class="live-dot"></span>CHRONOFIT 2.0.1 LIVE · WEAR OS · TV · TABLET · FOLD · PHONE · FLIP</div>
                     <h1 class="hero-title">
                         워치 연동 인터벌 운동과<br>
                         <span class="grad-text">바코드 식단을 하나로.</span>
                     </h1>
                     <p class="hero-lead">기상부터 취침까지 식단, 운동, 휴식을 하나로 묶는 피트니스 플랫폼.</p>
                     <p class="hero-sub">
-                        손목의 Wear OS 워치로 심박을 실시간 측정하며 스마트TV·태블릿·폴드·플립 대화면으로 운동하고, 바코드 스캔 한 번으로 하루의 식단과 회복을 기록하세요.
+                        집에서는 스마트TV·태블릿·폴드 펼침 화면으로 스쿼트와 근력 인터벌을, 야외에서는 휴대폰·폴드 접음·플립 접음 화면으로 러닝 심박과 GPS 이동거리를 실시간으로 확인하세요.
                     </p>
                     <div class="hero-cta-row">
                         <a class="btn-primary" data-cf-cta="hero" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki">
@@ -824,24 +799,25 @@
                     </div>
                 </div>
 
-                <!-- INTERACTIVE LIVE VECTOR HOME-GYM STAGE -->
-                <div class="stage-shell" aria-label="워치 연동 스쿼트 운동 및 멀티 디바이스 라이브 프리뷰">
+                <!-- INTERACTIVE LIVE ANATOMICAL STAGE -->
+                <div class="stage-shell" aria-label="워치 연동 스쿼트·달리기·푸시업 멀티 디바이스 라이브 프리뷰">
                     <div class="stage-header">
                         <div class="device-tabs" role="tablist">
-                            <button type="button" class="device-tab active" role="tab" aria-selected="true" data-device-tab="tv"><i class="bi bi-tv"></i><span>워치 + TV</span></button>
-                            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="tablet"><i class="bi bi-tablet-landscape"></i><span>워치 + 태블릿</span></button>
-                            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="fold-open"><i class="bi bi-book-half"></i><span>워치 + 폴드 (펼침)</span></button>
-                            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="fold-closed"><i class="bi bi-phone"></i><span>워치 + 폴드 (접음)</span></button>
-                            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="flip"><i class="bi bi-phone-flip"></i><span>워치 + 플립</span></button>
+                            <button type="button" class="device-tab active" role="tab" aria-selected="true" data-device-tab="tv"><i class="bi bi-tv"></i><span>TV</span><span class="tab-mode-dot">· 스쿼트</span></button>
+                            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="tablet"><i class="bi bi-tablet-landscape"></i><span>태블릿</span><span class="tab-mode-dot">· 스쿼트</span></button>
+                            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="fold-open"><i class="bi bi-book-half"></i><span>폴드 펼침</span><span class="tab-mode-dot">· 스쿼트</span></button>
+                            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="fold-closed"><i class="bi bi-phone"></i><span>폴드 접음</span><span class="tab-mode-dot">· 달리기</span></button>
+                            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="phone"><i class="bi bi-phone-fill"></i><span>휴대폰</span><span class="tab-mode-dot">· 달리기</span></button>
+                            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="flip-closed"><i class="bi bi-phone-flip"></i><span>플립 접음</span><span class="tab-mode-dot">· 달리기</span></button>
                         </div>
                         <div class="stage-live-pills">
-                            <span class="live-pill hr tnum"><i id="heart-pulse-icon" class="bi bi-heart-fill heart-beat-icon"></i><span id="pill-hr-val">160 BPM · Z4</span></span>
-                            <span class="live-pill rep tnum"><i class="bi bi-arrow-repeat"></i><span id="pill-rep-val">스쿼트 14회</span></span>
-                            <span class="live-pill gps tnum"><i class="bi bi-geo-alt-fill"></i><span id="pill-gps-val">1.24 km · 4'15"/km</span></span>
+                            <span class="live-pill hr tnum"><i id="heart-pulse-icon" class="bi bi-heart-fill heart-beat-icon"></i><span id="pill-hr-val">158 BPM · Z4</span></span>
+                            <span class="live-pill rep tnum"><i class="bi bi-lightning-charge-fill"></i><span id="pill-mode-val">스쿼트 14회</span></span>
+                            <span class="live-pill gps tnum"><i class="bi bi-activity"></i><span id="pill-gps-val">근활성 78% · 156 kcal</span></span>
                         </div>
                     </div>
 
-                    <!-- TOP: ENLARGED SMARTWATCH WITH FULL RIBBED STRAPS -->
+                    <!-- TOP: ENLARGED WEAR OS SMARTWATCH WITH STRAPS -->
                     <div class="top-watch-showcase">
                         <div class="watch-horizontal-assembly">
                             <div class="h-strap left" aria-hidden="true">
@@ -858,7 +834,7 @@
                                 <div class="top-watch-face">
                                     <div id="watch-phase" class="watch-phase">WORK · 1/4</div>
                                     <div id="watch-clock" class="watch-clock tnum">00:28</div>
-                                    <div class="watch-bpm-row tnum"><i class="bi bi-heart-fill" style="font-size:0.7rem;"></i><span id="watch-bpm">160 BPM</span></div>
+                                    <div class="watch-bpm-row tnum"><i class="bi bi-heart-fill" style="font-size:0.7rem;"></i><span id="watch-bpm">158 BPM</span></div>
                                     <div id="watch-sub-row" class="watch-sub-row tnum">14회 · Z4</div>
                                 </div>
                             </div>
@@ -876,106 +852,197 @@
                         </div>
                     </div>
 
-                    <!-- MAIN DIORAMA: LEFT SQUATTING ATHLETE + RIGHT HUGE PERSPECTIVE SMART TV -->
+                    <!-- MAIN DIORAMA: LEFT SCULPTED ANATOMICAL ATHLETE + RIGHT HUGE ANGLED TV / 6 FORM FACTORS -->
                     <div class="diorama-main">
-                        <!-- LEFT: LIVE KINEMATIC VECTOR SQUATTING MAN WEARING SMARTWATCH -->
+                        <!-- LEFT: ANATOMICALLY SCULPTED VECTOR ATHLETE (SQUAT / RUN / PUSH-UP) -->
                         <div class="athlete-zone">
-                            <svg class="athlete-svg" viewBox="0 0 260 310" role="img" aria-label="스마트워치를 착용하고 스쿼트 운동 중인 벡터 캐릭터">
+                            <svg class="athlete-svg" viewBox="0 0 280 315" role="img" aria-label="스마트워치를 착용하고 스쿼트·달리기·푸시업 운동 중인 해부학 기반 벡터 캐릭터">
                                 <defs>
-                                    <linearGradient id="shirtGrad" x1="0" y1="0" x2="1" y2="1">
-                                        <stop offset="0%" stop-color="#334155" />
-                                        <stop offset="60%" stop-color="#1e293b" />
-                                        <stop offset="100%" stop-color="#0f172a" />
+                                    <!-- Realistic Athletic Skin Shading -->
+                                    <linearGradient id="skinMain" x1="0" y1="0" x2="1" y2="0.4">
+                                        <stop offset="0%" stop-color="#b88462" />
+                                        <stop offset="48%" stop-color="#e3b18d" />
+                                        <stop offset="86%" stop-color="#f3c9aa" />
+                                        <stop offset="100%" stop-color="#d29d79" />
                                     </linearGradient>
-                                    <linearGradient id="skinGrad" x1="0" y1="0" x2="1" y2="1">
-                                        <stop offset="0%" stop-color="#f1c7a5" />
-                                        <stop offset="100%" stop-color="#cfa07c" />
+                                    <linearGradient id="skinShadow" x1="0" y1="0" x2="1" y2="0.4">
+                                        <stop offset="0%" stop-color="#7c533c" />
+                                        <stop offset="65%" stop-color="#a67456" />
+                                        <stop offset="100%" stop-color="#8b5e44" />
                                     </linearGradient>
-                                    <linearGradient id="skinDarkGrad" x1="0" y1="0" x2="1" y2="1">
-                                        <stop offset="0%" stop-color="#b88867" />
-                                        <stop offset="100%" stop-color="#966a4c" />
+                                    <!-- Compression Sportswear Shading -->
+                                    <linearGradient id="compTop" x1="0" y1="0" x2="1" y2="0.3">
+                                        <stop offset="0%" stop-color="#111a2e" />
+                                        <stop offset="55%" stop-color="#243452" />
+                                        <stop offset="92%" stop-color="#364a70" />
+                                        <stop offset="100%" stop-color="#1b2740" />
                                     </linearGradient>
-                                    <linearGradient id="quadGlowGrad" x1="0" y1="0" x2="1" y2="1">
-                                        <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.95" />
-                                        <stop offset="100%" stop-color="#fb7185" stop-opacity="0.85" />
+                                    <linearGradient id="compShorts" x1="0" y1="0" x2="1" y2="0.4">
+                                        <stop offset="0%" stop-color="#0b1120" />
+                                        <stop offset="62%" stop-color="#19243d" />
+                                        <stop offset="100%" stop-color="#273659" />
+                                    </linearGradient>
+                                    <!-- Subtle Anatomical Muscle Activation Highlight (inside limb contours) -->
+                                    <linearGradient id="muscleWarm" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#fb7185" stop-opacity="0.72" />
+                                        <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.45" />
                                     </linearGradient>
                                     <linearGradient id="matGrad" x1="0" y1="0" x2="1" y2="0">
-                                        <stop offset="0%" stop-color="rgba(34,211,238,0.06)" />
-                                        <stop offset="50%" stop-color="rgba(34,211,238,0.22)" />
-                                        <stop offset="100%" stop-color="rgba(99,102,241,0.08)" />
+                                        <stop offset="0%" stop-color="rgba(148,163,184,0.05)" />
+                                        <stop offset="50%" stop-color="rgba(148,163,184,0.16)" />
+                                        <stop offset="100%" stop-color="rgba(148,163,184,0.05)" />
                                     </linearGradient>
+
+                                    <!-- REUSABLE MATTE ATHLETIC SNEAKER (ZERO NEON GLOW!) -->
+                                    <g id="sneaker-front">
+                                        <!-- Crew sock cuff -->
+                                        <path d="M -5,-8 L 5,-8 L 6,2 L -6,2 Z" fill="#cbd5e1" />
+                                        <line x1="-5" y1="-4" x2="5" y2="-4" stroke="#64748b" stroke-width="1" />
+                                        <!-- Matte charcoal upper -->
+                                        <path d="M -9,0 C -11,4 -11,10 -8,11 L 26,11 C 31,11 32,7 27,5 L 14,1 C 9,-1 6,-3 3,-2 L -6,-1 Z" fill="#1f2937" stroke="#334155" stroke-width="0.9" />
+                                        <!-- Heel counter & lace detail -->
+                                        <path d="M -9,2 C -10,6 -9,9 -6,10 L 0,10 L -1,2 Z" fill="#334155" />
+                                        <line x1="7" y1="0" x2="13" y2="2.5" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" />
+                                        <line x1="11" y1="1.5" x2="17" y2="4" stroke="#94a3b8" stroke-width="1.1" stroke-linecap="round" />
+                                        <!-- Clean matte off-white cushioned midsole -->
+                                        <path d="M -10,10 L 29,10 C 31,10 31,13.5 28,14 L -8,14 C -11,14 -11,11 -10,10 Z" fill="#cbd5e1" />
+                                        <!-- Dark rubber tread outsole -->
+                                        <path d="M -9,13.5 L 29,13.5 L 28,15.5 L -8,15.5 Z" fill="#0f172a" />
+                                    </g>
+                                    <g id="sneaker-back">
+                                        <path d="M -5,-7 L 5,-7 L 5,2 L -5,2 Z" fill="#94a3b8" />
+                                        <path d="M -9,0 C -11,4 -11,10 -8,11 L 24,11 C 29,11 30,7 25,5 L 13,1 C 8,-1 5,-2 2,-2 L -6,-1 Z" fill="#111827" stroke="#1f2937" stroke-width="0.9" />
+                                        <path d="M -9,10 L 27,10 C 29,10 29,13 26,13.5 L -7,13.5 C -10,13.5 -10,11 -9,10 Z" fill="#94a3b8" />
+                                        <path d="M -8,13 L 27,13 L 26,15 L -7,15 Z" fill="#090d16" />
+                                    </g>
                                 </defs>
 
-                                <!-- Sleek Home-Gym Exercise Mat & Ground Shadow -->
-                                <polygon points="36,274 226,274 246,296 16,296" fill="url(#matGrad)" stroke="rgba(34,211,238,0.26)" stroke-width="1.2" />
-                                <ellipse id="ath-floor-shadow" cx="118" cy="283" rx="54" ry="8" fill="rgba(2, 6, 23, 0.72)" />
+                                <!-- Floor Surface: Home-Gym Mat (Squat/Push-up) OR Running Track (Run) -->
+                                <g id="ath-gym-mat">
+                                    <polygon points="24,274 252,274 268,298 10,298" fill="url(#matGrad)" stroke="rgba(148,163,184,0.22)" stroke-width="1.1" />
+                                </g>
+                                <g id="ath-run-track" style="display:none;">
+                                    <line x1="16" y1="286" x2="264" y2="286" stroke="rgba(148,163,184,0.28)" stroke-width="2" stroke-linecap="round" />
+                                    <line id="ath-run-dashes" x1="20" y1="294" x2="260" y2="294" stroke="rgba(34,211,238,0.42)" stroke-width="2" stroke-dasharray="18 26" stroke-linecap="round" />
+                                </g>
+                                <ellipse id="ath-floor-shadow" cx="130" cy="287" rx="54" ry="7.5" fill="rgba(2, 6, 23, 0.72)" />
 
-                                <!-- Live Telemetry Arc from Athlete's Wrist up to Top Smartwatch -->
-                                <path id="ath-wrist-beam" class="telemetry-arc" d="M 190 140 Q 210 60 238 -24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" opacity="0.72" />
-
-                                <!-- BACK LIMBS (Depth Layer) -->
-                                <path id="ath-back-shin" d="" fill="url(#skinDarkGrad)" />
-                                <path id="ath-back-thigh" d="" fill="#131c31" />
-                                <!-- Back Sneaker -->
-                                <path d="M 92,267 L 128,274 C 133,275 134,280 128,281 L 90,281 C 86,281 86,271 92,267 Z" fill="#1e293b" stroke="#475569" stroke-width="1" />
-                                <path id="ath-back-uarm" d="" fill="url(#skinDarkGrad)" />
-                                <path id="ath-back-farm" d="" fill="url(#skinDarkGrad)" />
-
-                                <!-- TORSO & NECK -->
-                                <path id="ath-neck" d="" fill="url(#skinGrad)" />
-                                <path id="ath-torso" d="" fill="url(#shirtGrad)" stroke="rgba(34,211,238,0.34)" stroke-width="1.3" />
-
-                                <!-- HEAD PROFILE (Facing Right Toward Smart TV) -->
-                                <g id="ath-head-group" transform="translate(128,44)">
-                                    <!-- Sculpted athletic male head profile facing right -->
-                                    <path d="M -11,-12 C -11,-23 10,-24 14,-11 L 17.5,-3.5 L 14.5,-1 L 15,5 C 14,12 6,17 -2,16 C -10,14 -13,4 -11,-12 Z" fill="url(#skinGrad)" />
-                                    <!-- Crisp short athletic hair -->
-                                    <path d="M -13,-8 C -14,-21 -3,-26 10,-21 C 15,-19 16,-14 13,-11 C 6,-13 -1,-13 -5,-8 C -8,-4 -8,3 -11,3 C -13,1 -13,-3 -13,-8 Z" fill="#0f172a" stroke="rgba(148,163,184,0.32)" stroke-width="0.9" />
-                                    <!-- Ear, brow & eye looking straight at the Smart TV -->
-                                    <circle cx="-4" cy="1" r="3" fill="#dfa983" />
-                                    <line x1="7" y1="-7.5" x2="12.5" y2="-7.2" stroke="#1e293b" stroke-width="1.5" stroke-linecap="round" />
-                                    <circle cx="10.2" cy="-4.2" r="1.4" fill="#0f172a" />
+                                <!-- ================= BACK LAYER (SHADOW DEPTH) ================= -->
+                                <!-- Back Thigh (sculpted quad + hamstring in dark shadow) -->
+                                <g id="bone-back-thigh">
+                                    <path d="M -13,-4 C -17,10 -15,34 -10,56 C -8,65 -4,68 1,68 C 7,68 11,64 12,56 C 16,38 16,16 12,-2 C 9,-10 -9,-11 -13,-4 Z" fill="url(#skinShadow)" />
+                                    <!-- Back shorts leg -->
+                                    <path d="M -15,-6 C -18,8 -17,24 -14,38 L 14,36 C 16,22 16,6 13,-4 C 9,-11 -11,-12 -15,-6 Z" fill="#0a101f" />
+                                </g>
+                                <!-- Back Shin (gastrocnemius calf belly + slender Achilles) -->
+                                <g id="bone-back-shin">
+                                    <path d="M -7,-2 C -12,9 -13,22 -9,34 C -6,44 -5,54 -4,62 L 4,62 C 5,50 6,36 8,22 C 9,12 8,2 5,-3 C 2,-7 -5,-6 -7,-2 Z" fill="url(#skinShadow)" />
+                                </g>
+                                <g id="bone-back-foot"><use href="#sneaker-back" /></g>
+                                <!-- Back Upper Arm (deltoid + bicep/tricep) -->
+                                <g id="bone-back-uarm">
+                                    <path d="M -9,-4 C -11,4 -11,16 -8,28 C -6,36 -5,42 0,43 C 5,43 7,38 8,28 C 10,18 10,6 8,-3 C 5,-10 -6,-10 -9,-4 Z" fill="url(#skinShadow)" />
+                                </g>
+                                <!-- Back Forearm + Hand -->
+                                <g id="bone-back-farm">
+                                    <path d="M -6,-2 C -8,7 -7,18 -5,28 L -4,38 C -3,44 3,45 4,38 L 6,25 C 8,15 8,5 5,-2 C 3,-6 -4,-6 -6,-2 Z" fill="url(#skinShadow)" />
+                                    <circle cx="1" cy="43" r="4.8" fill="#8b5e44" />
                                 </g>
 
-                                <!-- FRONT LEG + DYNAMIC QUAD ACTIVATION GLOW -->
-                                <path id="ath-front-thigh" d="" fill="url(#skinGrad)" />
-                                <path id="ath-quad-glow" d="" fill="url(#quadGlowGrad)" opacity="0.25" />
-                                <path id="ath-shorts" d="" fill="#0f172a" stroke="rgba(99,102,241,0.48)" stroke-width="1.3" />
-                                <path id="ath-front-shin" d="" fill="url(#skinGrad)" />
-                                <!-- Front Athletic Sneaker -->
-                                <path d="M 108,270 L 148,278 C 154,279 155,286 148,287 L 106,287 C 101,287 101,275 108,270 Z" fill="#1e293b" stroke="#22d3ee" stroke-width="1.3" />
-                                <line x1="106" y1="284" x2="150" y2="284" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+                                <!-- ================= CENTER LAYER: ATHLETIC TORSO & HEAD ================= -->
+                                <!-- Torso drawn upward from Hip (0,0) to Shoulder (0,-74), facing +X -->
+                                <g id="bone-torso">
+                                    <!-- Athletic Compression Tank/Tee Silhouette: glute top, lumbar arch, lat sweep, proud chest/pec, tapered abs -->
+                                    <path d="M -14,4 C -16,-6 -13,-18 -13,-28 C -14,-40 -21,-54 -17,-68 C -14,-77 -3,-81 7,-78 C 16,-75 23,-64 22,-51 C 21,-40 16,-33 14,-23 C 13,-13 15,-4 12,5 C 8,12 -10,12 -14,4 Z" fill="url(#compTop)" stroke="rgba(148,163,184,0.22)" stroke-width="0.9" />
+                                    <!-- Subtle muscle definition under compression wear (pec line, lat/serratus contour, oblique) -->
+                                    <path d="M 5,-50 C 12,-48 18,-49 20,-54" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.4" stroke-linecap="round" />
+                                    <path d="M -14,-56 C -8,-44 -6,-30 -8,-16" fill="none" stroke="rgba(2,6,23,0.42)" stroke-width="2" stroke-linecap="round" />
+                                    <path d="M 3,-38 C 7,-32 8,-22 6,-12" fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.3" stroke-linecap="round" />
+                                    <!-- Push-up chest activation glow -->
+                                    <path id="torso-chest-glow" d="M 4,-66 C 14,-66 21,-58 20,-47 C 18,-40 8,-40 3,-46 Z" fill="url(#muscleWarm)" opacity="0.04" />
+                                    <!-- Sculpted neck + trapezius slope -->
+                                    <path d="M -8,-75 C -6,-83 -4,-89 -2,-92 L 10,-90 C 9,-84 10,-78 12,-74 Z" fill="url(#skinMain)" />
+                                </g>
 
-                                <!-- FRONT ARM & HAND -->
-                                <path id="ath-front-uarm" d="" fill="url(#skinGrad)" />
-                                <path id="ath-front-farm" d="" fill="url(#skinGrad)" />
-                                <circle id="ath-hand" cx="195" cy="152" r="5.5" fill="url(#skinGrad)" />
+                                <!-- Sculpted Male Head Profile Looking Forward (+X) -->
+                                <g id="bone-head">
+                                    <path d="M -11,-9 C -11,-22 9,-24 14,-11 C 15,-8 15,-6 18,-2.5 C 19,-1 17,1 14.5,1.5 L 15,5.5 C 14,12.5 6,16.5 -2,15 C -9.5,13.5 -12.5,3 -11,-9 Z" fill="url(#skinMain)" />
+                                    <!-- Jawline & cheekbone contour shading -->
+                                    <path d="M -3,11 C 4,12 10,9 13,5" fill="none" stroke="rgba(130,82,54,0.38)" stroke-width="1.2" stroke-linecap="round" />
+                                    <!-- Modern athletic cropped hair -->
+                                    <path d="M -12.5,-7 C -14,-20 -3,-25.5 10,-21 C 15,-19 16.5,-13.5 13,-10.5 C 6.5,-12.5 0,-12.5 -4.5,-8 C -7.5,-4.5 -7.5,2.5 -10.5,3 C -12.5,1 -12.5,-3 -12.5,-7 Z" fill="#0d1526" />
+                                    <path d="M -9,-15 C -2,-19 6,-19 11,-15.5" fill="none" stroke="rgba(148,163,184,0.28)" stroke-width="1.2" stroke-linecap="round" />
+                                    <!-- Ear, focused brow & eye -->
+                                    <path d="M -4,-2 C -7,-2 -7,4 -3.5,4" fill="none" stroke="#a67456" stroke-width="1.4" stroke-linecap="round" />
+                                    <line x1="7.5" y1="-7.5" x2="13.2" y2="-7.0" stroke="#1e293b" stroke-width="1.6" stroke-linecap="round" />
+                                    <circle cx="10.8" cy="-4.2" r="1.4" fill="#0f172a" />
+                                </g>
 
-                                <!-- SMARTWATCH ON ATHLETE'S WRIST + OPTICAL HR SENSOR PULSE -->
-                                <g id="ath-wrist-watch" transform="translate(185,152)">
-                                    <circle id="wrist-sensor-pulse" cx="0" cy="0" r="8" fill="none" stroke="#22d3ee" stroke-width="1.8" />
-                                    <rect x="-5" y="-7.5" width="10" height="15" rx="3.2" fill="#060912" stroke="#22d3ee" stroke-width="1.8" />
-                                    <circle cx="0" cy="0" r="3" fill="#34d399" />
+                                <!-- ================= FRONT LAYER (HERO MUSCLE DEFINITION) ================= -->
+                                <!-- Front Thigh: Glute curve + Powerful Quad Sweep + Vastus VMO + Hamstring -->
+                                <g id="bone-front-thigh">
+                                    <!-- Exposed muscular thigh (quad sweep + hamstring + patella) -->
+                                    <path d="M -14,-4 C -19,12 -16,36 -10,56 C -8,65 -4,68 2,68 C 8,68 12,63 13,54 C 18,36 18,14 13,-3 C 10,-11 -10,-12 -14,-4 Z" fill="url(#skinMain)" />
+                                    <!-- Dynamic anatomical quadriceps activation highlight -->
+                                    <path id="thigh-quad-glow" d="M 2,14 C 13,18 16,38 11,57 C 8,62 3,62 1,56 C -1,44 -1,26 2,14 Z" fill="url(#muscleWarm)" opacity="0.22" />
+                                    <!-- Subtle vastus lateralis / quad separation line -->
+                                    <path d="M 6,36 C 8,45 8,54 5,60" fill="none" stroke="rgba(140,86,56,0.34)" stroke-width="1.4" stroke-linecap="round" />
+                                    <!-- Athletic Fitted Training Shorts (glute contour + hem) -->
+                                    <path d="M -16,-6 C -21,8 -19,25 -15,39 L 15,37 C 18,22 18,6 14,-5 C 10,-12 -11,-13 -16,-6 Z" fill="url(#compShorts)" stroke="rgba(148,163,184,0.22)" stroke-width="0.9" />
+                                    <!-- Subtle side athletic stripe on shorts -->
+                                    <line x1="-1" y1="2" x2="0" y2="35" stroke="rgba(34,211,238,0.28)" stroke-width="1.8" stroke-linecap="round" />
+                                </g>
+
+                                <!-- Front Lower Leg: Crisp Shin + Sculpted Gastrocnemius Calf Belly + Achilles Tendon -->
+                                <g id="bone-front-shin">
+                                    <path d="M -7,-2 C -13,9 -14,23 -10,35 C -6.5,45 -5,55 -4.5,63 L 4.5,63 C 5.5,51 7,37 9,23 C 10,12 9,2 5.5,-3 C 2.5,-7 -4.5,-6 -7,-2 Z" fill="url(#skinMain)" />
+                                    <!-- Calf activation highlight (stronger during running) -->
+                                    <path id="shin-calf-glow" d="M -6,8 C -12,15 -12,27 -7,36 C -4,32 -3,18 -6,8 Z" fill="url(#muscleWarm)" opacity="0.12" />
+                                    <!-- Sculpted gastrocnemius inner contour shadow -->
+                                    <path d="M -2,12 C -6,20 -6,30 -3,38" fill="none" stroke="rgba(135,84,56,0.36)" stroke-width="1.4" stroke-linecap="round" />
+                                </g>
+                                <g id="bone-front-foot"><use href="#sneaker-front" /></g>
+
+                                <!-- Front Upper Arm: Rounded Deltoid Cap + Biceps Peak + Triceps Horseshoe -->
+                                <g id="bone-front-uarm">
+                                    <path d="M -10,-4 C -13,6 -12,18 -9,29 C -7,37 -5,43 0,44 C 5.5,44 8,38 9.5,28 C 12,18 11.5,5 8.5,-4 C 5,-11 -7,-11 -10,-4 Z" fill="url(#skinMain)" />
+                                    <!-- Deltoid cap separation & bicep/tricep definition -->
+                                    <path d="M -8,10 C -2,14 5,14 9,9" fill="none" stroke="rgba(135,84,56,0.36)" stroke-width="1.3" stroke-linecap="round" />
+                                    <path d="M 3,18 C 5,25 4,32 2,36" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.3" stroke-linecap="round" />
+                                    <!-- Fitted short compression sleeve cap -->
+                                    <path d="M -10.5,-4 C -12.5,2 -12.5,9 -11,14 L 10.5,12 C 11.5,6 10.5,-1 8.5,-5 C 5,-11 -7,-11 -10.5,-4 Z" fill="url(#compTop)" />
+                                </g>
+
+                                <!-- Front Forearm: Brachioradialis Muscle Swell -> Tapered Wrist + Fist + Sleek Watch (NO LASER LINE!) -->
+                                <g id="bone-front-farm">
+                                    <path d="M -6.5,-2 C -9,8 -8,19 -5.5,29 L -4,38 C -3.5,42 3.5,42 4,38 L 6.5,25 C 9,14 8.5,4 5.5,-2 C 3,-6 -4,-6 -6.5,-2 Z" fill="url(#skinMain)" />
+                                    <path d="M 1,6 C 3,14 2.5,22 1,28" fill="none" stroke="rgba(135,84,56,0.30)" stroke-width="1.2" stroke-linecap="round" />
+                                    <!-- Athletic closed fist -->
+                                    <path d="M -4.5,39 C -6,43 -5,49 0.5,50 C 5.5,50 7.5,45 5.5,40 C 4,38 -3,38 -4.5,39 Z" fill="url(#skinMain)" />
+                                    <!-- Sleek Smartwatch strapped cleanly on wrist (clean, no dashed line!) -->
+                                    <rect x="-5.8" y="31.5" width="11.6" height="6.8" rx="2.4" fill="#0f172a" stroke="#475569" stroke-width="1" />
+                                    <rect x="-3.4" y="32.7" width="6.8" height="4.4" rx="1.4" fill="#082f49" stroke="#22d3ee" stroke-width="1" />
+                                    <circle cx="0" cy="34.9" r="1.1" fill="#34d399" />
                                 </g>
                             </svg>
                             <div class="athlete-badge-bar tnum">
                                 <span class="live-dot"></span>
                                 <span id="athlete-state-txt">스쿼트 진행 중</span>
                                 <span>·</span>
-                                <strong id="athlete-reps-txt">14 REPS</strong>
+                                <strong id="athlete-stat-txt">14 REPS</strong>
                             </div>
                         </div>
 
-                        <!-- RIGHT: HUGE 3D PERSPECTIVE-ANGLED SMART TV (MORPHABLE TO TABLET/FOLD/FLIP) -->
+                        <!-- RIGHT: HUGE 3D ANGLED SMART TV (MORPHABLE ACROSS 6 FORM FACTORS) -->
                         <div id="device-viewport" class="device-viewport" data-device="tv">
                             <div id="device-chassis" class="device-chassis" data-device="tv">
                                 <div class="screen-top-status">
-                                    <span><i class="bi bi-broadcast me-1" style="color:var(--emerald);"></i><span id="screen-device-name">Android TV · 75" Home Gym</span></span>
+                                    <span class="screen-status-left"><i class="bi bi-broadcast" style="color:var(--emerald);"></i><span id="screen-device-name">Android TV · 75" Home Gym</span></span>
                                     <span style="color:var(--cyan);">CHRONOFIT LIVE COCKPIT</span>
                                 </div>
 
                                 <div class="screen-grid">
-                                    <!-- PANEL 1: GIANT CONCENTRIC TIMER + SQUAT REPS -->
+                                    <!-- PANEL 1: GIANT CONCENTRIC TIMER -->
                                     <div class="w-panel w-timer">
                                         <div class="w-label">
                                             <span>인터벌 타이머</span>
@@ -989,14 +1056,14 @@
                                                 <circle id="dev-ring-inner" cx="60" cy="60" r="43" fill="none" stroke="#6366f1" stroke-width="4.5" stroke-linecap="round" />
                                             </svg>
                                             <div class="mini-dial-center">
-                                                <div id="dev-phase" class="mini-dial-phase">스쿼트 운동</div>
+                                                <div id="dev-phase" class="mini-dial-phase">스쿼트</div>
                                                 <div id="dev-clock" class="mini-dial-time tnum">00:28</div>
                                                 <div id="dev-sub" class="mini-dial-sub tnum">스쿼트 14회</div>
                                             </div>
                                         </div>
                                         <div class="w-stats-row">
-                                            <div class="w-stat"><div class="sk">소모</div><div id="dev-kcal" class="sv tnum">148 kcal</div></div>
-                                            <div class="w-stat"><div class="sk">스쿼트</div><div id="dev-steps" class="sv tnum">14회</div></div>
+                                            <div class="w-stat"><div class="sk">소모 kcal</div><div id="dev-kcal" class="sv tnum">156</div></div>
+                                            <div class="w-stat"><div id="dev-metric2-lbl" class="sk">스쿼트</div><div id="dev-metric2-val" class="sv tnum">14회</div></div>
                                             <div class="w-stat"><div class="sk">총 시간</div><div id="dev-total" class="sv tnum">03:40</div></div>
                                         </div>
                                     </div>
@@ -1004,11 +1071,11 @@
                                     <!-- PANEL 2: LIVE SIMULATED 5-ZONE HEART RATE & GHOST CURVE -->
                                     <div class="w-panel w-hr">
                                         <div class="w-label">
-                                            <span><i class="bi bi-activity me-1" style="color:var(--coral);"></i>실시간 심박 시뮬레이션</span>
+                                            <span class="w-label-left"><i class="bi bi-activity" style="color:var(--coral);"></i><span>실시간 심박 시뮬레이션</span></span>
                                             <span id="hr-zone-chip" class="hr-zone-chip">Z4 무산소</span>
                                         </div>
                                         <div class="hr-hero-line">
-                                            <div><span id="hr-big-num" class="hr-big-num tnum">160</span> <span style="font-size:0.82rem; color:var(--text-muted); font-weight:700;">BPM</span></div>
+                                            <div><span id="hr-big-num" class="hr-big-num tnum">158</span> <span style="font-size:0.82rem; color:var(--text-muted); font-weight:700;">BPM</span></div>
                                             <span id="hr-avg-text" class="tnum" style="font-size:0.74rem; color:var(--text-muted); font-weight:700;">평균 152 BPM</span>
                                         </div>
                                         <div class="hr-chart-box">
@@ -1041,12 +1108,30 @@
                                         </div>
                                     </div>
 
-                                    <!-- PANEL 3: DARK VECTOR GPS MAP & DISTANCE TELEMETRY -->
-                                    <div class="w-panel w-gps">
+                                    <!-- PANEL 3: CONTEXTUAL (INDOOR MUSCLE LOAD / OUTDOOR DARK VECTOR GPS MAP) -->
+                                    <div id="panel-3" class="w-panel w-gps" data-mode="indoor">
                                         <div class="w-label">
-                                            <span><i class="bi bi-compass me-1" style="color:var(--cyan);"></i>GPS 경로 &amp; 이동거리</span>
-                                            <span style="color:var(--emerald); font-size:0.64rem;">GPS LOCK</span>
+                                            <span class="w-label-left"><i class="bi bi-compass" style="color:var(--cyan);"></i><span id="panel-3-title">근육 활성 &amp; 볼륨</span></span>
+                                            <span id="panel-3-tag" style="color:var(--emerald); font-size:0.64rem;">INDOOR LIVE</span>
                                         </div>
+
+                                        <!-- Indoor Muscle Activation Bars (Squat / Push-up) -->
+                                        <div class="muscle-panel-box">
+                                            <div class="m-row">
+                                                <div class="m-row-head"><span id="m-lbl-1">대퇴사두근 (Quads)</span><span id="m-pct-1" class="tnum">78%</span></div>
+                                                <div class="m-track"><div id="m-fill-1" class="m-fill primary" style="width:78%"></div></div>
+                                            </div>
+                                            <div class="m-row">
+                                                <div class="m-row-head"><span id="m-lbl-2">둔근 (Glutes)</span><span id="m-pct-2" class="tnum">72%</span></div>
+                                                <div class="m-track"><div id="m-fill-2" class="m-fill secondary" style="width:72%"></div></div>
+                                            </div>
+                                            <div class="m-row">
+                                                <div class="m-row-head"><span id="m-lbl-3">코어 안정 (Core)</span><span id="m-pct-3" class="tnum">66%</span></div>
+                                                <div class="m-track"><div id="m-fill-3" class="m-fill core" style="width:66%"></div></div>
+                                            </div>
+                                        </div>
+
+                                        <!-- Outdoor Dark Vector GPS Radar Map (Running) -->
                                         <div class="gps-map-box">
                                             <span class="gps-badge-float">DARK VECTOR RADAR</span>
                                             <svg viewBox="0 0 260 130" preserveAspectRatio="xMidYMid slice" role="img" aria-label="다크 벡터 GPS 경로 지도">
@@ -1067,11 +1152,19 @@
                                                 <circle id="gps-runner-dot" cx="90" cy="36" r="4.5" fill="#34d399" stroke="#ffffff" stroke-width="1.6" />
                                             </svg>
                                         </div>
+
                                         <div class="gps-metrics">
-                                            <div class="gps-m"><div class="mk">이동 거리</div><div id="gps-dist-val" class="mv tnum">1.24 km</div></div>
-                                            <div class="gps-m"><div class="mk">현재 페이스</div><div id="gps-pace-val" class="mv tnum" style="color:var(--cyan);">4'15"/km</div></div>
+                                            <div class="gps-m"><div id="p3-m1-k" class="mk">누적 횟수</div><div id="p3-m1-v" class="mv tnum">14회</div></div>
+                                            <div class="gps-m"><div id="p3-m2-k" class="mk">템포</div><div id="p3-m2-v" class="mv tnum" style="color:var(--cyan);">25회/분</div></div>
                                         </div>
                                     </div>
+                                </div>
+
+                                <!-- Galaxy Z Flip Closed Dual Camera Cutout -->
+                                <div class="flip-cam-bar" aria-hidden="true">
+                                    <div class="cam-lens"></div>
+                                    <div class="cam-lens"></div>
+                                    <div class="cam-flash"></div>
                                 </div>
                             </div>
                             <div class="tv-stand"><div class="tv-neck"></div><div class="tv-base"></div></div>
@@ -1083,9 +1176,9 @@
                         <div id="hud-timeline" class="hud-timeline" title="구간을 클릭해 바로 탐색할 수 있습니다"></div>
                         <div class="stage-controls-row">
                             <div class="hud-presets">
-                                <button type="button" class="hud-chip-btn active" data-hud-preset="interval">스쿼트 인터벌 40/20</button>
-                                <button type="button" class="hud-chip-btn" data-hud-preset="tabata">타바타 20/10</button>
-                                <button type="button" class="hud-chip-btn" data-hud-preset="emom">EMOM 50/10</button>
+                                <button type="button" class="hud-chip-btn active" data-exercise-btn="squat">스쿼트 (40/20)</button>
+                                <button type="button" class="hud-chip-btn" data-exercise-btn="run">달리기 (GPS · 40/20)</button>
+                                <button type="button" class="hud-chip-btn" data-exercise-btn="pushup">푸시업 (30/15)</button>
                             </div>
                             <div class="hud-action-group">
                                 <button id="hud-speed-btn" type="button" class="hud-icon-btn tnum">1x</button>
@@ -1098,7 +1191,7 @@
                 <div class="trust-strip">
                     <div class="trust-chip">
                         <i class="bi bi-aspect-ratio-fill"></i>
-                        <div><strong>5대 폼팩터 적응형 UI</strong><span>워치·TV·태블릿·폴드·플립</span></div>
+                        <div><strong>6대 폼팩터 적응형 UI</strong><span>TV·태블릿·폴드·휴대폰·플립</span></div>
                     </div>
                     <div class="trust-chip">
                         <i class="bi bi-heart-pulse-fill"></i>
@@ -1129,7 +1222,7 @@
                         <iframe src="https://www.youtube-nocookie.com/embed/3d8Moa9TjdM?rel=0&amp;modestbranding=1" title="ChronoFit 2.0 공식 소개 영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
                     </div>
                     <div class="video-meta-bar">
-                        <span><i class="bi bi-badge-hd me-1"></i>ChronoFit 2.0 공식 필름 (한국어 · 1080p)</span>
+                        <span><i class="bi bi-badge-hd ic-gap"></i>ChronoFit 2.0 공식 필름 (한국어 · 1080p)</span>
                         <a href="https://youtu.be/3d8Moa9TjdM" target="_blank" rel="noopener">YouTube에서 바로 보기 <i class="bi bi-arrow-up-right"></i></a>
                     </div>
                 </div>
@@ -1158,7 +1251,7 @@
                     <div class="mini-card">
                         <div class="icon-sq indigo"><i class="bi bi-grid-1x2"></i></div>
                         <h3>기기별 멀티 위젯 레이아웃</h3>
-                        <p>플립·폴드 커버의 한 손 HUD부터 폴드 펼침 2분할, 태블릿 3단 멀티 위젯, 홈짐 TV 대화면까지 원하는 지표 조합을 자유롭게 배치합니다.</p>
+                        <p>홈짐 TV·태블릿·폴드 펼침의 대형 멀티 위젯부터 휴대폰·폴드 접음·플립 커버 스크린까지 화면 비율에 맞춰 자동 최적화됩니다.</p>
                     </div>
                 </div>
             </div>
@@ -1201,8 +1294,8 @@
                             </div>
                             <div class="day-tile">
                                 <div class="k">멀티 스크린 확장</div>
-                                <div class="v tnum" style="color:#a5b4fc;">5대 폼팩터</div>
-                                <div class="s" style="color:var(--text-muted);">TV·태블릿·폴드·플립</div>
+                                <div class="v tnum" style="color:#a5b4fc;">6대 폼팩터</div>
+                                <div class="s" style="color:var(--text-muted);">TV·태블릿·폴드·휴대폰·플립</div>
                             </div>
                             <div class="day-tile">
                                 <div class="k">워치 배터리 절전</div>
@@ -1318,7 +1411,7 @@
                             </div>
                         </div>
                         <div class="overlay-row">
-                            <span style="font-size:0.78rem; color:var(--text-secondary);"><i class="bi bi-film me-1" style="color:var(--cyan);"></i>투명 배경 텔레메트리 HUD 오버레이 (1080p)</span>
+                            <span style="font-size:0.78rem; color:var(--text-secondary);"><i class="bi bi-film ic-gap" style="color:var(--cyan);"></i>투명 배경 텔레메트리 HUD 오버레이 (1080p)</span>
                             <span class="ver-pill">PRO</span>
                         </div>
                     </div>
@@ -1405,8 +1498,8 @@
                         <p>네. 스마트폰·폴더블·태블릿 단독으로 모든 인터벌 타이머, GPS 경로 추적, 바코드 식단, 일일 리포트 기능을 완벽하게 사용할 수 있습니다. 갤럭시 핏3, 세븐일렉, 가민, 폴라 등 표준 Bluetooth LE 심박 밴드나 가슴 스트랩도 바로 연결됩니다.</p>
                     </details>
                     <details class="faq-item">
-                        <summary>TV·태블릿·폴드·플립에서는 화면이 어떻게 달라지나요? <i class="bi bi-chevron-down"></i></summary>
-                        <p>ChronoFit은 기기 화면 크기에 맞춰 레이아웃을 자동 최적화합니다. 상단 라이브 씬에서 TV, 태블릿, 폴드(펼침/접음), 플립 탭을 눌러 워치와 연동되는 멀티 위젯 콕핏을 직접 확인해 보실 수 있습니다.</p>
+                        <summary>TV·태블릿·폴드·휴대폰·플립에서는 화면이 어떻게 달라지나요? <i class="bi bi-chevron-down"></i></summary>
+                        <p>ChronoFit은 기기 화면 크기에 맞춰 레이아웃을 자동 최적화합니다. 상단 라이브 씬에서 TV·태블릿·폴드 펼침(스쿼트), 폴드 접음·휴대폰·플립 접음(달리기) 탭을 눌러 워치와 연동되는 멀티 위젯 콕핏을 직접 확인해 보실 수 있습니다.</p>
                     </details>
                     <details class="faq-item">
                         <summary>건강·식단 데이터는 서버에 저장되나요? 기기를 바꾸면 어떻게 하나요? <i class="bi bi-chevron-down"></i></summary>
@@ -1465,7 +1558,6 @@
 
     <script>
         (function () {
-            // Mobile drawer
             var menuBtn = document.getElementById('mobile-menu-btn');
             var drawer = document.getElementById('mobile-drawer');
             if (menuBtn && drawer) {
@@ -1482,30 +1574,75 @@
             }
 
             // =================================================================
-            // ChronoFit Live Diorama Engine:
-            //   Left  : Kinematic Vector Squatting Athlete (rigid-body limbs + watch on wrist)
-            //   Top   : Enlarged Wear OS Smartwatch with Straps (1:1 synced)
-            //   Right : Huge 3D Perspective Smart TV (morphs across 5 form factors)
+            // Sculpted Anatomical Skeletal Rig (Squat, Running, Push-up)
+            // + Top Strapped Wear OS Watch + 6 Adaptive Companion Form Factors
             // =================================================================
-            var PRESETS = {
-                interval: { work: 40, rest: 20, sets: 4, workLabel: '스쿼트 운동', restLabel: '휴식', workSpeedMps: 3.9, restSpeedMps: 1.9, repPeriod: 2.4 },
-                tabata:   { work: 20, rest: 10, sets: 6, workLabel: '타바타 스쿼트', restLabel: '회복', workSpeedMps: 4.5, restSpeedMps: 1.6, repPeriod: 1.85 },
-                emom:     { work: 50, rest: 10, sets: 4, workLabel: 'EMOM 스쿼트', restLabel: '전환', workSpeedMps: 3.6, restSpeedMps: 1.8, repPeriod: 2.5 }
+            var DEVICE_CONFIG = {
+                'tv': {
+                    name: 'Android TV · 75" Home Gym',
+                    defaultExercise: 'squat',
+                    caption: '<strong>Wear OS 워치 + 스마트 TV (스쿼트)</strong> · 홈짐 대형 화면에 비스듬히 띄운 초대형 타이머·실시간 심박·근육 활성 콕핏'
+                },
+                'tablet': {
+                    name: 'Android Tablet · 3-Pane',
+                    defaultExercise: 'squat',
+                    caption: '<strong>Wear OS 워치 + 태블릿 (스쿼트)</strong> · 가로 3단 멀티 위젯 — 타이머 | 5-Zone 심박·고스트 | 근육 활성·횟수'
+                },
+                'fold-open': {
+                    name: 'Galaxy Z Fold (펼침)',
+                    defaultExercise: 'squat',
+                    caption: '<strong>Wear OS 워치 + 폴드 펼침 (스쿼트)</strong> · 중앙 힌지 2단 분할 — 좌측 동심원 타이머 | 우측 심박 차트 + 근육 활성'
+                },
+                'fold-closed': {
+                    name: 'Galaxy Z Fold (접음)',
+                    defaultExercise: 'run',
+                    caption: '<strong>Wear OS 워치 + 폴드 접음 (달리기)</strong> · 슬림 커버 스크린 원핸드 러닝 타이머·실시간 심박·GPS 이동거리'
+                },
+                'phone': {
+                    name: 'Android Smartphone',
+                    defaultExercise: 'run',
+                    caption: '<strong>Wear OS 워치 + 휴대폰 (달리기)</strong> · 야외 러닝 인터벌 타이머·5-Zone 심박·다크 벡터 GPS 경로·페이스'
+                },
+                'flip-closed': {
+                    name: 'Galaxy Z Flip (접음 · FlexWindow)',
+                    defaultExercise: 'run',
+                    caption: '<strong>Wear OS 워치 + 플립 접음 (달리기)</strong> · 접은 커버 화면에 압축된 러닝 타이머·실시간 심박·GPS 이동거리'
+                }
             };
-            var DEVICE_CAPTIONS = {
-                'tv':          '<strong>Wear OS 워치 + 안드로이드 TV</strong> · 거실·홈짐 대형 디스플레이에 비스듬히 띄운 초대형 타이머·실시간 심박·GPS·스쿼트 횟수',
-                'tablet':      '<strong>Wear OS 워치 + 안드로이드 태블릿</strong> · 가로 3단 멀티 위젯 콕핏 — 타이머 | 5-Zone 심박·고스트 | GPS 레이더·이동거리',
-                'fold-open':   '<strong>Wear OS 워치 + 갤럭시 Z 폴드 (펼침)</strong> · 중앙 힌지 2단 분할 — 좌측 동심원 타이머 | 우측 실시간 심박 + GPS 지도',
-                'fold-closed': '<strong>Wear OS 워치 + 갤럭시 Z 폴드 (접음)</strong> · 슬림 커버 스크린 원핸드 타이머·심박·이동거리',
-                'flip':        '<strong>Wear OS 워치 + 갤럭시 Z 플립</strong> · 가로 힌지 분할 — 상단 타이머 HUD | 하단 실시간 심박 + GPS 요약'
+
+            var EXERCISES = {
+                squat: {
+                    workLabel: '스쿼트',
+                    restLabel: '휴식',
+                    workSec: 40, restSec: 20, sets: 4,
+                    indoor: true,
+                    repPeriod: 2.35,
+                    muscles: ['대퇴사두근 (Quads)', '둔근 (Glutes)', '코어 안정 (Core)'],
+                    baseHrWork: 158, baseHrRest: 126,
+                    workSpeedMps: 0, restSpeedMps: 0
+                },
+                run: {
+                    workLabel: '인터벌 러닝',
+                    restLabel: '회복 조깅',
+                    workSec: 40, restSec: 20, sets: 4,
+                    indoor: false,
+                    stridePeriod: 0.72,
+                    muscles: ['종아리 (Calves)', '햄스트링', '심폐 지구력'],
+                    baseHrWork: 168, baseHrRest: 136,
+                    workSpeedMps: 4.15, restSpeedMps: 2.10
+                },
+                pushup: {
+                    workLabel: '푸시업',
+                    restLabel: '휴식',
+                    workSec: 30, restSec: 15, sets: 4,
+                    indoor: true,
+                    repPeriod: 2.05,
+                    muscles: ['대흉근 (Chest)', '삼두근 (Triceps)', '전면 삼각근 · 코어'],
+                    baseHrWork: 152, baseHrRest: 122,
+                    workSpeedMps: 0, restSpeedMps: 0
+                }
             };
-            var DEVICE_NAMES = {
-                'tv': 'Android TV · 75" Home Gym',
-                'tablet': 'Android Tablet · 3-Pane',
-                'fold-open': 'Galaxy Z Fold (펼침)',
-                'fold-closed': 'Galaxy Z Fold (접음)',
-                'flip': 'Galaxy Z Flip'
-            };
+
             var ZONE_INFO = [
                 { id: 1, max: 122, color: '#38bdf8', label: 'Z1 회복' },
                 { id: 2, max: 140, color: '#34d399', label: 'Z2 지방연소' },
@@ -1514,7 +1651,7 @@
                 { id: 5, max: 220, color: '#fb7185', label: 'Z5 최대강도' }
             ];
 
-            // DOM refs
+            // UI Refs
             var chassisEl = document.getElementById('device-chassis');
             var viewportEl = document.getElementById('device-viewport');
             var captionEl = document.getElementById('device-caption');
@@ -1533,7 +1670,8 @@
             var devSubEl = document.getElementById('dev-sub');
             var devSetTagEl = document.getElementById('dev-set-tag');
             var devKcalEl = document.getElementById('dev-kcal');
-            var devStepsEl = document.getElementById('dev-steps');
+            var devMetric2LblEl = document.getElementById('dev-metric2-lbl');
+            var devMetric2ValEl = document.getElementById('dev-metric2-val');
             var devTotalEl = document.getElementById('dev-total');
 
             var hrBigEl = document.getElementById('hr-big-num');
@@ -1544,43 +1682,56 @@
             var hrDotEl = document.getElementById('hr-live-dot');
             var hrAvgEl = document.getElementById('hr-avg-text');
             var pillHrEl = document.getElementById('pill-hr-val');
-            var pillRepEl = document.getElementById('pill-rep-val');
+            var pillModeEl = document.getElementById('pill-mode-val');
             var pillGpsEl = document.getElementById('pill-gps-val');
             var heartIconEl = document.getElementById('heart-pulse-icon');
             var athleteStateEl = document.getElementById('athlete-state-txt');
-            var athleteRepsEl = document.getElementById('athlete-reps-txt');
+            var athleteStatEl = document.getElementById('athlete-stat-txt');
 
+            var panel3El = document.getElementById('panel-3');
+            var panel3TitleEl = document.getElementById('panel-3-title');
+            var panel3TagEl = document.getElementById('panel-3-tag');
             var gpsRoutePathEl = document.getElementById('gps-route-full');
             var gpsTrailEl = document.getElementById('gps-route-trail');
             var gpsDotEl = document.getElementById('gps-runner-dot');
             var gpsPulseEl = document.getElementById('gps-runner-pulse');
-            var gpsDistEl = document.getElementById('gps-dist-val');
-            var gpsPaceEl = document.getElementById('gps-pace-val');
+            var p3Metric1K = document.getElementById('p3-m1-k');
+            var p3Metric1V = document.getElementById('p3-m1-v');
+            var p3Metric2K = document.getElementById('p3-m2-k');
+            var p3Metric2V = document.getElementById('p3-m2-v');
+
+            var mLbl1 = document.getElementById('m-lbl-1'), mPct1 = document.getElementById('m-pct-1'), mFill1 = document.getElementById('m-fill-1');
+            var mLbl2 = document.getElementById('m-lbl-2'), mPct2 = document.getElementById('m-pct-2'), mFill2 = document.getElementById('m-fill-2');
+            var mLbl3 = document.getElementById('m-lbl-3'), mPct3 = document.getElementById('m-pct-3'), mFill3 = document.getElementById('m-fill-3');
 
             var timelineEl = document.getElementById('hud-timeline');
             var playBtn = document.getElementById('hud-play-btn');
             var speedBtn = document.getElementById('hud-speed-btn');
 
-            // Athlete SVG kinematic parts
-            var athBackThigh = document.getElementById('ath-back-thigh');
-            var athBackShin  = document.getElementById('ath-back-shin');
-            var athBackUarm  = document.getElementById('ath-back-uarm');
-            var athBackFarm  = document.getElementById('ath-back-farm');
-            var athTorso     = document.getElementById('ath-torso');
-            var athNeck      = document.getElementById('ath-neck');
-            var athHeadGrp   = document.getElementById('ath-head-group');
-            var athFrontThigh = document.getElementById('ath-front-thigh');
-            var athQuadGlow   = document.getElementById('ath-quad-glow');
-            var athFrontShin  = document.getElementById('ath-front-shin');
-            var athShorts     = document.getElementById('ath-shorts');
-            var athFrontUarm  = document.getElementById('ath-front-uarm');
-            var athFrontFarm  = document.getElementById('ath-front-farm');
-            var athHand       = document.getElementById('ath-hand');
-            var athWatchGrp   = document.getElementById('ath-wrist-watch');
-            var athWristBeam  = document.getElementById('ath-wrist-beam');
-            var athFloorShadow = document.getElementById('ath-floor-shadow');
+            // Sculpted Anatomical Skeletal Bone Groups
+            var rig = {
+                backThigh: document.getElementById('bone-back-thigh'),
+                backShin:  document.getElementById('bone-back-shin'),
+                backFoot:  document.getElementById('bone-back-foot'),
+                backUarm:  document.getElementById('bone-back-uarm'),
+                backFarm:  document.getElementById('bone-back-farm'),
+                torso:     document.getElementById('bone-torso'),
+                chestGlow: document.getElementById('torso-chest-glow'),
+                head:      document.getElementById('bone-head'),
+                frontThigh: document.getElementById('bone-front-thigh'),
+                quadGlow:   document.getElementById('thigh-quad-glow'),
+                frontShin:  document.getElementById('bone-front-shin'),
+                calfGlow:   document.getElementById('shin-calf-glow'),
+                frontFoot:  document.getElementById('bone-front-foot'),
+                frontUarm:  document.getElementById('bone-front-uarm'),
+                frontFarm:  document.getElementById('bone-front-farm'),
+                shadow:     document.getElementById('ath-floor-shadow'),
+                mat:        document.getElementById('ath-gym-mat'),
+                runTrack:   document.getElementById('ath-run-track'),
+                runDashes:  document.getElementById('ath-run-dashes')
+            };
 
-            if (!chassisEl || !timelineEl || !gpsRoutePathEl || !athTorso) return;
+            if (!chassisEl || !timelineEl || !rig.torso) return;
 
             var C_WATCH = 2 * Math.PI * 70;
             var C_DEV_OUT = 2 * Math.PI * 52;
@@ -1595,22 +1746,24 @@
 
             var state = {
                 device: 'tv',
-                preset: 'interval',
+                exercise: 'squat',
                 playing: true,
                 speed: 1,
                 elapsed: 12.0,
-                squatClock: 0,
+                motionClock: 0,
                 squatDepth: 0,
+                pushupDepth: 0,
                 reps: 14,
                 inBottom: false,
-                distanceM: 1240,
-                kcal: 148,
-                steps: 1480,
-                hr: 160,
+                distanceM: 1420,
+                kcal: 156,
+                steps: 1720,
+                hr: 158,
                 hrHistory: [],
                 ghostCurve: [],
                 sampleAcc: 0,
-                beatAcc: 0
+                beatAcc: 0,
+                dashOffset: 0
             };
 
             function getZone(bpm) {
@@ -1621,20 +1774,19 @@
             }
 
             function buildSegments() {
-                var p = PRESETS[state.preset];
+                var ex = EXERCISES[state.exercise];
                 var segs = [];
                 var t = 0;
-                for (var s = 1; s <= p.sets; s++) {
-                    segs.push({ type: 'work', set: s, start: t, dur: p.work });
-                    t += p.work;
-                    if (s < p.sets) {
-                        segs.push({ type: 'rest', set: s, start: t, dur: p.rest });
-                        t += p.rest;
+                for (var s = 1; s <= ex.sets; s++) {
+                    segs.push({ type: 'work', set: s, start: t, dur: ex.workSec });
+                    t += ex.workSec;
+                    if (s < ex.sets) {
+                        segs.push({ type: 'rest', set: s, start: t, dur: ex.restSec });
+                        t += ex.restSec;
                     }
                 }
                 return { segs: segs, total: t };
             }
-
             var compiled = buildSegments();
 
             function seedHrBuffers() {
@@ -1642,112 +1794,213 @@
                 state.ghostCurve = [];
                 for (var i = 0; i < 64; i++) {
                     var ph = i / 63;
-                    var wave = Math.sin(ph * Math.PI * 2.2) * 15 + Math.sin(i * 0.6) * 2.0;
-                    var v = Math.max(118, Math.min(182, 138 + 18 * ph + wave));
+                    var wave = Math.sin(ph * Math.PI * 2.2) * 14 + Math.sin(i * 0.6) * 1.8;
+                    var v = Math.max(116, Math.min(182, 136 + 18 * ph + wave));
                     state.hrHistory.push(v);
-                    state.ghostCurve.push(Math.max(114, Math.min(178, v - 5 + Math.cos(i * 0.4) * 3)));
+                    state.ghostCurve.push(Math.max(112, Math.min(176, v - 5 + Math.cos(i * 0.4) * 2.8)));
                 }
                 state.hr = state.hrHistory[state.hrHistory.length - 1];
             }
             seedHrBuffers();
 
-            // Tapered capsule SVG path between two joint points (authentic athletic silhouette)
-            function capsulePath(p1, p2, r1, r2) {
-                var dx = p2.x - p1.x;
-                var dy = p2.y - p1.y;
-                var len = Math.hypot(dx, dy) || 1;
-                var nx = -dy / len;
-                var ny = dx / len;
-                var a1x = p1.x + nx * r1, a1y = p1.y + ny * r1;
-                var a2x = p2.x + nx * r2, a2y = p2.y + ny * r2;
-                var b2x = p2.x - nx * r2, b2y = p2.y - ny * r2;
-                var b1x = p1.x - nx * r1, b1y = p1.y - ny * r1;
-                return (
-                    'M ' + a1x.toFixed(1) + ' ' + a1y.toFixed(1) +
-                    ' L ' + a2x.toFixed(1) + ' ' + a2y.toFixed(1) +
-                    ' A ' + r2 + ' ' + r2 + ' 0 0 0 ' + b2x.toFixed(1) + ' ' + b2y.toFixed(1) +
-                    ' L ' + b1x.toFixed(1) + ' ' + b1y.toFixed(1) +
-                    ' A ' + r1 + ' ' + r1 + ' 0 0 0 ' + a1x.toFixed(1) + ' ' + a1y.toFixed(1) + ' Z'
-                );
+            // Helper: position & rotate a pre-sculpted anatomical SVG group along vector (p1 -> p2)
+            // All limb bones are drawn in local coordinates from (0, 0) downward to (0, L), facing +X (right).
+            function placeBone(el, p1, p2) {
+                var ang = Math.atan2(p2.y - p1.y, p2.x - p1.x) * 180 / Math.PI - 90;
+                el.setAttribute('transform', 'translate(' + p1.x.toFixed(1) + ',' + p1.y.toFixed(1) + ') rotate(' + ang.toFixed(1) + ')');
             }
+            // Torso is drawn upward from Hip (0,0) to Shoulder (0,-74)
+            function placeTorso(el, hip, shoulder) {
+                var ang = Math.atan2(shoulder.y - hip.y, shoulder.x - hip.x) * 180 / Math.PI + 90;
+                el.setAttribute('transform', 'translate(' + hip.x.toFixed(1) + ',' + hip.y.toFixed(1) + ') rotate(' + ang.toFixed(1) + ')');
+            }
+            function placeFoot(el, ankle, tiltDeg) {
+                el.setAttribute('transform', 'translate(' + ankle.x.toFixed(1) + ',' + ankle.y.toFixed(1) + ') rotate(' + tiltDeg.toFixed(1) + ')');
+            }
+            function rad(d) { return d * Math.PI / 180; }
 
-            function deg(a) { return a * Math.PI / 180; }
+            // Bone lengths (constant rigid-body proportions)
+            var L_THIGH = 66, L_SHIN = 62, L_TORSO = 74, L_UARM = 42, L_FARM = 38;
 
-            function renderAthlete(d, isRest, breathPhase) {
-                // Fixed front & back ankle positions on floor mat
-                var Af = { x: 118, y: 274 };
-                var Ab = { x: 100, y: 270 };
+            function poseSquat(d, isRest, breathPhase) {
+                rig.mat.style.display = '';
+                rig.runTrack.style.display = 'none';
 
-                var shinAng = deg(6 + d * 24);
-                var thighAng = deg(-5 - d * 81);
-                var torsoAng = deg(5 + d * 28);
+                var Af = { x: 132, y: 274 };
+                var Ab = { x: 115, y: 270 };
+                var shinA = rad(6 + d * 24);
+                var thighA = rad(-5 - d * 81);
+                var torsoA = rad(5 + d * 28);
 
-                var L_shin = 64, L_thigh = 68, L_torso = 74;
+                var Kf = { x: Af.x + L_SHIN * Math.sin(shinA), y: Af.y - L_SHIN * Math.cos(shinA) };
+                var Hf = { x: Kf.x + L_THIGH * Math.sin(thighA), y: Kf.y - L_THIGH * Math.cos(thighA) };
 
-                // Front leg kinematics
-                var Kf = { x: Af.x + L_shin * Math.sin(shinAng), y: Af.y - L_shin * Math.cos(shinAng) };
-                var Hf = { x: Kf.x + L_thigh * Math.sin(thighAng), y: Kf.y - L_thigh * Math.cos(thighAng) };
-
-                // Back leg kinematics (subtle depth offset)
-                var Kb = { x: Ab.x + L_shin * Math.sin(shinAng * 0.96), y: Ab.y - L_shin * Math.cos(shinAng * 0.96) };
+                var Kb = { x: Ab.x + L_SHIN * Math.sin(shinA * 0.96), y: Ab.y - L_SHIN * Math.cos(shinA * 0.96) };
                 var Hb = { x: Hf.x - 10, y: Hf.y - 3 };
 
-                // Torso + subtle breathing lift
-                var bOff = Math.sin(breathPhase) * 1.4;
-                var Sf = { x: Hf.x + L_torso * Math.sin(torsoAng), y: Hf.y - L_torso * Math.cos(torsoAng) - bOff };
-                var Sb = { x: Sf.x - 8, y: Sf.y - 2 };
+                var bOff = Math.sin(breathPhase) * 1.3;
+                var Sf = { x: Hf.x + L_TORSO * Math.sin(torsoA), y: Hf.y - L_TORSO * Math.cos(torsoA) - bOff };
+                var Sb = { x: Sf.x - 9, y: Sf.y - 2 };
 
-                // Arms (forward counterbalance during squat, relaxed down during rest)
-                var uAng = isRest ? deg(12 + Math.sin(breathPhase) * 2) : deg(28 + d * 54);
-                var fAng = isRest ? deg(24 + Math.sin(breathPhase) * 2) : deg(68 + d * 28);
-                var L_uarm = 43, L_farm = 39;
+                var uA = isRest ? rad(12 + Math.sin(breathPhase) * 2) : rad(26 + d * 56);
+                var fA = isRest ? rad(22 + Math.sin(breathPhase) * 2) : rad(66 + d * 28);
 
-                var Ef = { x: Sf.x + L_uarm * Math.sin(uAng), y: Sf.y + L_uarm * Math.cos(uAng) };
-                var Wf = { x: Ef.x + L_farm * Math.sin(fAng), y: Ef.y + L_farm * Math.cos(fAng) };
-                var HandF = { x: Wf.x + 11 * Math.sin(fAng), y: Wf.y + 11 * Math.cos(fAng) };
+                var Ef = { x: Sf.x + L_UARM * Math.sin(uA), y: Sf.y + L_UARM * Math.cos(uA) };
+                var Wf = { x: Ef.x + L_FARM * Math.sin(fA), y: Ef.y + L_FARM * Math.cos(fA) };
+                var Eb = { x: Sb.x + L_UARM * Math.sin(uA * 0.92), y: Sb.y + L_UARM * Math.cos(uA * 0.92) };
+                var Wb = { x: Eb.x + L_FARM * Math.sin(fA * 0.94), y: Eb.y + L_FARM * Math.cos(fA * 0.94) };
 
-                var Eb = { x: Sb.x + L_uarm * Math.sin(uAng * 0.92), y: Sb.y + L_uarm * Math.cos(uAng * 0.92) };
-                var Wb = { x: Eb.x + L_farm * Math.sin(fAng * 0.95), y: Eb.y + L_farm * Math.cos(fAng * 0.95) };
+                placeBone(rig.backThigh, Hb, Kb);
+                placeBone(rig.backShin, Kb, Ab);
+                placeFoot(rig.backFoot, Ab, 0);
+                placeBone(rig.backUarm, Sb, Eb);
+                placeBone(rig.backFarm, Eb, Wb);
 
-                // Sculpted paths
-                athBackShin.setAttribute('d', capsulePath(Kb, Ab, 10.5, 6.8));
-                athBackThigh.setAttribute('d', capsulePath(Hb, Kb, 14.5, 10.8));
-                athBackUarm.setAttribute('d', capsulePath(Sb, Eb, 8.8, 7.0));
-                athBackFarm.setAttribute('d', capsulePath(Eb, Wb, 6.8, 5.0));
+                placeTorso(rig.torso, Hf, Sf);
+                rig.head.setAttribute('transform', 'translate(' + (Sf.x + 7).toFixed(1) + ',' + (Sf.y - 23).toFixed(1) + ') rotate(' + (d * 8).toFixed(1) + ')');
 
-                // Sculpted Torso (athletic chest & upper back)
-                var neckPt = { x: Sf.x + 6, y: Sf.y - 12 };
-                athTorso.setAttribute('d', capsulePath(Sf, Hf, 18.5, 14.5));
-                athNeck.setAttribute('d', capsulePath(neckPt, Sf, 6.2, 7.8));
+                placeBone(rig.frontThigh, Hf, Kf);
+                placeBone(rig.frontShin, Kf, Af);
+                placeFoot(rig.frontFoot, Af, 0);
+                placeBone(rig.frontUarm, Sf, Ef);
+                placeBone(rig.frontFarm, Ef, Wf);
 
-                // Head facing RIGHT toward the Smart TV
-                var headTilt = d * 7;
-                athHeadGrp.setAttribute('transform', 'translate(' + (neckPt.x + 4).toFixed(1) + ',' + (neckPt.y - 13).toFixed(1) + ') rotate(' + headTilt.toFixed(1) + ')');
+                rig.quadGlow.setAttribute('opacity', (isRest ? 0.04 : (0.12 + d * 0.62)).toFixed(2));
+                rig.calfGlow.setAttribute('opacity', (isRest ? 0.02 : (0.06 + d * 0.25)).toFixed(2));
+                rig.chestGlow.setAttribute('opacity', '0.04');
 
-                // Shorts + Front muscular thigh & calf
-                var midThigh = { x: Hf.x + (Kf.x - Hf.x) * 0.62, y: Hf.y + (Kf.y - Hf.y) * 0.62 };
-                athShorts.setAttribute('d', capsulePath(Hf, midThigh, 16.5, 14.0));
-                athFrontThigh.setAttribute('d', capsulePath(Hf, Kf, 15.5, 11.2));
-                athQuadGlow.setAttribute('d', capsulePath(Hf, Kf, 15.5, 11.2));
-                athQuadGlow.setAttribute('opacity', (isRest ? 0.04 : (0.10 + d * 0.52)).toFixed(2));
-                athFrontShin.setAttribute('d', capsulePath(Kf, Af, 11.0, 7.0));
+                rig.shadow.setAttribute('cx', '128');
+                rig.shadow.setAttribute('rx', (50 + d * 15).toFixed(1));
+            }
 
-                // Front arm + hand + glowing smartwatch right on the wrist!
-                athFrontUarm.setAttribute('d', capsulePath(Sf, Ef, 9.6, 7.6));
-                athFrontFarm.setAttribute('d', capsulePath(Ef, Wf, 7.4, 5.4));
-                athHand.setAttribute('cx', HandF.x.toFixed(1));
-                athHand.setAttribute('cy', HandF.y.toFixed(1));
+            function poseRun(phase, isRest) {
+                rig.mat.style.display = 'none';
+                rig.runTrack.style.display = '';
 
-                var wristAngleDeg = (Math.atan2(Wf.y - Ef.y, Wf.x - Ef.x) * 180 / Math.PI);
-                athWatchGrp.setAttribute('transform', 'translate(' + Wf.x.toFixed(1) + ',' + Wf.y.toFixed(1) + ') rotate(' + wristAngleDeg.toFixed(1) + ')');
+                var amp = isRest ? 0.58 : 1.0;
+                // Natural double-frequency bounce per full L+R stride cycle
+                var bounce = -Math.abs(Math.sin(phase)) * (13 * amp);
+                var hipX = 136;
+                var hipY = 143 + bounce;
 
-                // Live telemetry arc sweeping from moving wrist UP toward the Top Enlarged Smartwatch
-                var ctrlX = Wf.x + 22;
-                var ctrlY = Wf.y * 0.42;
-                athWristBeam.setAttribute('d', 'M ' + Wf.x.toFixed(1) + ' ' + Wf.y.toFixed(1) + ' Q ' + ctrlX.toFixed(1) + ' ' + ctrlY.toFixed(1) + ' 238 -24');
+                var torsoLean = rad(isRest ? 9 : 15);
+                var Hf = { x: hipX, y: hipY };
+                var Hb = { x: hipX - 6, y: hipY - 2 };
+                var Sf = { x: Hf.x + L_TORSO * Math.sin(torsoLean), y: Hf.y - L_TORSO * Math.cos(torsoLean) };
+                var Sb = { x: Sf.x - 7, y: Sf.y - 2 };
 
-                // Floor shadow expands slightly when squatting deeper
-                athFloorShadow.setAttribute('rx', (52 + d * 14).toFixed(1));
+                function legChain(hip, ph) {
+                    // Forward thigh drive (+46 deg) to trailing extension (-34 deg)
+                    var tDeg = (6 + 40 * Math.sin(ph)) * amp;
+                    // Knee bends tightly during recovery swing, straightens into push-off
+                    var kFlex = (44 - 34 * Math.sin(ph - 0.65)) * amp;
+                    kFlex = Math.max(8, Math.min(92, kFlex));
+                    var thighA = rad(tDeg);
+                    var shinA = rad(tDeg - kFlex);
+                    var K = { x: hip.x + L_THIGH * Math.sin(thighA), y: hip.y + L_THIGH * Math.cos(thighA) };
+                    var A = { x: K.x + L_SHIN * Math.sin(shinA), y: K.y + L_SHIN * Math.cos(shinA) };
+                    var footTilt = Math.max(-24, Math.min(36, -(tDeg - kFlex) * 0.48));
+                    return { K: K, A: A, footTilt: footTilt };
+                }
+
+                function armChain(sh, ph) {
+                    // Arm swings opposite to same-side leg
+                    var uDeg = (-2 + 38 * Math.sin(ph + Math.PI)) * amp;
+                    var fDeg = uDeg + 82 + 12 * Math.sin(ph + Math.PI);
+                    var uA = rad(uDeg);
+                    var fA = rad(fDeg);
+                    var E = { x: sh.x + L_UARM * Math.sin(uA), y: sh.y + L_UARM * Math.cos(uA) };
+                    var W = { x: E.x + L_FARM * Math.sin(fA), y: E.y + L_FARM * Math.cos(fA) };
+                    return { E: E, W: W };
+                }
+
+                var fLeg = legChain(Hf, phase);
+                var bLeg = legChain(Hb, phase + Math.PI);
+                var fArm = armChain(Sf, phase);
+                var bArm = armChain(Sb, phase + Math.PI);
+
+                placeBone(rig.backThigh, Hb, bLeg.K);
+                placeBone(rig.backShin, bLeg.K, bLeg.A);
+                placeFoot(rig.backFoot, bLeg.A, bLeg.footTilt);
+                placeBone(rig.backUarm, Sb, bArm.E);
+                placeBone(rig.backFarm, bArm.E, bArm.W);
+
+                placeTorso(rig.torso, Hf, Sf);
+                rig.head.setAttribute('transform', 'translate(' + (Sf.x + 8).toFixed(1) + ',' + (Sf.y - 22).toFixed(1) + ') rotate(' + (isRest ? 3 : 7) + ')');
+
+                placeBone(rig.frontThigh, Hf, fLeg.K);
+                placeBone(rig.frontShin, fLeg.K, fLeg.A);
+                placeFoot(rig.frontFoot, fLeg.A, fLeg.footTilt);
+                placeBone(rig.frontUarm, Sf, fArm.E);
+                placeBone(rig.frontFarm, fArm.E, fArm.W);
+
+                var drive = Math.max(0, Math.sin(phase));
+                rig.quadGlow.setAttribute('opacity', (0.14 + drive * 0.44).toFixed(2));
+                rig.calfGlow.setAttribute('opacity', (0.18 + (1 - drive) * 0.48).toFixed(2));
+                rig.chestGlow.setAttribute('opacity', '0.06');
+
+                rig.shadow.setAttribute('cx', '136');
+                rig.shadow.setAttribute('rx', (54 + bounce * 0.7).toFixed(1));
+            }
+
+            function posePushup(d, isRest, breathPhase) {
+                rig.mat.style.display = '';
+                rig.runTrack.style.display = 'none';
+
+                // Anchored toes on left of mat, hands planted directly under shoulders on right!
+                var Af = { x: 28, y: 252 };
+                var Ab = { x: 22, y: 248 };
+                var handX = 216, handY = 274;
+
+                // Body inclination angle from horizontal (top ~20deg, bottom ~5deg)
+                var bodyDeg = isRest ? 20 : (20 - d * 15);
+                var bRad = rad(bodyDeg);
+                var bOff = Math.sin(breathPhase) * 1.1;
+
+                var Kf = { x: Af.x + L_SHIN * Math.cos(bRad), y: Af.y - L_SHIN * Math.sin(bRad) };
+                var Hf = { x: Kf.x + L_THIGH * Math.cos(bRad), y: Kf.y - L_THIGH * Math.sin(bRad) };
+                var Sf = { x: Hf.x + L_TORSO * Math.cos(bRad), y: Hf.y - L_TORSO * Math.sin(bRad) - bOff };
+
+                var Kb = { x: Kf.x - 5, y: Kf.y - 4 };
+                var Hb = { x: Hf.x - 5, y: Hf.y - 4 };
+                var Sb = { x: Sf.x - 5, y: Sf.y - 4 };
+
+                // Solve elbow position (2-bone IK from Shoulder Sf to planted Wrist Wf)
+                var Wf = { x: handX, y: handY };
+                var Wb = { x: handX - 8, y: handY - 5 };
+                function solveElbow(S, W) {
+                    var dx = W.x - S.x, dy = W.y - S.y;
+                    var dist = Math.min(L_UARM + L_FARM - 1, Math.max(18, Math.hypot(dx, dy)));
+                    var a = (L_UARM * L_UARM - L_FARM * L_FARM + dist * dist) / (2 * dist);
+                    var h = Math.sqrt(Math.max(0, L_UARM * L_UARM - a * a));
+                    var mx = S.x + (a / dist) * dx;
+                    var my = S.y + (a / dist) * dy;
+                    return { x: mx - (h / dist) * dy, y: my + (h / dist) * dx };
+                }
+                var Ef = solveElbow(Sf, Wf);
+                var Eb = solveElbow(Sb, Wb);
+
+                placeBone(rig.backThigh, Hb, Kb);
+                placeBone(rig.backShin, Kb, Ab);
+                placeFoot(rig.backFoot, Ab, 76);
+                placeBone(rig.backUarm, Sb, Eb);
+                placeBone(rig.backFarm, Eb, Wb);
+
+                placeTorso(rig.torso, Hf, Sf);
+                rig.head.setAttribute('transform', 'translate(' + (Sf.x + 21).toFixed(1) + ',' + (Sf.y - 3).toFixed(1) + ') rotate(' + (58 - bodyDeg * 0.6).toFixed(1) + ')');
+
+                placeBone(rig.frontThigh, Hf, Kf);
+                placeBone(rig.frontShin, Kf, Af);
+                placeFoot(rig.frontFoot, Af, 76);
+                placeBone(rig.frontUarm, Sf, Ef);
+                placeBone(rig.frontFarm, Ef, Wf);
+
+                rig.chestGlow.setAttribute('opacity', (isRest ? 0.05 : (0.15 + d * 0.65)).toFixed(2));
+                rig.quadGlow.setAttribute('opacity', '0.08');
+                rig.calfGlow.setAttribute('opacity', '0.04');
+
+                rig.shadow.setAttribute('cx', '134');
+                rig.shadow.setAttribute('rx', (82 + d * 10).toFixed(1));
             }
 
             function renderTimelineDom() {
@@ -1813,14 +2066,13 @@
                     gradStops[0].setAttribute('stop-color', z.color);
                     gradStops[1].setAttribute('stop-color', z.color);
                 }
-
                 var sum = 0;
                 for (var k = 0; k < n; k++) sum += state.hrHistory[k];
                 hrAvgEl.textContent = '평균 ' + Math.round(sum / n) + ' BPM';
             }
 
             function renderFrame() {
-                var p = PRESETS[state.preset];
+                var ex = EXERCISES[state.exercise];
                 var total = compiled.total;
                 var cur = compiled.segs[compiled.segs.length - 1];
                 for (var i = 0; i < compiled.segs.length; i++) {
@@ -1835,67 +2087,101 @@
                 var segProg = segElapsed / cur.dur;
                 var totalProg = Math.min(1, state.elapsed / total);
                 var isRest = cur.type === 'rest';
-                var phaseTxt = isRest ? p.restLabel : p.workLabel;
+                var phaseTxt = isRest ? ex.restLabel : ex.workLabel;
                 var clockTxt = fmtClock(remaining);
                 var bpmInt = Math.round(state.hr);
                 var z = getZone(bpmInt);
                 var kmTxt = (state.distanceM / 1000).toFixed(2) + ' km';
 
                 // Top Smartwatch Sync
-                watchPhaseEl.textContent = (isRest ? 'REST' : 'WORK') + ' · ' + cur.set + '/' + p.sets;
+                watchPhaseEl.textContent = (isRest ? 'REST' : 'WORK') + ' · ' + cur.set + '/' + ex.sets;
                 watchPhaseEl.className = 'watch-phase' + (isRest ? ' rest' : '');
                 watchClockEl.textContent = clockTxt;
                 watchOuter.style.stroke = isRest ? '#34d399' : '#22d3ee';
                 watchOuter.style.strokeDashoffset = (C_WATCH * (1 - segProg)).toFixed(2);
                 watchBpmEl.textContent = bpmInt + ' BPM';
                 watchBpmEl.style.color = z.color;
-                watchSubEl.textContent = state.reps + '회 · ' + z.label.split(' ')[0];
+                watchSubEl.textContent = ex.indoor ? (state.reps + '회 · ' + z.label.split(' ')[0]) : (kmTxt + ' · ' + z.label.split(' ')[0]);
 
-                // Companion Device Timer Widget
+                // Companion Timer Widget
                 devPhaseEl.textContent = phaseTxt;
                 devPhaseEl.className = 'mini-dial-phase' + (isRest ? ' rest' : '');
                 devClockEl.textContent = clockTxt;
-                devSubEl.textContent = '스쿼트 ' + state.reps + '회';
-                devSetTagEl.textContent = '세트 ' + cur.set + '/' + p.sets;
+                devSubEl.textContent = ex.indoor ? (ex.workLabel + ' ' + state.reps + '회') : kmTxt;
+                devSetTagEl.textContent = '세트 ' + cur.set + '/' + ex.sets;
                 devSetTagEl.className = 'w-tag' + (isRest ? ' rest' : '');
                 devOuter.style.stroke = isRest ? '#34d399' : '#22d3ee';
                 devOuter.style.strokeDashoffset = (C_DEV_OUT * (1 - segProg)).toFixed(2);
                 devInner.style.strokeDashoffset = (C_DEV_IN * (1 - totalProg)).toFixed(2);
 
-                devKcalEl.textContent = Math.round(state.kcal) + ' kcal';
-                devStepsEl.textContent = state.reps + '회';
+                devKcalEl.textContent = String(Math.round(state.kcal));
+                if (ex.indoor) {
+                    devMetric2LblEl.textContent = ex.workLabel;
+                    devMetric2ValEl.textContent = state.reps + '회';
+                } else {
+                    devMetric2LblEl.textContent = '걸음';
+                    devMetric2ValEl.textContent = Math.round(state.steps).toLocaleString();
+                }
                 devTotalEl.textContent = fmtClock(total);
 
-                // Heart Rate Widget + Top Pills
+                // Heart Rate & Top Pills
                 hrBigEl.textContent = String(bpmInt);
                 hrBigEl.style.color = z.color;
                 hrZoneChipEl.textContent = z.label;
                 hrZoneChipEl.style.background = z.color;
                 pillHrEl.textContent = bpmInt + ' BPM · ' + z.label;
-                pillRepEl.textContent = '스쿼트 ' + state.reps + '회';
-                athleteStateEl.textContent = isRest ? '호흡 회복 중' : '스쿼트 진행 중';
-                athleteRepsEl.textContent = state.reps + ' REPS';
 
                 document.querySelectorAll('.zone-bars .z-bar').forEach(function (bar, idx) {
                     bar.classList.toggle('active', idx + 1 === z.id);
                 });
                 renderHrChart();
 
-                // GPS Map & Distance
-                var loopFrac = ((state.distanceM % 1800) / 1800);
-                var drawLen = Math.max(12, routeTotalLen * loopFrac);
-                gpsTrailEl.style.strokeDashoffset = (routeTotalLen - drawLen).toFixed(1);
-                try {
-                    var pt = gpsRoutePathEl.getPointAtLength(drawLen);
-                    gpsDotEl.setAttribute('cx', pt.x.toFixed(1));
-                    gpsDotEl.setAttribute('cy', pt.y.toFixed(1));
-                    gpsPulseEl.setAttribute('cx', pt.x.toFixed(1));
-                    gpsPulseEl.setAttribute('cy', pt.y.toFixed(1));
-                } catch (e) {}
-                var curSpeed = (isRest ? p.restSpeedMps : p.workSpeedMps) + Math.sin(state.elapsed * 0.7) * 0.14;
-                gpsDistEl.textContent = kmTxt;
-                gpsPaceEl.textContent = fmtPace(curSpeed);
-                pillGpsEl.textContent = kmTxt + ' · ' + fmtPace(curSpeed);
+                // Panel 3: Indoor Strength Muscle Load vs Outdoor GPS Radar
+                panel3El.setAttribute('data-mode', ex.indoor ? 'indoor' : 'outdoor');
+                if (ex.indoor) {
+                    panel3TitleEl.textContent = '근육 활성 & 볼륨';
+                    panel3TagEl.textContent = 'INDOOR LIVE';
+                    var depth = state.exercise === 'pushup' ? state.pushupDepth : state.squatDepth;
+                    var p1 = isRest ? 22 : Math.round(48 + depth * 46);
+                    var p2 = isRest ? 18 : Math.round(40 + depth * 44);
+                    var p3 = isRest ? 25 : Math.round(52 + depth * 32);
+                    mLbl1.textContent = ex.muscles[0]; mPct1.textContent = p1 + '%'; mFill1.style.width = p1 + '%';
+                    mLbl2.textContent = ex.muscles[1]; mPct2.textContent = p2 + '%'; mFill2.style.width = p2 + '%';
+                    mLbl3.textContent = ex.muscles[2]; mPct3.textContent = p3 + '%'; mFill3.style.width = p3 + '%';
+                    p3Metric1K.textContent = '누적 횟수';
+                    p3Metric1V.textContent = state.reps + '회';
+                    p3Metric2K.textContent = '템포';
+                    p3Metric2V.textContent = state.exercise === 'pushup' ? '29회/분' : '25회/분';
+
+                    pillModeEl.textContent = ex.workLabel + ' ' + state.reps + '회';
+                    pillGpsEl.textContent = '근활성 ' + p1 + '% · ' + Math.round(state.kcal) + ' kcal';
+                    athleteStateEl.textContent = isRest ? '호흡 회복 중' : (ex.workLabel + ' 진행 중');
+                    athleteStatEl.textContent = state.reps + ' REPS';
+                } else {
+                    panel3TitleEl.textContent = 'GPS 경로 & 이동거리';
+                    panel3TagEl.textContent = 'GPS LOCK';
+                    var loopFrac = ((state.distanceM % 1800) / 1800);
+                    var drawLen = Math.max(12, routeTotalLen * loopFrac);
+                    gpsTrailEl.style.strokeDashoffset = (routeTotalLen - drawLen).toFixed(1);
+                    try {
+                        var pt = gpsRoutePathEl.getPointAtLength(drawLen);
+                        gpsDotEl.setAttribute('cx', pt.x.toFixed(1));
+                        gpsDotEl.setAttribute('cy', pt.y.toFixed(1));
+                        gpsPulseEl.setAttribute('cx', pt.x.toFixed(1));
+                        gpsPulseEl.setAttribute('cy', pt.y.toFixed(1));
+                    } catch (e) {}
+                    var curSpeed = (isRest ? ex.restSpeedMps : ex.workSpeedMps) + Math.sin(state.elapsed * 0.7) * 0.14;
+                    var paceTxt = fmtPace(curSpeed);
+                    p3Metric1K.textContent = '이동 거리';
+                    p3Metric1V.textContent = kmTxt;
+                    p3Metric2K.textContent = '현재 페이스';
+                    p3Metric2V.textContent = paceTxt;
+
+                    pillModeEl.textContent = '야외 러닝 · ' + paceTxt;
+                    pillGpsEl.textContent = kmTxt + ' · ' + paceTxt;
+                    athleteStateEl.textContent = isRest ? '회복 조깅 중' : '인터벌 질주 중';
+                    athleteStatEl.textContent = paceTxt;
+                }
 
                 // Timeline
                 var segNodes = timelineEl.children;
@@ -1910,17 +2196,34 @@
                 }
             }
 
+            function setExercise(exKey) {
+                if (!EXERCISES[exKey]) return;
+                state.exercise = exKey;
+                state.elapsed = 10.0;
+                state.inBottom = false;
+                compiled = buildSegments();
+                document.querySelectorAll('[data-exercise-btn]').forEach(function (b) {
+                    b.classList.toggle('active', b.getAttribute('data-exercise-btn') === exKey);
+                });
+                renderTimelineDom();
+                renderFrame();
+            }
+
             function setDevice(dev) {
+                var cfg = DEVICE_CONFIG[dev];
+                if (!cfg) return;
                 state.device = dev;
                 chassisEl.setAttribute('data-device', dev);
                 viewportEl.setAttribute('data-device', dev);
-                captionEl.innerHTML = DEVICE_CAPTIONS[dev] || '';
-                if (screenTitleEl) screenTitleEl.textContent = DEVICE_NAMES[dev] || dev;
+                captionEl.innerHTML = cfg.caption;
+                if (screenTitleEl) screenTitleEl.textContent = cfg.name;
                 document.querySelectorAll('.device-tab').forEach(function (tab) {
                     var active = tab.getAttribute('data-device-tab') === dev;
                     tab.classList.toggle('active', active);
                     tab.setAttribute('aria-selected', active ? 'true' : 'false');
                 });
+                // Auto-pair exercise by form factor: TV/Tablet/Fold-Open -> Squat; Fold-Closed/Phone/Flip-Closed -> Run
+                setExercise(cfg.defaultExercise);
             }
 
             document.querySelectorAll('.device-tab').forEach(function (tab) {
@@ -1928,20 +2231,11 @@
                     setDevice(tab.getAttribute('data-device-tab'));
                 });
             });
-
-            document.querySelectorAll('[data-hud-preset]').forEach(function (btn) {
+            document.querySelectorAll('[data-exercise-btn]').forEach(function (btn) {
                 btn.addEventListener('click', function () {
-                    state.preset = btn.getAttribute('data-hud-preset');
-                    state.elapsed = 0;
-                    compiled = buildSegments();
-                    document.querySelectorAll('[data-hud-preset]').forEach(function (b) {
-                        b.classList.toggle('active', b === btn);
-                    });
-                    renderTimelineDom();
-                    renderFrame();
+                    setExercise(btn.getAttribute('data-exercise-btn'));
                 });
             });
-
             if (playBtn) {
                 playBtn.addEventListener('click', function () {
                     state.playing = !state.playing;
@@ -1957,13 +2251,10 @@
                 });
             }
 
-            // Default: Watch + Big Angled Smart TV!
+            // Initialize default: Watch + Big Angled Smart TV (Squat)
             setDevice('tv');
-            renderTimelineDom();
-            renderAthlete(0.2, false, 0);
-            renderFrame();
+            poseSquat(0.25, false, 0);
 
-            // 60fps Master Simulation Loop
             var lastTs = performance.now();
             function tick(now) {
                 var realDt = Math.min(0.25, (now - lastTs) / 1000);
@@ -1988,7 +2279,7 @@
                         state.ghostCurve = state.hrHistory.slice();
                     }
 
-                    var p = PRESETS[state.preset];
+                    var ex = EXERCISES[state.exercise];
                     var cur = compiled.segs[0];
                     for (var i = 0; i < compiled.segs.length; i++) {
                         if (state.elapsed >= compiled.segs[i].start && state.elapsed < compiled.segs[i].start + compiled.segs[i].dur) {
@@ -1997,38 +2288,52 @@
                         }
                     }
                     var isRest = cur.type === 'rest';
+                    var animMul = state.speed === 1 ? 1 : 2.1;
+                    state.motionClock += realDt * animMul;
 
-                    // Squat kinematic cycle (smooth rep-accurate animation)
-                    if (isRest) {
-                        state.squatDepth += (0 - state.squatDepth) * Math.min(1, realDt * 4.5);
-                        state.inBottom = false;
-                    } else {
-                        var animSpeed = state.speed === 1 ? 1 : 2.2;
-                        state.squatClock += realDt * animSpeed;
-                        var cyc = (state.squatClock % p.repPeriod) / p.repPeriod;
-                        // Smooth eased descent + powerful drive up
-                        var rawD = 0.5 - 0.5 * Math.cos(cyc * Math.PI * 2);
-                        state.squatDepth = Math.pow(rawD, 1.12);
-                        if (state.squatDepth > 0.86) {
-                            state.inBottom = true;
-                        } else if (state.inBottom && state.squatDepth < 0.16) {
+                    if (state.exercise === 'squat') {
+                        if (isRest) {
+                            state.squatDepth += (0 - state.squatDepth) * Math.min(1, realDt * 4.5);
                             state.inBottom = false;
-                            state.reps += 1;
+                        } else {
+                            var cyc = (state.motionClock % ex.repPeriod) / ex.repPeriod;
+                            state.squatDepth = Math.pow(0.5 - 0.5 * Math.cos(cyc * Math.PI * 2), 1.12);
+                            if (state.squatDepth > 0.86) state.inBottom = true;
+                            else if (state.inBottom && state.squatDepth < 0.16) { state.inBottom = false; state.reps += 1; }
                         }
+                        poseSquat(state.squatDepth, isRest, now * 0.003);
+                    } else if (state.exercise === 'run') {
+                        var strideRate = isRest ? (ex.stridePeriod * 1.28) : ex.stridePeriod;
+                        var runPhase = (state.motionClock / strideRate) * Math.PI * 2;
+                        poseRun(runPhase, isRest);
+                        state.dashOffset = (state.dashOffset + realDt * (isRest ? 95 : 190) * animMul) % 44;
+                        if (rig.runDashes) rig.runDashes.setAttribute('stroke-dashoffset', state.dashOffset.toFixed(1));
+                    } else if (state.exercise === 'pushup') {
+                        if (isRest) {
+                            state.pushupDepth += (0 - state.pushupDepth) * Math.min(1, realDt * 4.5);
+                            state.inBottom = false;
+                        } else {
+                            var pCyc = (state.motionClock % ex.repPeriod) / ex.repPeriod;
+                            state.pushupDepth = Math.pow(0.5 - 0.5 * Math.cos(pCyc * Math.PI * 2), 1.08);
+                            if (state.pushupDepth > 0.84) state.inBottom = true;
+                            else if (state.inBottom && state.pushupDepth < 0.16) { state.inBottom = false; state.reps += 1; }
+                        }
+                        posePushup(state.pushupDepth, isRest, now * 0.003);
                     }
-                    renderAthlete(state.squatDepth, isRest, now * 0.003);
 
-                    // Physiological Heart Rate response
-                    var targetHr = isRest ? (128 + (cur.set - 1) * 2.5) : (164 + (cur.set - 1) * 3.8);
+                    // Live Physiological Heart Rate Curve
+                    var targetHr = isRest ? (ex.baseHrRest + (cur.set - 1) * 2.4) : (ex.baseHrWork + (cur.set - 1) * 3.6);
                     var rate = isRest ? 0.085 : 0.11;
-                    var jitter = Math.sin(now * 0.0045) * 0.9 + Math.cos(now * 0.009) * 0.5;
-                    state.hr += (targetHr - state.hr) * (1 - Math.exp(-rate * dt)) + jitter * realDt * 2.2;
-                    state.hr = Math.max(114, Math.min(186, state.hr));
+                    var jitter = Math.sin(now * 0.0045) * 0.85 + Math.cos(now * 0.009) * 0.45;
+                    state.hr += (targetHr - state.hr) * (1 - Math.exp(-rate * dt)) + jitter * realDt * 2.0;
+                    state.hr = Math.max(112, Math.min(186, state.hr));
 
-                    var mps = isRest ? p.restSpeedMps : p.workSpeedMps;
-                    state.distanceM += mps * dt;
+                    if (!ex.indoor) {
+                        var mps = isRest ? ex.restSpeedMps : ex.workSpeedMps;
+                        state.distanceM += mps * dt;
+                        state.steps += (isRest ? 1.85 : 3.1) * dt;
+                    }
                     state.kcal += (isRest ? 0.11 : 0.25) * dt;
-                    state.steps += (isRest ? 1.7 : 2.95) * dt;
 
                     state.sampleAcc += realDt;
                     if (state.sampleAcc >= 0.28) {
