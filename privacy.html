@@ -13,10 +13,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy — ChronoFit</title>
-    <meta name="description" content="ChronoFit Privacy Policy. Local-first architecture, Android Health Connect Limited Use compliance, and wearable/BLE telemetry privacy disclosures.">
-    <link rel="icon" href="supsiki.png" type="image/png">
+    <meta name="description" content="ChronoFit Privacy Policy. Local-first architecture, Android Health Connect Limited Use compliance, wearable/BLE telemetry, and opt-in food label submission disclosures.">
+    <link rel="canonical" href="https://www.chronolaboratory.com/privacy.html">
+    <link rel="alternate" hreflang="en" href="https://www.chronolaboratory.com/privacy.html">
+    <link rel="alternate" hreflang="ko" href="https://www.chronolaboratory.com/privacy-kr.html">
+    <link rel="alternate" hreflang="x-default" href="https://www.chronolaboratory.com/privacy.html">
+    <link rel="icon" href="assets/chronofit-icon-512.png" type="image/png">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-
     <style>
         :root {
             --bg: #070b14;
@@ -148,6 +151,13 @@
         ul, ol { margin: 0 0 12px; padding-left: 1.25rem; color: #cbd5e1; font-size: 0.94rem; }
         li { margin-bottom: 7px; }
         strong { color: var(--text); font-weight: 600; }
+        code {
+            background: rgba(34, 211, 238, 0.12);
+            color: var(--cyan);
+            padding: 1px 6px;
+            border-radius: 6px;
+            font-size: 0.86em;
+        }
         .table-wrap { overflow-x: auto; margin: 14px 0 6px; border-radius: 14px; border: 1px solid var(--border); }
         table { width: 100%; border-collapse: collapse; font-size: 0.88rem; background: rgba(7, 11, 20, 0.55); }
         th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
@@ -206,10 +216,10 @@
         <section class="hero">
             <span class="eyebrow">ChronoLab Legal · Local-First Privacy</span>
             <h1>ChronoFit Privacy Policy</h1>
-            <p class="meta">Effective Date: December 17, 2026 &nbsp;|&nbsp; Last Updated: December 17, 2026 (Updated from former "Supsiki" policy)</p>
+            <p class="meta">Effective Date: December 17, 2026 &nbsp;|&nbsp; Last Updated: December 28, 2026 (ChronoFit 2.0.1)</p>
             <div class="callout">
                 ChronoLab (the "Company") respects your privacy and strictly complies with applicable data protection laws, Google Play User Data Policy, and the <strong>Google Health Connect Permissions Policy (including Limited Use requirements)</strong>.<br><br>
-                <strong>Core Local-First Principle:</strong> Sensitive health, biometric, GPS workout route, and on-device camera scan data are processed <strong>exclusively on your device</strong>. They are never uploaded to ChronoLab servers, sold to third parties, or used for advertising.
+                <strong>Core Local-First Principle:</strong> Sensitive health, biometric, fasting, nutrition, and GPS workout route data are processed and stored <strong>exclusively on your device</strong>. They are never uploaded to ChronoLab servers, sold to third parties, or used for advertising. Routine barcode and label scanning frames are also processed solely in device memory; only cropped food packaging photos that a signed-in user explicitly submits for unregistered food indexing are encrypted and sent to a private curation queue.
             </div>
         </section>
 
@@ -217,10 +227,11 @@
             <h2>Article 1 (Purpose of Data Processing)</h2>
             <ul>
                 <li><strong>Authentication & Account Identification:</strong> Simplified Google Sign-In and minimal account identifier management.</li>
-                <li><strong>On-Device Fitness & Metabolic Analytics:</strong> Precision interval training, 5-zone heart rate telemetry, nutrition & fasting logs, BMR calibration, and recovery reports (processed strictly on-device).</li>
-                <li><strong>Wearable & Health Platform Sync:</strong> Local synchronization with Wear OS smartwatches, standard BLE fitness sensors, Galaxy Fit bands (via Samsung Health), and Android Health Connect.</li>
-                <li><strong>Community & Data Quality:</strong> Sharing workout routines you explicitly choose to publish and resolving food database accuracy reports.</li>
-                <li><strong>Subscriptions & Free-Tier Ads:</strong> Managing ChronoFit Pro subscriptions via Google Play Billing and displaying Google AdMob ads for non-Pro users.</li>
+                <li><strong>On-Device Fitness & Metabolic Analytics:</strong> Precision interval, circuit, EMOM, and superset timers, live 5-zone heart rate telemetry, nutrition & dual fasting logs (since wake and since last meal), BMR calibration, and daily reports (processed strictly on-device).</li>
+                <li><strong>Wearable & Health Platform Sync:</strong> Local synchronization with Wear OS smartwatches, standard BLE heart rate/fitness sensors (including Galaxy Fit3), and Android Health Connect.</li>
+                <li><strong>Community & Food Database Quality:</strong> Sharing workout routines you explicitly choose to publish, resolving food accuracy reports, and curating nutrition metadata from opt-in unregistered food packaging photos submitted by signed-in users.</li>
+                <li><strong>On-Device Model Delivery:</strong> Integrity-verified HTTPS download (OTA) of on-device food frame recognition model files to keep app installation size compact.</li>
+                <li><strong>Paid Entitlements & Free-Tier Ads:</strong> Managing ChronoFit Pro recurring subscriptions and one-time Lifetime purchases via Google Play Billing, and displaying Google AdMob ads for non-Pro users.</li>
             </ul>
         </section>
 
@@ -244,8 +255,8 @@
                     <tbody>
                         <tr>
                             <td><strong>Health & Biometric Data</strong></td>
-                            <td>Heart rate, resting HR, HRV, SpO2, respiratory rate, body/skin temperature, exercise sessions, laps & GPS routes, steps, distance, active/total calories, VO2max, power, speed, elevation, floors climbed, sleep stages, mindfulness, nutrition, hydration, weight, height, body fat, lean/bone/water mass, BMR, blood glucose, blood pressure</td>
-                            <td>On-device fitness/nutrition analytics and bidirectional Health Connect sync</td>
+                            <td>Heart rate, blood pressure, blood glucose, sleep stages, mindfulness, exercise sessions (segments/laps/RPE) & GPS routes, activity intensity, steps, distance, total calories burned, nutrition, hydration, weight, height, body fat percentage, plus local-only manual logs (blood/breath ketone, dual fasting logs)</td>
+                            <td>On-device workout, nutrition, metabolic, and sleep analytics and bidirectional Android Health Connect sync</td>
                             <td><span class="badge">On-Device Only</span></td>
                         </tr>
                         <tr>
@@ -256,14 +267,14 @@
                         </tr>
                         <tr>
                             <td><strong>Device Sensors</strong></td>
-                            <td>Bluetooth (BLE GATT / Wear OS), Location (outdoor GPS route tracking), Activity Recognition (steps), Camera (on-device barcode & nutrition OCR)</td>
-                            <td>Live heart rate telemetry, workout route mapping, local food scanning</td>
+                            <td>Bluetooth (BLE GATT / Wear OS), Location (outdoor GPS route tracking while active), Activity Recognition (steps), Camera (on-device barcode & nutrition label scanning)</td>
+                            <td>Live heart rate telemetry, workout route mapping, offline food scanning</td>
                             <td><span class="badge">On-Device Only</span></td>
                         </tr>
                         <tr>
                             <td><strong>Minimal Server Records</strong></td>
-                            <td>Google Account UID (Firebase Auth), user-published workout routines & nickname, food error reports, aggregate diagnostics & Advertising ID (ADID)</td>
-                            <td>Account login, Pro entitlement, routine sharing, app stability, free-tier ads</td>
+                            <td>Google Account UID (Firebase Auth), user-published workout routines & nickname, food error reports, opt-in cropped food packaging photos explicitly submitted by signed-in users (private queue), crash & stability diagnostics, Play Integrity tokens, and Advertising ID (ADID)</td>
+                            <td>Account login, Pro subscription/Lifetime entitlement, routine sharing, food database curation, abuse prevention, app stability, free-tier ads</td>
                             <td><span class="badge server">Limited Server</span></td>
                         </tr>
                     </tbody>
@@ -273,21 +284,23 @@
 
         <section class="card">
             <h2>Article 4 (Android Health Connect & Limited Use Compliance)</h2>
-            <p>The use of information received from Android Health Connect (including Samsung Health records bridged through Health Connect) adheres strictly to the <strong>Health Connect Permissions Policy, including the Limited Use requirements</strong>:</p>
+            <p>The use of information received from Android Health Connect (including Samsung Health and wearable records bridged through Health Connect) adheres strictly to the <strong>Google API Services User Data Policy and Health Connect Permissions Policy, including the Limited Use requirements</strong>:</p>
             <ul>
-                <li><strong>User-Facing Health Features Only:</strong> Health Connect permissions (including background read and historical read >30 days where granted) are used solely to display your personal analytics, reconcile post-workout heart rate and activity data, and synchronize your own workout/nutrition logs.</li>
-                <li><strong>No Server Transmission or Third-Party Transfer:</strong> Health Connect data is never transmitted to ChronoLab servers, sold, or shared with third parties, data brokers, or external AI models.</li>
+                <li><strong>Minimum Necessary Scope:</strong> ChronoFit requests only the 16 health data categories actively used in the app (hydration, nutrition, sleep, mindfulness, weight, height, body fat, blood glucose, blood pressure, heart rate, exercise sessions, exercise routes, activity intensity, steps, distance, total calories burned) plus historical read (&gt;30 days). ChronoFit does not request Health Connect background read permissions.</li>
+                <li><strong>User-Facing Health Features Only:</strong> Granted Health Connect permissions are used solely to display your personal analytics, reconcile post-workout heart rate and activity data, and synchronize your own workout and nutrition logs.</li>
+                <li><strong>No Server Transmission or Third-Party Transfer:</strong> Health Connect data is never transmitted to ChronoLab servers, sold, or shared with third parties, data brokers, or external machine learning models.</li>
                 <li><strong>Zero Advertising Use:</strong> Health Connect and wearable biometric data are never used for personalized advertising, marketing, or credit/insurance eligibility.</li>
                 <li><strong>Revocable at Any Time:</strong> You can grant or revoke individual Health Connect read/write permissions at any time inside ChronoFit Settings or Android System Health Connect settings.</li>
             </ul>
         </section>
 
         <section class="card">
-            <h2>Article 5 (Location, Camera, and Bluetooth Permissions)</h2>
+            <h2>Article 5 (Location, Camera, Bluetooth & On-Device Model Sync)</h2>
             <ul>
                 <li><strong>Location (GPS):</strong> Collected exclusively during an active outdoor workout when you explicitly enable GPS route tracking, and stopped immediately when the session ends. Routes remain on your device and (if permitted) your own Health Connect store.</li>
-                <li><strong>Camera:</strong> Used solely for on-device barcode scanning and food nutrition label recognition. Camera frames are processed locally in memory and never uploaded to ChronoLab servers.</li>
-                <li><strong>Bluetooth (BLE / Wear OS):</strong> Used exclusively to communicate with your paired Wear OS watch, standard BLE heart rate/fitness sensors, or Galaxy Fit3 GATT characteristics. Bluetooth scanning is declared with <code>neverForLocation</code> and is never used for physical location tracking.</li>
+                <li><strong>Camera & Opt-In Food Packaging Submissions:</strong> Routine barcode scanning and food frame recognition run locally in device memory and are never uploaded automatically. Only when a <strong>signed-in user</strong> registers an unlisted barcode or product report number and explicitly taps Submit are cropped packaging, nutrition label, or ingredient photos encrypted (TLS) and transmitted to ChronoLab's private curation queue (<code>api.chronolaboratory.com</code>). Submitted photos are never shown publicly to other users, and guest mode cannot submit photos. Please ensure no faces, shipping labels, addresses, or personal data appear in submitted food photos.</li>
+                <li><strong>Bluetooth (BLE / Wear OS):</strong> Used exclusively to communicate with your paired Wear OS watch, standard BLE heart rate/fitness sensors and machines, or Galaxy Fit3 GATT characteristics. Bluetooth scanning is declared with <code>neverForLocation</code> and is never used for physical location tracking.</li>
+                <li><strong>On-Device Model Downloads (OTA):</strong> To minimize app install size, ChronoFit may download encrypted on-device food frame recognition models over HTTPS (<code>api.chronolaboratory.com</code>). These requests exchange only version and integrity metadata and transmit no health or personal data.</li>
             </ul>
         </section>
 
@@ -296,18 +309,20 @@
             <ul>
                 <li><strong>On-Device Data:</strong> Permanently removed when you uninstall the app or clear app storage. Records written to Health Connect can be managed or deleted directly in Android Health Connect.</li>
                 <li><strong>Server Account Identifiers (Firebase UID):</strong> Deleted without undue delay upon account withdrawal in Settings or upon email request.</li>
-                <li><strong>Published Routines & Error Reports:</strong> Retained in de-identified form for community or quality maintenance, and completely deleted within <strong>7 days</strong> upon verified user request under Article 9.</li>
+                <li><strong>Opt-In Food Packaging Photos (Private Queue):</strong> Retained privately solely for nutrition database extraction and verification, and permanently deleted within <strong>90 days</strong> after processing (or within <strong>7 days</strong> upon verified email deletion request).</li>
+                <li><strong>Published Routines & Text Error Reports:</strong> Retained in de-identified form for community or quality maintenance, and completely deleted within <strong>7 days</strong> upon verified user request under Article 9.</li>
             </ul>
         </section>
 
         <section class="card">
-            <h2>Article 7 (Third-Party Processors)</h2>
+            <h2>Article 7 (Third-Party Processors & Infrastructure)</h2>
             <p>ChronoLab does not sell personal information. Limited technical processing is entrusted solely to the following service providers:</p>
             <ul>
-                <li><strong>Google LLC (Firebase Authentication / Analytics):</strong> Sign-in authentication and aggregate crash/usage diagnostics.</li>
-                <li><strong>Google Play:</strong> In-app purchase and ChronoFit Pro subscription billing.</li>
-                <li><strong>Google AdMob:</strong> Ad serving for free-tier users (no health data shared; disabled for Pro subscribers).</li>
+                <li><strong>Google LLC (Firebase Authentication / Crashlytics / Analytics):</strong> Sign-in authentication, crash diagnostics, and aggregate app stability metrics.</li>
+                <li><strong>Google Play & Play Integrity API:</strong> In-app purchase / ChronoFit Pro subscription and Lifetime entitlement billing, plus anti-abuse request integrity checks.</li>
+                <li><strong>Google AdMob:</strong> Ad serving for free-tier users (no health data shared; disabled for Pro subscribers and Lifetime holders).</li>
                 <li><strong>Google Maps Platform:</strong> Rendering workout route maps when viewed by the user.</li>
+                <li><strong>Cloudflare, Inc.:</strong> HTTPS edge security proxy, DDoS protection, and delivery for food lookup APIs and on-device model OTA downloads (<code>api.chronolaboratory.com</code>).</li>
             </ul>
         </section>
 
@@ -315,8 +330,8 @@
             <h2>Article 8 (Security Measures)</h2>
             <ul>
                 <li><strong>Local-First Architecture:</strong> Keeping sensitive health data exclusively on your device eliminates central health-database breach risks.</li>
-                <li><strong>Encrypted Transport:</strong> All minimal server requests (authentication, routine sharing) use TLS/HTTPS encryption.</li>
-                <li><strong>Least-Privilege Access:</strong> Administrative access to minimal server infrastructure is strictly restricted.</li>
+                <li><strong>Encrypted Transport:</strong> All server requests (authentication, food lookup, opt-in food submissions, and routine sharing) use end-to-end TLS/HTTPS encryption.</li>
+                <li><strong>Private Isolation & Least-Privilege Access:</strong> Submitted food packaging images are isolated in non-public storage with strictly restricted administrative access.</li>
             </ul>
         </section>
 
@@ -325,7 +340,7 @@
             <ul>
                 <li>You may view, update, or delete your local profile and request account deletion at any time in the app's Settings screen.</li>
                 <li>You may opt out of personalized ads via Android Settings &gt; Google &gt; Ads &gt; Delete or Reset Advertising ID.</li>
-                <li>To request complete deletion of server identifiers or published workout routines, email our Data Protection Officer below. All verified requests are completed within 7 days.</li>
+                <li>To request complete deletion of server identifiers, published workout routines, or submitted food packaging photos, email our Data Protection Officer below. All verified requests are completed within 7 days.</li>
             </ul>
         </section>
 
