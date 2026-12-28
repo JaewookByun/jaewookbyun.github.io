@@ -13,7 +13,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>크로노핏(ChronoFit) 2.0 — 워치 연동 인터벌 운동과 바코드 식단을 하나로</title>
-    <meta name="description" content="기상부터 취침까지 식단, 운동, 휴식을 하나로 묶는 피트니스 플랫폼. Wear OS 워치·플립·폴드·태블릿·TV 다중 뷰 콕핏, 실시간 심박 존·GPS 이동거리, 바코드 식단과 로컬 우선 프라이버시.">
+    <meta name="description" content="기상부터 취침까지 식단, 운동, 휴식을 하나로 묶는 피트니스 플랫폼. Wear OS 워치·스마트TV·태블릿·폴드·플립 다중 뷰 콕핏, 실시간 심박 존·GPS 이동거리, 바코드 식단과 로컬 우선 프라이버시.">
     <meta name="keywords" content="크로노핏, ChronoFit, 워치 연동 인터벌, 인터벌 타이머, HIIT, 바코드 식단, 서킷 트레이닝, EMOM, 슈퍼세트, Wear OS, 갤럭시 워치, 갤럭시 폴드, 갤럭시 플립, 태블릿, 안드로이드 TV, BLE 심박계, 헬스 커넥트, Health Connect, 오운완 오버레이">
     <meta name="author" content="ChronoLab">
     <link rel="canonical" href="https://www.chronolaboratory.com/chronofit-kr.html">
@@ -25,7 +25,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.chronolaboratory.com/chronofit-kr.html">
     <meta property="og:title" content="크로노핏(ChronoFit) 2.0 — 워치 연동 인터벌 운동과 바코드 식단을 하나로">
-    <meta property="og:description" content="기상부터 취침까지 식단, 운동, 휴식을 하나로 묶는 피트니스 플랫폼. Wear OS 워치와 플립·폴드·태블릿·TV 다중 뷰 실시간 심박·GPS 콕핏.">
+    <meta property="og:description" content="기상부터 취침까지 식단, 운동, 휴식을 하나로 묶는 피트니스 플랫폼. Wear OS 워치와 스마트TV·태블릿·폴드·플립 다중 뷰 실시간 심박·GPS 콕핏.">
     <meta property="og:image" content="https://i.ytimg.com/vi/3d8Moa9TjdM/maxresdefault.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="크로노핏(ChronoFit) 2.0 — 워치 연동 인터벌 운동과 바코드 식단을 하나로">
@@ -68,7 +68,7 @@
             --surface: rgba(15, 23, 42, 0.78);
             --surface-strong: rgba(18, 28, 52, 0.94);
             --border: rgba(148, 163, 184, 0.16);
-            --border-bright: rgba(34, 211, 238, 0.40);
+            --border-bright: rgba(34, 211, 238, 0.42);
             --text: #f8fafc;
             --text-secondary: #cbd5e1;
             --text-muted: #94a3b8;
@@ -85,11 +85,11 @@
         html { scroll-behavior: smooth; }
         body {
             margin: 0;
-            font-family: 'Pretendard', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
             background:
-                radial-gradient(1000px 620px at 14% 2%, rgba(99, 102, 241, 0.22), transparent 60%),
-                radial-gradient(880px 560px at 86% 6%, rgba(34, 211, 238, 0.15), transparent 58%),
-                radial-gradient(720px 560px at 50% 42%, rgba(52, 211, 153, 0.08), transparent 65%),
+                radial-gradient(1040px 640px at 14% 2%, rgba(99, 102, 241, 0.22), transparent 60%),
+                radial-gradient(920px 580px at 88% 8%, rgba(34, 211, 238, 0.16), transparent 58%),
+                radial-gradient(760px 540px at 50% 42%, rgba(52, 211, 153, 0.08), transparent 65%),
                 var(--bg);
             color: var(--text);
             line-height: 1.65;
@@ -99,7 +99,7 @@
         a { color: inherit; text-decoration: none; }
         img { max-width: 100%; display: block; }
         .tnum { font-variant-numeric: tabular-nums; }
-        .container { max-width: 1180px; margin: 0 auto; padding: 0 22px; }
+        .container { max-width: 1220px; margin: 0 auto; padding: 0 22px; }
 
         /* Sticky Header */
         header.topbar {
@@ -108,227 +108,84 @@
             z-index: 100;
             backdrop-filter: blur(18px);
             -webkit-backdrop-filter: blur(18px);
-            background: rgba(6, 9, 18, 0.82);
+            background: rgba(6, 9, 18, 0.84);
             border-bottom: 1px solid var(--border);
         }
-        .nav-inner {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 16px;
-            min-height: 68px;
-        }
-        .brand {
-            display: inline-flex;
-            align-items: center;
-            gap: 11px;
-            font-weight: 800;
-            font-size: 1.12rem;
-            letter-spacing: -0.025em;
-            color: var(--text);
-            flex-shrink: 0;
-        }
-        .brand img {
-            width: 34px;
-            height: 34px;
-            border-radius: 10px;
-            box-shadow: 0 0 18px rgba(34, 211, 238, 0.34);
-        }
-        .ver-pill {
-            font-size: 0.7rem;
-            font-weight: 700;
-            letter-spacing: 0.04em;
-            padding: 3px 8px;
-            border-radius: 999px;
-            background: rgba(34, 211, 238, 0.14);
-            color: var(--cyan);
-            border: 1px solid rgba(34, 211, 238, 0.32);
-        }
-        .nav-links {
-            display: flex;
-            align-items: center;
-            gap: 22px;
-            list-style: none;
-            margin: 0;
-            padding: 0;
-        }
+        .nav-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; }
+        .brand { display: inline-flex; align-items: center; gap: 11px; font-weight: 800; font-size: 1.12rem; letter-spacing: -0.025em; color: var(--text); flex-shrink: 0; }
+        .brand img { width: 34px; height: 34px; border-radius: 10px; box-shadow: 0 0 18px rgba(34, 211, 238, 0.34); }
+        .ver-pill { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em; padding: 3px 8px; border-radius: 999px; background: rgba(34, 211, 238, 0.14); color: var(--cyan); border: 1px solid rgba(34, 211, 238, 0.32); }
+        .nav-links { display: flex; align-items: center; gap: 22px; list-style: none; margin: 0; padding: 0; }
         .nav-links a { font-size: 0.9rem; font-weight: 600; color: var(--text-muted); transition: color 0.18s; }
         .nav-links a:hover { color: var(--text); }
         .nav-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
-        .lang-switch {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-size: 0.82rem;
-            font-weight: 600;
-            color: var(--text-secondary);
-            padding: 7px 12px;
-            border-radius: 999px;
-            border: 1px solid var(--border);
-            background: rgba(15, 23, 42, 0.78);
-            transition: all 0.18s;
-        }
+        .lang-switch { display: inline-flex; align-items: center; gap: 6px; font-size: 0.82rem; font-weight: 600; color: var(--text-secondary); padding: 7px 12px; border-radius: 999px; border: 1px solid var(--border); background: rgba(15, 23, 42, 0.78); transition: all 0.18s; }
         .lang-switch:hover { border-color: var(--border-bright); color: var(--text); }
-        .btn-primary {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            padding: 12px 22px;
-            border-radius: 999px;
-            font-size: 0.94rem;
-            font-weight: 700;
-            color: #040812;
-            background: linear-gradient(135deg, var(--cyan), var(--emerald));
-            box-shadow: 0 8px 28px rgba(34, 211, 238, 0.30);
-            border: none;
-            cursor: pointer;
-            transition: transform 0.18s, box-shadow 0.18s;
-        }
+        .btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 999px; font-size: 0.94rem; font-weight: 700; color: #040812; background: linear-gradient(135deg, var(--cyan), var(--emerald)); box-shadow: 0 8px 28px rgba(34, 211, 238, 0.30); border: none; cursor: pointer; transition: transform 0.18s, box-shadow 0.18s; }
         .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 12px 34px rgba(34, 211, 238, 0.42); color: #040812; }
         .btn-primary.sm { padding: 8px 16px; font-size: 0.84rem; }
-        .btn-secondary {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            padding: 12px 22px;
-            border-radius: 999px;
-            font-size: 0.94rem;
-            font-weight: 700;
-            color: var(--text);
-            background: rgba(15, 23, 42, 0.82);
-            border: 1px solid var(--border);
-            transition: all 0.18s;
-        }
+        .btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 22px; border-radius: 999px; font-size: 0.94rem; font-weight: 700; color: var(--text); background: rgba(15, 23, 42, 0.82); border: 1px solid var(--border); transition: all 0.18s; }
         .btn-secondary:hover { border-color: var(--border-bright); background: rgba(30, 41, 59, 0.88); color: var(--text); }
-        .mobile-menu-btn {
-            display: none;
-            width: 40px;
-            height: 40px;
-            border-radius: 12px;
-            border: 1px solid var(--border);
-            background: rgba(15, 23, 42, 0.75);
-            color: var(--text);
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-        }
-        .mobile-drawer {
-            display: none;
-            border-top: 1px solid var(--border);
-            background: rgba(6, 9, 18, 0.97);
-            padding: 16px 22px 22px;
-        }
+        .mobile-menu-btn { display: none; width: 40px; height: 40px; border-radius: 12px; border: 1px solid var(--border); background: rgba(15, 23, 42, 0.75); color: var(--text); align-items: center; justify-content: center; cursor: pointer; }
+        .mobile-drawer { display: none; border-top: 1px solid var(--border); background: rgba(6, 9, 18, 0.97); padding: 16px 22px 22px; }
         .mobile-drawer.open { display: block; }
-        .mobile-drawer a {
-            display: block;
-            padding: 10px 0;
-            font-size: 0.96rem;
-            font-weight: 600;
-            color: var(--text-secondary);
-            border-bottom: 1px solid rgba(148, 163, 184, 0.08);
-        }
+        .mobile-drawer a { display: block; padding: 10px 0; font-size: 0.96rem; font-weight: 600; color: var(--text-secondary); border-bottom: 1px solid rgba(148, 163, 184, 0.08); }
 
-        /* Centered Flagship Hero */
-        .hero-section { padding: 48px 0 36px; }
-        .hero-head {
-            text-align: center;
-            max-width: 860px;
-            margin: 0 auto 32px;
-        }
-        .eyebrow {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            font-size: 0.76rem;
-            font-weight: 700;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            color: var(--cyan);
-            padding: 6px 14px;
-            border-radius: 999px;
-            background: rgba(34, 211, 238, 0.10);
-            border: 1px solid rgba(34, 211, 238, 0.30);
-            margin-bottom: 16px;
-        }
-        .live-dot {
-            width: 8px;
-            height: 8px;
-            border-radius: 50%;
-            background: var(--emerald);
-            box-shadow: 0 0 10px var(--emerald);
-        }
-        h1.hero-title {
-            margin: 0 0 14px;
-            font-size: clamp(2.05rem, 4.3vw, 3.35rem);
-            font-weight: 800;
-            line-height: 1.17;
-            letter-spacing: -0.035em;
-            color: var(--text);
-        }
-        .grad-text {
-            background: linear-gradient(125deg, #ffffff 8%, var(--cyan) 54%, var(--emerald) 100%);
-            -webkit-background-clip: text;
-            background-clip: text;
-            color: transparent;
-        }
-        .hero-lead {
-            margin: 0 auto 10px;
-            font-size: clamp(1.04rem, 1.8vw, 1.24rem);
-            font-weight: 700;
-            color: #e2e8f0;
-            max-width: 720px;
-        }
-        .hero-sub {
-            margin: 0 auto 24px;
-            font-size: 0.95rem;
-            color: var(--text-muted);
-            max-width: 680px;
-        }
-        .hero-cta-row {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 12px;
-            margin-bottom: 10px;
-        }
+        /* Hero Head */
+        .hero-section { padding: 42px 0 36px; }
+        .hero-head { text-align: center; max-width: 860px; margin: 0 auto 28px; }
+        .eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--cyan); padding: 6px 14px; border-radius: 999px; background: rgba(34, 211, 238, 0.10); border: 1px solid rgba(34, 211, 238, 0.30); margin-bottom: 14px; }
+        .live-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--emerald); box-shadow: 0 0 10px var(--emerald); }
+        h1.hero-title { margin: 0 0 12px; font-size: clamp(2.05rem, 4.2vw, 3.3rem); font-weight: 800; line-height: 1.17; letter-spacing: -0.035em; color: var(--text); }
+        .grad-text { background: linear-gradient(125deg, #ffffff 8%, var(--cyan) 54%, var(--emerald) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .hero-lead { margin: 0 auto 8px; font-size: clamp(1.04rem, 1.8vw, 1.24rem); font-weight: 700; color: #e2e8f0; max-width: 720px; }
+        .hero-sub { margin: 0 auto 22px; font-size: 0.94rem; color: var(--text-muted); max-width: 680px; }
+        .hero-cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 
         /* ==============================================================
-           MULTI-DEVICE LIVE TELEMETRY SHOWCASE (WATCH + 5 FORM FACTORS)
+           HERO DIORAMA STAGE: TOP WATCH + LEFT SQUAT MAN + RIGHT BIG TV
            ============================================================== */
         .stage-shell {
-            background: linear-gradient(180deg, rgba(16, 25, 48, 0.92), rgba(8, 13, 25, 0.97));
+            background:
+                radial-gradient(620px 340px at 18% 68%, rgba(99, 102, 241, 0.16), transparent 65%),
+                radial-gradient(680px 420px at 78% 55%, rgba(34, 211, 238, 0.15), transparent 65%),
+                linear-gradient(180deg, rgba(14, 22, 42, 0.94), rgba(7, 11, 22, 0.98));
             border: 1px solid rgba(148, 163, 184, 0.22);
             border-radius: 30px;
-            padding: 22px 24px 20px;
-            box-shadow: 0 32px 96px rgba(2, 6, 23, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+            padding: 20px 24px 20px;
+            box-shadow: 0 36px 100px rgba(2, 6, 23, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.08);
             position: relative;
             overflow: hidden;
         }
-        .stage-shell::before {
+        /* Subtle studio floor perspective grid */
+        .stage-shell::after {
             content: "";
             position: absolute;
-            inset: -120px 20% auto;
-            height: 220px;
-            background: radial-gradient(ellipse at center, rgba(34, 211, 238, 0.16), transparent 70%);
+            left: 0; right: 0; bottom: 56px;
+            height: 150px;
+            background:
+                linear-gradient(180deg, rgba(34, 211, 238, 0.0) 0%, rgba(34, 211, 238, 0.045) 100%),
+                repeating-linear-gradient(90deg, rgba(148, 163, 184, 0.05) 0 1px, transparent 1px 64px);
+            mask-image: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.9));
+            -webkit-mask-image: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.9));
             pointer-events: none;
         }
+
         .stage-header {
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 14px;
+            gap: 12px;
             flex-wrap: wrap;
-            margin-bottom: 20px;
+            margin-bottom: 14px;
             position: relative;
-            z-index: 2;
+            z-index: 4;
         }
         .device-tabs {
             display: flex;
             flex-wrap: wrap;
-            gap: 7px;
-            background: rgba(6, 9, 18, 0.72);
+            gap: 6px;
+            background: rgba(6, 9, 18, 0.76);
             padding: 5px;
             border-radius: 999px;
             border: 1px solid var(--border);
@@ -352,14 +209,9 @@
         .device-tab.active {
             color: #040812;
             background: linear-gradient(135deg, var(--cyan), var(--emerald));
-            box-shadow: 0 4px 18px rgba(34, 211, 238, 0.30);
+            box-shadow: 0 4px 18px rgba(34, 211, 238, 0.32);
         }
-        .stage-live-pills {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            flex-wrap: wrap;
-        }
+        .stage-live-pills { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
         .live-pill {
             display: inline-flex;
             align-items: center;
@@ -372,826 +224,513 @@
             border: 1px solid var(--border);
             color: var(--text-secondary);
         }
-        .live-pill.hr { border-color: rgba(251, 113, 133, 0.36); color: #fda4af; }
-        .live-pill.gps { border-color: rgba(34, 211, 238, 0.36); color: var(--cyan); }
+        .live-pill.hr { border-color: rgba(251, 113, 133, 0.38); color: #fda4af; }
+        .live-pill.rep { border-color: rgba(52, 211, 153, 0.38); color: var(--emerald); }
+        .live-pill.gps { border-color: rgba(34, 211, 238, 0.38); color: var(--cyan); }
         .heart-beat-icon { display: inline-block; transition: transform 0.12s ease; }
-        .heart-beat-icon.pulse { transform: scale(1.32); }
+        .heart-beat-icon.pulse { transform: scale(1.34); }
 
-        /* Stage Arena: Paired Wear OS Watch + Sync Beam + Active Companion Chassis */
-        .stage-arena {
+        /* TOP CENTER: HORIZONTAL SMARTWATCH WITH REALISTIC RIBBED STRAPS */
+        .top-watch-showcase {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 4;
+            margin: 2px auto 10px;
+        }
+        .watch-horizontal-assembly {
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 20px;
-            min-height: 416px;
-            padding: 12px 4px 18px;
-            position: relative;
-            z-index: 2;
-        }
-
-        /* Paired Wear OS Watch Unit */
-        .watch-unit {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            flex-shrink: 0;
             position: relative;
         }
-        .watch-strap {
-            width: 78px;
-            height: 22px;
-            background: linear-gradient(180deg, #1e293b, #0f172a);
-            border: 1px solid rgba(148, 163, 184, 0.16);
-        }
-        .watch-strap.top { border-radius: 14px 14px 0 0; border-bottom: none; }
-        .watch-strap.bot { border-radius: 0 0 14px 14px; border-top: none; }
-        .watch-chassis {
-            width: 196px;
-            height: 196px;
-            border-radius: 50%;
-            background: radial-gradient(circle at 50% 45%, #16223b, #050811 72%);
-            border: 7px solid #263248;
-            box-shadow:
-                0 20px 54px rgba(0, 0, 0, 0.72),
-                0 0 0 2px rgba(148, 163, 184, 0.22),
-                inset 0 0 22px rgba(34, 211, 238, 0.10);
+        .h-strap {
+            width: 148px;
+            height: 60px;
             position: relative;
             display: flex;
             align-items: center;
-            justify-content: center;
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
         }
-        .watch-crown {
-            position: absolute;
-            right: -13px;
-            top: 50%;
-            transform: translateY(-50%);
-            width: 7px;
-            height: 30px;
-            border-radius: 4px;
-            background: linear-gradient(180deg, #fb923c, #c2410c);
-            box-shadow: 0 0 12px rgba(251, 146, 60, 0.45);
+        .h-strap.left {
+            background:
+                repeating-linear-gradient(90deg, rgba(255,255,255,0.04) 0 4px, rgba(0,0,0,0.22) 4px 10px),
+                linear-gradient(180deg, #27344a 0%, #151e30 50%, #0e1524 100%);
+            border-radius: 16px 0 0 16px;
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            border-right: none;
+            margin-right: -14px;
+            justify-content: flex-start;
+            padding-left: 16px;
         }
-        .watch-chassis svg {
-            position: absolute;
-            inset: 6px;
-            width: calc(100% - 12px);
-            height: calc(100% - 12px);
-            transform: rotate(-90deg);
+        .h-strap.right {
+            background:
+                repeating-linear-gradient(90deg, rgba(255,255,255,0.04) 0 4px, rgba(0,0,0,0.22) 4px 10px),
+                linear-gradient(180deg, #27344a 0%, #151e30 50%, #0e1524 100%);
+            border-radius: 0 28px 28px 0;
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            border-left: none;
+            margin-left: -14px;
+            justify-content: flex-end;
+            padding-right: 18px;
+            gap: 10px;
         }
-        .watch-face {
+        .strap-buckle {
+            width: 24px;
+            height: 44px;
+            border-radius: 7px;
+            border: 3px solid #64748b;
+            background: rgba(15, 23, 42, 0.5);
             position: relative;
-            z-index: 2;
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
         }
-        .watch-phase { font-size: 0.64rem; font-weight: 800; letter-spacing: 0.12em; color: var(--cyan); }
-        .watch-phase.rest { color: var(--emerald); }
-        .watch-clock { font-size: 2.05rem; font-weight: 800; line-height: 1.05; letter-spacing: -0.04em; margin: 2px 0; }
-        .watch-bpm-row {
-            display: inline-flex;
-            align-items: center;
-            gap: 4px;
-            font-size: 0.82rem;
-            font-weight: 800;
-            color: #fda4af;
-        }
-        .watch-dist { font-size: 0.67rem; color: var(--text-muted); margin-top: 2px; font-weight: 600; }
-        .watch-caption {
-            margin-top: 10px;
-            font-size: 0.74rem;
-            font-weight: 700;
-            color: var(--text-muted);
-            text-align: center;
-        }
-
-        /* Live Shared-Clock Sync Beam */
-        .sync-bridge {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 6px;
-            flex-shrink: 0;
-            width: 74px;
-        }
-        .sync-line {
-            width: 100%;
-            height: 3px;
-            border-radius: 999px;
-            background: linear-gradient(90deg, rgba(34,211,238,0.2), var(--cyan), var(--emerald), rgba(52,211,153,0.2));
-            position: relative;
-            overflow: hidden;
-        }
-        .sync-line::after {
+        .strap-buckle::after {
             content: "";
             position: absolute;
-            top: -2px;
-            left: -30%;
-            width: 36%;
-            height: 7px;
-            border-radius: 999px;
-            background: #ffffff;
-            filter: blur(2px);
-            animation: syncPulse 1.6s linear infinite;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: 14px;
+            height: 3px;
+            border-radius: 2px;
+            background: #94a3b8;
         }
-        @keyframes syncPulse { 0% { left: -35%; } 100% { left: 105%; } }
-        .sync-label {
-            font-size: 0.66rem;
+        .strap-keeper {
+            width: 12px;
+            height: 64px;
+            border-radius: 5px;
+            background: linear-gradient(180deg, #334155, #1e293b);
+            border: 1px solid rgba(148, 163, 184, 0.28);
+            margin-left: 14px;
+        }
+        .strap-hole {
+            width: 9px;
+            height: 9px;
+            border-radius: 50%;
+            background: #060912;
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            box-shadow: inset 0 1px 2px rgba(0,0,0,0.8);
+        }
+        .watch-lug {
+            width: 16px;
+            height: 78px;
+            background: linear-gradient(180deg, #475569, #1e293b 50%, #334155);
+            border-radius: 6px;
+            z-index: 2;
+        }
+        .watch-lug.left { margin-right: -12px; }
+        .watch-lug.right { margin-left: -12px; }
+
+        .top-watch-body {
+            width: 164px;
+            height: 164px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 50% 42%, #182644, #050811 72%);
+            border: 7px solid #334155;
+            box-shadow:
+                0 18px 48px rgba(0, 0, 0, 0.78),
+                0 0 0 2px rgba(148, 163, 184, 0.28),
+                0 0 42px rgba(34, 211, 238, 0.18);
+            position: relative;
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .top-watch-crown {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 28px;
+            height: 7px;
+            border-radius: 4px;
+            background: linear-gradient(90deg, #fb923c, #ea580c);
+            box-shadow: 0 0 12px rgba(251, 146, 60, 0.55);
+        }
+        .top-watch-body svg {
+            position: absolute;
+            inset: 5px;
+            width: calc(100% - 10px);
+            height: calc(100% - 10px);
+            transform: rotate(-90deg);
+        }
+        .top-watch-face {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .watch-phase { font-size: 0.6rem; font-weight: 800; letter-spacing: 0.12em; color: var(--cyan); }
+        .watch-phase.rest { color: var(--emerald); }
+        .watch-clock { font-size: 1.82rem; font-weight: 800; line-height: 1.04; letter-spacing: -0.04em; margin: 2px 0; }
+        .watch-bpm-row { display: inline-flex; align-items: center; gap: 4px; font-size: 0.78rem; font-weight: 800; color: #fda4af; }
+        .watch-sub-row { font-size: 0.62rem; color: var(--text-muted); margin-top: 2px; font-weight: 700; }
+
+        .top-watch-sync-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 8px;
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.7rem;
             font-weight: 800;
             letter-spacing: 0.06em;
             color: var(--cyan);
-            text-align: center;
-            line-height: 1.25;
+            background: rgba(34, 211, 238, 0.10);
+            border: 1px solid rgba(34, 211, 238, 0.28);
         }
 
-        /* Companion Device Stage Wrapper */
+        /* MAIN DIORAMA ROW: LEFT SQUATTING ATHLETE + RIGHT HUGE ANGLED TV */
+        .diorama-main {
+            display: grid;
+            grid-template-columns: 295px minmax(0, 1fr);
+            gap: 18px;
+            align-items: center;
+            position: relative;
+            z-index: 3;
+            padding: 4px 0 18px;
+        }
+
+        /* LEFT: VECTOR SQUATTING ATHLETE */
+        .athlete-zone {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-end;
+            min-height: 360px;
+        }
+        .athlete-svg {
+            width: 280px;
+            height: 332px;
+            overflow: visible;
+            filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.55));
+        }
+        .athlete-badge-bar {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 13px;
+            border-radius: 999px;
+            background: rgba(15, 23, 42, 0.88);
+            border: 1px solid rgba(34, 211, 238, 0.28);
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: var(--text-secondary);
+            margin-top: -6px;
+        }
+        .athlete-badge-bar strong { color: var(--emerald); }
+
+        @keyframes wristBeacon {
+            0% { r: 5; opacity: 0.85; }
+            70% { r: 16; opacity: 0.1; }
+            100% { r: 18; opacity: 0; }
+        }
+        #wrist-sensor-pulse { animation: wristBeacon 1.2s ease-out infinite; }
+        @keyframes syncFlow { to { stroke-dashoffset: -28; } }
+        .telemetry-arc { stroke-dasharray: 6 8; animation: syncFlow 1.1s linear infinite; }
+
+        /* RIGHT: HUGE 3D PERSPECTIVE-ANGLED SMART TV (+ 4 OTHER MORPHABLE DEVICES) */
         .device-viewport {
-            flex: 1;
             min-width: 0;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
+            perspective: 1450px;
+            padding: 6px 4px;
         }
-
-        /* Dynamic Morphing Device Chassis */
         .device-chassis {
-            background: linear-gradient(180deg, #0d1527, #060a14);
-            border: 5px solid #243147;
-            box-shadow: 0 24px 68px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(148, 163, 184, 0.24);
+            background: linear-gradient(180deg, #0d162a, #060a14);
+            border: 5px solid #28364e;
+            box-shadow: 0 28px 78px rgba(0, 0, 0, 0.78), 0 0 0 1px rgba(148, 163, 184, 0.26);
             position: relative;
-            transition: width 0.36s cubic-bezier(0.22, 1, 0.36, 1), min-height 0.36s ease, border-radius 0.3s ease;
+            transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), max-width 0.38s cubic-bezier(0.22, 1, 0.36, 1), border-radius 0.3s ease;
             overflow: hidden;
             width: 100%;
+            transform-style: preserve-3d;
         }
-        /* Chassis variants */
-        .device-chassis[data-device="flip"] {
-            max-width: 340px;
-            border-radius: 30px;
-            padding: 14px 12px;
+
+        /* SMART TV: HUGE, BOLD, SUBTLY ANGLED IN 3D PERSPECTIVE! */
+        .device-chassis[data-device="tv"] {
+            max-width: 830px;
+            border-radius: 16px;
+            border: 5px solid #384963;
+            padding: 18px 20px 18px;
+            transform: rotateY(-8.5deg) rotateX(1.2deg);
+            transform-origin: center center;
+            box-shadow:
+                22px 30px 75px rgba(0, 0, 0, 0.84),
+                -4px 0 0 1px #475569,
+                0 0 70px rgba(34, 211, 238, 0.16),
+                inset 0 1px 0 rgba(255, 255, 255, 0.14);
         }
-        .device-chassis[data-device="flip"]::after {
+        .device-chassis[data-device="tv"]::before {
             content: "";
             position: absolute;
-            left: 0; right: 0; top: 51%;
-            height: 2px;
-            background: linear-gradient(90deg, transparent, rgba(34,211,238,0.28), rgba(255,255,255,0.22), rgba(34,211,238,0.28), transparent);
+            inset: 0;
+            background: linear-gradient(115deg, rgba(255,255,255,0.06) 0%, transparent 32%, transparent 72%, rgba(34,211,238,0.04) 100%);
             pointer-events: none;
         }
-        .device-chassis[data-device="flip"] .screen-grid {
-            grid-template-columns: 1fr 1fr;
+        .tv-stand {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            transform: rotateY(-8.5deg);
+            margin-top: -2px;
         }
-        .device-chassis[data-device="flip"] .w-panel.w-timer {
-            grid-column: span 2;
-        }
-        .device-chassis[data-device="flip"] .hr-big-num { font-size: 1.35rem; }
-        .device-chassis[data-device="flip"] .gps-m .mv { font-size: 0.78rem; }
-        .device-chassis[data-device="fold-closed"] {
-            max-width: 244px;
-            border-radius: 28px;
-            padding: 14px 11px;
+        .device-viewport[data-device="tv"] .tv-stand { display: flex; }
+        .tv-neck { width: 84px; height: 18px; background: linear-gradient(180deg, #334155, #1e293b); border-left: 1px solid rgba(148,163,184,0.22); border-right: 1px solid rgba(148,163,184,0.22); }
+        .tv-base { width: 248px; height: 9px; border-radius: 999px; background: linear-gradient(90deg, #1e293b, #64748b, #1e293b); box-shadow: 0 10px 26px rgba(0,0,0,0.7); }
+
+        /* Other 4 Adaptive Form Factors */
+        .device-chassis[data-device="tablet"] {
+            max-width: 760px;
+            border-radius: 22px;
+            border-width: 7px;
+            padding: 16px;
+            transform: rotateY(-4deg);
         }
         .device-chassis[data-device="fold-open"] {
-            max-width: 560px;
+            max-width: 570px;
             border-radius: 24px;
             padding: 15px;
+            transform: rotateY(-3deg);
         }
         .device-chassis[data-device="fold-open"]::after {
             content: "";
             position: absolute;
             top: 0; bottom: 0; left: 50%;
             width: 2px;
-            background: linear-gradient(180deg, transparent, rgba(255,255,255,0.13), transparent);
+            background: linear-gradient(180deg, transparent, rgba(255,255,255,0.16), transparent);
             pointer-events: none;
         }
-        .device-chassis[data-device="tablet"] {
-            max-width: 740px;
-            border-radius: 22px;
-            border-width: 7px;
-            padding: 16px;
+        .device-chassis[data-device="fold-closed"] {
+            max-width: 256px;
+            border-radius: 28px;
+            padding: 14px 11px;
+            transform: none;
         }
-        .device-chassis[data-device="tv"] {
-            max-width: 780px;
-            border-radius: 14px;
-            border: 4px solid #334155;
-            padding: 18px 20px;
-            box-shadow: 0 26px 80px rgba(0, 0, 0, 0.82), 0 0 60px rgba(34, 211, 238, 0.14);
+        .device-chassis[data-device="flip"] {
+            max-width: 344px;
+            border-radius: 30px;
+            padding: 14px 12px;
+            transform: none;
         }
-        .tv-stand {
-            display: none;
-            flex-direction: column;
-            align-items: center;
+        .device-chassis[data-device="flip"]::after {
+            content: "";
+            position: absolute;
+            left: 0; right: 0; top: 51%;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, rgba(34,211,238,0.3), rgba(255,255,255,0.22), rgba(34,211,238,0.3), transparent);
+            pointer-events: none;
         }
-        .device-viewport[data-device="tv"] .tv-stand { display: flex; }
-        .tv-neck { width: 72px; height: 14px; background: linear-gradient(180deg, #334155, #1e293b); }
-        .tv-base { width: 196px; height: 7px; border-radius: 999px; background: linear-gradient(90deg, #1e293b, #475569, #1e293b); }
 
-        .device-meta-caption {
-            margin-top: 10px;
-            font-size: 0.78rem;
-            font-weight: 600;
-            color: var(--text-muted);
-            text-align: center;
-        }
+        .device-meta-caption { margin-top: 10px; font-size: 0.78rem; font-weight: 600; color: var(--text-muted); text-align: center; }
         .device-meta-caption strong { color: var(--cyan); }
 
-        /* Inside Device Screen Grid — Adapts Automatically Per Form Factor! */
-        .screen-top-status {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 8px;
-            font-size: 0.68rem;
-            font-weight: 700;
-            color: var(--text-muted);
-            margin-bottom: 10px;
-            padding: 0 2px;
-        }
-        .screen-grid {
-            display: grid;
-            gap: 10px;
-        }
-        .device-chassis[data-device="fold-closed"] .screen-grid {
-            grid-template-columns: 1fr;
-        }
-        .device-chassis[data-device="fold-open"] .screen-grid {
-            grid-template-columns: 1fr 1fr;
-        }
-        .device-chassis[data-device="tablet"] .screen-grid {
-            grid-template-columns: 0.92fr 1.12fr 1.04fr;
-        }
-        .device-chassis[data-device="tv"] .screen-grid {
-            grid-template-columns: 1.05fr 1.2fr 1.05fr;
-        }
+        /* Inside Companion Device Screen */
+        .screen-top-status { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 0.7rem; font-weight: 700; color: var(--text-muted); margin-bottom: 10px; padding: 0 2px; }
+        .screen-grid { display: grid; gap: 11px; }
+        .device-chassis[data-device="tv"] .screen-grid { grid-template-columns: 1.05fr 1.24fr 1.05fr; }
+        .device-chassis[data-device="tablet"] .screen-grid { grid-template-columns: 0.94fr 1.14fr 1.02fr; }
+        .device-chassis[data-device="fold-open"] .screen-grid { grid-template-columns: 1fr 1fr; }
+        .device-chassis[data-device="fold-open"] .w-panel.w-timer { grid-row: span 2; justify-content: center; }
+        .device-chassis[data-device="fold-closed"] .screen-grid { grid-template-columns: 1fr; }
+        .device-chassis[data-device="flip"] .screen-grid { grid-template-columns: 1fr 1fr; }
+        .device-chassis[data-device="flip"] .w-panel.w-timer { grid-column: span 2; }
+        .device-chassis[data-device="flip"] .hr-big-num { font-size: 1.35rem; }
+        .device-chassis[data-device="flip"] .gps-m .mv { font-size: 0.78rem; }
 
-        /* Individual Cockpit Widgets Inside the Device */
         .w-panel {
-            background: rgba(15, 23, 42, 0.84);
-            border: 1px solid rgba(148, 163, 184, 0.16);
-            border-radius: 15px;
-            padding: 12px;
+            background: rgba(15, 23, 42, 0.86);
+            border: 1px solid rgba(148, 163, 184, 0.17);
+            border-radius: 16px;
+            padding: 13px;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
             min-width: 0;
         }
-        .w-label {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            font-size: 0.66rem;
-            font-weight: 800;
-            letter-spacing: 0.09em;
-            text-transform: uppercase;
-            color: var(--text-muted);
-            margin-bottom: 8px;
-        }
-        .w-tag {
-            padding: 2px 7px;
-            border-radius: 999px;
-            font-size: 0.64rem;
-            font-weight: 800;
-            background: rgba(34, 211, 238, 0.14);
-            color: var(--cyan);
-        }
+        .w-label { display: flex; align-items: center; justify-content: space-between; font-size: 0.67rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 8px; }
+        .w-tag { padding: 2px 8px; border-radius: 999px; font-size: 0.65rem; font-weight: 800; background: rgba(34, 211, 238, 0.14); color: var(--cyan); }
         .w-tag.rest { background: rgba(52, 211, 153, 0.16); color: var(--emerald); }
 
-        /* Widget 1: Concentric Timer */
-        .mini-dial {
-            position: relative;
-            width: 126px;
-            height: 126px;
-            margin: 2px auto 6px;
-        }
-        .device-chassis[data-device="tv"] .mini-dial { width: 152px; height: 152px; }
+        .mini-dial { position: relative; width: 136px; height: 136px; margin: 2px auto 8px; }
+        .device-chassis[data-device="tv"] .mini-dial { width: 168px; height: 168px; }
         .device-chassis[data-device="fold-closed"] .mini-dial { width: 112px; height: 112px; }
         .mini-dial svg { width: 100%; height: 100%; transform: rotate(-90deg); }
-        .mini-dial-center {
-            position: absolute;
-            inset: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-        }
-        .mini-dial-phase { font-size: 0.62rem; font-weight: 800; letter-spacing: 0.12em; color: var(--cyan); }
+        .mini-dial-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+        .mini-dial-phase { font-size: 0.64rem; font-weight: 800; letter-spacing: 0.12em; color: var(--cyan); }
         .mini-dial-phase.rest { color: var(--emerald); }
-        .mini-dial-time { font-size: 1.65rem; font-weight: 800; line-height: 1.05; letter-spacing: -0.04em; }
-        .device-chassis[data-device="tv"] .mini-dial-time { font-size: 2.15rem; }
-        .mini-dial-sub { font-size: 0.65rem; color: var(--text-muted); }
+        .mini-dial-time { font-size: 1.75rem; font-weight: 800; line-height: 1.05; letter-spacing: -0.04em; }
+        .device-chassis[data-device="tv"] .mini-dial-time { font-size: 2.35rem; }
+        .mini-dial-sub { font-size: 0.68rem; color: var(--emerald); font-weight: 800; margin-top: 2px; }
 
-        .w-stats-row {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 6px;
-            margin-top: 6px;
-        }
-        .w-stat {
-            background: rgba(6, 9, 18, 0.65);
-            border-radius: 10px;
-            padding: 6px 5px;
-            text-align: center;
-        }
-        .w-stat .sk { font-size: 0.58rem; color: var(--text-muted); font-weight: 600; }
-        .w-stat .sv { font-size: 0.8rem; font-weight: 800; color: var(--text); }
+        .w-stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 6px; }
+        .w-stat { background: rgba(6, 9, 18, 0.68); border-radius: 10px; padding: 6px 5px; text-align: center; }
+        .w-stat .sk { font-size: 0.59rem; color: var(--text-muted); font-weight: 600; }
+        .w-stat .sv { font-size: 0.82rem; font-weight: 800; color: var(--text); }
 
-        /* Widget 2: Live Heart Rate Waveform + 5-Zone Bar */
-        .hr-hero-line {
-            display: flex;
-            align-items: baseline;
-            justify-content: space-between;
-            gap: 8px;
-            margin-bottom: 6px;
-        }
-        .hr-big-num { font-size: 1.85rem; font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
-        .device-chassis[data-device="tv"] .hr-big-num { font-size: 2.4rem; }
-        .hr-zone-chip {
-            padding: 3px 9px;
-            border-radius: 999px;
-            font-size: 0.7rem;
-            font-weight: 800;
-            color: #040812;
-            background: var(--orange);
-        }
-        .hr-chart-box {
-            width: 100%;
-            height: 98px;
-            border-radius: 10px;
-            background: rgba(6, 9, 18, 0.72);
-            border: 1px solid rgba(148, 163, 184, 0.12);
-            overflow: hidden;
-            position: relative;
-        }
+        .hr-hero-line { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 6px; }
+        .hr-big-num { font-size: 2.05rem; font-weight: 800; line-height: 1; letter-spacing: -0.03em; }
+        .device-chassis[data-device="tv"] .hr-big-num { font-size: 2.65rem; }
+        .hr-zone-chip { padding: 3px 9px; border-radius: 999px; font-size: 0.72rem; font-weight: 800; color: #040812; background: var(--orange); }
+        .hr-chart-box { width: 100%; height: 108px; border-radius: 11px; background: rgba(6, 9, 18, 0.74); border: 1px solid rgba(148, 163, 184, 0.12); overflow: hidden; }
+        .device-chassis[data-device="tv"] .hr-chart-box { height: 146px; }
+        .device-chassis[data-device="tablet"] .hr-chart-box { height: 132px; }
         .device-chassis[data-device="flip"] .hr-chart-box,
         .device-chassis[data-device="fold-closed"] .hr-chart-box { height: 68px; }
-        .device-chassis[data-device="tablet"] .hr-chart-box,
-        .device-chassis[data-device="tv"] .hr-chart-box { height: 126px; }
         .hr-chart-box svg { width: 100%; height: 100%; display: block; }
-        .zone-bars {
-            display: grid;
-            grid-template-columns: repeat(5, 1fr);
-            gap: 4px;
-            margin-top: 8px;
-        }
-        .z-bar {
-            height: 6px;
-            border-radius: 999px;
-            opacity: 0.28;
-            transition: opacity 0.2s, transform 0.2s;
-        }
+        .zone-bars { display: grid; grid-template-columns: repeat(5, 1fr); gap: 5px; margin-top: 8px; }
+        .z-bar { height: 7px; border-radius: 999px; opacity: 0.28; transition: opacity 0.2s, transform 0.2s; }
         .z-bar.active { opacity: 1; transform: scaleY(1.45); }
         .z-bar.z1 { background: #38bdf8; }
         .z-bar.z2 { background: #34d399; }
         .z-bar.z3 { background: #facc15; }
         .z-bar.z4 { background: #fb923c; }
         .z-bar.z5 { background: #fb7185; }
-        .ghost-legend {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            font-size: 0.62rem;
-            color: var(--text-muted);
-            margin-top: 6px;
-        }
+        .ghost-legend { display: flex; align-items: center; justify-content: space-between; font-size: 0.63rem; color: var(--text-muted); margin-top: 6px; }
 
-        /* Widget 3: Dark Vector GPS Map & Distance */
-        .gps-map-box {
-            width: 100%;
-            height: 118px;
-            border-radius: 11px;
-            background: #050a16;
-            border: 1px solid rgba(34, 211, 238, 0.20);
-            overflow: hidden;
-            position: relative;
-        }
+        .gps-map-box { width: 100%; height: 124px; border-radius: 12px; background: #050a16; border: 1px solid rgba(34, 211, 238, 0.22); overflow: hidden; position: relative; }
+        .device-chassis[data-device="tv"] .gps-map-box { height: 156px; }
+        .device-chassis[data-device="tablet"] .gps-map-box { height: 142px; }
         .device-chassis[data-device="flip"] .gps-map-box,
         .device-chassis[data-device="fold-closed"] .gps-map-box { height: 78px; }
-        .device-chassis[data-device="tablet"] .gps-map-box,
-        .device-chassis[data-device="tv"] .gps-map-box { height: 138px; }
         .gps-map-box svg { width: 100%; height: 100%; display: block; }
-        @keyframes radarPing {
-            0% { r: 6; opacity: 0.55; }
-            70% { r: 15; opacity: 0.05; }
-            100% { r: 16; opacity: 0; }
-        }
+        @keyframes radarPing { 0% { r: 6; opacity: 0.55; } 70% { r: 15; opacity: 0.05; } 100% { r: 16; opacity: 0; } }
         #gps-runner-pulse { animation: radarPing 1.8s ease-out infinite; }
-        .gps-badge-float {
-            position: absolute;
-            top: 7px;
-            left: 8px;
-            padding: 2px 7px;
-            border-radius: 6px;
-            font-size: 0.6rem;
-            font-weight: 800;
-            background: rgba(6, 9, 18, 0.82);
-            color: var(--cyan);
-            border: 1px solid rgba(34, 211, 238, 0.30);
-        }
-        .gps-metrics {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 6px;
-            margin-top: 8px;
-        }
-        .gps-m {
-            background: rgba(6, 9, 18, 0.68);
-            border-radius: 10px;
-            padding: 7px 8px;
-        }
+        .gps-badge-float { position: absolute; top: 7px; left: 8px; padding: 2px 7px; border-radius: 6px; font-size: 0.6rem; font-weight: 800; background: rgba(6, 9, 18, 0.84); color: var(--cyan); border: 1px solid rgba(34, 211, 238, 0.30); }
+        .gps-metrics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 6px; margin-top: 8px; }
+        .gps-m { background: rgba(6, 9, 18, 0.68); border-radius: 10px; padding: 7px 8px; }
         .gps-m .mk { font-size: 0.6rem; color: var(--text-muted); font-weight: 600; }
-        .gps-m .mv { font-size: 0.92rem; font-weight: 800; color: var(--text); }
-        .device-chassis[data-device="tv"] .gps-m .mv { font-size: 1.15rem; }
+        .gps-m .mv { font-size: 0.96rem; font-weight: 800; color: var(--text); }
+        .device-chassis[data-device="tv"] .gps-m .mv { font-size: 1.2rem; }
 
-        /* Fold Open: Stack HR + GPS cleanly inside right column */
-        .device-chassis[data-device="fold-open"] .w-panel.w-timer { grid-row: span 2; justify-content: center; }
-
-        /* Stage Bottom Controls (Timeline + Preset + Speed + Play) */
-        .stage-footer {
-            position: relative;
-            z-index: 2;
-            padding-top: 14px;
-            border-top: 1px solid var(--border);
-        }
-        .hud-timeline {
-            display: flex;
-            gap: 4px;
-            height: 11px;
-            margin-bottom: 12px;
-            cursor: pointer;
-        }
-        .hud-seg {
-            border-radius: 999px;
-            background: rgba(148, 163, 184, 0.18);
-            overflow: hidden;
-            position: relative;
-        }
-        .hud-seg-fill {
-            position: absolute;
-            inset: 0 auto 0 0;
-            width: 0%;
-            border-radius: 999px;
-            transition: width 0.12s linear;
-        }
+        /* Stage Controls Bar */
+        .stage-footer { position: relative; z-index: 4; padding-top: 14px; border-top: 1px solid var(--border); }
+        .hud-timeline { display: flex; gap: 4px; height: 11px; margin-bottom: 12px; cursor: pointer; }
+        .hud-seg { border-radius: 999px; background: rgba(148, 163, 184, 0.18); overflow: hidden; position: relative; }
+        .hud-seg-fill { position: absolute; inset: 0 auto 0 0; width: 0%; border-radius: 999px; transition: width 0.12s linear; }
         .hud-seg.work .hud-seg-fill { background: linear-gradient(90deg, var(--indigo), var(--cyan)); }
         .hud-seg.rest .hud-seg-fill { background: var(--emerald); }
-        .stage-controls-row {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 10px;
-            flex-wrap: wrap;
-        }
+        .stage-controls-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
         .hud-presets { display: flex; gap: 6px; flex-wrap: wrap; }
-        .hud-chip-btn {
-            padding: 6px 12px;
-            border-radius: 999px;
-            border: 1px solid var(--border);
-            background: rgba(15, 23, 42, 0.85);
-            color: var(--text-muted);
-            font-size: 0.78rem;
-            font-weight: 700;
-            cursor: pointer;
-            transition: all 0.15s;
-        }
-        .hud-chip-btn.active, .hud-chip-btn:hover {
-            color: var(--text);
-            border-color: var(--border-bright);
-            background: rgba(34, 211, 238, 0.15);
-        }
+        .hud-chip-btn { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: rgba(15, 23, 42, 0.85); color: var(--text-muted); font-size: 0.78rem; font-weight: 700; cursor: pointer; transition: all 0.15s; }
+        .hud-chip-btn.active, .hud-chip-btn:hover { color: var(--text); border-color: var(--border-bright); background: rgba(34, 211, 238, 0.15); }
         .hud-action-group { display: flex; align-items: center; gap: 8px; }
-        .hud-icon-btn {
-            height: 34px;
-            min-width: 34px;
-            padding: 0 11px;
-            border-radius: 999px;
-            border: 1px solid var(--border);
-            background: rgba(15, 23, 42, 0.9);
-            color: var(--text);
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 5px;
-            cursor: pointer;
-            font-size: 0.8rem;
-            font-weight: 700;
-        }
-        .hud-icon-btn.play {
-            background: linear-gradient(135deg, var(--cyan), var(--emerald));
-            color: #040812;
-            border-color: transparent;
-        }
+        .hud-icon-btn { height: 34px; min-width: 34px; padding: 0 11px; border-radius: 999px; border: 1px solid var(--border); background: rgba(15, 23, 42, 0.9); color: var(--text); display: inline-flex; align-items: center; justify-content: center; gap: 5px; cursor: pointer; font-size: 0.8rem; font-weight: 700; }
+        .hud-icon-btn.play { background: linear-gradient(135deg, var(--cyan), var(--emerald)); color: #040812; border-color: transparent; }
 
         /* Hero Trust Strip */
-        .trust-strip {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 12px;
-            margin-top: 18px;
-        }
-        .trust-chip {
-            display: flex;
-            align-items: center;
-            gap: 11px;
-            padding: 13px 15px;
-            border-radius: 16px;
-            background: rgba(15, 23, 42, 0.72);
-            border: 1px solid var(--border);
-            font-size: 0.83rem;
-            color: var(--text-muted);
-        }
+        .trust-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+        .trust-chip { display: flex; align-items: center; gap: 11px; padding: 13px 15px; border-radius: 16px; background: rgba(15, 23, 42, 0.72); border: 1px solid var(--border); font-size: 0.83rem; color: var(--text-muted); }
         .trust-chip i { color: var(--cyan); font-size: 1.15rem; flex-shrink: 0; }
         .trust-chip strong { color: var(--text); display: block; font-size: 0.86rem; }
 
         /* Section Common */
         section.band { padding: 54px 0; }
         .section-head { max-width: 740px; margin: 0 auto 34px; text-align: center; }
-        .section-eyebrow {
-            display: inline-block;
-            font-size: 0.74rem;
-            font-weight: 700;
-            letter-spacing: 0.14em;
-            text-transform: uppercase;
-            color: var(--cyan);
-            margin-bottom: 10px;
-        }
-        .section-title {
-            margin: 0 0 12px;
-            font-size: clamp(1.55rem, 2.8vw, 2.25rem);
-            font-weight: 800;
-            letter-spacing: -0.03em;
-            line-height: 1.24;
-        }
+        .section-eyebrow { display: inline-block; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cyan); margin-bottom: 10px; }
+        .section-title { margin: 0 0 12px; font-size: clamp(1.55rem, 2.8vw, 2.25rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.24; }
         .section-desc { margin: 0; font-size: 0.98rem; color: var(--text-muted); }
 
-        /* Promo Film */
-        .video-frame {
-            max-width: 920px;
-            margin: 0 auto;
-            background: var(--surface-strong);
-            border: 1px solid var(--border);
-            border-radius: var(--radius-xl);
-            padding: 16px;
-            box-shadow: 0 24px 64px rgba(2, 6, 23, 0.55);
-        }
-        .video-ratio {
-            position: relative;
-            width: 100%;
-            padding-top: 56.25%;
-            border-radius: 18px;
-            overflow: hidden;
-            background: #020617;
-        }
+        .video-frame { max-width: 920px; margin: 0 auto; background: var(--surface-strong); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 16px; box-shadow: 0 24px 64px rgba(2, 6, 23, 0.55); }
+        .video-ratio { position: relative; width: 100%; padding-top: 56.25%; border-radius: 18px; overflow: hidden; background: #020617; }
         .video-ratio iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-        .video-meta-bar {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-            flex-wrap: wrap;
-            padding: 14px 6px 2px;
-            font-size: 0.86rem;
-            color: var(--text-muted);
-        }
+        .video-meta-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 14px 6px 2px; font-size: 0.86rem; color: var(--text-muted); }
         .video-meta-bar a { color: var(--cyan); font-weight: 600; }
 
-        /* Bento & Cards */
-        .bento-card {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: var(--radius-xl);
-            padding: 32px;
-            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
-        }
+        .bento-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 32px; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05); }
         .split-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; align-items: center; }
         .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
         .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-        .mini-card {
-            background: rgba(10, 16, 30, 0.72);
-            border: 1px solid var(--border);
-            border-radius: var(--radius-lg);
-            padding: 22px;
-        }
-        .icon-sq {
-            width: 44px;
-            height: 44px;
-            border-radius: 13px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.2rem;
-            margin-bottom: 14px;
-            background: rgba(34, 211, 238, 0.12);
-            color: var(--cyan);
-            border: 1px solid rgba(34, 211, 238, 0.25);
-        }
+        .mini-card { background: rgba(10, 16, 30, 0.72); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 22px; }
+        .icon-sq { width: 44px; height: 44px; border-radius: 13px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.2rem; margin-bottom: 14px; background: rgba(34, 211, 238, 0.12); color: var(--cyan); border: 1px solid rgba(34, 211, 238, 0.25); }
         .icon-sq.emerald { background: rgba(52, 211, 153, 0.12); color: var(--emerald); border-color: rgba(52, 211, 153, 0.28); }
         .icon-sq.indigo { background: rgba(99, 102, 241, 0.15); color: #a5b4fc; border-color: rgba(99, 102, 241, 0.34); }
         .mini-card h3 { margin: 0 0 8px; font-size: 1.05rem; font-weight: 700; }
         .mini-card p { margin: 0; font-size: 0.9rem; color: var(--text-muted); }
 
         .pill-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
-        .pill-list li {
-            font-size: 0.8rem;
-            font-weight: 600;
-            padding: 6px 12px;
-            border-radius: 999px;
-            background: rgba(15, 23, 42, 0.9);
-            border: 1px solid var(--border);
-            color: var(--text-secondary);
-        }
+        .pill-list li { font-size: 0.8rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: rgba(15, 23, 42, 0.9); border: 1px solid var(--border); color: var(--text-secondary); }
         .check-list { list-style: none; margin: 16px 0 0; padding: 0; }
-        .check-list li {
-            display: flex;
-            align-items: flex-start;
-            gap: 10px;
-            margin-bottom: 10px;
-            font-size: 0.93rem;
-            color: var(--text-secondary);
-        }
+        .check-list li { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; font-size: 0.93rem; color: var(--text-secondary); }
         .check-list i { color: var(--emerald); margin-top: 2px; flex-shrink: 0; }
 
-        /* Visual Panels */
-        .visual-panel {
-            background: linear-gradient(180deg, rgba(12, 19, 36, 0.95), rgba(7, 11, 20, 0.96));
-            border: 1px solid rgba(148, 163, 184, 0.20);
-            border-radius: 22px;
-            padding: 24px;
-        }
+        .visual-panel { background: linear-gradient(180deg, rgba(12, 19, 36, 0.95), rgba(7, 11, 20, 0.96)); border: 1px solid rgba(148, 163, 184, 0.20); border-radius: 22px; padding: 24px; }
         .day-arc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
-        .day-tile {
-            background: rgba(15, 23, 42, 0.9);
-            border: 1px solid var(--border);
-            border-radius: 15px;
-            padding: 14px 12px;
-        }
+        .day-tile { background: rgba(15, 23, 42, 0.9); border: 1px solid var(--border); border-radius: 15px; padding: 14px 12px; }
         .day-tile .k { font-size: 0.72rem; color: var(--text-muted); font-weight: 700; }
         .day-tile .v { font-size: 1.25rem; font-weight: 800; color: var(--text); margin-top: 4px; }
         .day-tile .s { font-size: 0.72rem; color: var(--cyan); margin-top: 2px; font-weight: 600; }
-        .nutri-bar {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 10px;
-            padding: 14px 16px;
-            border-radius: 16px;
-            background: rgba(15, 23, 42, 0.88);
-            border: 1px solid var(--border);
-        }
+        .nutri-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 16px; border-radius: 16px; background: rgba(15, 23, 42, 0.88); border: 1px solid var(--border); }
         .ns-pills { display: flex; gap: 4px; }
-        .ns {
-            width: 24px;
-            height: 24px;
-            border-radius: 7px;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 0.75rem;
-            font-weight: 800;
-            opacity: 0.35;
-        }
+        .ns { width: 24px; height: 24px; border-radius: 7px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 800; opacity: 0.35; }
         .ns.a { background: #10b981; color: #04120c; opacity: 1; transform: scale(1.08); }
         .ns.b { background: #84cc16; color: #071204; }
         .ns.c { background: #facc15; color: #171203; }
         .ns.d { background: #fb923c; color: #190c04; }
         .ns.e { background: #f43f5e; color: #fff; }
 
-        /* Health Connect Hub Tree */
         .hub-top { display: flex; align-items: center; justify-content: center; gap: 12px; margin-bottom: 16px; flex-wrap: wrap; }
-        .hub-node {
-            padding: 10px 16px;
-            border-radius: 14px;
-            font-size: 0.86rem;
-            font-weight: 700;
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            border: 1px solid var(--border);
-        }
+        .hub-node { padding: 10px 16px; border-radius: 14px; font-size: 0.86rem; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--border); }
         .hub-node.cf { background: rgba(99, 102, 241, 0.16); border-color: rgba(99, 102, 241, 0.42); color: #e0e7ff; }
         .hub-node.hc { background: rgba(52, 211, 153, 0.14); border-color: rgba(52, 211, 153, 0.40); color: #d1fae5; }
         .hub-arrow { color: var(--cyan); font-size: 1.15rem; }
-        .hub-sources {
-            display: grid;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 10px;
-            padding-top: 14px;
-            border-top: 1px dashed rgba(148, 163, 184, 0.25);
-        }
+        .hub-sources { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; padding-top: 14px; border-top: 1px dashed rgba(148, 163, 184, 0.25); }
         .hub-src { padding: 12px 14px; border-radius: 14px; background: rgba(15, 23, 42, 0.82); border: 1px solid var(--border); }
         .hub-src strong { display: block; color: var(--text); font-size: 0.86rem; margin-bottom: 2px; }
         .hub-src span { color: var(--text-muted); font-size: 0.76rem; }
 
-        /* Creator Overlay */
-        .overlay-stage {
-            border-radius: 18px;
-            padding: 20px;
-            min-height: 210px;
-            background:
-                linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(7, 11, 20, 0.96)),
-                repeating-conic-gradient(#1e293b 0% 25%, #0f172a 0% 50%) 50% / 20px 20px;
-            border: 1px solid rgba(34, 211, 238, 0.26);
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            gap: 16px;
-        }
+        .overlay-stage { border-radius: 18px; padding: 20px; min-height: 210px; background: linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(7, 11, 20, 0.96)), repeating-conic-gradient(#1e293b 0% 25%, #0f172a 0% 50%) 50% / 20px 20px; border: 1px solid rgba(34, 211, 238, 0.26); display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
         .overlay-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-        .hud-pill-mini {
-            padding: 8px 14px;
-            border-radius: 12px;
-            background: rgba(2, 6, 23, 0.76);
-            border: 1px solid rgba(255, 255, 255, 0.14);
-        }
+        .hud-pill-mini { padding: 8px 14px; border-radius: 12px; background: rgba(2, 6, 23, 0.76); border: 1px solid rgba(255, 255, 255, 0.14); }
 
-        /* Pricing */
         .pricing-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
-        .price-card {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: var(--radius-xl);
-            padding: 28px 24px;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-        .price-card.featured {
-            background: linear-gradient(180deg, rgba(30, 41, 82, 0.92), rgba(15, 23, 42, 0.94));
-            border-color: rgba(34, 211, 238, 0.48);
-            box-shadow: 0 18px 50px rgba(34, 211, 238, 0.14);
-        }
-        .plan-tag {
-            display: inline-block;
-            font-size: 0.72rem;
-            font-weight: 800;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            padding: 4px 10px;
-            border-radius: 999px;
-            margin-bottom: 12px;
-            background: rgba(148, 163, 184, 0.16);
-            color: var(--text-secondary);
-        }
+        .price-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 28px 24px; display: flex; flex-direction: column; justify-content: space-between; }
+        .price-card.featured { background: linear-gradient(180deg, rgba(30, 41, 82, 0.92), rgba(15, 23, 42, 0.94)); border-color: rgba(34, 211, 238, 0.48); box-shadow: 0 18px 50px rgba(34, 211, 238, 0.14); }
+        .plan-tag { display: inline-block; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; margin-bottom: 12px; background: rgba(148, 163, 184, 0.16); color: var(--text-secondary); }
         .price-card.featured .plan-tag { background: rgba(34, 211, 238, 0.18); color: var(--cyan); }
         .price-val { font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; margin: 6px 0 4px; }
         .price-sub { font-size: 0.84rem; color: var(--text-muted); margin: 0 0 18px; }
         .price-note { text-align: center; font-size: 0.82rem; color: var(--text-muted); margin-top: 16px; }
 
-        /* FAQ */
         .faq-list { max-width: 860px; margin: 0 auto; display: grid; gap: 12px; }
         details.faq-item { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 18px 22px; }
         details.faq-item[open] { border-color: var(--border-bright); }
-        details.faq-item summary {
-            list-style: none;
-            cursor: pointer;
-            font-weight: 700;
-            font-size: 0.98rem;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 14px;
-        }
+        details.faq-item summary { list-style: none; cursor: pointer; font-weight: 700; font-size: 0.98rem; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
         details.faq-item summary::-webkit-details-marker { display: none; }
         details.faq-item summary i { color: var(--cyan); transition: transform 0.2s; flex-shrink: 0; }
         details.faq-item[open] summary i { transform: rotate(180deg); }
         details.faq-item p { margin: 12px 0 0; font-size: 0.92rem; color: var(--text-secondary); }
 
-        /* Sister App */
-        .sister-card {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 24px;
-            flex-wrap: wrap;
-            background: linear-gradient(135deg, rgba(99, 102, 241, 0.14), rgba(15, 23, 42, 0.88));
-            border: 1px solid rgba(99, 102, 241, 0.34);
-            border-radius: var(--radius-xl);
-            padding: 26px 30px;
-        }
+        .sister-card { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; background: linear-gradient(135deg, rgba(99, 102, 241, 0.14), rgba(15, 23, 42, 0.88)); border: 1px solid rgba(99, 102, 241, 0.34); border-radius: var(--radius-xl); padding: 26px 30px; }
         .sister-left { display: flex; align-items: center; gap: 18px; max-width: 680px; }
         .sister-left img { width: 58px; height: 58px; border-radius: 16px; flex-shrink: 0; }
         .sister-left h3 { margin: 0 0 4px; font-size: 1.1rem; font-weight: 800; }
         .sister-left p { margin: 0; font-size: 0.9rem; color: var(--text-secondary); }
 
-        /* Footer */
-        footer.site-footer {
-            margin-top: 32px;
-            border-top: 1px solid var(--border);
-            padding: 40px 0 54px;
-            color: var(--text-muted);
-            font-size: 0.86rem;
-        }
+        footer.site-footer { margin-top: 32px; border-top: 1px solid var(--border); padding: 40px 0 54px; color: var(--text-muted); font-size: 0.86rem; }
         .footer-top { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 22px; }
         .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
         .footer-links a:hover { color: var(--cyan); }
         .disclaimer { font-size: 0.8rem; color: #64748b; margin-top: 14px; line-height: 1.6; }
 
         /* Responsive */
-        @media (max-width: 1020px) {
-            .stage-arena { flex-direction: column; gap: 14px; min-height: auto; }
-            .sync-bridge { width: auto; flex-direction: row; }
-            .sync-line { width: 52px; }
+        @media (max-width: 1080px) {
+            .diorama-main { grid-template-columns: 1fr; gap: 16px; }
+            .athlete-zone { min-height: 290px; }
+            .athlete-svg { width: 240px; height: 280px; }
+            .device-chassis[data-device="tv"],
+            .device-chassis[data-device="tablet"],
+            .device-chassis[data-device="fold-open"] { transform: none; }
+            .tv-stand { transform: none; }
             .trust-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
             .split-2, .pricing-grid { grid-template-columns: 1fr; }
             .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1199,11 +738,12 @@
             .mobile-menu-btn { display: inline-flex; }
         }
         @media (max-width: 720px) {
-            .device-chassis[data-device="tablet"] .screen-grid,
+            .h-strap { width: 82px; height: 48px; }
+            .top-watch-body { width: 142px; height: 142px; }
+            .watch-clock { font-size: 1.55rem; }
             .device-chassis[data-device="tv"] .screen-grid,
-            .device-chassis[data-device="fold-open"] .screen-grid {
-                grid-template-columns: 1fr;
-            }
+            .device-chassis[data-device="tablet"] .screen-grid,
+            .device-chassis[data-device="fold-open"] .screen-grid { grid-template-columns: 1fr; }
             .device-chassis[data-device="fold-open"] .w-panel.w-timer { grid-row: auto; }
             .device-chassis[data-device="fold-open"]::after { display: none; }
             .stage-shell { padding: 16px 14px; border-radius: 22px; }
@@ -1225,7 +765,7 @@
             </a>
 
             <ul class="nav-links">
-                <li><a href="#multiview">다중 뷰 라이브</a></li>
+                <li><a href="#multiview">라이브 씬</a></li>
                 <li><a href="#promo-film">60초 영상</a></li>
                 <li><a href="#features">인터벌 엔진</a></li>
                 <li><a href="#wearables">워치·BLE</a></li>
@@ -1247,7 +787,7 @@
             </div>
         </div>
         <div id="mobile-drawer" class="mobile-drawer">
-            <a href="#multiview">워치 + 5대 기기 라이브 프리뷰</a>
+            <a href="#multiview">워치 + 스마트TV 라이브 씬</a>
             <a href="#promo-film">60초 공식 영상</a>
             <a href="#features">정밀 인터벌 타이머 엔진</a>
             <a href="#wearables">Wear OS &amp; BLE 심박계</a>
@@ -1261,18 +801,18 @@
     </header>
 
     <main>
-        <!-- HERO + MULTI-DEVICE LIVE TELEMETRY STAGE -->
+        <!-- HERO + LIVE HOME-GYM DIORAMA (TOP WATCH + LEFT SQUATTING MAN + RIGHT HUGE ANGLED TV) -->
         <section id="multiview" class="hero-section">
             <div class="container">
                 <div class="hero-head">
-                    <div class="eyebrow"><span class="live-dot"></span>CHRONOFIT 2.0.1 LIVE · WEAR OS · FOLD · TABLET · TV</div>
+                    <div class="eyebrow"><span class="live-dot"></span>CHRONOFIT 2.0.1 LIVE · WEAR OS · TV · TABLET · FOLD · FLIP</div>
                     <h1 class="hero-title">
                         워치 연동 인터벌 운동과<br>
                         <span class="grad-text">바코드 식단을 하나로.</span>
                     </h1>
                     <p class="hero-lead">기상부터 취침까지 식단, 운동, 휴식을 하나로 묶는 피트니스 플랫폼.</p>
                     <p class="hero-sub">
-                        Wear OS 워치와 플립·폴드·태블릿·TV까지 모든 화면 비율에 맞춰 확장되는 멀티 위젯 콕핏으로 실시간 심박 존과 GPS 이동거리를 확인하고, 바코드 스캔으로 하루의 영양과 회복을 한 번에 기록하세요.
+                        손목의 Wear OS 워치로 심박을 실시간 측정하며 스마트TV·태블릿·폴드·플립 대화면으로 운동하고, 바코드 스캔 한 번으로 하루의 식단과 회복을 기록하세요.
                     </p>
                     <div class="hero-cta-row">
                         <a class="btn-primary" data-cf-cta="hero" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki">
@@ -1284,96 +824,195 @@
                     </div>
                 </div>
 
-                <!-- LIVE MULTI-VIEW STAGE: WATCH + 5 ADAPTIVE FORM FACTORS -->
-                <div class="stage-shell" aria-label="ChronoFit Multi-Device Live Telemetry Preview">
+                <!-- INTERACTIVE LIVE VECTOR HOME-GYM STAGE -->
+                <div class="stage-shell" aria-label="워치 연동 스쿼트 운동 및 멀티 디바이스 라이브 프리뷰">
                     <div class="stage-header">
                         <div class="device-tabs" role="tablist">
-                        <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="flip"><i class="bi bi-phone-flip"></i><span>워치 + 플립</span></button>
-                        <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="fold-closed"><i class="bi bi-phone"></i><span>워치 + 폴드 (접음)</span></button>
-                        <button type="button" class="device-tab active" role="tab" aria-selected="true" data-device-tab="fold-open"><i class="bi bi-book-half"></i><span>워치 + 폴드 (펼침)</span></button>
-                        <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="tablet"><i class="bi bi-tablet-landscape"></i><span>워치 + 태블릿</span></button>
-                        <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="tv"><i class="bi bi-tv"></i><span>워치 + TV</span></button>
+                            <button type="button" class="device-tab active" role="tab" aria-selected="true" data-device-tab="tv"><i class="bi bi-tv"></i><span>워치 + TV</span></button>
+                            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="tablet"><i class="bi bi-tablet-landscape"></i><span>워치 + 태블릿</span></button>
+                            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="fold-open"><i class="bi bi-book-half"></i><span>워치 + 폴드 (펼침)</span></button>
+                            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="fold-closed"><i class="bi bi-phone"></i><span>워치 + 폴드 (접음)</span></button>
+                            <button type="button" class="device-tab" role="tab" aria-selected="false" data-device-tab="flip"><i class="bi bi-phone-flip"></i><span>워치 + 플립</span></button>
                         </div>
                         <div class="stage-live-pills">
-                            <span class="live-pill hr tnum"><i id="heart-pulse-icon" class="bi bi-heart-fill heart-beat-icon"></i><span id="pill-hr-val">158 BPM · Z4</span></span>
+                            <span class="live-pill hr tnum"><i id="heart-pulse-icon" class="bi bi-heart-fill heart-beat-icon"></i><span id="pill-hr-val">160 BPM · Z4</span></span>
+                            <span class="live-pill rep tnum"><i class="bi bi-arrow-repeat"></i><span id="pill-rep-val">스쿼트 14회</span></span>
                             <span class="live-pill gps tnum"><i class="bi bi-geo-alt-fill"></i><span id="pill-gps-val">1.24 km · 4'15"/km</span></span>
                         </div>
                     </div>
 
-                    <div class="stage-arena">
-                        <!-- PAIRED WEAR OS WATCH -->
-                        <div class="watch-unit">
-                            <div class="watch-strap top"></div>
-                            <div class="watch-chassis">
-                                <div class="watch-crown"></div>
-                                <svg viewBox="0 0 184 184" role="img" aria-label="Wear OS Live Ring">
-                                    <circle cx="92" cy="92" r="84" fill="none" stroke="rgba(148,163,184,0.16)" stroke-width="8" />
-                                    <circle id="watch-ring-outer" cx="92" cy="92" r="84" fill="none" stroke="#22d3ee" stroke-width="8" stroke-linecap="round" />
+                    <!-- TOP: ENLARGED SMARTWATCH WITH FULL RIBBED STRAPS -->
+                    <div class="top-watch-showcase">
+                        <div class="watch-horizontal-assembly">
+                            <div class="h-strap left" aria-hidden="true">
+                                <div class="strap-buckle"></div>
+                                <div class="strap-keeper"></div>
+                            </div>
+                            <div class="watch-lug left" aria-hidden="true"></div>
+                            <div class="top-watch-body">
+                                <div class="top-watch-crown"></div>
+                                <svg viewBox="0 0 154 154" role="img" aria-label="Wear OS 워치 라이브 링">
+                                    <circle cx="77" cy="77" r="70" fill="none" stroke="rgba(148,163,184,0.18)" stroke-width="7.5" />
+                                    <circle id="watch-ring-outer" cx="77" cy="77" r="70" fill="none" stroke="#22d3ee" stroke-width="7.5" stroke-linecap="round" />
                                 </svg>
-                                <div class="watch-face">
+                                <div class="top-watch-face">
                                     <div id="watch-phase" class="watch-phase">WORK · 1/4</div>
-                                    <div id="watch-clock" class="watch-clock tnum">00:26</div>
-                                    <div class="watch-bpm-row tnum"><i class="bi bi-heart-fill" style="font-size:0.72rem;"></i><span id="watch-bpm">158 BPM</span></div>
-                                    <div id="watch-dist" class="watch-dist tnum">1.24 km · Z4</div>
+                                    <div id="watch-clock" class="watch-clock tnum">00:28</div>
+                                    <div class="watch-bpm-row tnum"><i class="bi bi-heart-fill" style="font-size:0.7rem;"></i><span id="watch-bpm">160 BPM</span></div>
+                                    <div id="watch-sub-row" class="watch-sub-row tnum">14회 · Z4</div>
                                 </div>
                             </div>
-                            <div class="watch-strap bot"></div>
-                            <div class="watch-caption">Wear OS 독립 실행</div>
+                            <div class="watch-lug right" aria-hidden="true"></div>
+                            <div class="h-strap right" aria-hidden="true">
+                                <div class="strap-hole"></div>
+                                <div class="strap-hole"></div>
+                                <div class="strap-hole"></div>
+                                <div class="strap-hole"></div>
+                            </div>
+                        </div>
+                        <div class="top-watch-sync-tag">
+                            <i class="bi bi-broadcast"></i>
+                            <span>WEAR OS 손목 심박 수신 · SHARED-CLOCK v3 0ms 동기화</span>
+                        </div>
+                    </div>
+
+                    <!-- MAIN DIORAMA: LEFT SQUATTING ATHLETE + RIGHT HUGE PERSPECTIVE SMART TV -->
+                    <div class="diorama-main">
+                        <!-- LEFT: LIVE KINEMATIC VECTOR SQUATTING MAN WEARING SMARTWATCH -->
+                        <div class="athlete-zone">
+                            <svg class="athlete-svg" viewBox="0 0 260 310" role="img" aria-label="스마트워치를 착용하고 스쿼트 운동 중인 벡터 캐릭터">
+                                <defs>
+                                    <linearGradient id="shirtGrad" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#334155" />
+                                        <stop offset="60%" stop-color="#1e293b" />
+                                        <stop offset="100%" stop-color="#0f172a" />
+                                    </linearGradient>
+                                    <linearGradient id="skinGrad" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#f1c7a5" />
+                                        <stop offset="100%" stop-color="#cfa07c" />
+                                    </linearGradient>
+                                    <linearGradient id="skinDarkGrad" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#b88867" />
+                                        <stop offset="100%" stop-color="#966a4c" />
+                                    </linearGradient>
+                                    <linearGradient id="quadGlowGrad" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.95" />
+                                        <stop offset="100%" stop-color="#fb7185" stop-opacity="0.85" />
+                                    </linearGradient>
+                                    <linearGradient id="matGrad" x1="0" y1="0" x2="1" y2="0">
+                                        <stop offset="0%" stop-color="rgba(34,211,238,0.06)" />
+                                        <stop offset="50%" stop-color="rgba(34,211,238,0.22)" />
+                                        <stop offset="100%" stop-color="rgba(99,102,241,0.08)" />
+                                    </linearGradient>
+                                </defs>
+
+                                <!-- Sleek Home-Gym Exercise Mat & Ground Shadow -->
+                                <polygon points="36,274 226,274 246,296 16,296" fill="url(#matGrad)" stroke="rgba(34,211,238,0.26)" stroke-width="1.2" />
+                                <ellipse id="ath-floor-shadow" cx="118" cy="283" rx="54" ry="8" fill="rgba(2, 6, 23, 0.72)" />
+
+                                <!-- Live Telemetry Arc from Athlete's Wrist up to Top Smartwatch -->
+                                <path id="ath-wrist-beam" class="telemetry-arc" d="M 190 140 Q 210 60 238 -24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" opacity="0.72" />
+
+                                <!-- BACK LIMBS (Depth Layer) -->
+                                <path id="ath-back-shin" d="" fill="url(#skinDarkGrad)" />
+                                <path id="ath-back-thigh" d="" fill="#131c31" />
+                                <!-- Back Sneaker -->
+                                <path d="M 92,267 L 128,274 C 133,275 134,280 128,281 L 90,281 C 86,281 86,271 92,267 Z" fill="#1e293b" stroke="#475569" stroke-width="1" />
+                                <path id="ath-back-uarm" d="" fill="url(#skinDarkGrad)" />
+                                <path id="ath-back-farm" d="" fill="url(#skinDarkGrad)" />
+
+                                <!-- TORSO & NECK -->
+                                <path id="ath-neck" d="" fill="url(#skinGrad)" />
+                                <path id="ath-torso" d="" fill="url(#shirtGrad)" stroke="rgba(34,211,238,0.34)" stroke-width="1.3" />
+
+                                <!-- HEAD PROFILE (Facing Right Toward Smart TV) -->
+                                <g id="ath-head-group" transform="translate(128,44)">
+                                    <!-- Sculpted athletic male head profile facing right -->
+                                    <path d="M -11,-12 C -11,-23 10,-24 14,-11 L 17.5,-3.5 L 14.5,-1 L 15,5 C 14,12 6,17 -2,16 C -10,14 -13,4 -11,-12 Z" fill="url(#skinGrad)" />
+                                    <!-- Crisp short athletic hair -->
+                                    <path d="M -13,-8 C -14,-21 -3,-26 10,-21 C 15,-19 16,-14 13,-11 C 6,-13 -1,-13 -5,-8 C -8,-4 -8,3 -11,3 C -13,1 -13,-3 -13,-8 Z" fill="#0f172a" stroke="rgba(148,163,184,0.32)" stroke-width="0.9" />
+                                    <!-- Ear, brow & eye looking straight at the Smart TV -->
+                                    <circle cx="-4" cy="1" r="3" fill="#dfa983" />
+                                    <line x1="7" y1="-7.5" x2="12.5" y2="-7.2" stroke="#1e293b" stroke-width="1.5" stroke-linecap="round" />
+                                    <circle cx="10.2" cy="-4.2" r="1.4" fill="#0f172a" />
+                                </g>
+
+                                <!-- FRONT LEG + DYNAMIC QUAD ACTIVATION GLOW -->
+                                <path id="ath-front-thigh" d="" fill="url(#skinGrad)" />
+                                <path id="ath-quad-glow" d="" fill="url(#quadGlowGrad)" opacity="0.25" />
+                                <path id="ath-shorts" d="" fill="#0f172a" stroke="rgba(99,102,241,0.48)" stroke-width="1.3" />
+                                <path id="ath-front-shin" d="" fill="url(#skinGrad)" />
+                                <!-- Front Athletic Sneaker -->
+                                <path d="M 108,270 L 148,278 C 154,279 155,286 148,287 L 106,287 C 101,287 101,275 108,270 Z" fill="#1e293b" stroke="#22d3ee" stroke-width="1.3" />
+                                <line x1="106" y1="284" x2="150" y2="284" stroke="#34d399" stroke-width="2" stroke-linecap="round" />
+
+                                <!-- FRONT ARM & HAND -->
+                                <path id="ath-front-uarm" d="" fill="url(#skinGrad)" />
+                                <path id="ath-front-farm" d="" fill="url(#skinGrad)" />
+                                <circle id="ath-hand" cx="195" cy="152" r="5.5" fill="url(#skinGrad)" />
+
+                                <!-- SMARTWATCH ON ATHLETE'S WRIST + OPTICAL HR SENSOR PULSE -->
+                                <g id="ath-wrist-watch" transform="translate(185,152)">
+                                    <circle id="wrist-sensor-pulse" cx="0" cy="0" r="8" fill="none" stroke="#22d3ee" stroke-width="1.8" />
+                                    <rect x="-5" y="-7.5" width="10" height="15" rx="3.2" fill="#060912" stroke="#22d3ee" stroke-width="1.8" />
+                                    <circle cx="0" cy="0" r="3" fill="#34d399" />
+                                </g>
+                            </svg>
+                            <div class="athlete-badge-bar tnum">
+                                <span class="live-dot"></span>
+                                <span id="athlete-state-txt">스쿼트 진행 중</span>
+                                <span>·</span>
+                                <strong id="athlete-reps-txt">14 REPS</strong>
+                            </div>
                         </div>
 
-                        <!-- SHARED-CLOCK SYNC BRIDGE -->
-                        <div class="sync-bridge" aria-hidden="true">
-                            <div class="sync-line"></div>
-                            <div class="sync-label">SHARED-CLOCK<br>0ms 동기화</div>
-                        </div>
-
-                        <!-- MORPHING COMPANION FORM FACTOR VIEWPORT -->
-                        <div id="device-viewport" class="device-viewport" data-device="fold-open">
-                            <div id="device-chassis" class="device-chassis" data-device="fold-open">
+                        <!-- RIGHT: HUGE 3D PERSPECTIVE-ANGLED SMART TV (MORPHABLE TO TABLET/FOLD/FLIP) -->
+                        <div id="device-viewport" class="device-viewport" data-device="tv">
+                            <div id="device-chassis" class="device-chassis" data-device="tv">
                                 <div class="screen-top-status">
-                                    <span><i class="bi bi-broadcast me-1" style="color:var(--emerald);"></i><span id="screen-device-name">Galaxy Z Fold (Unfolded)</span></span>
+                                    <span><i class="bi bi-broadcast me-1" style="color:var(--emerald);"></i><span id="screen-device-name">Android TV · 75" Home Gym</span></span>
                                     <span style="color:var(--cyan);">CHRONOFIT LIVE COCKPIT</span>
                                 </div>
 
                                 <div class="screen-grid">
-                                    <!-- WIDGET 1: CONCENTRIC INTERVAL HUD -->
+                                    <!-- PANEL 1: GIANT CONCENTRIC TIMER + SQUAT REPS -->
                                     <div class="w-panel w-timer">
                                         <div class="w-label">
                                             <span>인터벌 타이머</span>
-                                            <span id="dev-set-tag" class="w-tag">SET 1/4</span>
+                                            <span id="dev-set-tag" class="w-tag">세트 1/4</span>
                                         </div>
                                         <div class="mini-dial">
                                             <svg viewBox="0 0 120 120">
-                                                <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(148,163,184,0.16)" stroke-width="7" />
-                                                <circle id="dev-ring-outer" cx="60" cy="60" r="52" fill="none" stroke="#22d3ee" stroke-width="7" stroke-linecap="round" />
+                                                <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(148,163,184,0.16)" stroke-width="7.5" />
+                                                <circle id="dev-ring-outer" cx="60" cy="60" r="52" fill="none" stroke="#22d3ee" stroke-width="7.5" stroke-linecap="round" />
                                                 <circle cx="60" cy="60" r="43" fill="none" stroke="rgba(148,163,184,0.12)" stroke-width="4.5" />
                                                 <circle id="dev-ring-inner" cx="60" cy="60" r="43" fill="none" stroke="#6366f1" stroke-width="4.5" stroke-linecap="round" />
                                             </svg>
                                             <div class="mini-dial-center">
-                                                <div id="dev-phase" class="mini-dial-phase">WORK</div>
-                                                <div id="dev-clock" class="mini-dial-time tnum">00:26</div>
-                                                <div id="dev-sub" class="mini-dial-sub tnum">12%</div>
+                                                <div id="dev-phase" class="mini-dial-phase">스쿼트 운동</div>
+                                                <div id="dev-clock" class="mini-dial-time tnum">00:28</div>
+                                                <div id="dev-sub" class="mini-dial-sub tnum">스쿼트 14회</div>
                                             </div>
                                         </div>
                                         <div class="w-stats-row">
-                                            <div class="w-stat"><div class="sk">소모</div><div id="dev-kcal" class="sv tnum">142 kcal</div></div>
-                                            <div class="w-stat"><div class="sk">걸음</div><div id="dev-steps" class="sv tnum">1,480</div></div>
+                                            <div class="w-stat"><div class="sk">소모</div><div id="dev-kcal" class="sv tnum">148 kcal</div></div>
+                                            <div class="w-stat"><div class="sk">스쿼트</div><div id="dev-steps" class="sv tnum">14회</div></div>
                                             <div class="w-stat"><div class="sk">총 시간</div><div id="dev-total" class="sv tnum">03:40</div></div>
                                         </div>
                                     </div>
 
-                                    <!-- WIDGET 2: LIVE SIMULATED 5-ZONE HEART RATE CHART -->
+                                    <!-- PANEL 2: LIVE SIMULATED 5-ZONE HEART RATE & GHOST CURVE -->
                                     <div class="w-panel w-hr">
                                         <div class="w-label">
                                             <span><i class="bi bi-activity me-1" style="color:var(--coral);"></i>실시간 심박 시뮬레이션</span>
-                                            <span id="hr-zone-chip" class="hr-zone-chip">Z4</span>
+                                            <span id="hr-zone-chip" class="hr-zone-chip">Z4 무산소</span>
                                         </div>
                                         <div class="hr-hero-line">
-                                            <div><span id="hr-big-num" class="hr-big-num tnum">158</span> <span style="font-size:0.78rem; color:var(--text-muted); font-weight:700;">BPM</span></div>
-                                            <span id="hr-avg-text" class="tnum" style="font-size:0.72rem; color:var(--text-muted); font-weight:700;">Avg 152 BPM</span>
+                                            <div><span id="hr-big-num" class="hr-big-num tnum">160</span> <span style="font-size:0.82rem; color:var(--text-muted); font-weight:700;">BPM</span></div>
+                                            <span id="hr-avg-text" class="tnum" style="font-size:0.74rem; color:var(--text-muted); font-weight:700;">평균 152 BPM</span>
                                         </div>
                                         <div class="hr-chart-box">
-                                            <svg viewBox="0 0 280 96" preserveAspectRatio="none" role="img" aria-label="Live Heart Rate Telemetry Graph">
+                                            <svg viewBox="0 0 280 96" preserveAspectRatio="none" role="img" aria-label="실시간 5-Zone 심박 그래프">
                                                 <defs>
                                                     <linearGradient id="hrAreaGrad" x1="0" y1="0" x2="0" y2="1">
                                                         <stop offset="0%" stop-color="#fb923c" stop-opacity="0.34" />
@@ -1385,8 +1024,8 @@
                                                 <line x1="0" y1="72" x2="280" y2="72" stroke="rgba(52,211,153,0.14)" stroke-dasharray="3 3" />
                                                 <polygon id="hr-live-area" fill="url(#hrAreaGrad)" points="" />
                                                 <polyline id="hr-ghost-line" fill="none" stroke="rgba(148,163,184,0.45)" stroke-width="1.5" stroke-dasharray="4 4" points="" />
-                                                <polyline id="hr-live-line" fill="none" stroke="#fb923c" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="" />
-                                                <circle id="hr-live-dot" cx="274" cy="40" r="4" fill="#fb923c" stroke="#ffffff" stroke-width="1.5" />
+                                                <polyline id="hr-live-line" fill="none" stroke="#fb923c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="" />
+                                                <circle id="hr-live-dot" cx="274" cy="40" r="4.2" fill="#fb923c" stroke="#ffffff" stroke-width="1.5" />
                                             </svg>
                                         </div>
                                         <div class="zone-bars" aria-hidden="true">
@@ -1402,7 +1041,7 @@
                                         </div>
                                     </div>
 
-                                    <!-- WIDGET 3: DARK VECTOR GPS MAP & DISTANCE -->
+                                    <!-- PANEL 3: DARK VECTOR GPS MAP & DISTANCE TELEMETRY -->
                                     <div class="w-panel w-gps">
                                         <div class="w-label">
                                             <span><i class="bi bi-compass me-1" style="color:var(--cyan);"></i>GPS 경로 &amp; 이동거리</span>
@@ -1410,8 +1049,7 @@
                                         </div>
                                         <div class="gps-map-box">
                                             <span class="gps-badge-float">DARK VECTOR RADAR</span>
-                                            <svg viewBox="0 0 260 130" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Dark Vector GPS Route Map">
-                                                <!-- Subtle map grid & river/park blocks -->
+                                            <svg viewBox="0 0 260 130" preserveAspectRatio="xMidYMid slice" role="img" aria-label="다크 벡터 GPS 경로 지도">
                                                 <g stroke="rgba(148,163,184,0.09)" stroke-width="1">
                                                     <line x1="0" y1="32" x2="260" y2="32" />
                                                     <line x1="0" y1="65" x2="260" y2="65" />
@@ -1423,11 +1061,8 @@
                                                 <path d="M 0 108 Q 85 96 155 112 T 260 98 L 260 130 L 0 130 Z" fill="rgba(34,211,238,0.07)" />
                                                 <rect x="26" y="18" width="52" height="32" rx="6" fill="rgba(52,211,153,0.07)" />
                                                 <rect x="166" y="20" width="64" height="36" rx="8" fill="rgba(99,102,241,0.08)" />
-                                                <!-- Planned full loop -->
                                                 <path id="gps-route-full" d="M 38 92 C 34 44, 86 24, 134 32 C 186 40, 224 28, 226 68 C 228 104, 174 106, 132 94 C 92 82, 42 114, 38 92 Z" fill="none" stroke="rgba(148,163,184,0.22)" stroke-width="3.5" stroke-linecap="round" />
-                                                <!-- Traveled live glowing trail -->
                                                 <path id="gps-route-trail" d="M 38 92 C 34 44, 86 24, 134 32 C 186 40, 224 28, 226 68 C 228 104, 174 106, 132 94 C 92 82, 42 114, 38 92 Z" fill="none" stroke="#22d3ee" stroke-width="3.8" stroke-linecap="round" />
-                                                <!-- Live runner beacon -->
                                                 <circle id="gps-runner-pulse" cx="90" cy="36" r="10" fill="rgba(34,211,238,0.28)" />
                                                 <circle id="gps-runner-dot" cx="90" cy="36" r="4.5" fill="#34d399" stroke="#ffffff" stroke-width="1.6" />
                                             </svg>
@@ -1445,12 +1080,12 @@
                     </div>
 
                     <div class="stage-footer">
-                        <div id="hud-timeline" class="hud-timeline" title="Click to jump"></div>
+                        <div id="hud-timeline" class="hud-timeline" title="구간을 클릭해 바로 탐색할 수 있습니다"></div>
                         <div class="stage-controls-row">
                             <div class="hud-presets">
-                            <button type="button" class="hud-chip-btn active" data-hud-preset="interval">기본 인터벌 40/20</button>
-                            <button type="button" class="hud-chip-btn" data-hud-preset="tabata">타바타 20/10</button>
-                            <button type="button" class="hud-chip-btn" data-hud-preset="emom">EMOM 50/10</button>
+                                <button type="button" class="hud-chip-btn active" data-hud-preset="interval">스쿼트 인터벌 40/20</button>
+                                <button type="button" class="hud-chip-btn" data-hud-preset="tabata">타바타 20/10</button>
+                                <button type="button" class="hud-chip-btn" data-hud-preset="emom">EMOM 50/10</button>
                             </div>
                             <div class="hud-action-group">
                                 <button id="hud-speed-btn" type="button" class="hud-icon-btn tnum">1x</button>
@@ -1463,7 +1098,7 @@
                 <div class="trust-strip">
                     <div class="trust-chip">
                         <i class="bi bi-aspect-ratio-fill"></i>
-                        <div><strong>5대 폼팩터 적응형 UI</strong><span>워치·플립·폴드·태블릿·TV</span></div>
+                        <div><strong>5대 폼팩터 적응형 UI</strong><span>워치·TV·태블릿·폴드·플립</span></div>
                     </div>
                     <div class="trust-chip">
                         <i class="bi bi-heart-pulse-fill"></i>
@@ -1567,7 +1202,7 @@
                             <div class="day-tile">
                                 <div class="k">멀티 스크린 확장</div>
                                 <div class="v tnum" style="color:#a5b4fc;">5대 폼팩터</div>
-                                <div class="s" style="color:var(--text-muted);">플립·폴드·태블릿·TV</div>
+                                <div class="s" style="color:var(--text-muted);">TV·태블릿·폴드·플립</div>
                             </div>
                             <div class="day-tile">
                                 <div class="k">워치 배터리 절전</div>
@@ -1770,8 +1405,8 @@
                         <p>네. 스마트폰·폴더블·태블릿 단독으로 모든 인터벌 타이머, GPS 경로 추적, 바코드 식단, 일일 리포트 기능을 완벽하게 사용할 수 있습니다. 갤럭시 핏3, 세븐일렉, 가민, 폴라 등 표준 Bluetooth LE 심박 밴드나 가슴 스트랩도 바로 연결됩니다.</p>
                     </details>
                     <details class="faq-item">
-                        <summary>폴드·태블릿·TV에서는 화면이 어떻게 달라지나요? <i class="bi bi-chevron-down"></i></summary>
-                        <p>ChronoFit은 기기 화면 크기에 맞춰 레이아웃을 자동 최적화합니다. 상단 라이브 프리뷰에서 플립, 폴드(접음/펼침), 태블릿, TV 탭을 눌러 워치와 연동되는 멀티 위젯 콕핏을 직접 확인해 보실 수 있습니다.</p>
+                        <summary>TV·태블릿·폴드·플립에서는 화면이 어떻게 달라지나요? <i class="bi bi-chevron-down"></i></summary>
+                        <p>ChronoFit은 기기 화면 크기에 맞춰 레이아웃을 자동 최적화합니다. 상단 라이브 씬에서 TV, 태블릿, 폴드(펼침/접음), 플립 탭을 눌러 워치와 연동되는 멀티 위젯 콕핏을 직접 확인해 보실 수 있습니다.</p>
                     </details>
                     <details class="faq-item">
                         <summary>건강·식단 데이터는 서버에 저장되나요? 기기를 바꾸면 어떻게 하나요? <i class="bi bi-chevron-down"></i></summary>
@@ -1830,7 +1465,7 @@
 
     <script>
         (function () {
-            // Mobile navigation toggle
+            // Mobile drawer
             var menuBtn = document.getElementById('mobile-menu-btn');
             var drawer = document.getElementById('mobile-drawer');
             if (menuBtn && drawer) {
@@ -1846,37 +1481,40 @@
                 });
             }
 
-            // ============================================================
-            // ChronoFit Multi-View Live Telemetry Engine (Watch + 5 Devices)
-            // ============================================================
-            var isKo = document.documentElement.lang === 'ko';
+            // =================================================================
+            // ChronoFit Live Diorama Engine:
+            //   Left  : Kinematic Vector Squatting Athlete (rigid-body limbs + watch on wrist)
+            //   Top   : Enlarged Wear OS Smartwatch with Straps (1:1 synced)
+            //   Right : Huge 3D Perspective Smart TV (morphs across 5 form factors)
+            // =================================================================
             var PRESETS = {
-                interval: { work: 40, rest: 20, sets: 4, workLabel: isKo ? '운동' : 'WORK', restLabel: isKo ? '휴식' : 'REST', workSpeedMps: 3.95, restSpeedMps: 2.05 },
-                tabata:   { work: 20, rest: 10, sets: 6, workLabel: isKo ? '질주' : 'SPRINT', restLabel: isKo ? '회복' : 'REST', workSpeedMps: 4.55, restSpeedMps: 1.65 },
-                emom:     { work: 50, rest: 10, sets: 4, workLabel: 'EMOM', restLabel: isKo ? '전환' : 'SHIFT', workSpeedMps: 3.65, restSpeedMps: 1.85 }
+                interval: { work: 40, rest: 20, sets: 4, workLabel: '스쿼트 운동', restLabel: '휴식', workSpeedMps: 3.9, restSpeedMps: 1.9, repPeriod: 2.4 },
+                tabata:   { work: 20, rest: 10, sets: 6, workLabel: '타바타 스쿼트', restLabel: '회복', workSpeedMps: 4.5, restSpeedMps: 1.6, repPeriod: 1.85 },
+                emom:     { work: 50, rest: 10, sets: 4, workLabel: 'EMOM 스쿼트', restLabel: '전환', workSpeedMps: 3.6, restSpeedMps: 1.8, repPeriod: 2.5 }
             };
-            var DEVICE_CAPTIONS = isKo ? {
-                'flip':        '<strong>Wear OS 워치 + 갤럭시 Z 플립</strong> · 컴팩트 폴더블 세로 분할 HUD &amp; 심박·GPS 요약',
-                'fold-closed': '<strong>Wear OS 워치 + 갤럭시 Z 폴드 (접음)</strong> · 슬림 커버 스크린 원핸드 타이머·실시간 심박·경로',
-                'fold-open':   '<strong>Wear OS 워치 + 갤럭시 Z 폴드 (펼침)</strong> · 2단 대화면 분할 — 좌측 동심원 타이머 | 우측 심박 차트 + GPS 지도',
-                'tablet':      '<strong>Wear OS 워치 + 안드로이드 태블릿</strong> · 3단 멀티 위젯 콕핏 — 타이머 | 5-Zone 심박·고스트 | GPS 레이더·이동거리',
-                'tv':          '<strong>Wear OS 워치 + 안드로이드 TV</strong> · 16:9 홈짐 대형 월 디스플레이 — 원거리 가독 초대형 심박·타이머·거리'
-            } : {
-                'flip':        '<strong>Wear OS Watch + Galaxy Z Flip</strong> · Compact vertical split HUD with live HR &amp; GPS telemetry',
-                'fold-closed': '<strong>Wear OS Watch + Galaxy Z Fold (Closed)</strong> · One-handed cover display with live timer, HR &amp; route',
-                'fold-open':   '<strong>Wear OS Watch + Galaxy Z Fold (Unfolded)</strong> · Dual-pane foldable cockpit — Timer HUD left | Live HR &amp; GPS right',
-                'tablet':      '<strong>Wear OS Watch + Android Tablet</strong> · 3-pane multi-widget cockpit — Timer | 5-Zone HR &amp; Ghost | GPS Radar &amp; Distance',
-                'tv':          '<strong>Wear OS Watch + Android TV</strong> · 16:9 Gym Wall Display — Giant legible BPM, timer ring &amp; distance telemetry'
+            var DEVICE_CAPTIONS = {
+                'tv':          '<strong>Wear OS 워치 + 안드로이드 TV</strong> · 거실·홈짐 대형 디스플레이에 비스듬히 띄운 초대형 타이머·실시간 심박·GPS·스쿼트 횟수',
+                'tablet':      '<strong>Wear OS 워치 + 안드로이드 태블릿</strong> · 가로 3단 멀티 위젯 콕핏 — 타이머 | 5-Zone 심박·고스트 | GPS 레이더·이동거리',
+                'fold-open':   '<strong>Wear OS 워치 + 갤럭시 Z 폴드 (펼침)</strong> · 중앙 힌지 2단 분할 — 좌측 동심원 타이머 | 우측 실시간 심박 + GPS 지도',
+                'fold-closed': '<strong>Wear OS 워치 + 갤럭시 Z 폴드 (접음)</strong> · 슬림 커버 스크린 원핸드 타이머·심박·이동거리',
+                'flip':        '<strong>Wear OS 워치 + 갤럭시 Z 플립</strong> · 가로 힌지 분할 — 상단 타이머 HUD | 하단 실시간 심박 + GPS 요약'
+            };
+            var DEVICE_NAMES = {
+                'tv': 'Android TV · 75" Home Gym',
+                'tablet': 'Android Tablet · 3-Pane',
+                'fold-open': 'Galaxy Z Fold (펼침)',
+                'fold-closed': 'Galaxy Z Fold (접음)',
+                'flip': 'Galaxy Z Flip'
             };
             var ZONE_INFO = [
-                { id: 1, min: 0,   max: 122, color: '#38bdf8', label: isKo ? 'Z1 회복' : 'Z1 Recovery' },
-                { id: 2, min: 122, max: 140, color: '#34d399', label: isKo ? 'Z2 지방연소' : 'Z2 Fat Burn' },
-                { id: 3, min: 140, max: 156, color: '#facc15', label: isKo ? 'Z3 유산소' : 'Z3 Aerobic' },
-                { id: 4, min: 156, max: 171, color: '#fb923c', label: isKo ? 'Z4 무산소' : 'Z4 Threshold' },
-                { id: 5, min: 171, max: 220, color: '#fb7185', label: isKo ? 'Z5 최대강도' : 'Z5 Peak' }
+                { id: 1, max: 122, color: '#38bdf8', label: 'Z1 회복' },
+                { id: 2, max: 140, color: '#34d399', label: 'Z2 지방연소' },
+                { id: 3, max: 156, color: '#facc15', label: 'Z3 유산소' },
+                { id: 4, max: 171, color: '#fb923c', label: 'Z4 무산소' },
+                { id: 5, max: 220, color: '#fb7185', label: 'Z5 최대강도' }
             ];
 
-            // Elements
+            // DOM refs
             var chassisEl = document.getElementById('device-chassis');
             var viewportEl = document.getElementById('device-viewport');
             var captionEl = document.getElementById('device-caption');
@@ -1886,7 +1524,7 @@
             var watchPhaseEl = document.getElementById('watch-phase');
             var watchClockEl = document.getElementById('watch-clock');
             var watchBpmEl = document.getElementById('watch-bpm');
-            var watchDistEl = document.getElementById('watch-dist');
+            var watchSubEl = document.getElementById('watch-sub-row');
 
             var devOuter = document.getElementById('dev-ring-outer');
             var devInner = document.getElementById('dev-ring-inner');
@@ -1906,8 +1544,11 @@
             var hrDotEl = document.getElementById('hr-live-dot');
             var hrAvgEl = document.getElementById('hr-avg-text');
             var pillHrEl = document.getElementById('pill-hr-val');
+            var pillRepEl = document.getElementById('pill-rep-val');
             var pillGpsEl = document.getElementById('pill-gps-val');
             var heartIconEl = document.getElementById('heart-pulse-icon');
+            var athleteStateEl = document.getElementById('athlete-state-txt');
+            var athleteRepsEl = document.getElementById('athlete-reps-txt');
 
             var gpsRoutePathEl = document.getElementById('gps-route-full');
             var gpsTrailEl = document.getElementById('gps-route-trail');
@@ -1920,9 +1561,28 @@
             var playBtn = document.getElementById('hud-play-btn');
             var speedBtn = document.getElementById('hud-speed-btn');
 
-            if (!chassisEl || !timelineEl || !gpsRoutePathEl) return;
+            // Athlete SVG kinematic parts
+            var athBackThigh = document.getElementById('ath-back-thigh');
+            var athBackShin  = document.getElementById('ath-back-shin');
+            var athBackUarm  = document.getElementById('ath-back-uarm');
+            var athBackFarm  = document.getElementById('ath-back-farm');
+            var athTorso     = document.getElementById('ath-torso');
+            var athNeck      = document.getElementById('ath-neck');
+            var athHeadGrp   = document.getElementById('ath-head-group');
+            var athFrontThigh = document.getElementById('ath-front-thigh');
+            var athQuadGlow   = document.getElementById('ath-quad-glow');
+            var athFrontShin  = document.getElementById('ath-front-shin');
+            var athShorts     = document.getElementById('ath-shorts');
+            var athFrontUarm  = document.getElementById('ath-front-uarm');
+            var athFrontFarm  = document.getElementById('ath-front-farm');
+            var athHand       = document.getElementById('ath-hand');
+            var athWatchGrp   = document.getElementById('ath-wrist-watch');
+            var athWristBeam  = document.getElementById('ath-wrist-beam');
+            var athFloorShadow = document.getElementById('ath-floor-shadow');
 
-            var C_WATCH = 2 * Math.PI * 84;
+            if (!chassisEl || !timelineEl || !gpsRoutePathEl || !athTorso) return;
+
+            var C_WATCH = 2 * Math.PI * 70;
             var C_DEV_OUT = 2 * Math.PI * 52;
             var C_DEV_IN = 2 * Math.PI * 43;
             watchOuter.style.strokeDasharray = C_WATCH.toFixed(2);
@@ -1934,15 +1594,19 @@
             gpsTrailEl.style.strokeDasharray = routeTotalLen.toFixed(1);
 
             var state = {
-                device: 'fold-open',
+                device: 'tv',
                 preset: 'interval',
                 playing: true,
                 speed: 1,
-                elapsed: 14.0,
+                elapsed: 12.0,
+                squatClock: 0,
+                squatDepth: 0,
+                reps: 14,
+                inBottom: false,
                 distanceM: 1240,
-                kcal: 142,
+                kcal: 148,
                 steps: 1480,
-                hr: 158,
+                hr: 160,
                 hrHistory: [],
                 ghostCurve: [],
                 sampleAcc: 0,
@@ -1976,17 +1640,115 @@
             function seedHrBuffers() {
                 state.hrHistory = [];
                 state.ghostCurve = [];
-                var base = 136;
                 for (var i = 0; i < 64; i++) {
-                    var phase = i / 63;
-                    var wave = Math.sin(phase * Math.PI * 2.2) * 16 + Math.sin(i * 0.65) * 2.2;
-                    var v = Math.max(116, Math.min(182, base + 18 * phase + wave));
+                    var ph = i / 63;
+                    var wave = Math.sin(ph * Math.PI * 2.2) * 15 + Math.sin(i * 0.6) * 2.0;
+                    var v = Math.max(118, Math.min(182, 138 + 18 * ph + wave));
                     state.hrHistory.push(v);
-                    state.ghostCurve.push(Math.max(112, Math.min(178, v - 5 + Math.cos(i * 0.4) * 3)));
+                    state.ghostCurve.push(Math.max(114, Math.min(178, v - 5 + Math.cos(i * 0.4) * 3)));
                 }
                 state.hr = state.hrHistory[state.hrHistory.length - 1];
             }
             seedHrBuffers();
+
+            // Tapered capsule SVG path between two joint points (authentic athletic silhouette)
+            function capsulePath(p1, p2, r1, r2) {
+                var dx = p2.x - p1.x;
+                var dy = p2.y - p1.y;
+                var len = Math.hypot(dx, dy) || 1;
+                var nx = -dy / len;
+                var ny = dx / len;
+                var a1x = p1.x + nx * r1, a1y = p1.y + ny * r1;
+                var a2x = p2.x + nx * r2, a2y = p2.y + ny * r2;
+                var b2x = p2.x - nx * r2, b2y = p2.y - ny * r2;
+                var b1x = p1.x - nx * r1, b1y = p1.y - ny * r1;
+                return (
+                    'M ' + a1x.toFixed(1) + ' ' + a1y.toFixed(1) +
+                    ' L ' + a2x.toFixed(1) + ' ' + a2y.toFixed(1) +
+                    ' A ' + r2 + ' ' + r2 + ' 0 0 0 ' + b2x.toFixed(1) + ' ' + b2y.toFixed(1) +
+                    ' L ' + b1x.toFixed(1) + ' ' + b1y.toFixed(1) +
+                    ' A ' + r1 + ' ' + r1 + ' 0 0 0 ' + a1x.toFixed(1) + ' ' + a1y.toFixed(1) + ' Z'
+                );
+            }
+
+            function deg(a) { return a * Math.PI / 180; }
+
+            function renderAthlete(d, isRest, breathPhase) {
+                // Fixed front & back ankle positions on floor mat
+                var Af = { x: 118, y: 274 };
+                var Ab = { x: 100, y: 270 };
+
+                var shinAng = deg(6 + d * 24);
+                var thighAng = deg(-5 - d * 81);
+                var torsoAng = deg(5 + d * 28);
+
+                var L_shin = 64, L_thigh = 68, L_torso = 74;
+
+                // Front leg kinematics
+                var Kf = { x: Af.x + L_shin * Math.sin(shinAng), y: Af.y - L_shin * Math.cos(shinAng) };
+                var Hf = { x: Kf.x + L_thigh * Math.sin(thighAng), y: Kf.y - L_thigh * Math.cos(thighAng) };
+
+                // Back leg kinematics (subtle depth offset)
+                var Kb = { x: Ab.x + L_shin * Math.sin(shinAng * 0.96), y: Ab.y - L_shin * Math.cos(shinAng * 0.96) };
+                var Hb = { x: Hf.x - 10, y: Hf.y - 3 };
+
+                // Torso + subtle breathing lift
+                var bOff = Math.sin(breathPhase) * 1.4;
+                var Sf = { x: Hf.x + L_torso * Math.sin(torsoAng), y: Hf.y - L_torso * Math.cos(torsoAng) - bOff };
+                var Sb = { x: Sf.x - 8, y: Sf.y - 2 };
+
+                // Arms (forward counterbalance during squat, relaxed down during rest)
+                var uAng = isRest ? deg(12 + Math.sin(breathPhase) * 2) : deg(28 + d * 54);
+                var fAng = isRest ? deg(24 + Math.sin(breathPhase) * 2) : deg(68 + d * 28);
+                var L_uarm = 43, L_farm = 39;
+
+                var Ef = { x: Sf.x + L_uarm * Math.sin(uAng), y: Sf.y + L_uarm * Math.cos(uAng) };
+                var Wf = { x: Ef.x + L_farm * Math.sin(fAng), y: Ef.y + L_farm * Math.cos(fAng) };
+                var HandF = { x: Wf.x + 11 * Math.sin(fAng), y: Wf.y + 11 * Math.cos(fAng) };
+
+                var Eb = { x: Sb.x + L_uarm * Math.sin(uAng * 0.92), y: Sb.y + L_uarm * Math.cos(uAng * 0.92) };
+                var Wb = { x: Eb.x + L_farm * Math.sin(fAng * 0.95), y: Eb.y + L_farm * Math.cos(fAng * 0.95) };
+
+                // Sculpted paths
+                athBackShin.setAttribute('d', capsulePath(Kb, Ab, 10.5, 6.8));
+                athBackThigh.setAttribute('d', capsulePath(Hb, Kb, 14.5, 10.8));
+                athBackUarm.setAttribute('d', capsulePath(Sb, Eb, 8.8, 7.0));
+                athBackFarm.setAttribute('d', capsulePath(Eb, Wb, 6.8, 5.0));
+
+                // Sculpted Torso (athletic chest & upper back)
+                var neckPt = { x: Sf.x + 6, y: Sf.y - 12 };
+                athTorso.setAttribute('d', capsulePath(Sf, Hf, 18.5, 14.5));
+                athNeck.setAttribute('d', capsulePath(neckPt, Sf, 6.2, 7.8));
+
+                // Head facing RIGHT toward the Smart TV
+                var headTilt = d * 7;
+                athHeadGrp.setAttribute('transform', 'translate(' + (neckPt.x + 4).toFixed(1) + ',' + (neckPt.y - 13).toFixed(1) + ') rotate(' + headTilt.toFixed(1) + ')');
+
+                // Shorts + Front muscular thigh & calf
+                var midThigh = { x: Hf.x + (Kf.x - Hf.x) * 0.62, y: Hf.y + (Kf.y - Hf.y) * 0.62 };
+                athShorts.setAttribute('d', capsulePath(Hf, midThigh, 16.5, 14.0));
+                athFrontThigh.setAttribute('d', capsulePath(Hf, Kf, 15.5, 11.2));
+                athQuadGlow.setAttribute('d', capsulePath(Hf, Kf, 15.5, 11.2));
+                athQuadGlow.setAttribute('opacity', (isRest ? 0.04 : (0.10 + d * 0.52)).toFixed(2));
+                athFrontShin.setAttribute('d', capsulePath(Kf, Af, 11.0, 7.0));
+
+                // Front arm + hand + glowing smartwatch right on the wrist!
+                athFrontUarm.setAttribute('d', capsulePath(Sf, Ef, 9.6, 7.6));
+                athFrontFarm.setAttribute('d', capsulePath(Ef, Wf, 7.4, 5.4));
+                athHand.setAttribute('cx', HandF.x.toFixed(1));
+                athHand.setAttribute('cy', HandF.y.toFixed(1));
+
+                var wristAngleDeg = (Math.atan2(Wf.y - Ef.y, Wf.x - Ef.x) * 180 / Math.PI);
+                athWatchGrp.setAttribute('transform', 'translate(' + Wf.x.toFixed(1) + ',' + Wf.y.toFixed(1) + ') rotate(' + wristAngleDeg.toFixed(1) + ')');
+
+                // Live telemetry arc sweeping from moving wrist UP toward the Top Enlarged Smartwatch
+                var ctrlX = Wf.x + 22;
+                var ctrlY = Wf.y * 0.42;
+                athWristBeam.setAttribute('d', 'M ' + Wf.x.toFixed(1) + ' ' + Wf.y.toFixed(1) + ' Q ' + ctrlX.toFixed(1) + ' ' + ctrlY.toFixed(1) + ' 238 -24');
+
+                // Floor shadow expands slightly when squatting deeper
+                athFloorShadow.setAttribute('rx', (52 + d * 14).toFixed(1));
+            }
 
             function renderTimelineDom() {
                 timelineEl.innerHTML = '';
@@ -2022,8 +1784,7 @@
 
             function renderHrChart() {
                 var W = 280, H = 96, minB = 104, maxB = 192;
-                var pts = [];
-                var gPts = [];
+                var pts = [], gPts = [];
                 var n = state.hrHistory.length;
                 for (var i = 0; i < n; i++) {
                     var x = (i / (n - 1)) * (W - 10) + 4;
@@ -2055,8 +1816,7 @@
 
                 var sum = 0;
                 for (var k = 0; k < n; k++) sum += state.hrHistory[k];
-                var avg = Math.round(sum / n);
-                hrAvgEl.textContent = (isKo ? '평균 ' : 'Avg ') + avg + ' BPM';
+                hrAvgEl.textContent = '평균 ' + Math.round(sum / n) + ' BPM';
             }
 
             function renderFrame() {
@@ -2081,44 +1841,47 @@
                 var z = getZone(bpmInt);
                 var kmTxt = (state.distanceM / 1000).toFixed(2) + ' km';
 
-                // Paired Watch Sync
-                watchPhaseEl.textContent = phaseTxt + ' · ' + cur.set + '/' + p.sets;
+                // Top Smartwatch Sync
+                watchPhaseEl.textContent = (isRest ? 'REST' : 'WORK') + ' · ' + cur.set + '/' + p.sets;
                 watchPhaseEl.className = 'watch-phase' + (isRest ? ' rest' : '');
                 watchClockEl.textContent = clockTxt;
                 watchOuter.style.stroke = isRest ? '#34d399' : '#22d3ee';
                 watchOuter.style.strokeDashoffset = (C_WATCH * (1 - segProg)).toFixed(2);
                 watchBpmEl.textContent = bpmInt + ' BPM';
                 watchBpmEl.style.color = z.color;
-                watchDistEl.textContent = kmTxt + ' · ' + z.label.split(' ')[0];
+                watchSubEl.textContent = state.reps + '회 · ' + z.label.split(' ')[0];
 
                 // Companion Device Timer Widget
                 devPhaseEl.textContent = phaseTxt;
                 devPhaseEl.className = 'mini-dial-phase' + (isRest ? ' rest' : '');
                 devClockEl.textContent = clockTxt;
-                devSubEl.textContent = Math.round(totalProg * 100) + '%';
-                devSetTagEl.textContent = (isKo ? '세트 ' : 'SET ') + cur.set + '/' + p.sets;
+                devSubEl.textContent = '스쿼트 ' + state.reps + '회';
+                devSetTagEl.textContent = '세트 ' + cur.set + '/' + p.sets;
                 devSetTagEl.className = 'w-tag' + (isRest ? ' rest' : '');
                 devOuter.style.stroke = isRest ? '#34d399' : '#22d3ee';
                 devOuter.style.strokeDashoffset = (C_DEV_OUT * (1 - segProg)).toFixed(2);
                 devInner.style.strokeDashoffset = (C_DEV_IN * (1 - totalProg)).toFixed(2);
 
                 devKcalEl.textContent = Math.round(state.kcal) + ' kcal';
-                devStepsEl.textContent = Math.round(state.steps).toLocaleString();
+                devStepsEl.textContent = state.reps + '회';
                 devTotalEl.textContent = fmtClock(total);
 
-                // Heart Rate Widget + Header Pill
+                // Heart Rate Widget + Top Pills
                 hrBigEl.textContent = String(bpmInt);
                 hrBigEl.style.color = z.color;
                 hrZoneChipEl.textContent = z.label;
                 hrZoneChipEl.style.background = z.color;
                 pillHrEl.textContent = bpmInt + ' BPM · ' + z.label;
+                pillRepEl.textContent = '스쿼트 ' + state.reps + '회';
+                athleteStateEl.textContent = isRest ? '호흡 회복 중' : '스쿼트 진행 중';
+                athleteRepsEl.textContent = state.reps + ' REPS';
 
                 document.querySelectorAll('.zone-bars .z-bar').forEach(function (bar, idx) {
                     bar.classList.toggle('active', idx + 1 === z.id);
                 });
                 renderHrChart();
 
-                // Dark Vector GPS Map & Distance
+                // GPS Map & Distance
                 var loopFrac = ((state.distanceM % 1800) / 1800);
                 var drawLen = Math.max(12, routeTotalLen * loopFrac);
                 gpsTrailEl.style.strokeDashoffset = (routeTotalLen - drawLen).toFixed(1);
@@ -2134,7 +1897,7 @@
                 gpsPaceEl.textContent = fmtPace(curSpeed);
                 pillGpsEl.textContent = kmTxt + ' · ' + fmtPace(curSpeed);
 
-                // Proportional Timeline
+                // Timeline
                 var segNodes = timelineEl.children;
                 for (var j = 0; j < compiled.segs.length; j++) {
                     var s2 = compiled.segs[j];
@@ -2147,14 +1910,6 @@
                 }
             }
 
-            // Switch Companion Form Factor
-            var DEVICE_NAMES = {
-                'flip': 'Galaxy Z Flip',
-                'fold-closed': 'Galaxy Z Fold (Cover)',
-                'fold-open': 'Galaxy Z Fold (Unfolded)',
-                'tablet': 'Android Tablet',
-                'tv': 'Android TV · Gym Wall'
-            };
             function setDevice(dev) {
                 state.device = dev;
                 chassisEl.setAttribute('data-device', dev);
@@ -2191,8 +1946,8 @@
                 playBtn.addEventListener('click', function () {
                     state.playing = !state.playing;
                     playBtn.innerHTML = state.playing
-                        ? '<i class="bi bi-pause-fill"></i><span>' + (isKo ? '일시정지' : 'Pause') + '</span>'
-                        : '<i class="bi bi-play-fill"></i><span>' + (isKo ? '재생' : 'Play') + '</span>';
+                        ? '<i class="bi bi-pause-fill"></i><span>일시정지</span>'
+                        : '<i class="bi bi-play-fill"></i><span>재생</span>';
                 });
             }
             if (speedBtn) {
@@ -2202,17 +1957,19 @@
                 });
             }
 
-            setDevice('fold-open');
+            // Default: Watch + Big Angled Smart TV!
+            setDevice('tv');
             renderTimelineDom();
+            renderAthlete(0.2, false, 0);
             renderFrame();
 
-            // Main 60fps Physiological Simulation Loop
+            // 60fps Master Simulation Loop
             var lastTs = performance.now();
             function tick(now) {
                 var realDt = Math.min(0.25, (now - lastTs) / 1000);
                 lastTs = now;
 
-                // Heartbeat visual pulse synced to actual live BPM
+                // Heartbeat pulse synced to live BPM
                 var beatInterval = 60 / Math.max(60, state.hr);
                 state.beatAcc += realDt;
                 if (state.beatAcc >= beatInterval) {
@@ -2231,7 +1988,6 @@
                         state.ghostCurve = state.hrHistory.slice();
                     }
 
-                    // Active segment
                     var p = PRESETS[state.preset];
                     var cur = compiled.segs[0];
                     for (var i = 0; i < compiled.segs.length; i++) {
@@ -2241,21 +1997,39 @@
                         }
                     }
                     var isRest = cur.type === 'rest';
-                    var targetHr = isRest
-                        ? (128 + (cur.set - 1) * 2.5)
-                        : (164 + (cur.set - 1) * 3.8);
+
+                    // Squat kinematic cycle (smooth rep-accurate animation)
+                    if (isRest) {
+                        state.squatDepth += (0 - state.squatDepth) * Math.min(1, realDt * 4.5);
+                        state.inBottom = false;
+                    } else {
+                        var animSpeed = state.speed === 1 ? 1 : 2.2;
+                        state.squatClock += realDt * animSpeed;
+                        var cyc = (state.squatClock % p.repPeriod) / p.repPeriod;
+                        // Smooth eased descent + powerful drive up
+                        var rawD = 0.5 - 0.5 * Math.cos(cyc * Math.PI * 2);
+                        state.squatDepth = Math.pow(rawD, 1.12);
+                        if (state.squatDepth > 0.86) {
+                            state.inBottom = true;
+                        } else if (state.inBottom && state.squatDepth < 0.16) {
+                            state.inBottom = false;
+                            state.reps += 1;
+                        }
+                    }
+                    renderAthlete(state.squatDepth, isRest, now * 0.003);
+
+                    // Physiological Heart Rate response
+                    var targetHr = isRest ? (128 + (cur.set - 1) * 2.5) : (164 + (cur.set - 1) * 3.8);
                     var rate = isRest ? 0.085 : 0.11;
                     var jitter = Math.sin(now * 0.0045) * 0.9 + Math.cos(now * 0.009) * 0.5;
                     state.hr += (targetHr - state.hr) * (1 - Math.exp(-rate * dt)) + jitter * realDt * 2.2;
                     state.hr = Math.max(114, Math.min(186, state.hr));
 
-                    // Distance, calories, steps
                     var mps = isRest ? p.restSpeedMps : p.workSpeedMps;
                     state.distanceM += mps * dt;
-                    state.kcal += (isRest ? 0.11 : 0.24) * dt;
+                    state.kcal += (isRest ? 0.11 : 0.25) * dt;
                     state.steps += (isRest ? 1.7 : 2.95) * dt;
 
-                    // Shift live HR chart buffer ~4 times/sec
                     state.sampleAcc += realDt;
                     if (state.sampleAcc >= 0.28) {
                         state.sampleAcc = 0;
