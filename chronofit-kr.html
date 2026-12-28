@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+    <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -11,708 +12,1498 @@
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>크로노핏(ChronoFit) - 인터벌 운동 & 바코드 식단 관리 | ChronoLab</title>
-    <meta name="description" content="스마트 워치 연동 운동부터 바코드 식단 기록까지. 크로노핏(ChronoFit)으로 일상의 피트니스 데이터를 체계적으로 관리하고 분석하세요.">
-    <meta name="keywords" content="크로노핏, ChronoFit, 매쓰고치, Mathgotchi, 다이어트 앱, 식단 기록, 인터벌 타이머, 고강도 인터벌 트레이닝, HIIT, 갤럭시 워치, 갤럭시 핏, Wear OS, 스마트 밴드, 바코드 스캔, 다중 스캔, 데이터 오버레이, 헬스 커넥트, 데이터 통합, 오운완, Nutri-Score, 에너지 밸런스">
+    <title>크로노핏(ChronoFit) 2.0 — 정밀 인터벌 타이머 · Wear OS · 바코드 식단 & 듀얼 단식</title>
+    <meta name="description" content="50/50 몰입형 인터벌 타이머, Wear OS 독립 워치 앱, 표준 BLE 심박계 직결, 초고속 바코드 식단, 기상 후·마지막 식사 후 듀얼 단식, Health Connect 1.2 로컬 우선 프라이버시까지. ChronoFit 2.0.1 출시.">
+    <meta name="keywords" content="크로노핏, ChronoFit, 인터벌 타이머, HIIT, 서킷 트레이닝, EMOM, 슈퍼세트, Wear OS, 갤럭시 워치, 갤럭시 핏3, BLE 심박계, 바코드 식단, 품목보고번호, 듀얼 단식, 간헐적 단식, 헬스 커넥트, Health Connect, Nutri-Score, 오운완 오버레이">
     <meta name="author" content="ChronoLab">
     <link rel="canonical" href="https://www.chronolaboratory.com/chronofit-kr.html">
-
     <link rel="alternate" hreflang="en" href="https://www.chronolaboratory.com/chronofit.html" />
     <link rel="alternate" hreflang="ko" href="https://www.chronolaboratory.com/chronofit-kr.html" />
     <link rel="alternate" hreflang="x-default" href="https://www.chronolaboratory.com/chronofit.html" />
 
+    <!-- Open Graph / Twitter -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.chronolaboratory.com/chronofit-kr.html">
-    <meta property="og:title" content="크로노핏(ChronoFit) - 인터벌 운동 & 바코드 식단 관리">
-    <meta property="og:description" content="시간의 흐름에 따른 신체의 변화를 객관적인 데이터로 기록합니다. 스마트 워치 연동 운동부터 바코드 식단까지 한 번에 관리하세요.">
-    <meta property="og:image" content="https://www.chronolaboratory.com/screenshot10.jpg">
-
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://www.chronolaboratory.com/chronofit-kr.html">
-    <meta property="twitter:title" content="크로노핏(ChronoFit) - 피트니스 데이터의 완성">
-    <meta property="twitter:description" content="스마트 워치 연동 운동부터 바코드 식단 기록까지. 일상의 피트니스 데이터를 체계적으로 관리하고 분석합니다.">
-    <meta property="twitter:image" content="https://www.chronolaboratory.com/screenshot10.jpg">
+    <meta property="og:title" content="크로노핏(ChronoFit) 2.0 — 인터벌 타이머 · 실시간 심박 · 바코드 식단 & 듀얼 단식">
+    <meta property="og:description" content="드리프트 0ms 인터벌 엔진, Wear OS 배터리 최적화, BLE 심박계 직결, 초고속 바코드 식단과 로컬 우선 프라이버시.">
+    <meta property="og:image" content="https://i.ytimg.com/vi/3d8Moa9TjdM/maxresdefault.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="크로노핏(ChronoFit) 2.0 — 정밀 피트니스 & 대사 트래커">
+    <meta name="twitter:description" content="Android & Wear OS 정밀 인터벌 타이머, 실시간 심박 존, 바코드 식단, 듀얼 단식, Health Connect 1.2 연동.">
+    <meta name="twitter:image" content="https://i.ytimg.com/vi/3d8Moa9TjdM/maxresdefault.jpg">
 
     <link rel="icon" href="assets/chronofit-icon-512.png" type="image/png">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="apple-touch-icon" href="assets/chronofit-icon-512.png">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "ChronoFit: HIIT Timer & Watch",
+      "alternateName": "크로노핏",
+      "operatingSystem": "Android, Wear OS",
+      "applicationCategory": "HealthApplication",
+      "softwareVersion": "2.0.1",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "KRW"
+      },
+      "url": "https://www.chronolaboratory.com/chronofit-kr.html",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.chronolab.supsiki",
+      "image": "https://www.chronolaboratory.com/assets/chronofit-icon-512.png",
+      "publisher": {
+        "@type": "Organization",
+        "name": "ChronoLab",
+        "url": "https://www.chronolaboratory.com/"
+      }
+    }
+    </script>
     <style>
-        :root { 
-            --brand-color: #4f46e5; 
-            --brand-dark: #3730a3; 
-            --text-main: #1f2937; 
-            --bg-light: #f3f4f6; 
-            --mathgotchi-color: #6C5CE7;
+        :root {
+            --bg: #070b14;
+            --bg-elev: #0c1324;
+            --surface: rgba(15, 23, 42, 0.78);
+            --surface-strong: rgba(19, 30, 54, 0.92);
+            --border: rgba(148, 163, 184, 0.16);
+            --border-bright: rgba(34, 211, 238, 0.36);
+            --text: #f8fafc;
+            --text-secondary: #cbd5e1;
+            --text-muted: #94a3b8;
+            --indigo: #6366f1;
+            --cyan: #22d3ee;
+            --emerald: #34d399;
+            --amber: #f59e0b;
+            --coral: #fb7185;
+            --radius-xl: 26px;
+            --radius-lg: 20px;
+            --radius-md: 14px;
         }
-        body { 
-            font-family: 'Pretendard', sans-serif; 
-            color: var(--text-main); 
-            overflow-x: hidden; 
-            background-color: #fff;
-            word-break: keep-all;
-            overflow-wrap: break-word;
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            margin: 0;
+            font-family: 'Pretendard', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background:
+                radial-gradient(900px 600px at 12% 4%, rgba(99, 102, 241, 0.20), transparent 60%),
+                radial-gradient(760px 520px at 88% 8%, rgba(34, 211, 238, 0.14), transparent 58%),
+                radial-gradient(640px 520px at 50% 62%, rgba(52, 211, 153, 0.07), transparent 65%),
+                var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
         }
-        
-        /* 상단 고정 헤더 영역 */
-        .fixed-header-wrapper {
-            position: fixed;
+        a { color: inherit; text-decoration: none; }
+        img { max-width: 100%; display: block; }
+        .tnum { font-variant-numeric: tabular-nums; }
+        .container { max-width: 1160px; margin: 0 auto; padding: 0 22px; }
+
+        /* Sticky Glass Header */
+        header.topbar {
+            position: sticky;
             top: 0;
-            left: 0;
-            right: 0;
-            z-index: 1030;
+            z-index: 100;
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            background: rgba(7, 11, 20, 0.80);
+            border-bottom: 1px solid var(--border);
         }
-        .top-promo-banner {
-            background: linear-gradient(90deg, #6C5CE7 0%, #4F46E5 100%);
-            color: #ffffff;
-            font-size: 0.88rem;
-            padding: 9px 16px;
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            min-height: 68px;
+        }
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 11px;
+            font-weight: 800;
+            font-size: 1.12rem;
+            letter-spacing: -0.025em;
+            color: var(--text);
+            flex-shrink: 0;
+        }
+        .brand img {
+            width: 34px;
+            height: 34px;
+            border-radius: 10px;
+            box-shadow: 0 0 18px rgba(34, 211, 238, 0.32);
+        }
+        .ver-pill {
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            padding: 3px 8px;
+            border-radius: 999px;
+            background: rgba(34, 211, 238, 0.14);
+            color: var(--cyan);
+            border: 1px solid rgba(34, 211, 238, 0.32);
+        }
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 22px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        .nav-links a {
+            font-size: 0.9rem;
             font-weight: 600;
+            color: var(--text-muted);
+            transition: color 0.18s ease;
+        }
+        .nav-links a:hover { color: var(--text); }
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0;
+        }
+        .lang-switch {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            padding: 7px 12px;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+            background: rgba(15, 23, 42, 0.75);
+            transition: all 0.18s ease;
+        }
+        .lang-switch:hover { border-color: var(--border-bright); color: var(--text); }
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: #040812;
+            background: linear-gradient(135deg, var(--cyan), var(--emerald));
+            box-shadow: 0 8px 26px rgba(34, 211, 238, 0.28);
+            border: none;
+            cursor: pointer;
+            transition: transform 0.18s ease, box-shadow 0.18s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 12px 32px rgba(34, 211, 238, 0.38);
+            color: #040812;
+        }
+        .btn-primary.sm { padding: 8px 16px; font-size: 0.84rem; }
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 11px 20px;
+            border-radius: 999px;
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: var(--text);
+            background: rgba(15, 23, 42, 0.82);
+            border: 1px solid var(--border);
+            transition: all 0.18s ease;
+        }
+        .btn-secondary:hover {
+            border-color: var(--border-bright);
+            background: rgba(30, 41, 59, 0.85);
+            color: var(--text);
+        }
+        .mobile-menu-btn {
+            display: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            border: 1px solid var(--border);
+            background: rgba(15, 23, 42, 0.75);
+            color: var(--text);
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+        .mobile-drawer {
+            display: none;
+            border-top: 1px solid var(--border);
+            background: rgba(7, 11, 20, 0.96);
+            padding: 16px 22px 22px;
+        }
+        .mobile-drawer.open { display: block; }
+        .mobile-drawer a {
+            display: block;
+            padding: 10px 0;
+            font-size: 0.96rem;
+            font-weight: 600;
+            color: var(--text-secondary);
+            border-bottom: 1px solid rgba(148, 163, 184, 0.08);
+        }
+
+        /* Hero Section */
+        .hero-section { padding: 64px 0 56px; }
+        .hero-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+            gap: 44px;
+            align-items: center;
+        }
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--cyan);
+            padding: 6px 13px;
+            border-radius: 999px;
+            background: rgba(34, 211, 238, 0.10);
+            border: 1px solid rgba(34, 211, 238, 0.28);
+            margin-bottom: 18px;
+        }
+        .live-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--emerald);
+            box-shadow: 0 0 10px var(--emerald);
+        }
+        h1.hero-title {
+            margin: 0 0 18px;
+            font-size: clamp(2.1rem, 4.1vw, 3.25rem);
+            font-weight: 800;
+            line-height: 1.16;
+            letter-spacing: -0.035em;
+            color: var(--text);
+        }
+        .grad-text {
+            background: linear-gradient(125deg, #ffffff 10%, var(--cyan) 58%, var(--emerald) 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .hero-lead {
+            margin: 0 0 28px;
+            font-size: 1.04rem;
+            color: var(--text-secondary);
+            max-width: 560px;
+        }
+        .hero-cta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+        .trust-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+            max-width: 540px;
+        }
+        .trust-chip {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 11px 14px;
+            border-radius: 14px;
+            background: rgba(15, 23, 42, 0.72);
+            border: 1px solid var(--border);
+            font-size: 0.84rem;
+            color: var(--text-secondary);
+        }
+        .trust-chip i { color: var(--cyan); font-size: 1.05rem; flex-shrink: 0; }
+        .trust-chip strong { color: var(--text); display: block; font-size: 0.86rem; }
+
+        /* Interactive 50/50 Interval HUD Simulator Card */
+        .hud-shell {
+            background: linear-gradient(180deg, rgba(19, 30, 54, 0.94), rgba(10, 16, 30, 0.96));
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            border-radius: 28px;
+            padding: 22px;
+            box-shadow: 0 28px 80px rgba(2, 6, 23, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+            position: relative;
+        }
+        .hud-top-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 14px;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+        }
+        .hud-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            font-weight: 700;
+            font-size: 0.74rem;
+            background: rgba(34, 211, 238, 0.14);
+            color: var(--cyan);
+            border: 1px solid rgba(34, 211, 238, 0.30);
+        }
+        .hud-badge.rest {
+            background: rgba(52, 211, 153, 0.14);
+            color: var(--emerald);
+            border-color: rgba(52, 211, 153, 0.35);
+        }
+        .hud-hr-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            background: rgba(251, 113, 133, 0.14);
+            color: #fda4af;
+            border: 1px solid rgba(251, 113, 133, 0.30);
+            font-weight: 700;
+            font-size: 0.75rem;
+        }
+        .hud-dial-wrap {
+            position: relative;
+            width: 236px;
+            height: 236px;
+            margin: 4px auto 14px;
+        }
+        .hud-dial-wrap svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+        .hud-dial-center {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
             text-align: center;
         }
-        .top-promo-banner a {
-            color: #FFEAA7;
-            text-decoration: underline;
+        .hud-phase-label {
+            font-size: 0.74rem;
             font-weight: 800;
-            margin-left: 8px;
-            display: inline-block;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--cyan);
+            margin-bottom: 2px;
         }
-
-        .navbar { 
-            backdrop-filter: blur(10px); 
-            background: rgba(255, 255, 255, 0.95); 
-            border-bottom: 1px solid rgba(0,0,0,0.05); 
+        .hud-phase-label.rest { color: var(--emerald); }
+        .hud-time {
+            font-size: 2.85rem;
+            font-weight: 800;
+            letter-spacing: -0.04em;
+            line-height: 1.05;
+            color: var(--text);
         }
-        .nav-app-switcher .nav-link {
+        .hud-sub {
+            font-size: 0.78rem;
+            color: var(--text-muted);
+            margin-top: 4px;
+        }
+        .hud-timeline {
+            display: flex;
+            gap: 4px;
+            height: 12px;
+            margin: 12px 0 14px;
+            cursor: pointer;
+        }
+        .hud-seg {
+            border-radius: 999px;
+            background: rgba(148, 163, 184, 0.18);
+            overflow: hidden;
+            position: relative;
+        }
+        .hud-seg-fill {
+            position: absolute;
+            inset: 0 auto 0 0;
+            width: 0%;
+            border-radius: 999px;
+            transition: width 0.12s linear;
+        }
+        .hud-seg.work .hud-seg-fill { background: linear-gradient(90deg, var(--indigo), var(--cyan)); }
+        .hud-seg.rest .hud-seg-fill { background: var(--emerald); }
+        .hud-controls {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            flex-wrap: wrap;
+            padding-top: 10px;
+            border-top: 1px solid var(--border);
+        }
+        .hud-presets { display: flex; gap: 6px; flex-wrap: wrap; }
+        .hud-chip-btn {
+            padding: 6px 10px;
+            border-radius: 999px;
+            border: 1px solid var(--border);
+            background: rgba(15, 23, 42, 0.8);
+            color: var(--text-muted);
+            font-size: 0.76rem;
             font-weight: 700;
-            font-size: 0.95rem;
-            padding: 6px 14px;
-            border-radius: 20px;
-            color: #64748b;
-            transition: all 0.2s ease;
+            cursor: pointer;
+            transition: all 0.15s ease;
         }
-        .nav-app-switcher .nav-link.active {
-            background-color: #eef2ff;
-            color: var(--brand-color);
+        .hud-chip-btn.active, .hud-chip-btn:hover {
+            color: var(--text);
+            border-color: var(--border-bright);
+            background: rgba(34, 211, 238, 0.14);
         }
-        .nav-app-switcher .nav-link:hover:not(.active) {
-            color: var(--brand-color);
-            background-color: #f8fafc;
+        .hud-action-group { display: flex; gap: 6px; }
+        .hud-icon-btn {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            border: 1px solid var(--border);
+            background: rgba(15, 23, 42, 0.9);
+            color: var(--text);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 0.85rem;
+            font-weight: 700;
         }
-
-        .btn-brand { 
-            background-color: var(--brand-color); 
-            color: white; 
-            padding: 12px 30px; 
-            border-radius: 50px; 
-            font-weight: 700; 
-            transition: all 0.3s; 
-            box-shadow: 0 4px 15px rgba(79, 70, 229, 0.3); 
-            border: none;
-        }
-        .btn-brand:hover { 
-            background-color: var(--brand-dark); 
-            transform: translateY(-2px); 
-            color: white; 
+        .hud-icon-btn.play {
+            background: linear-gradient(135deg, var(--cyan), var(--emerald));
+            color: #040812;
+            border-color: transparent;
         }
 
-        /* Hero 섹션 */
-        .hero-section { 
-            padding-top: 160px; 
-            padding-bottom: 80px; 
-            background: radial-gradient(circle at 50% 50%, #eef2ff 0%, #ffffff 70%); 
-            overflow: hidden; 
+        /* Section Common */
+        section.band { padding: 56px 0; }
+        .section-head { max-width: 720px; margin: 0 auto 36px; text-align: center; }
+        .section-eyebrow {
+            display: inline-block;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--cyan);
+            margin-bottom: 10px;
         }
-        .hero-headline { 
-            font-size: 3.3rem; 
-            font-weight: 900; 
-            line-height: 1.25; 
-            letter-spacing: -0.02em; 
-            background: linear-gradient(135deg, #1f2937 0%, #4f46e5 100%); 
-            -webkit-background-clip: text; 
-            -webkit-text-fill-color: transparent; 
+        .section-title {
+            margin: 0 0 12px;
+            font-size: clamp(1.55rem, 2.8vw, 2.25rem);
+            font-weight: 800;
+            letter-spacing: -0.03em;
+            line-height: 1.24;
         }
+        .section-desc { margin: 0; font-size: 0.98rem; color: var(--text-muted); }
 
-        /* 스마트폰 목업 프레임 */
-        .phone-frame { 
-            width: 300px; 
-            height: 600px; 
-            background: #000; 
-            border-radius: 40px; 
-            border: 12px solid #1f2937; 
-            position: relative; 
-            overflow: hidden; 
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4); 
-            margin: 0 auto; 
-            z-index: 10; 
-        }
-        .hero-preview-img { 
-            width: 100%; 
-            height: 100%; 
-            object-fit: cover; 
-            display: block;
-        }
-
-        /* 공식 홍보 영상 섹션 */
-        .promo-film-section {
-            background: linear-gradient(180deg, #060a18 0%, #0b1126 100%);
-            padding: 84px 0;
-            color: #f8fafc;
-        }
-        .promo-film-shell {
-            max-width: 960px;
+        /* Promo Film Card */
+        .video-frame {
+            max-width: 920px;
             margin: 0 auto;
-            border-radius: 24px;
-            padding: 12px;
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(56, 189, 248, 0.28);
-            box-shadow: 0 28px 64px -16px rgba(0, 0, 0, 0.65);
+            background: var(--surface-strong);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-xl);
+            padding: 16px;
+            box-shadow: 0 24px 64px rgba(2, 6, 23, 0.55);
         }
-        .promo-film-frame {
-            border-radius: 16px;
+        .video-ratio {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%;
+            border-radius: 18px;
             overflow: hidden;
-            background: #000;
+            background: #020617;
         }
-
-        /* PC용 스티키 레이아웃 (992px 이상) */
-        @media (min-width: 992px) {
-            .sticky-container { position: relative; padding: 100px 0; }
-            .sticky-visual { position: sticky; top: 160px; height: 650px; display: flex; align-items: center; justify-content: center; }
-            .step-content { min-height: 85vh; display: flex; flex-direction: column; justify-content: center; opacity: 0.25; transition: opacity 0.5s; }
-            .step-content.active { opacity: 1; }
-            
-            .screen-content { 
-                position: absolute; 
-                top: 0; 
-                left: 0; 
-                width: 100%; 
-                height: 100%; 
-                opacity: 0; 
-                transition: opacity 0.5s ease-in-out; 
-                background-color: white; 
-                display: flex; 
-                align-items: center; 
-                justify-content: center; 
-            }
-            .screen-content.active { opacity: 1; z-index: 2; }
-            .screen-content img { width: 100%; height: 100%; object-fit: cover; }
-            
-            .phone-frame-mobile { display: none !important; }
-        }
-
-        /* 모바일 인라인 폰 프레임 스타일 */
-        .phone-frame-mobile {
-            width: 250px;
-            height: 500px;
-            background: #000;
-            border-radius: 36px;
-            border: 10px solid #1f2937;
-            overflow: hidden;
-            box-shadow: 0 16px 35px -8px rgba(0, 0, 0, 0.25);
-            margin: 24px auto 28px auto;
-        }
-        .phone-frame-mobile img {
+        .video-ratio iframe {
+            position: absolute;
+            inset: 0;
             width: 100%;
             height: 100%;
-            object-fit: cover;
-            display: block;
+            border: 0;
         }
+        .video-meta-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            padding: 14px 6px 2px;
+            font-size: 0.86rem;
+            color: var(--text-muted);
+        }
+        .video-meta-bar a { color: var(--cyan); font-weight: 600; }
 
-        .custom-hover:hover { 
-            transform: translateY(-3px); 
-            box-shadow: 0 10px 20px rgba(79, 70, 229, 0.2) !important; 
+        /* Bento Feature Layouts */
+        .bento-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-xl);
+            padding: 32px;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
         }
-        
-        /* 🌐 언어 선택 드롭다운 스타일 (모바일 좌측 잘림 완벽 해결) */
-        .scrollable-dropdown { 
-            max-height: 380px; 
-            overflow-y: auto; 
-            min-width: 220px;
+        .split-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px;
+            align-items: center;
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 18px;
+        }
+        .mini-card {
+            background: rgba(10, 16, 30, 0.72);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 22px;
+        }
+        .icon-sq {
+            width: 44px;
+            height: 44px;
+            border-radius: 13px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            margin-bottom: 14px;
+            background: rgba(34, 211, 238, 0.12);
+            color: var(--cyan);
+            border: 1px solid rgba(34, 211, 238, 0.25);
+        }
+        .icon-sq.emerald { background: rgba(52, 211, 153, 0.12); color: var(--emerald); border-color: rgba(52, 211, 153, 0.28); }
+        .icon-sq.indigo { background: rgba(99, 102, 241, 0.15); color: #a5b4fc; border-color: rgba(99, 102, 241, 0.34); }
+        .icon-sq.coral { background: rgba(251, 113, 133, 0.14); color: #fda4af; border-color: rgba(251, 113, 133, 0.30); }
+        .mini-card h3 { margin: 0 0 8px; font-size: 1.05rem; font-weight: 700; }
+        .mini-card p { margin: 0; font-size: 0.9rem; color: var(--text-muted); }
+
+        .pill-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
+        .pill-list li {
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: rgba(15, 23, 42, 0.9);
+            border: 1px solid var(--border);
+            color: var(--text-secondary);
+        }
+        .check-list { list-style: none; margin: 16px 0 0; padding: 0; }
+        .check-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 10px;
+            font-size: 0.93rem;
+            color: var(--text-secondary);
+        }
+        .check-list i { color: var(--emerald); margin-top: 2px; flex-shrink: 0; }
+
+        /* Visual Mockup Panels (Watch, Fasting/Barcode, Health Connect Hub, Overlay) */
+        .visual-panel {
+            background: linear-gradient(180deg, rgba(12, 19, 36, 0.95), rgba(7, 11, 20, 0.96));
+            border: 1px solid rgba(148, 163, 184, 0.20);
+            border-radius: 22px;
+            padding: 24px;
+        }
+        .watch-bezel {
+            width: 214px;
+            height: 214px;
+            margin: 0 auto 18px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 50% 45%, #16233d, #050811 72%);
+            border: 7px solid #1e293b;
+            box-shadow: 0 18px 46px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(148, 163, 184, 0.25);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+        .watch-ring {
+            position: absolute;
+            inset: 8px;
+            border-radius: 50%;
+            border: 4px solid rgba(34, 211, 238, 0.22);
+            border-top-color: var(--cyan);
+            border-right-color: var(--emerald);
+        }
+        .fasting-dual-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .fast-tile {
+            background: rgba(15, 23, 42, 0.88);
+            border: 1px solid var(--border);
             border-radius: 16px;
-            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+            padding: 16px;
+        }
+        .fast-tile .k { font-size: 0.76rem; color: var(--text-muted); font-weight: 600; }
+        .fast-tile .v { font-size: 1.55rem; font-weight: 800; color: var(--text); margin-top: 4px; }
+        .fast-tile .s { font-size: 0.76rem; color: var(--cyan); margin-top: 2px; font-weight: 600; }
+        .nutri-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 14px 16px;
+            border-radius: 16px;
+            background: rgba(15, 23, 42, 0.88);
+            border: 1px solid var(--border);
+        }
+        .ns-pills { display: flex; gap: 4px; }
+        .ns {
+            width: 24px;
+            height: 24px;
+            border-radius: 7px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75rem;
+            font-weight: 800;
+            opacity: 0.35;
+        }
+        .ns.a { background: #10b981; color: #04120c; opacity: 1; transform: scale(1.08); }
+        .ns.b { background: #84cc16; color: #071204; }
+        .ns.c { background: #facc15; color: #171203; }
+        .ns.d { background: #fb923c; color: #190c04; }
+        .ns.e { background: #f43f5e; color: #fff; }
+
+        /* Health Connect Hub Tree */
+        .hub-top {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+        .hub-node {
+            padding: 10px 16px;
+            border-radius: 14px;
+            font-size: 0.86rem;
+            font-weight: 700;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border: 1px solid var(--border);
+        }
+        .hub-node.cf { background: rgba(99, 102, 241, 0.16); border-color: rgba(99, 102, 241, 0.42); color: #e0e7ff; }
+        .hub-node.hc { background: rgba(52, 211, 153, 0.14); border-color: rgba(52, 211, 153, 0.40); color: #d1fae5; }
+        .hub-arrow { color: var(--cyan); font-size: 1.15rem; }
+        .hub-sources {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+            padding-top: 14px;
+            border-top: 1px dashed rgba(148, 163, 184, 0.25);
+        }
+        .hub-src {
+            padding: 12px 14px;
+            border-radius: 14px;
+            background: rgba(15, 23, 42, 0.82);
+            border: 1px solid var(--border);
+            font-size: 0.82rem;
+        }
+        .hub-src strong { display: block; color: var(--text); font-size: 0.86rem; margin-bottom: 2px; }
+        .hub-src span { color: var(--text-muted); font-size: 0.76rem; }
+
+        /* Creator Overlay Preview */
+        .overlay-stage {
+            position: relative;
+            border-radius: 18px;
+            padding: 20px;
+            min-height: 210px;
+            background:
+                linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(7, 11, 20, 0.96)),
+                repeating-conic-gradient(#1e293b 0% 25%, #0f172a 0% 50%) 50% / 20px 20px;
+            border: 1px solid rgba(34, 211, 238, 0.26);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        .overlay-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .hud-pill-mini {
+            padding: 8px 14px;
+            border-radius: 12px;
+            background: rgba(2, 6, 23, 0.76);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            backdrop-filter: blur(8px);
         }
 
-        /* 📱 모바일 및 태블릿 세로모드 전용 최적화 (991.98px 이하) */
-        @media (max-width: 991.98px) { 
-            .hero-section { padding-top: 140px; padding-bottom: 60px; }
-            .hero-headline { font-size: clamp(2rem, 7.5vw, 2.7rem); } 
-            
-            .desktop-sticky-wrapper { display: none !important; }
-            .sticky-container { padding: 40px 0; }
-            .step-content { 
-                height: auto !important; 
-                padding: 40px 0 !important; 
-                opacity: 1 !important; 
-                border-bottom: 1px dashed #E2E8F0;
-            }
-            .step-content:last-child { border-bottom: none; }
-            .step-title { font-size: 1.8rem !important; }
-            
-            .phone-frame { width: 250px; height: 500px; border-radius: 36px; border-width: 10px; } 
-            .mobile-w-100 { width: 100%; }
+        /* Pricing */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+            align-items: stretch;
+        }
+        .price-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-xl);
+            padding: 28px 24px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .price-card.featured {
+            background: linear-gradient(180deg, rgba(30, 41, 82, 0.92), rgba(15, 23, 42, 0.94));
+            border-color: rgba(34, 211, 238, 0.48);
+            box-shadow: 0 18px 50px rgba(34, 211, 238, 0.14);
+        }
+        .plan-tag {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+            background: rgba(148, 163, 184, 0.16);
+            color: var(--text-secondary);
+        }
+        .price-card.featured .plan-tag {
+            background: rgba(34, 211, 238, 0.18);
+            color: var(--cyan);
+        }
+        .price-val { font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; margin: 6px 0 4px; }
+        .price-sub { font-size: 0.84rem; color: var(--text-muted); margin: 0 0 18px; }
+        .price-note { text-align: center; font-size: 0.82rem; color: var(--text-muted); margin-top: 16px; }
 
-            /* 모바일에서 드롭다운이 화면 왼쪽 바깥으로 나가지 않도록 고정 */
-            .navbar-collapse .dropdown-menu {
-                left: 0 !important;
-                right: auto !important;
-                max-width: calc(100vw - 36px);
-            }
+        /* FAQ */
+        .faq-list { max-width: 860px; margin: 0 auto; display: grid; gap: 12px; }
+        details.faq-item {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 18px 22px;
+        }
+        details.faq-item[open] { border-color: var(--border-bright); }
+        details.faq-item summary {
+            list-style: none;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 0.98rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+        }
+        details.faq-item summary::-webkit-details-marker { display: none; }
+        details.faq-item summary i { color: var(--cyan); transition: transform 0.2s ease; flex-shrink: 0; }
+        details.faq-item[open] summary i { transform: rotate(180deg); }
+        details.faq-item p { margin: 12px 0 0; font-size: 0.92rem; color: var(--text-secondary); }
+
+        /* Sister App Banner */
+        .sister-card {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.14), rgba(15, 23, 42, 0.88));
+            border: 1px solid rgba(99, 102, 241, 0.34);
+            border-radius: var(--radius-xl);
+            padding: 26px 30px;
+        }
+        .sister-left { display: flex; align-items: center; gap: 18px; max-width: 680px; }
+        .sister-left img { width: 58px; height: 58px; border-radius: 16px; flex-shrink: 0; }
+        .sister-left h3 { margin: 0 0 4px; font-size: 1.1rem; font-weight: 800; }
+        .sister-left p { margin: 0; font-size: 0.9rem; color: var(--text-secondary); }
+
+        /* Footer */
+        footer.site-footer {
+            margin-top: 32px;
+            border-top: 1px solid var(--border);
+            padding: 40px 0 54px;
+            color: var(--text-muted);
+            font-size: 0.86rem;
+        }
+        .footer-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 22px;
+        }
+        .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+        .footer-links a:hover { color: var(--cyan); }
+        .disclaimer { font-size: 0.8rem; color: #64748b; margin-top: 14px; line-height: 1.6; }
+
+        @media (max-width: 960px) {
+            .hero-grid, .split-2, .pricing-grid { grid-template-columns: 1fr; }
+            .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .nav-links { display: none; }
+            .mobile-menu-btn { display: inline-flex; }
+        }
+        @media (max-width: 640px) {
+            .hero-section { padding: 38px 0 36px; }
+            section.band { padding: 40px 0; }
+            .bento-card { padding: 22px 18px; }
+            .trust-grid, .grid-3, .grid-2, .fasting-dual-grid, .hub-sources { grid-template-columns: 1fr; }
+            .nav-actions .btn-primary.sm { display: none; }
         }
     </style>
 </head>
 <body>
+    <header class="topbar">
+        <div class="container nav-inner">
+            <a class="brand" href="chronofit-kr.html">
+                <img src="assets/chronofit-icon-512.png" alt="ChronoFit 아이콘">
+                <span>ChronoFit</span>
+                <span class="ver-pill">v2.0.1</span>
+            </a>
 
-    <!-- 고정 상단 통합 헤더 -->
-    <header class="fixed-header-wrapper">
-        <div class="top-promo-banner">
-            <span>✨ <strong>신작 출시:</strong> 우리 아이를 위한 첫 수학 & 시계 공부 앱 <strong>매쓰고치(Mathgotchi)</strong>가 출시되었습니다!</span>
-            <a href="index-kr.html">매쓰고치 바로가기 &rarr;</a>
-        </div>
+            <ul class="nav-links">
+                <li><a href="#promo-film">60초 영상</a></li>
+                <li><a href="#features">타이머 엔진</a></li>
+                <li><a href="#wearables">워치·BLE</a></li>
+                <li><a href="#nutrition">식단·듀얼 단식</a></li>
+                <li><a href="#privacy">프라이버시</a></li>
+                <li><a href="#pricing">Pro</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
 
-        <nav class="navbar navbar-expand-lg">
-            <div class="container">
-                <a class="navbar-brand d-flex align-items-center fw-bold fs-4" href="index-kr.html">
-                    <img src="assets/chronofit-icon-512.png" alt="ChronoFit Logo" width="36" height="36" class="me-2">
-                    ChronoLab
+            <div class="nav-actions">
+                <a class="lang-switch dropdown-item" href="chronofit.html" aria-label="Switch to English">
+                    <i class="bi bi-globe2"></i><span>EN</span>
                 </a>
-                <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="메뉴 열기">
-                    <span class="navbar-toggler-icon"></span>
+                <a class="btn-primary sm" data-cf-cta="navbar" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki">
+                    <i class="bi bi-google-play"></i><span>다운로드</span>
+                </a>
+                <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false">
+                    <i class="bi bi-list" style="font-size:1.3rem;"></i>
                 </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    
-                    <!-- 앱 스위처 탭 메뉴 -->
-                    <ul class="navbar-nav nav-app-switcher me-auto ms-lg-4 mt-3 mt-lg-0">
-                        <li class="nav-item">
-                            <a class="nav-link active" href="chronofit-kr.html">🏋️ 크로노핏</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="index-kr.html">
-                                ⏰ 매쓰고치
-                                <span class="badge bg-danger rounded-pill ms-1" style="font-size: 0.65rem;">NEW</span>
-                            </a>
-                        </li>
-                    </ul>
-
-                    <div class="ms-auto d-flex flex-wrap align-items-center gap-2 mt-3 mt-lg-0">
-                        <!-- 언어 드롭다운: 모바일 start, PC lg-end 적용 -->
-                        <div class="dropdown me-2 position-relative">
-                            <button class="btn btn-light dropdown-toggle btn-sm rounded-pill border px-3" type="button" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi bi-globe2 me-1"></i>한국어</button>
-                            <ul class="dropdown-menu dropdown-menu-start dropdown-menu-lg-end border-0">
-                                <li><a class="dropdown-item active" href="chronofit-kr.html">한국어 (Korean)</a></li>
-                                <li><a class="dropdown-item" href="chronofit.html">English</a></li>
-                            </ul>
-                        </div>
-                        <a href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki" target="_blank" class="btn btn-brand btn-sm">앱 다운로드</a>
-                    </div>
-                </div>
             </div>
-        </nav>
+        </div>
+        <div id="mobile-drawer" class="mobile-drawer">
+            <a href="#promo-film">60초 공식 영상</a>
+            <a href="#features">정밀 인터벌 타이머 엔진</a>
+            <a href="#wearables">Wear OS & BLE 심박계</a>
+            <a href="#nutrition">바코드 식단 & 듀얼 단식</a>
+            <a href="#privacy">Health Connect & 프라이버시</a>
+            <a href="#pricing">ChronoFit Pro 요금제</a>
+            <a href="#faq">자주 묻는 질문</a>
+            <a href="index-kr.html">자매 앱: 매쓰고치 (MathCoco) 2.4</a>
+            <a href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki" data-cf-cta="mobile_drawer" target="_blank" rel="noopener" style="color:var(--cyan); border-bottom:none;">Google Play에서 설치하기</a>
+        </div>
     </header>
 
-    <!-- ChronoFit Hero Section -->
-    <section class="hero-section">
-        <div class="container">
-            <div class="row align-items-center flex-column-reverse flex-lg-row">
-                <div class="col-lg-6 text-center text-lg-start mt-5 mt-lg-0" data-aos="fade-up">
-                    <span class="badge bg-primary bg-opacity-10 text-primary border border-primary border-opacity-20 px-3 py-2 rounded-pill mb-3">ChronoFit 2.0 · 서카디언 피트니스</span>
-                    <h1 class="hero-headline mb-3">시간의 흐름에 따른 신체의 변화,<br><strong>객관적인 데이터</strong>로 기록하세요.</h1>
-                    <p class="lead text-secondary mb-4" style="line-height: 1.8; font-size: 1.05rem;">
-                        스마트 워치 연동 운동부터 바코드 식단 기록까지.<br class="d-none d-md-inline">
-                        파편화된 피트니스 데이터를 하나의 플랫폼으로 통합합니다.<br>
-                        <span class="fw-semibold text-dark">가입 없이 60초 만에 시작 · Wear OS 2.0 &amp; BLE 심박 연동 · 60fps 오운완 HUD 오버레이</span>
+    <main>
+        <!-- HERO -->
+        <section class="hero-section">
+            <div class="container hero-grid">
+                <div>
+                    <div class="eyebrow"><span class="live-dot"></span>CHRONOFIT 2.0.1 LIVE · ANDROID &amp; WEAR OS</div>
+                    <h1 class="hero-title">
+                        정밀 인터벌, 실시간 심박,<br>
+                        <span class="grad-text">바코드 식단과 듀얼 단식을 하나로.</span>
+                    </h1>
+                    <p class="hero-lead">
+                        단조 시계 기반 0ms 무드리프트 타이머와 Wear OS 독립 실행, 표준 BLE 심박계 직결, 초고속 바코드 식단, 기상 후·마지막 식사 후 듀얼 단식까지. 민감한 건강 기록은 서버로 보내지 않는 로컬 우선(Local-First) 피트니스 플랫폼입니다.
                     </p>
-                    <div class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-lg-start">
-                        <a href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki" target="_blank" class="btn btn-brand btn-lg d-flex align-items-center justify-content-center"><i class="bi bi-google-play me-2"></i> Google Play</a>
-                        <a href="#promo-film" class="btn btn-outline-primary btn-lg rounded-pill px-4 text-center"><i class="bi bi-play-circle-fill me-2"></i>2.0 영상 보기</a>
-                        <a href="#features" class="btn btn-outline-dark btn-lg rounded-pill px-4 text-center">기능 알아보기</a>
+                    <div class="hero-cta-row">
+                        <a class="btn-primary" data-cf-cta="hero" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki">
+                            <i class="bi bi-google-play"></i><span>Google Play에서 무료 시작</span>
+                        </a>
+                        <a class="btn-secondary" href="#promo-film">
+                            <i class="bi bi-play-circle"></i><span>60초 공식 영상 보기</span>
+                        </a>
                     </div>
-                </div>
-                <div class="col-lg-6 d-flex justify-content-center" data-aos="zoom-in" data-aos-delay="150">
-                    <div class="phone-frame"><img src="screenshot10.jpg" alt="ChronoFit Main Preview" class="hero-preview-img"></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ChronoFit 2.0 Official Promo Film Section -->
-    <section id="promo-film" class="promo-film-section">
-        <div class="container">
-            <div class="text-center mb-5" data-aos="fade-up">
-                <span class="badge rounded-pill px-3 py-2 mb-3" style="background: rgba(56, 189, 248, 0.14); color: #7dd3fc; border: 1px solid rgba(56, 189, 248, 0.35);">OFFICIAL LAUNCH FILM · 1080p</span>
-                <h2 class="display-6 fw-bold mb-3">ChronoFit 2.0을 60초 만에 만나보세요</h2>
-                <p class="lead mb-0" style="color: #94a3b8; font-size: 1.05rem;">
-                    Wear OS 워치 0ms 동기화 · 3D 스테레오 메트로놈 · 고스트 페이스 · 자유 화면 배치 · 60fps 오운완 영상 오버레이
-                </p>
-            </div>
-            <div class="promo-film-shell" data-aos="zoom-in" data-aos-delay="100">
-                <div class="ratio ratio-16x9 promo-film-frame">
-                    <iframe src="https://www.youtube-nocookie.com/embed/3d8Moa9TjdM?rel=0&modestbranding=1" title="ChronoFit 2.0 공식 홍보 영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Sticky Features Section -->
-    <section id="features" class="sticky-container bg-light">
-        <div class="container">
-            <div class="row">
-                
-                <!-- PC/태블릿 가로 전용: 스티키 비주얼 영역 -->
-                <div class="col-lg-6 order-lg-2 desktop-sticky-wrapper">
-                    <div class="sticky-visual">
-                        <div class="phone-frame bg-white">
-                            <div class="screen-content active" id="screen-1"><img src="screenshot10.jpg" alt="ChronoFit Daily Report Goal"></div>
-                            <div class="screen-content" id="screen-2"><img src="screenshot11.jpg" alt="ChronoFit Energy Balance Tracker"></div>
-                            <div class="screen-content" id="screen-3"><img src="screenshot13.jpg" alt="ChronoFit Barcode Scan"></div>
-                            <div class="screen-content" id="screen-4"><img src="screenshot14.jpg" alt="ChronoFit Food Nutrition Analysis"></div>
-                            <div class="screen-content" id="screen-5"><img src="screenshot15.jpg" alt="ChronoFit Multi Barcode Comparison"></div>
-                            <div class="screen-content" id="screen-6"><img src="screenshot1.jpg" alt="ChronoFit Wear OS Integration"></div>
-                            <div class="screen-content" id="screen-7"><img src="screenshot2.jpg" alt="ChronoFit Hybrid Data Integration"></div>
-                            <div class="screen-content" id="screen-8"><img src="screenshot3.jpg" alt="ChronoFit Social Share Overlay"></div>
-                            <div class="screen-content" id="screen-9"><img src="screenshot4.jpg" alt="ChronoFit Video Overlay Extraction"></div>
-                            <div class="screen-content" id="screen-10"><img src="screenshot5.jpg" alt="ChronoFit Video Guide Integration"></div>
-                            <div class="screen-content" id="screen-11"><img src="screenshot6.jpg" alt="ChronoFit Creator Promotion"></div>
-                            <div class="screen-content" id="screen-12"><img src="screenshot7.jpg" alt="ChronoFit Exercise Database"></div>
-                            <div class="screen-content" id="screen-13"><img src="screenshot8.jpg" alt="ChronoFit Interval Segmentation Chart"></div>
+                    <div class="trust-grid">
+                        <div class="trust-chip">
+                            <i class="bi bi-lightning-charge-fill"></i>
+                            <div><strong>37.8 MB 초경량 설치</strong><span>온디바이스 모델 OTA 동기화</span></div>
+                        </div>
+                        <div class="trust-chip">
+                            <i class="bi bi-smartwatch"></i>
+                            <div><strong>Wear OS + BLE 직결</strong><span>갤럭시 워치·핏3·표준 심박계</span></div>
+                        </div>
+                        <div class="trust-chip">
+                            <i class="bi bi-shield-lock-fill"></i>
+                            <div><strong>Local-First 프라이버시</strong><span>건강·GPS 데이터 서버 미전송</span></div>
+                        </div>
+                        <div class="trust-chip">
+                            <i class="bi bi-award-fill"></i>
+                            <div><strong>Pro 최대 14일 체험</strong><span>연간·월간 구독 및 평생권 지원</span></div>
                         </div>
                     </div>
                 </div>
 
-                <!-- 텍스트 설명 및 모바일 인라인 폰 프레임 영역 -->
-                <div class="col-lg-6 order-lg-1">
-                    
-                    <!-- Step 1 -->
-                    <div class="step-content active" data-index="1" data-aos="fade-up">
-                        <div class="ps-lg-4">
-                            <div class="fs-1 mb-3 text-success"><i class="bi bi-clipboard-check"></i></div>
-                            <h2 class="display-6 fw-bold mb-3 step-title">기상부터 취침까지,<br>완벽한 일일 리포트 & 데이터 통합.</h2>
-                            
-                            <div class="phone-frame-mobile d-lg-none">
-                                <img src="screenshot10.jpg" alt="ChronoFit Daily Report Goal">
-                            </div>
+                <!-- LIVE INTERACTIVE 50/50 HUD DEMO -->
+                <div class="hud-shell" aria-label="ChronoFit 50/50 인터벌 HUD 라이브 미리보기">
+                    <div class="hud-top-bar">
+                        <span id="hud-badge" class="hud-badge">세트 1 / 4</span>
+                        <span style="font-weight:700; color:var(--text-secondary);">50/50 라이브 프리뷰</span>
+                        <span id="hud-hr" class="hud-hr-pill tnum">154 BPM · Z3</span>
+                    </div>
+                    <div class="hud-dial-wrap">
+                        <svg viewBox="0 0 240 240" role="img" aria-label="동심원 타이머 HUD">
+                            <circle cx="120" cy="120" r="102" fill="none" stroke="rgba(148,163,184,0.14)" stroke-width="11" />
+                            <circle id="hud-ring-outer" cx="120" cy="120" r="102" fill="none" stroke="#22d3ee" stroke-width="11" stroke-linecap="round" />
+                            <circle cx="120" cy="120" r="84" fill="none" stroke="rgba(148,163,184,0.12)" stroke-width="7" />
+                            <circle id="hud-ring-inner" cx="120" cy="120" r="84" fill="none" stroke="#6366f1" stroke-width="7" stroke-linecap="round" />
+                        </svg>
+                        <div class="hud-dial-center">
+                            <div id="hud-phase" class="hud-phase-label">운동</div>
+                            <div id="hud-time" class="hud-time tnum">00:40</div>
+                            <div id="hud-sub" class="hud-sub tnum">총 03:40 · 0%</div>
+                        </div>
+                    </div>
+                    <div id="hud-timeline" class="hud-timeline" title="구간을 클릭해 바로 탐색할 수 있습니다"></div>
+                    <div class="hud-controls">
+                        <div class="hud-presets">
+                            <button type="button" class="hud-chip-btn active" data-hud-preset="interval">기본 40/20</button>
+                            <button type="button" class="hud-chip-btn" data-hud-preset="tabata">타바타 20/10</button>
+                            <button type="button" class="hud-chip-btn" data-hud-preset="emom">EMOM</button>
+                        </div>
+                        <div class="hud-action-group">
+                            <button id="hud-speed-btn" type="button" class="hud-icon-btn tnum" aria-label="배속 전환">1x</button>
+                            <button id="hud-play-btn" type="button" class="hud-icon-btn play" aria-label="일시정지"><i class="bi bi-pause-fill"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                            <p class="lead text-muted mb-4" style="font-size: 1.05rem;">
-                                크로노핏의 목표는 기상부터 취침까지 영양 및 수분 섭취, 신체 지표(체중, 근육량, 체지방, 혈당 등), 운동 기록을 하나의 체계적인 시스템으로 완벽히 통합하여 최적의 에너지 밸런스를 갖춘 건강한 하루를 만드는 데 있습니다.
-                            </p>
-                            <ul class="list-unstyled text-muted lead feature-list" style="font-size: 1rem;">
-                                <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i><strong>헬스 커넥트 자동 연동:</strong> 타 건강 앱의 수면, 혈압, 체성분 데이터가 손쉽게 동기화되어 기록의 번거로움을 없앱니다.</li>
-                                <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i><strong>정밀한 바코드 식사 기록:</strong> 부정확한 수동 입력 대신, 바코드 스캔 한 번으로 세부 영양 성분과 원재료까지 가장 정확하게 기록합니다.</li>
-                                <li class="mb-3"><i class="bi bi-check-circle-fill me-2"></i><strong>운동 및 신체 데이터 통합:</strong> 스마트 워치 연동 트레이닝, 심박수, 칼로리, 체성분 및 식단 데이터가 유기적으로 통합되어 일상의 모든 피트니스 흐름을 완성합니다.</li>
+        <!-- PROMO FILM -->
+        <section id="promo-film" class="band step-content" data-index="1">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-eyebrow">Official 1080p Film</span>
+                    <h2 class="section-title step-title">ChronoFit 2.0을 60초 만에 만나보세요</h2>
+                    <p class="section-desc">타이머 설정부터 실시간 심박 콕핏, Wear OS 동기화, 바코드 식단, 데이터 오버레이까지 한눈에 확인할 수 있습니다.</p>
+                </div>
+                <div class="video-frame">
+                    <div class="video-ratio">
+                        <iframe src="https://www.youtube-nocookie.com/embed/3d8Moa9TjdM?rel=0&amp;modestbranding=1" title="ChronoFit 2.0 공식 소개 영상" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+                    </div>
+                    <div class="video-meta-bar">
+                        <span><i class="bi bi-badge-hd me-1"></i>ChronoFit 2.0 공식 필름 (한국어 · 1080p)</span>
+                        <a href="https://youtu.be/3d8Moa9TjdM" target="_blank" rel="noopener">YouTube에서 바로 보기 <i class="bi bi-arrow-up-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TIMER ENGINE -->
+        <section id="features" class="band step-content" data-index="2">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-eyebrow">Timer Engine v2</span>
+                    <h2 class="section-title step-title">계획하는 순간 눈으로 확인하는 정밀 타이머</h2>
+                    <p class="section-desc">일시정지 누적 오차 0ms 단조 시계와 마지막 세트 뒤 불필요한 유령 휴식을 제거한 컴파일 타임라인으로 오직 운동에만 집중하세요.</p>
+                </div>
+                <div class="grid-3">
+                    <div class="mini-card">
+                        <div class="icon-sq"><i class="bi bi-stopwatch"></i></div>
+                        <h3>5가지 전문 운동 모드</h3>
+                        <p>기본 인터벌, 서킷 트레이닝, EMOM, 프리/웨이트, 슈퍼세트 블럭 연결까지 한 화면 1문항 50/50 위저드로 직관적으로 구성합니다.</p>
+                    </div>
+                    <div class="mini-card">
+                        <div class="icon-sq emerald"><i class="bi bi-volume-up"></i></div>
+                        <h3>음성 안내 &amp; 연속 PCM 메트로놈</h3>
+                        <p>음악을 자연스럽게 낮추는 오디오 덕킹 TTS와 끊김 없는 스트림 메트로놈으로 화면을 보지 않아도 정확한 템포를 유지합니다.</p>
+                    </div>
+                    <div class="mini-card">
+                        <div class="icon-sq indigo"><i class="bi bi-geo-alt"></i></div>
+                        <h3>몰입형 라이브 콕핏</h3>
+                        <p>실시간 5-Zone 심박 차트, 이전 인터벌 고스트 오버레이, Google 지도 및 다크 벡터 GPS 레이더 전환, +15초·휴식 스킵을 한 손으로 제어합니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WEAR OS & BLE -->
+        <section id="wearables" class="band step-content" data-index="3">
+            <div class="container">
+                <div class="bento-card split-2">
+                    <div>
+                        <span class="section-eyebrow">Shared-Clock v3 &amp; BLE Direct</span>
+                        <h2 class="section-title step-title" style="text-align:left;">워치는 가볍게, 심박 센서는 폭넓게.</h2>
+                        <p class="section-desc" style="text-align:left;">
+                            모바일과 Wear OS 워치가 압축 타임라인을 공유해 각자의 단조 시계로 독립 실행됩니다. 2.0.1에서는 유휴 화면 자동 소등, GPU 렌더링·센서·미연결 통신 등 7대 워치 배터리 최적화까지 완료했습니다.
+                        </p>
+                        <ul class="check-list">
+                            <li><i class="bi bi-check-circle-fill"></i><span><strong>Wear OS 전용 앱(API 30+):</strong> 갤럭시 워치 시리즈 독립 타이머, 워치 대시보드 듀얼 단식 동시 표시, 제스처 제어</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span><strong>표준 BLE 심박계 직결:</strong> 갤럭시 핏3, 세븐일렉, 가민, 폴라 등 표준 Bluetooth LE 심박 밴드·가슴 스트랩 즉시 연결</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span><strong>7대 워치 배터리 최적화(2.0.1):</strong> 대기 중 불필요한 60fps 렌더·화면 유지·과다 통신을 제거해 배터리 소모 최소화</span></li>
+                        </ul>
+                        <ul class="pill-list">
+                            <li>Galaxy Watch Ultra / 7 / 6 / 5 / 4</li>
+                            <li>Galaxy Fit3</li>
+                            <li>Standard BLE HR Strap &amp; Band</li>
+                            <li>neverForLocation 준수</li>
+                        </ul>
+                    </div>
+
+                    <div class="visual-panel">
+                        <div class="watch-bezel">
+                            <div class="watch-ring"></div>
+                            <span style="font-size:0.68rem; font-weight:800; letter-spacing:0.12em; color:var(--cyan);">WORK · SET 3/6</span>
+                            <span class="tnum" style="font-size:2.2rem; font-weight:800; line-height:1.1; margin:2px 0;">00:28</span>
+                            <span class="tnum" style="font-size:0.8rem; font-weight:700; color:#fda4af;"><i class="bi bi-heart-fill me-1"></i>164 BPM · Z4</span>
+                            <span class="tnum" style="font-size:0.68rem; color:var(--text-muted); margin-top:4px;">공복 14h 20m</span>
+                        </div>
+                        <div class="grid-2" style="gap:10px;">
+                            <div class="fast-tile" style="padding:12px 14px;">
+                                <div class="k">Shared-Clock v3</div>
+                                <div class="v tnum" style="font-size:1.1rem; color:var(--cyan);">0ms 드리프트</div>
+                                <div class="s" style="color:var(--text-muted);">모바일·워치 독립 동기</div>
+                            </div>
+                            <div class="fast-tile" style="padding:12px 14px;">
+                                <div class="k">BLE GATT 직결</div>
+                                <div class="v tnum" style="font-size:1.1rem; color:var(--emerald);">1초 실시간 심박</div>
+                                <div class="s" style="color:var(--text-muted);">외부 심박계 자동 감지</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NUTRITION & DUAL FASTING -->
+        <section id="nutrition" class="band step-content" data-index="4">
+            <div class="container">
+                <div class="bento-card split-2">
+                    <div class="visual-panel">
+                        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:14px;">
+                            <span style="font-size:0.78rem; font-weight:700; color:var(--cyan); letter-spacing:0.08em;">TODAY · DUAL FASTING</span>
+                            <span class="ver-pill">2.0.1 NEW</span>
+                        </div>
+                        <div class="fasting-dual-grid">
+                            <div class="fast-tile">
+                                <div class="k">기상 후 경과</div>
+                                <div class="v tnum">04h 15m</div>
+                                <div class="s">기상 07:30 기준</div>
+                            </div>
+                            <div class="fast-tile">
+                                <div class="k">마지막 식사 후 공복</div>
+                                <div class="v tnum" style="color:var(--emerald);">16h 10m</div>
+                                <div class="s">어제 19:35 종료</div>
+                            </div>
+                        </div>
+                        <div class="nutri-bar">
+                            <div>
+                                <div style="font-size:0.86rem; font-weight:700;">바코드 &amp; 품목보고번호 초고속 조회</div>
+                                <div style="font-size:0.76rem; color:var(--text-muted);">탄단지 매크로 · 알레르기 경고 · 혈중/호흡 케톤 기록</div>
+                            </div>
+                            <div class="ns-pills" aria-label="Nutri-Score A 등급">
+                                <span class="ns a">A</span><span class="ns b">B</span><span class="ns c">C</span><span class="ns d">D</span><span class="ns e">E</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <span class="section-eyebrow">Barcode Diet &amp; Metabolic Tracking</span>
+                        <h2 class="section-title step-title" style="text-align:left;">초고속 바코드 식단과<br>기상·식사 기준 듀얼 단식.</h2>
+                        <p class="section-desc" style="text-align:left;">
+                            바코드와 품목보고번호 스캔 한 번으로 영양성분과 Nutri-Score를 즉시 기록합니다. 투데이·리포트·워치 대시보드 어디서나 기상 후 경과와 마지막 식사 후 공복 시간을 나란히 확인할 수 있습니다.
+                        </p>
+                        <ul class="check-list">
+                            <li><i class="bi bi-check-circle-fill"></i><span><strong>기상 후 + 마지막 식사 후 듀얼 단식:</strong> 수면 종료 시각과 최종 식사 시각 기준을 동시에 추적</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span><strong>초고속 식품 조회 &amp; 미등록 제보:</strong> 바코드·품목보고번호·키워드 3대 검색과 로그인 회원 전용 안전한 식품 제보 큐 지원</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span><strong>온디바이스 모델 OTA 경량화:</strong> 식품 프레임 인식 모델을 필요 시 자동 동기화해 신규 설치 용량 37.8 MB 달성</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span><strong>혈중·호흡 케톤 &amp; 에너지 밸런스:</strong> mmol/L 및 아세톤 ppm 단위 수동 기록과 일일 섭취·소모 균형 리포트</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HEALTH CONNECT & LOCAL-FIRST PRIVACY -->
+        <section id="privacy" class="band step-content" data-index="5">
+            <div class="container">
+                <div class="bento-card split-2">
+                    <div>
+                        <span class="section-eyebrow">Health Connect 1.2 &amp; Local-First</span>
+                        <h2 class="section-title step-title" style="text-align:left;">내 건강 데이터는<br>오직 내 기기에만 머뭅니다.</h2>
+                        <p class="section-desc" style="text-align:left;">
+                            ChronoFit은 삼성 헬스, InBody, OMRON, Google 피트니스 등 다양한 기기의 데이터를 Android Health Connect 1.2로 안전하게 통합하되, 민감한 건강·생체·GPS 기록을 중앙 서버로 전송하지 않습니다.
+                        </p>
+                        <ul class="check-list">
+                            <li><i class="bi bi-check-circle-fill"></i><span><strong>최소 권한 16종 준수:</strong> 백그라운드 읽기 없이 실제 앱 기능에 필요한 승인 항목만 요청</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span><strong>광고·제3자 활용 0%:</strong> Health Connect 및 웨어러블 생체 데이터는 광고 타게팅이나 외부 제공에 절대 미사용</span></li>
+                            <li><i class="bi bi-check-circle-fill"></i><span><strong>투명한 정책 공개:</strong> <a href="privacy-kr.html" style="color:var(--cyan); text-decoration:underline;">개인정보 처리방침</a> 및 <a href="terms-kr.html" style="color:var(--cyan); text-decoration:underline;">서비스 이용약관</a> 2.0.1 기준 최신 반영</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="visual-panel">
+                        <div class="hub-top">
+                            <div class="hub-node cf"><i class="bi bi-lightning-charge-fill"></i>ChronoFit</div>
+                            <i class="bi bi-arrow-left-right hub-arrow"></i>
+                            <div class="hub-node hc"><i class="bi bi-heart-pulse-fill"></i>Health Connect 1.2</div>
+                        </div>
+                        <div class="hub-sources">
+                            <div class="hub-src"><strong>Samsung Health</strong><span>심박 · 수면 · 운동 · 걸음</span></div>
+                            <div class="hub-src"><strong>InBody</strong><span>체중 · 체지방률</span></div>
+                            <div class="hub-src"><strong>OMRON connect</strong><span>혈압 · 심박</span></div>
+                            <div class="hub-src"><strong>Google 피트니스 · 기타</strong><span>운동 · 거리 · 칼로리</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CREATOR OVERLAY -->
+        <section class="band step-content" data-index="6">
+            <div class="container">
+                <div class="bento-card split-2">
+                    <div class="overlay-stage">
+                        <div class="overlay-row">
+                            <div class="hud-pill-mini">
+                                <div style="font-size:0.68rem; color:var(--cyan); font-weight:800; letter-spacing:0.1em;">INTERVAL · SET 5/8</div>
+                                <div class="tnum" style="font-size:1.55rem; font-weight:800;">00:32</div>
+                            </div>
+                            <div class="hud-pill-mini" style="text-align:right;">
+                                <div style="font-size:0.68rem; color:#fda4af; font-weight:800;">HEART RATE · ZONE 4</div>
+                                <div class="tnum" style="font-size:1.55rem; font-weight:800;">168 <span style="font-size:0.8rem; color:var(--text-muted);">BPM</span></div>
+                            </div>
+                        </div>
+                        <div class="overlay-row">
+                            <span style="font-size:0.78rem; color:var(--text-secondary);"><i class="bi bi-film me-1" style="color:var(--cyan);"></i>투명 배경 텔레메트리 HUD 오버레이 (1080p)</span>
+                            <span class="ver-pill">PRO</span>
+                        </div>
+                    </div>
+                    <div>
+                        <span class="section-eyebrow">For Fitness Creators</span>
+                        <h2 class="section-title step-title" style="text-align:left;">실제 운동 데이터를 영상 위에.<br>텔레메트리 오버레이 추출.</h2>
+                        <p class="section-desc" style="text-align:left;">
+                            인터벌 타이머, 실시간 심박, 심박 존, 소모 칼로리를 깔끔한 HUD 오버레이로 내보내 유튜브·릴스·쇼츠 운동 영상에 그대로 얹을 수 있습니다.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING -->
+        <section id="pricing" class="band step-content" data-index="7">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-eyebrow">Simple &amp; Transparent Plans</span>
+                    <h2 class="section-title step-title">무료로 시작하고, 필요할 때 Pro로 확장하세요</h2>
+                    <p class="section-desc">모든 핵심 타이머·워치·BLE 심박·식단·단식 기능은 무료로 제공됩니다. 광고 제거와 Pro 확장 기능은 무료 체험 후 결정하세요.</p>
+                </div>
+                <div class="pricing-grid">
+                    <div class="price-card">
+                        <div>
+                            <span class="plan-tag">FREE</span>
+                            <h3 style="margin:0; font-size:1.15rem;">기본 무료</h3>
+                            <div class="price-val tnum">₩0</div>
+                            <p class="price-sub">무료 광고 지원 · 핵심 기능 전체 포함</p>
+                            <ul class="check-list">
+                                <li><i class="bi bi-check-circle-fill"></i><span>5종 인터벌·서킷·EMOM·슈퍼세트 타이머</span></li>
+                                <li><i class="bi bi-check-circle-fill"></i><span>Wear OS 연동 &amp; BLE 심박계 직결</span></li>
+                                <li><i class="bi bi-check-circle-fill"></i><span>바코드 식단 · 듀얼 단식 · Health Connect 1.2</span></li>
                             </ul>
                         </div>
+                        <a class="btn-secondary" style="margin-top:22px; width:100%;" data-cf-cta="pricing_free" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki">무료로 시작하기</a>
                     </div>
 
-                    <!-- Step 2 -->
-                    <div class="step-content" data-index="2" data-aos="fade-up">
-                        <div class="ps-lg-4">
-                            <div class="fs-1 mb-3 text-warning"><i class="bi bi-battery-charging"></i></div>
-                            <h2 class="display-6 fw-bold mb-3 step-title">시계열 에너지 밸런스와<br>직관적인 영양 애니메이션.</h2>
-                            
-                            <div class="phone-frame-mobile d-lg-none">
-                                <img src="screenshot11.jpg" alt="ChronoFit Energy Balance Tracker">
-                            </div>
-
-                            <p class="lead text-muted" style="font-size: 1.05rem; line-height: 1.8;">
-                                기상 직후부터의 운동, 식사, 수분 섭취 흐름을 시계열 순으로 한눈에 파악하세요.<br>
-                                사용자의 체성분과 기초대사량, 식단 목표를 기준으로 칼로리, 탄수화물, 단백질, 지방, 수분, 나트륨의 잉여 및 부족 상태를 실시간으로 분석합니다.<br>
-                                하루가 끝날 무렵 완벽한 영양 균형을 맞출 수 있도록, 직관적인 애니메이션 지표가 당신의 올바른 섭취를 가이드합니다.
-                            </p>
+                    <div class="price-card featured">
+                        <div>
+                            <span class="plan-tag">BEST VALUE · 14일 무료 체험</span>
+                            <h3 style="margin:0; font-size:1.15rem;">ChronoFit Pro 연간</h3>
+                            <div class="price-val tnum">₩44,900<span style="font-size:0.9rem; font-weight:600; color:var(--text-muted);"> / 년</span></div>
+                            <p class="price-sub">신규 14일 무료 체험 · 월간 ₩6,900 (7일 체험) 선택 가능</p>
+                            <ul class="check-list">
+                                <li><i class="bi bi-check-circle-fill"></i><span>앱 내 모든 광고 완전 제거</span></li>
+                                <li><i class="bi bi-check-circle-fill"></i><span>크리에이터 텔레메트리 오버레이 추출</span></li>
+                                <li><i class="bi bi-check-circle-fill"></i><span>심화 리포트 &amp; 모든 Pro 확장 기능</span></li>
+                                <li><i class="bi bi-check-circle-fill"></i><span>체험 종료 24시간 전까지 언제든 해지 가능</span></li>
+                            </ul>
                         </div>
+                        <a class="btn-primary" style="margin-top:22px; width:100%;" data-cf-cta="pricing_annual" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki">14일 무료 체험 시작</a>
                     </div>
 
-                    <!-- Step 3 -->
-                    <div class="step-content" data-index="3" data-aos="fade-up">
-                        <div class="ps-lg-4">
-                            <div class="fs-1 mb-3 text-success"><i class="bi bi-upc-scan"></i></div>
-                            <h2 class="display-6 fw-bold mb-3 step-title">바코드 스캔 기반의<br>정확한 식품 섭취 기록.</h2>
-                            
-                            <div class="phone-frame-mobile d-lg-none">
-                                <img src="screenshot13.jpg" alt="ChronoFit Barcode Scan">
-                            </div>
-
-                            <p class="lead text-muted" style="font-size: 1.05rem; line-height: 1.8;">
-                                수동 입력이나 카메라 이미지 분석의 부정확함에서 벗어나세요.<br>
-                                제품의 바코드 스캔 한 번으로 원재료와 세부 영양 성분까지 가장 편리하고 정확하게 기록할 수 있습니다.<br>
-                                데이터의 무결성이 곧 건강 관리의 시작입니다.
-                            </p>
+                    <div class="price-card">
+                        <div>
+                            <span class="plan-tag">ONE-TIME · 자동 갱신 없음</span>
+                            <h3 style="margin:0; font-size:1.15rem;">ChronoFit Pro 평생권</h3>
+                            <div class="price-val tnum">₩89,000</div>
+                            <p class="price-sub">단 1회 결제 · Google 계정 영구 귀속</p>
+                            <ul class="check-list">
+                                <li><i class="bi bi-check-circle-fill"></i><span>정기 구독 부담 없는 일회성 인앱 구매</span></li>
+                                <li><i class="bi bi-check-circle-fill"></i><span>Pro 전체 기능 및 광고 제거 평생 이용</span></li>
+                                <li><i class="bi bi-check-circle-fill"></i><span>기기 변경·재설치 시 계정 자동 복원</span></li>
+                            </ul>
                         </div>
+                        <a class="btn-secondary" style="margin-top:22px; width:100%;" data-cf-cta="pricing_lifetime" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki">앱에서 평생권 확인</a>
                     </div>
+                </div>
+                <p class="price-note">표시 가격은 한국 Google Play 기준이며, 실제 결제 금액은 국가·세금·스토어 정책에 따라 달라질 수 있습니다.</p>
+            </div>
+        </section>
 
-                    <!-- Step 4 -->
-                    <div class="step-content" data-index="4" data-aos="fade-up">
-                        <div class="ps-lg-4">
-                            <div class="fs-1 mb-3 text-danger"><i class="bi bi-info-circle"></i></div>
-                            <h2 class="display-6 fw-bold mb-3 step-title">식품 정밀 분석 및<br>맞춤형 영양 시뮬레이션.</h2>
-                            
-                            <div class="phone-frame-mobile d-lg-none">
-                                <img src="screenshot14.jpg" alt="ChronoFit Food Nutrition Analysis">
-                            </div>
-
-                            <p class="lead text-muted" style="font-size: 1.05rem; line-height: 1.8;">
-                                제품의 Nutri-Score와 상세 원재료를 분석하여 식품의 질을 다각도로 평가합니다.<br>
-                                섭취 전, 개인의 맞춤형 식단 목표 대비 각 영양소가 차지할 비중을 시뮬레이션해 보세요.<br>
-                                동일 카테고리 내 제품 간의 체계적인 비교를 통해 최적의 영양 섭취를 가이드합니다.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Step 5 -->
-                    <div class="step-content" data-index="5" data-aos="fade-up">
-                        <div class="ps-lg-4">
-                            <div class="fs-1 mb-3 text-primary"><i class="bi bi-view-list"></i></div>
-                            <h2 class="display-6 fw-bold mb-3 step-title">다중 바코드 스캔 및<br>실시간 제품 비교.</h2>
-                            
-                            <div class="phone-frame-mobile d-lg-none">
-                                <img src="screenshot15.jpg" alt="ChronoFit Multi Barcode Comparison">
-                            </div>
-
-                            <p class="lead text-muted" style="font-size: 1.05rem; line-height: 1.8;">
-                                유사한 제품 사이에서 더 이상 고민하지 마세요.<br>
-                                여러 제품의 바코드를 연속으로 스캔하여 핵심 영양 성분을 한 화면에서 직관적으로 비교합니다.<br>
-                                데이터에 기반한 빠르고 정확한 판단으로, 나에게 가장 부합하는 식품을 즉각적으로 선택할 수 있습니다.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Step 6 -->
-                    <div class="step-content" data-index="6" data-aos="fade-up">
-                        <div class="ps-lg-4">
-                            <div class="fs-1 mb-3 text-danger"><i class="bi bi-smartwatch"></i></div>
-                            <h2 class="display-6 fw-bold mb-3 step-title">전용 Wear OS 앱을 통한<br>실시간 트레이닝 가이드.</h2>
-                            
-                            <div class="phone-frame-mobile d-lg-none">
-                                <img src="screenshot1.jpg" alt="ChronoFit Wear OS Integration">
-                            </div>
-
-                            <p class="lead text-muted" style="font-size: 1.05rem; line-height: 1.8;">
-                                갤럭시 워치 등 Wear OS 기반 스마트 워치에 크로노핏 전용 앱을 설치하여 심박수, 소모 칼로리, 운동 강도를 실시간으로 완벽하게 연동하고 기록합니다.<br>
-                                설정된 HIIT 루틴에 맞춰 워치 화면에서 직관적인 운동 가이드를 제공받을 수 있습니다.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Step 7 -->
-                    <div class="step-content" data-index="7" data-aos="fade-up">
-                        <div class="ps-lg-4">
-                            <div class="fs-1 mb-3 text-primary"><i class="bi bi-activity"></i></div>
-                            <h2 class="display-6 fw-bold mb-3 step-title">스마트 밴드 및<br>비 Wear OS 기기 지원.</h2>
-                            
-                            <div class="phone-frame-mobile d-lg-none">
-                                <img src="screenshot2.jpg" alt="ChronoFit Hybrid Data Integration">
-                            </div>
-
-                            <p class="lead text-muted" style="font-size: 1.05rem; line-height: 1.8;">
-                                갤럭시 핏과 같은 스마트 밴드 및 다양한 피트니스 기기 사용자도 크로노핏의 전문적인 인터벌 트레이닝 기능을 동일하게 이용할 수 있습니다.<br>
-                                앱 내 타이머를 활용해 운동을 수행하고, 기기에 기록된 데이터는 헬스 커넥트를 통해 크로노핏의 시스템으로 통합(Data Fusion)됩니다.<br>
-                                통합된 심박수, 이동거리, 걸음 수 등의 데이터는 사용자의 인터벌 패턴에 맞춰 자동으로 세그먼테이션되어 분석되며, 체계적인 종합 운동 리포트를 제공받을 수 있습니다.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Step 8 -->
-                    <div class="step-content" data-index="8" data-aos="fade-up">
-                        <div class="ps-lg-4">
-                            <div class="fs-1 mb-3 text-warning"><i class="bi bi-share"></i></div>
-                            <h2 class="display-6 fw-bold mb-3 step-title">운동 기록 시각화 및<br>소셜 미디어 공유.</h2>
-                            
-                            <div class="phone-frame-mobile d-lg-none">
-                                <img src="screenshot3.jpg" alt="ChronoFit Social Share Overlay">
-                            </div>
-
-                            <p class="lead text-muted" style="font-size: 1.05rem; line-height: 1.8;">
-                                성공적인 훈련의 결과를 한 장의 이미지로 기록하세요.<br>
-                                운동 시간, 소모 칼로리, 심박수 등의 핵심 피트니스 데이터를 직관적인 오버레이 스티커 형태로 사진에 추가할 수 있습니다.<br>
-                                완성된 운동 기록을 소셜 미디어 플랫폼에 간편하게 공유하여 지속적인 성장을 위한 동기를 부여해 보세요.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Step 9 -->
-                    <div class="step-content" data-index="9" data-aos="fade-up">
-                        <div class="ps-lg-4">
-                            <div class="fs-1 mb-3 text-dark"><i class="bi bi-camera-video"></i></div>
-                            <h2 class="display-6 fw-bold mb-3 step-title">피트니스 크리에이터를 위한<br>데이터 오버레이 추출 (PRO).</h2>
-                            
-                            <div class="phone-frame-mobile d-lg-none">
-                                <img src="screenshot4.jpg" alt="ChronoFit Video Overlay Extraction">
-                            </div>
-
-                            <p class="lead text-muted" style="font-size: 1.05rem; line-height: 1.8;">
-                                운동 영상 편집에 소요되는 복잡한 작업 시간을 혁신적으로 단축합니다.<br>
-                                크로노핏과 함께 운동을 기록하며 촬영에만 집중하세요.<br>
-                                운동 종료 후 타이머, 세션 정보, 실시간 심박수 변화 및 칼로리 소모량 등의 데이터가 시각화된 영상 클립을 간편하게 추출할 수 있습니다.<br>
-                                추출된 오버레이 클립을 편집 중인 영상에 바로 삽입하여 전문가 수준의 피트니스 콘텐츠를 완성해 보세요.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Step 10 -->
-                    <div class="step-content" data-index="10" data-aos="fade-up">
-                        <div class="ps-lg-4">
-                            <div class="fs-1 mb-3 text-danger"><i class="bi bi-play-circle"></i></div>
-                            <h2 class="display-6 fw-bold mb-3 step-title">실시간 영상 연동 및<br>구간 반복 가이드.</h2>
-                            
-                            <div class="phone-frame-mobile d-lg-none">
-                                <img src="screenshot5.jpg" alt="ChronoFit Video Guide Integration">
-                            </div>
-
-                            <p class="lead text-muted" style="font-size: 1.05rem; line-height: 1.8;">
-                                피트니스 영상을 연동하여 화면을 보며 운동을 진행할 수 있습니다.<br>
-                                필요한 특정 구간을 반복 재생하도록 설정하여, 정확한 자세와 페이스를 유지하며 복잡한 동작도 완벽하게 숙지할 수 있습니다.<br>
-                                전문가의 동작을 실시간으로 확인하며 훈련의 효율을 극대화해 보세요.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Step 11 -->
-                    <div class="step-content" data-index="11" data-aos="fade-up">
-                        <div class="ps-lg-4">
-                            <div class="fs-1 mb-3 text-primary"><i class="bi bi-collection-play"></i></div>
-                            <h2 class="display-6 fw-bold mb-3 step-title">사용자 참여형 영상 큐레이션 및<br>크리에이터 프로모션.</h2>
-                            
-                            <div class="phone-frame-mobile d-lg-none">
-                                <img src="screenshot6.jpg" alt="ChronoFit Creator Promotion">
-                            </div>
-
-                            <p class="lead text-muted" style="font-size: 1.05rem; line-height: 1.8;">
-                                앱 내에서 원하는 운동 영상을 간편하게 검색하거나 등록할 수 있습니다.<br>
-                                피트니스 크리에이터라면 본인의 콘텐츠를 등록해 크로노핏 사용자들에게 채널을 알리는 홍보 효과를 누려보세요.<br>
-                                사용자들의 평가를 종합하여 가장 유익한 상위 50개의 검증된 영상만이 노출되므로, 양질의 콘텐츠가 더욱 돋보일 수 있는 기회를 제공합니다.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Step 12 -->
-                    <div class="step-content" data-index="12" data-aos="fade-up">
-                        <div class="ps-lg-4">
-                            <div class="fs-1 mb-3 text-secondary"><i class="bi bi-clipboard-data"></i></div>
-                            <h2 class="display-6 fw-bold mb-3 step-title">운동 데이터베이스와<br>데이터 기반의 정밀 분석.</h2>
-                            
-                            <div class="phone-frame-mobile d-lg-none">
-                                <img src="screenshot7.jpg" alt="ChronoFit Exercise Database">
-                            </div>
-
-                            <p class="lead text-muted" style="font-size: 1.05rem; line-height: 1.8;">
-                                맨몸 운동부터 케틀벨 등 소도구, 헬스장 머신에 이르기까지 필수적인 운동 방법과 타겟 근육 자극 데이터를 체계적으로 구축하고 있습니다.<br>
-                                지속적으로 업데이트되는 피트니스 라이브러리를 기반으로, 나의 운동 기록을 객관적으로 평가하는 정교한 데이터 분석을 경험해 보세요.
-                            </p>
-                        </div>
-                    </div>
-
-                    <!-- Step 13 -->
-                    <div class="step-content" data-index="13" data-aos="fade-up">
-                        <div class="ps-lg-4">
-                            <div class="fs-1 mb-3 text-primary"><i class="bi bi-bar-chart-line"></i></div>
-                            <h2 class="display-6 fw-bold mb-3 step-title">인터벌 세트별 데이터 세그먼테이션 및<br>종합 운동 차트.</h2>
-                            
-                            <div class="phone-frame-mobile d-lg-none">
-                                <img src="screenshot8.jpg" alt="ChronoFit Interval Segmentation Chart">
-                            </div>
-
-                            <p class="lead text-muted" style="font-size: 1.05rem; line-height: 1.8;">
-                                인터벌 트레이닝의 각 세트마다 변화하는 심박수, 이동 거리, 걸음 수 데이터를 정밀하게 세그먼테이션하여 제공합니다.<br>
-                                구간별로 세분화된 종합 운동 차트를 통해 운동 흐름에 따른 신체 능력을 직관적으로 파악하고, 보다 체계적인 훈련 계획을 수립해 보세요.
-                            </p>
-                        </div>
-                    </div>
-
+        <!-- FAQ -->
+        <section id="faq" class="band step-content" data-index="8">
+            <div class="container">
+                <div class="section-head">
+                    <span class="section-eyebrow">FAQ</span>
+                    <h2 class="section-title step-title">자주 묻는 질문</h2>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item" open>
+                        <summary>Wear OS 워치가 없어도 사용할 수 있나요? <i class="bi bi-chevron-down"></i></summary>
+                        <p>네. 스마트폰 단독으로 모든 인터벌 타이머, 바코드 식단, 듀얼 단식, 리포트 기능을 완벽하게 사용할 수 있습니다. 또한 갤럭시 핏3, 세븐일렉, 가민, 폴라 등 표준 Bluetooth LE 심박 밴드나 가슴 스트랩을 바로 연결해 실시간 심박 존을 측정할 수 있습니다.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>건강·식단 데이터는 서버에 저장되나요? 기기를 바꾸면 어떻게 하나요? <i class="bi bi-chevron-down"></i></summary>
+                        <p>ChronoFit은 로컬 우선(Local-First) 원칙으로 민감한 건강·생체·GPS 데이터를 회사 서버에 저장하지 않습니다. 기기 변경이나 재설치에 대비해 앱 설정에서 Android Health Connect 동기화를 켜두시면 운동·식단·수면·체성분 기록을 안전하게 이어갈 수 있습니다.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>2.0.1 업데이트에서 가장 크게 달라진 점은 무엇인가요? <i class="bi bi-chevron-down"></i></summary>
+                        <p>투데이·리포트·워치 대시보드에 기상 후 + 마지막 식사 후 듀얼 단식 기준이 추가되었고, 바코드 조회 응답 속도와 Wear OS 7대 배터리 효율이 크게 개선되었습니다. 또한 온디바이스 인식 모델 OTA 동기화를 적용해 모바일 신규 설치 용량을 37.8 MB(-10.9 MB)까지 경량화했습니다.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>구독 해지나 평생권 구매 복원은 어떻게 하나요? <i class="bi bi-chevron-down"></i></summary>
+                        <p>모든 결제는 Google Play 계정에 귀속됩니다. 기기를 바꾸거나 앱을 재설치해도 같은 Google 계정으로 로그인하면 설정 화면의 구매 복원을 통해 즉시 유지되며, 정기 구독은 Google Play 구독 관리에서 갱신 24시간 전까지 언제든 해지할 수 있습니다.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>연령 제한이나 의료 기기 관련 유의사항이 있나요? <i class="bi bi-chevron-down"></i></summary>
+                        <p>ChronoFit은 만 19세 이상 성인을 대상으로 하며, 제공되는 심박 존·칼로리·기초대사량·단식·케톤 기록 및 수면 지표는 일반 피트니스 참고 정보일 뿐 의학적 진단·치료·처방을 대체하지 않습니다.</p>
+                    </details>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- 패밀리 신작 앱 교차 홍보 카드 (Mathgotchi Spotlight) -->
-    <section class="py-5" style="background: linear-gradient(180deg, #F8FAFC 0%, #EDE9FE 100%);">
-        <div class="container py-4">
-            <div class="row align-items-center bg-white p-4 p-lg-5 rounded-4 shadow-sm border">
-                <div class="col-lg-3 text-center mb-4 mb-lg-0" data-aos="fade-right">
-                    <img src="mathgotchi/icon_1024_white.png" alt="Mathgotchi Icon" class="img-fluid rounded-4 shadow-sm" style="max-width: 130px; border: 1px solid #e2e8f0;">
-                </div>
-                <div class="col-lg-6 text-center text-lg-start mb-4 mb-lg-0" data-aos="fade-up">
-                    <span class="badge text-white px-3 py-2 rounded-pill mb-2" style="background-color: #6C5CE7;">
-                        🐣 크로노랩의 새로운 에듀테크 신작
-                    </span>
-                    <h3 class="fw-bold mb-2 text-dark">매쓰고치 (Mathgotchi)</h3>
-                    <p class="text-muted mb-0" style="line-height: 1.7; font-size: 0.95rem;">
-                        시계가 어렵던 두 아이를 위해 아빠가 직접 정성껏 만든 100% 무광고 안심 배움터. 손으로 돌리는 시계 탐험, 1분 스피드 퀴즈, 그리고 부모님의 실제 목소리 응원으로 깨우는 신비한 동물 친구를 만나보세요!
-                    </p>
-                </div>
-                <div class="col-lg-3 text-center text-lg-end" data-aos="fade-left">
-                    <a href="index-kr.html" class="btn btn-lg rounded-pill px-4 text-white fw-bold shadow-sm" style="background-color: #6C5CE7;">
-                        매쓰고치 둘러보기 &rarr;
-                    </a>
+        <!-- SISTER APP: MATHCOCO 2.4 -->
+        <section class="band" style="padding-top:20px;">
+            <div class="container">
+                <div class="sister-card">
+                    <div class="sister-left">
+                        <img src="mathcoco/icon-192.png" alt="매쓰고치 (MathCoco) 2.4 아이콘">
+                        <div>
+                            <span class="section-eyebrow" style="margin-bottom:4px;">ChronoLab Sister App</span>
+                            <h3>매쓰고치 (MathCoco) 2.4</h3>
+                            <p>보고·듣고·만지며 원리를 깨치는 초등 수학 체험 앱. 수 감각, 프랙탈, 주산암산, 3D 쌓기나무, 4K 천문대 웹 체험을 지금 만나보세요.</p>
+                        </div>
+                    </div>
+                    <a class="btn-secondary" href="index-kr.html">매쓰고치 홈페이지 <i class="bi bi-arrow-right"></i></a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- 커뮤니티 & 문의 섹션 -->
-    <section class="py-5" style="background-color: #f8fafc;">
+    <footer class="site-footer">
         <div class="container">
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="p-4 p-md-5 rounded-4 text-center border shadow-sm bg-white position-relative overflow-hidden">
-                        <i class="bi bi-chat-heart position-absolute text-primary opacity-10" style="font-size: 15rem; right: -50px; bottom: -50px; transform: rotate(-15deg);"></i>
-                        <span class="badge bg-primary mb-3 px-3 py-2 rounded-pill"><i class="bi bi-envelope-heart me-2"></i>개발자 직접 소통</span>
-                        <h2 class="fw-bold mb-3" style="font-size: 1.8rem;">여러분의 소중한 의견을 들려주세요</h2>
-                        <p class="text-muted mb-4 lead" style="font-size: 1rem;">크로노핏은 사용자 여러분의 피드백과 함께 발전합니다.<br>기능 제안이나 문의사항이 있으시면 언제든 편하게 연락해 주세요.</p>
-                        <a href="mailto:chrono.lab.sole@gmail.com" class="btn btn-brand btn-lg rounded-pill px-4 px-md-5 fw-bold shadow-sm custom-hover"><i class="bi bi-envelope-fill me-2"></i> 문의 메일 보내기</a>
-                    </div>
+            <div class="footer-top">
+                <div class="brand">
+                    <img src="assets/chronofit-icon-512.png" alt="ChronoFit">
+                    <span>ChronoLab · ChronoFit</span>
+                </div>
+                <div class="footer-links">
+                    <a href="privacy-kr.html">개인정보 처리방침</a>
+                    <a href="terms-kr.html">서비스 이용약관</a>
+                    <a href="index-kr.html">ChronoLab 홈</a>
+                    <a href="https://www.instagram.com/bjw0829/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="mailto:chrono.lab.sole@gmail.com">chrono.lab.sole@gmail.com</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki" data-cf-cta="footer" target="_blank" rel="noopener" style="color:var(--cyan); font-weight:700;">Google Play</a>
                 </div>
             </div>
+            <div>&copy; 2025-<span id="current-year"></span> ChronoLab. All rights reserved.</div>
+            <p class="disclaimer">ChronoFit은 만 19세 이상 성인용 일반 웰니스·피트니스 기록 앱이며 의료기기가 아닙니다. 모든 심박·영양·단식·회복 지표는 건강 관리 참고용으로만 활용해 주시기 바랍니다.</p>
         </div>
-    </section>
-
-    <!-- 푸터 -->
-    <footer class="bg-white py-5 border-top">
-        <div class="container text-center">
-            <h5 class="fw-bold mb-3">ChronoLab</h5>
-            <div class="d-flex justify-content-center gap-3 mb-4">
-                <a href="https://www.instagram.com/bjw0829/" target="_blank" class="text-secondary fs-4" title="Instagram"><i class="bi bi-instagram"></i></a>
-                <a href="mailto:chrono.lab.sole@gmail.com" class="text-secondary fs-4" title="Email"><i class="bi bi-envelope"></i></a>
-            </div>
-            <p class="text-muted small">
-                © 2025-<span id="current-year"></span> ChronoLab. All rights reserved.<br>
-                <a href="terms-kr.html" class="text-decoration-none text-muted">이용약관</a> | 
-                <a href="privacy-kr.html" class="text-decoration-none text-muted">개인정보처리방침</a>
-            </p>
-            <a href="https://www.chronolaboratory.com/" class="btn btn-outline-secondary btn-sm mt-3">Company Home</a>
-        </div>
-        <script>document.getElementById('current-year').textContent = new Date().getFullYear();</script>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-        AOS.init({ duration: 800, once: true });
-
-        document.addEventListener('DOMContentLoaded', () => {
-            if (window.innerWidth >= 992) {
-                const steps = document.querySelectorAll('.step-content');
-                const screens = document.querySelectorAll('.screen-content');
-
-                const observer = new IntersectionObserver((entries) => {
-                    entries.forEach(entry => {
-                        if (entry.isIntersecting) {
-                            steps.forEach(s => s.classList.remove('active'));
-                            entry.target.classList.add('active');
-
-                            const index = entry.target.getAttribute('data-index');
-                            screens.forEach(s => s.classList.remove('active'));
-                            
-                            const activeScreen = document.getElementById(`screen-${index}`);
-                            if(activeScreen) activeScreen.classList.add('active');
-                        }
+        (function () {
+            // Mobile navigation toggle
+            var menuBtn = document.getElementById('mobile-menu-btn');
+            var drawer = document.getElementById('mobile-drawer');
+            if (menuBtn && drawer) {
+                menuBtn.addEventListener('click', function () {
+                    var open = drawer.classList.toggle('open');
+                    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+                });
+                drawer.querySelectorAll('a').forEach(function (a) {
+                    a.addEventListener('click', function () {
+                        drawer.classList.remove('open');
+                        menuBtn.setAttribute('aria-expanded', 'false');
                     });
-                }, { root: null, rootMargin: '-40% 0px -40% 0px', threshold: 0 });
-
-                steps.forEach(step => observer.observe(step));
+                });
             }
-        });
+
+            // Interactive ChronoFit 50/50 Interval HUD Simulator
+            var isKo = document.documentElement.lang === 'ko';
+            var PRESETS = {
+                interval: { work: 40, rest: 20, sets: 4, labelWork: isKo ? '운동' : 'WORK', labelRest: isKo ? '휴식' : 'REST' },
+                tabata:   { work: 20, rest: 10, sets: 6, labelWork: isKo ? '고강도' : 'SPRINT', labelRest: isKo ? '회복' : 'REST' },
+                emom:     { work: 50, rest: 10, sets: 4, labelWork: 'EMOM', labelRest: isKo ? '전환' : 'TRANSITION' }
+            };
+
+            var state = { preset: 'interval', playing: true, speed: 1, elapsed: 0 };
+            var phaseEl = document.getElementById('hud-phase');
+            var badgeEl = document.getElementById('hud-badge');
+            var timeEl = document.getElementById('hud-time');
+            var subEl = document.getElementById('hud-sub');
+            var hrEl = document.getElementById('hud-hr');
+            var ringOuter = document.getElementById('hud-ring-outer');
+            var ringInner = document.getElementById('hud-ring-inner');
+            var timelineEl = document.getElementById('hud-timeline');
+            var playBtn = document.getElementById('hud-play-btn');
+            var speedBtn = document.getElementById('hud-speed-btn');
+
+            if (!phaseEl || !timelineEl) return;
+
+            var C_OUTER = 2 * Math.PI * 102;
+            var C_INNER = 2 * Math.PI * 84;
+            ringOuter.style.strokeDasharray = C_OUTER.toFixed(2);
+            ringInner.style.strokeDasharray = C_INNER.toFixed(2);
+
+            function buildSegments() {
+                var p = PRESETS[state.preset];
+                var segs = [];
+                var t = 0;
+                for (var s = 1; s <= p.sets; s++) {
+                    segs.push({ type: 'work', set: s, start: t, dur: p.work });
+                    t += p.work;
+                    if (s < p.sets) {
+                        segs.push({ type: 'rest', set: s, start: t, dur: p.rest });
+                        t += p.rest;
+                    }
+                }
+                return { segs: segs, total: t };
+            }
+
+            var compiled = buildSegments();
+
+            function renderTimelineDom() {
+                timelineEl.innerHTML = '';
+                compiled.segs.forEach(function (seg) {
+                    var div = document.createElement('div');
+                    div.className = 'hud-seg ' + seg.type;
+                    div.style.flexGrow = String(seg.dur);
+                    div.title = (seg.type === 'work' ? PRESETS[state.preset].labelWork : PRESETS[state.preset].labelRest) + ' ' + seg.dur + 's';
+                    div.addEventListener('click', function () {
+                        state.elapsed = seg.start;
+                        renderFrame();
+                    });
+                    var fill = document.createElement('div');
+                    fill.className = 'hud-seg-fill';
+                    div.appendChild(fill);
+                    timelineEl.appendChild(div);
+                });
+            }
+
+            function fmtClock(sec) {
+                var s = Math.max(0, Math.ceil(sec));
+                var m = Math.floor(s / 60);
+                var r = s % 60;
+                return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
+            }
+
+            function renderFrame() {
+                var p = PRESETS[state.preset];
+                var total = compiled.total;
+                var cur = compiled.segs[compiled.segs.length - 1];
+                for (var i = 0; i < compiled.segs.length; i++) {
+                    var seg = compiled.segs[i];
+                    if (state.elapsed >= seg.start && state.elapsed < seg.start + seg.dur) {
+                        cur = seg;
+                        break;
+                    }
+                }
+                var segElapsed = Math.min(cur.dur, Math.max(0, state.elapsed - cur.start));
+                var remaining = Math.max(0, cur.dur - segElapsed);
+                var segProgress = segElapsed / cur.dur;
+                var totalProgress = Math.min(1, state.elapsed / total);
+                var isRest = cur.type === 'rest';
+
+                phaseEl.textContent = isRest ? p.labelRest : p.labelWork;
+                phaseEl.className = 'hud-phase-label' + (isRest ? ' rest' : '');
+                badgeEl.textContent = (isKo ? '세트 ' : 'SET ') + cur.set + ' / ' + p.sets;
+                badgeEl.className = 'hud-badge' + (isRest ? ' rest' : '');
+                timeEl.textContent = fmtClock(remaining);
+                subEl.textContent = (isKo ? '총 ' : 'Total ') + fmtClock(total) + ' · ' + Math.round(totalProgress * 100) + '%';
+
+                ringOuter.style.stroke = isRest ? '#34d399' : '#22d3ee';
+                ringOuter.style.strokeDashoffset = (C_OUTER * (1 - segProgress)).toFixed(2);
+                ringInner.style.strokeDashoffset = (C_INNER * (1 - totalProgress)).toFixed(2);
+
+                var bpm = isRest
+                    ? Math.round(138 - segProgress * 16)
+                    : Math.round(148 + segProgress * 18);
+                var zone = bpm >= 160 ? 'Z4' : (bpm >= 142 ? 'Z3' : 'Z2');
+                hrEl.textContent = bpm + ' BPM · ' + zone;
+
+                var segNodes = timelineEl.children;
+                for (var j = 0; j < compiled.segs.length; j++) {
+                    var s2 = compiled.segs[j];
+                    var pct = 0;
+                    if (state.elapsed >= s2.start + s2.dur) pct = 100;
+                    else if (state.elapsed > s2.start) pct = ((state.elapsed - s2.start) / s2.dur) * 100;
+                    if (segNodes[j] && segNodes[j].firstChild) {
+                        segNodes[j].firstChild.style.width = pct.toFixed(1) + '%';
+                    }
+                }
+            }
+
+            document.querySelectorAll('[data-hud-preset]').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    state.preset = btn.getAttribute('data-hud-preset');
+                    state.elapsed = 0;
+                    compiled = buildSegments();
+                    document.querySelectorAll('[data-hud-preset]').forEach(function (b) {
+                        b.classList.toggle('active', b === btn);
+                    });
+                    renderTimelineDom();
+                    renderFrame();
+                });
+            });
+
+            if (playBtn) {
+                playBtn.addEventListener('click', function () {
+                    state.playing = !state.playing;
+                    playBtn.innerHTML = state.playing ? '<i class="bi bi-pause-fill"></i>' : '<i class="bi bi-play-fill"></i>';
+                    playBtn.setAttribute('aria-label', state.playing ? 'Pause' : 'Play');
+                });
+            }
+            if (speedBtn) {
+                speedBtn.addEventListener('click', function () {
+                    state.speed = state.speed === 1 ? 5 : 1;
+                    speedBtn.textContent = state.speed + 'x';
+                });
+            }
+
+            renderTimelineDom();
+            renderFrame();
+
+            var lastTs = performance.now();
+            function tick(now) {
+                var dt = Math.min(0.25, (now - lastTs) / 1000);
+                lastTs = now;
+                if (state.playing) {
+                    state.elapsed += dt * state.speed;
+                    if (state.elapsed >= compiled.total) state.elapsed = 0;
+                    renderFrame();
+                }
+                requestAnimationFrame(tick);
+            }
+            requestAnimationFrame(tick);
+
+            var yr = document.getElementById('current-year');
+            if (yr) yr.textContent = new Date().getFullYear();
+        })();
     </script>
-    <script defer src="assets/chronofit-funnel.js"></script>
+    <script src="assets/chronofit-funnel.js" defer></script>
 </body>
 </html>

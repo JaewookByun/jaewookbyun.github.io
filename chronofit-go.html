@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, follow">
+    <title>ChronoFit — Opening Google Play...</title>
+    <link rel="icon" href="assets/chronofit-icon-512.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/chronofit-icon-512.png">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.chronolaboratory.com/chronofit-go.html">
+    <meta property="og:title" content="크로노핏 (ChronoFit) 2.0 — 정밀 인터벌 타이머 · Wear OS · 바코드 식단 &amp; 듀얼 단식">
+    <meta property="og:description" content="0ms 무드리프트 인터벌 타이머, Wear OS 독립 워치 앱, BLE 심박계 직결, 바코드 식단, 듀얼 단식 및 로컬 우선 프라이버시.">
+    <meta property="og:image" content="https://i.ytimg.com/vi/3d8Moa9TjdM/maxresdefault.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://i.ytimg.com/vi/3d8Moa9TjdM/maxresdefault.jpg">
+
+    <!-- Google Analytics (GA4: G-DCW9DPCM02) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-DCW9DPCM02');
+
+        (function () {
+            var ua = navigator.userAgent || navigator.vendor || window.opera || '';
+            var isAndroid = /android/i.test(ua);
+            var isIOS = (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) ||
+                        (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+            var params = new URLSearchParams(window.location.search || '');
+            var rawLang = (params.get('lang') || navigator.language || 'en').toLowerCase().replace('_', '-');
+            var isKo = rawLang === 'kr' || rawLang.indexOf('ko') === 0;
+
+            var cfg = isKo ? {
+                htmlLang: 'ko',
+                playHl: 'ko',
+                webUrl: 'https://www.chronolaboratory.com/chronofit-kr.html',
+                title: '크로노핏 (ChronoFit) — 스토어 이동 중...',
+                heading: '크로노핏 (ChronoFit)으로 이동 중입니다...',
+                sub: '잠시만 기다려 주세요.',
+                manualBtn: '페이지가 안 넘어가면 여기를 누르세요'
+            } : {
+                htmlLang: 'en',
+                playHl: 'en',
+                webUrl: 'https://www.chronolaboratory.com/chronofit.html',
+                title: 'ChronoFit — Opening Google Play...',
+                heading: 'Opening ChronoFit...',
+                sub: 'Please wait a moment.',
+                manualBtn: 'Tap here if you are not redirected'
+            };
+
+            document.documentElement.lang = cfg.htmlLang;
+            document.title = cfg.title;
+            window.__cfGoCfg = cfg;
+
+            var utmKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+            var utmObj = {};
+            var utmParts = [];
+            utmKeys.forEach(function (k) {
+                var v = params.get(k);
+                if (v) {
+                    utmObj[k] = v;
+                    utmParts.push(k + '=' + encodeURIComponent(v));
+                }
+            });
+            var listing = (params.get('listing') || '').trim().replace(/[^a-zA-Z0-9_-]/g, '');
+            var referrerPayload = utmParts.length > 0
+                ? utmParts.join('&')
+                : ('utm_source=smart_link&utm_medium=chronofit_go&utm_campaign=chronofit_2_0_' + cfg.htmlLang);
+
+            var playUrl = 'https://play.google.com/store/apps/details?id=com.chronolab.supsiki&hl=' +
+                          encodeURIComponent(cfg.playHl) +
+                          (listing ? ('&listing=' + encodeURIComponent(listing)) : '') +
+                          '&referrer=' + encodeURIComponent(referrerPayload);
+
+            var webUrl = cfg.webUrl + (window.location.search || '');
+            var targetPlatform = isAndroid ? 'android_playstore' : (isIOS ? 'ios_web_landing' : 'desktop_web_landing');
+            var targetUrl = isAndroid ? playUrl : webUrl;
+
+            window.__cfTargetUrl = targetUrl;
+            window.__cfPlayUrl = playUrl;
+
+            var redirected = false;
+            function doRedirect() {
+                if (!redirected) {
+                    redirected = true;
+                    window.location.replace(targetUrl);
+                }
+            }
+
+            setTimeout(doRedirect, 550);
+
+            var rawMedium = utmObj.utm_medium || 'chronofit_go';
+            var normMedium = rawMedium === 'vvc' ? 'paid_video' : rawMedium;
+
+            if (isAndroid) {
+                gtag('event', 'play_store_click', {
+                    app_name: 'chronofit',
+                    app_version_target: '2.0.1',
+                    store_platform: 'google_play',
+                    button_position: 'chronofit_go_smart_redirect',
+                    page_lang: cfg.htmlLang,
+                    client_platform: 'android',
+                    utm_source: utmObj.utm_source || 'smart_link',
+                    utm_medium: normMedium,
+                    utm_campaign: utmObj.utm_campaign || ('chronofit_2_0_' + cfg.htmlLang),
+                    csl_listing: listing || 'default',
+                    link_url: targetUrl,
+                    transport_type: 'beacon'
+                });
+            }
+
+            gtag('event', 'store_redirect', {
+                app_name: 'chronofit',
+                destination_platform: targetPlatform,
+                destination_url: targetUrl,
+                page_lang: cfg.htmlLang,
+                utm_source: utmObj.utm_source || 'smart_link',
+                utm_medium: normMedium,
+                csl_listing: listing || 'default',
+                transport_type: 'beacon',
+                event_callback: doRedirect
+            });
+        })();
+    </script>
+
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: radial-gradient(circle at 20% 15%, rgba(99, 102, 241, 0.22), transparent 45%),
+                        radial-gradient(circle at 80% 25%, rgba(34, 211, 238, 0.16), transparent 45%),
+                        #070b14;
+            color: #f8fafc;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        .app-icon {
+            width: 72px;
+            height: 72px;
+            border-radius: 20px;
+            box-shadow: 0 12px 30px rgba(34, 211, 238, 0.26);
+            margin-bottom: 18px;
+        }
+        .loader {
+            width: 34px;
+            height: 34px;
+            border: 4px solid rgba(148, 163, 184, 0.2);
+            border-top: 4px solid #22d3ee;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+            margin-bottom: 14px;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        .manual-btn {
+            display: inline-block;
+            margin-top: 22px;
+            padding: 12px 24px;
+            background: linear-gradient(135deg, #22d3ee, #34d399);
+            color: #040812;
+            text-decoration: none;
+            border-radius: 999px;
+            font-size: 14px;
+            font-weight: 800;
+            box-shadow: 0 8px 24px rgba(34, 211, 238, 0.28);
+        }
+    </style>
+</head>
+<body>
+    <img src="assets/chronofit-icon-512.png" alt="ChronoFit" class="app-icon">
+    <div class="loader"></div>
+    <div id="go-heading" style="font-weight: 800; font-size: 17px;">크로노핏 (ChronoFit)으로 이동 중입니다...</div>
+    <div id="go-sub" style="font-size: 13px; color: #94a3b8; margin-top: 6px;">잠시만 기다려 주세요.</div>
+    <a id="manual-link" href="https://www.chronolaboratory.com/chronofit-kr.html" class="manual-btn">페이지가 안 넘어가면 여기를 누르세요</a>
+    <script>
+        if (window.__cfGoCfg) {
+            document.getElementById('go-heading').textContent = window.__cfGoCfg.heading;
+            document.getElementById('go-sub').textContent = window.__cfGoCfg.sub;
+            document.getElementById('manual-link').textContent = window.__cfGoCfg.manualBtn;
+        }
+        if (window.__cfTargetUrl) {
+            document.getElementById('manual-link').href = window.__cfTargetUrl;
+        }
+    </script>
+</body>
+</html>
