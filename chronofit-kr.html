@@ -2117,7 +2117,7 @@
         })();
     </script>
     <script type="module">
-        import { mountChronoAthlete3D } from './assets/chronofit-3d-athlete.js';
+        import { mountChronoAthlete3D } from './assets/chronofit-3d-athlete.js?v=20261229c';
         const heroHost = document.getElementById('athlete-3d-stage');
         const muscleHost = document.getElementById('muscle-3d-stage');
         const init = window.__chronoLast3DState || { exercise: 'squat', isRest: false, playing: true, speed: 1, bpm: 158 };
@@ -2130,7 +2130,7 @@
         if (heroHost) {
             const heroCtrl = mountChronoAthlete3D(heroHost, {
                 mode: 'hero',
-                modelUrl: './assets/chronofit-athlete.glb',
+                modelUrl: './assets/chronofit-athlete.glb?v=20261229c',
                 initialExercise: init.exercise,
                 initialRest: init.isRest,
                 initialPlaying: init.playing,
@@ -2152,7 +2152,7 @@
                 mode: 'muscle-widget',
                 autoOrbit: true,
                 initialYaw: 2.38,
-                modelUrl: './assets/chronofit-athlete.glb',
+                modelUrl: './assets/chronofit-athlete.glb?v=20261229c',
                 initialExercise: 'squat',
                 initialRest: init.isRest,
                 initialPlaying: init.playing,
