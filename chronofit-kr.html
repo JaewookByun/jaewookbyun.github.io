@@ -1725,9 +1725,9 @@
             box-shadow: 0 26px 64px rgba(0, 0, 0, 0.72);
             margin-bottom: 16px;
         }
-        .ov-stage[data-alpha="true"] {
-            background: repeating-conic-gradient(#1b2538 0% 25%, #0e1525 0% 50%) 0 0 / 26px 26px;
-        }
+        .ov-stage[data-bg="black"] { background: #000000; }
+        .ov-stage[data-bg="green"] { background: #00d936; }
+        .ov-stage[data-bg="blue"]  { background: #0038ff; }
         .ov-stage video {
             width: 100%;
             height: 100%;
@@ -1735,7 +1735,9 @@
             display: block;
             transition: opacity 0.28s ease;
         }
-        .ov-stage[data-alpha="true"] video { opacity: 0; }
+        .ov-stage[data-bg="black"] video,
+        .ov-stage[data-bg="green"] video,
+        .ov-stage[data-bg="blue"]  video { opacity: 0; }
         .ov-alpha-watermark {
             position: absolute;
             top: 50%;
@@ -1743,26 +1745,32 @@
             transform: translate(-50%, -50%);
             padding: 7px 14px;
             border-radius: 999px;
-            background: rgba(4, 8, 18, 0.72);
-            border: 1px dashed rgba(34, 211, 238, 0.45);
+            background: rgba(4, 8, 18, 0.78);
+            border: 1px dashed rgba(34, 211, 238, 0.50);
             color: var(--cyan);
             font-size: 0.72rem;
             font-weight: 800;
-            letter-spacing: 0.08em;
+            letter-spacing: 0.06em;
             pointer-events: none;
             opacity: 0;
             transition: opacity 0.25s ease;
             z-index: 2;
             white-space: nowrap;
         }
-        .ov-stage[data-alpha="true"] .ov-alpha-watermark { opacity: 1; }
+        .ov-stage[data-bg="black"] .ov-alpha-watermark,
+        .ov-stage[data-bg="green"] .ov-alpha-watermark,
+        .ov-stage[data-bg="blue"]  .ov-alpha-watermark { opacity: 1; }
+        .ov-stage[data-bg="green"] .ov-box,
+        .ov-stage[data-bg="blue"]  .ov-box { background: #0f1420; backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: none; }
+        .ov-stage[data-bg="green"] .ov-action-gauge,
+        .ov-stage[data-bg="blue"]  .ov-action-gauge { background: #0f1420; backdrop-filter: none; box-shadow: none; }
 
-        /* Theme Palette Variables on Live Overlay Layer */
+        /* Real App 5 OverlayTheme Palettes (OverlayTheme.kt) */
         .ov-hud {
-            --ov-a: #22d3ee;
-            --ov-b: #34d399;
-            --ov-glow: rgba(34, 211, 238, 0.36);
-            --ov-card-bg: rgba(5, 10, 22, 0.68);
+            --ov-a: #ffd700;
+            --ov-b: #f8fafc;
+            --ov-glow: rgba(255, 215, 0, 0.36);
+            --ov-card-bg: rgba(5, 10, 22, 0.70);
             --ov-card-bd: rgba(255, 255, 255, 0.16);
             position: absolute;
             inset: 0;
@@ -1771,11 +1779,11 @@
             padding: 18px 20px;
             transition: all 0.25s ease;
         }
-        .ov-hud[data-theme="cyan"]    { --ov-a: #22d3ee; --ov-b: #34d399; --ov-glow: rgba(34, 211, 238, 0.38); }
-        .ov-hud[data-theme="crimson"] { --ov-a: #fb7185; --ov-b: #fb923c; --ov-glow: rgba(251, 113, 133, 0.40); }
-        .ov-hud[data-theme="lime"]    { --ov-a: #a3e635; --ov-b: #22d3ee; --ov-glow: rgba(163, 230, 53, 0.36); }
-        .ov-hud[data-theme="gold"]    { --ov-a: #facc15; --ov-b: #fb923c; --ov-glow: rgba(250, 204, 21, 0.38); }
-        .ov-hud[data-theme="mono"]    { --ov-a: #ffffff; --ov-b: #cbd5e1; --ov-glow: rgba(255, 255, 255, 0.28); }
+        .ov-hud[data-theme="classic"] { --ov-a: #ffd700; --ov-b: #f8fafc; --ov-glow: rgba(255, 215, 0, 0.38); }
+        .ov-hud[data-theme="neon"]    { --ov-a: #00e676; --ov-b: #00bcd4; --ov-glow: rgba(0, 230, 118, 0.38); }
+        .ov-hud[data-theme="warm"]    { --ov-a: #ff4081; --ov-b: #fff59d; --ov-glow: rgba(255, 64, 129, 0.40); }
+        .ov-hud[data-theme="mint"]    { --ov-a: #1de9b6; --ov-b: #38bdf8; --ov-glow: rgba(29, 233, 182, 0.38); }
+        .ov-hud[data-theme="light"]   { --ov-a: #ff6d00; --ov-b: #facc15; --ov-glow: rgba(255, 109, 0, 0.38); }
 
         /* Widget visibility toggles */
         .ov-hud[data-hide-timer="true"] .ov-w-timer { display: none !important; }
@@ -2036,6 +2044,46 @@
             color: var(--text-muted);
         }
         .ov-meta-foot strong { color: var(--text); }
+        .ov-bg-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            display: inline-block;
+            border: 1px solid rgba(255, 255, 255, 0.45);
+            flex-shrink: 0;
+        }
+        .concept-note {
+            margin: 12px 2px 0;
+            font-size: 0.74rem;
+            color: var(--text-muted);
+            line-height: 1.55;
+            display: flex;
+            align-items: flex-start;
+            gap: 6px;
+        }
+        .concept-note i { color: var(--cyan); margin-top: 2px; flex-shrink: 0; }
+        .studio-disclaimer {
+            margin-top: 14px;
+            padding: 12px 15px;
+            border-radius: 14px;
+            background: rgba(15, 23, 42, 0.72);
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            font-size: 0.76rem;
+            line-height: 1.6;
+            color: var(--text-muted);
+        }
+        .studio-disclaimer strong { color: var(--text-secondary); }
+        .footer-disclaimer-box {
+            margin-top: 16px;
+            padding: 14px 18px;
+            border-radius: 16px;
+            background: rgba(15, 23, 42, 0.65);
+            border: 1px solid rgba(148, 163, 184, 0.20);
+            font-size: 0.8rem;
+            line-height: 1.65;
+            color: var(--text-muted);
+        }
+        .footer-disclaimer-box strong { color: var(--text-secondary); }
 
         .pricing-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
         .price-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 28px 24px; display: flex; flex-direction: column; justify-content: space-between; }
@@ -2533,6 +2581,7 @@
                                 <button id="hud-play-btn" type="button" class="hud-icon-btn play"><i class="bi bi-pause-fill"></i><span>일시정지</span></button>
                             </div>
                         </div>
+                        <p class="concept-note"><i class="bi bi-info-circle"></i><span>위 3D 모션 및 멀티 디바이스 화면은 기기별 레이아웃 확장과 웨어러블 연동 흐름을 설명하기 위한 콘셉트 시뮬레이션이며, 실제 앱 화면과 상이할 수 있습니다.</span></p>
                     </div>
                 </div>
 
@@ -2582,18 +2631,18 @@
                 <div class="section-head">
                     <span class="section-eyebrow">Interval Training</span>
                     <h2 class="section-title step-title">다양하고 유연한 인터벌 트레이닝 구성</h2>
-                    <p class="section-desc">5가지 전문 운동 모드와 멀티 위젯 레이아웃으로 원하는 워크아웃을 표현하고 운동에 집중하세요.</p>
+                    <p class="section-desc">4가지 전문 운동 모드와 멀티 위젯 레이아웃으로 원하는 워크아웃을 구성하고 운동에 집중하세요.</p>
                 </div>
                 <div class="grid-3">
                     <div class="mini-card">
                         <div class="icon-sq"><i class="bi bi-stopwatch"></i></div>
-                        <h3>5가지 전문 운동 모드</h3>
-                        <p>기본 인터벌, 서킷 트레이닝, EMOM, 프리/웨이트, 슈퍼세트 블럭 연결까지 실시간 프리뷰로 직관적으로 설계합니다.</p>
+                        <h3>4가지 전문 운동 모드</h3>
+                        <p>기본 인터벌, 서킷 트레이닝(슈퍼세트), EMOM, 프리 운동까지 실시간 프리뷰로 직관적으로 설계합니다.</p>
                     </div>
                     <div class="mini-card">
                         <div class="icon-sq indigo"><i class="bi bi-grid-1x2"></i></div>
                         <h3>기기별 멀티 위젯 레이아웃</h3>
-                        <p>홈짐 TV·태블릿·폴드 펼침의 다중 위젯부터 휴대폰·플립 접음 화면까지 원하는 지표 조합을 자유롭게 배치합니다.</p>
+                        <p>대화면(태블릿·폴드 펼침·TV 미러링)의 다중 위젯부터 휴대폰·플립 접음 화면까지 원하는 지표 조합을 자유롭게 배치합니다.</p>
                     </div>
                     <div class="mini-card">
                         <div class="icon-sq emerald"><i class="bi bi-youtube"></i></div>
@@ -2785,6 +2834,7 @@
                             </div>
                         </div>
                     </div>
+                    <p class="concept-note"><i class="bi bi-info-circle"></i><span>위 영상 및 우측 타임라인 카드는 기상부터 취침까지의 하루 활용 흐름을 보여주기 위한 콘셉트 연출이며, 실제 앱 화면과 상이할 수 있습니다.</span></p>
                 </div>
             </div>
         </section>
@@ -2831,16 +2881,16 @@
             </div>
         </section>
 
-        <!-- CREATOR TELEMETRY OVERLAY STUDIO (6 SPORTS × 4 STYLES × 5 COLOR THEMES) -->
+        <!-- CREATOR TELEMETRY OVERLAY STUDIO (6 SPORTS × REAL APP METRICS & CHROMA/SCREEN MP4 MODES) -->
         <section id="creator-overlay" class="band step-content" data-index="6">
             <div class="container">
                 <div class="section-head">
-                    <span class="section-eyebrow">FOR FITNESS &amp; OUTDOOR CREATORS · 1080P TRANSPARENT OVERLAY</span>
-                    <h2 class="section-title step-title">실제 운동 데이터를 어떤 영상 위에나.<br>라이브 텔레메트리 오버레이 스튜디오.</h2>
-                    <p class="section-desc">짐 스쿼트·복싱·로잉머신의 3자 촬영부터 한강 러닝·스위스 트레킹·프랑스 라이딩의 1인칭 POV까지 — 스타일, 색상, 지표를 원하는 대로 조합해 투명 배경(1080p)으로 내보내세요.</p>
+                    <span class="section-eyebrow">FOR FITNESS &amp; OUTDOOR CREATORS · 30/60FPS MP4 OVERLAY</span>
+                    <h2 class="section-title step-title">실제 운동 데이터를 영상 위 오버레이로.<br>운동 데이터 오버레이 스튜디오.</h2>
+                    <p class="section-desc">운동 후 기록된 타이머·실시간 심박·GPS 이동거리·걸음 수를 블랙(Screen)·그린키·블루키 크로마키 MP4 오버레이로 추출해, 촬영한 운동 영상 위에 손쉽게 합성할 수 있습니다.</p>
                 </div>
 
-                <div class="ov-studio-shell" aria-label="실시간 크리에이터 텔레메트리 오버레이 스튜디오">
+                <div class="ov-studio-shell" aria-label="실시간 크리에이터 운동 데이터 오버레이 콘셉트 스튜디오">
                     <!-- ROW 1: 6 SPORT VIDEO TABS + AUTO CYCLE -->
                     <div class="ov-top-bar">
                         <div id="ov-sport-tabs" class="ov-sport-tabs" role="tablist">
@@ -2858,12 +2908,12 @@
                         </div>
                     </div>
 
-                    <!-- ROW 2: 16:9 REAL VIDEO + LIVE WEB TELEMETRY OVERLAY -->
-                    <div id="ov-stage" class="ov-stage" data-alpha="false">
+                    <!-- ROW 2: 16:9 CONCEPT VIDEO + LIVE REAL-METRIC TELEMETRY OVERLAY -->
+                    <div id="ov-stage" class="ov-stage" data-bg="video">
                         <video id="ov-video" src="assets/chronofit-ov-squat.mp4" autoplay muted loop playsinline preload="metadata"></video>
-                        <div class="ov-alpha-watermark"><i class="bi bi-grid-3x3 ic-gap"></i>TRANSPARENT ALPHA OVERLAY · 1080p 60FPS EXPORT</div>
+                        <div id="ov-bg-watermark" class="ov-alpha-watermark"><i class="bi bi-film ic-gap"></i>BLACK SCREEN MP4 · 스크린(Screen) 블렌딩 합성용</div>
 
-                        <div id="ov-hud" class="ov-hud" data-style="tactical" data-theme="cyan">
+                        <div id="ov-hud" class="ov-hud" data-style="tactical" data-theme="classic">
                             <div class="ov-hud-inner">
                                 <!-- WIDGET 1: TIMER / PHASE RING -->
                                 <div class="ov-box ov-w-timer">
@@ -2877,7 +2927,7 @@
                                         </div>
                                         <div>
                                             <div id="ov-timer-label" class="ov-k"><i class="bi bi-stopwatch"></i><span>INTERVAL · SET 3/4</span></div>
-                                            <div id="ov-timer-val" class="ov-v tnum">00:26</div>
+                                            <div id="ov-timer-val" class="ov-v tnum">00:32</div>
                                             <div id="ov-timer-sub" class="ov-sub">바벨 스쿼트 · WORK</div>
                                         </div>
                                     </div>
@@ -2907,80 +2957,87 @@
                                     </div>
                                 </div>
 
-                                <!-- WIDGET 3: SPORT-SPECIFIC METRIC + DYNAMIC VISUAL (GPS / ELEVATION / SPEED / CADENCE) -->
+                                <!-- WIDGET 3: REAL SUPPORTED METRIC (HR ZONE / GPS TRACK & SPEED / STEPS & SPM) -->
                                 <div class="ov-box ov-w-sport">
                                     <div class="ov-sport-flex">
                                         <div id="ov-sport-viz" class="ov-sport-viz"></div>
                                         <div>
-                                            <div id="ov-sport-label" class="ov-k"><i class="bi bi-bar-chart-fill"></i><span>POWER · TEMPO</span></div>
-                                            <div class="ov-v tnum"><span id="ov-sport-val">92</span><span id="ov-sport-unit" class="ov-unit">% MAX</span></div>
-                                            <div id="ov-sport-sub" class="ov-sub tnum">누적 볼륨 2,160 kg</div>
+                                            <div id="ov-sport-label" class="ov-k"><i class="bi bi-bar-chart-fill"></i><span>HR ZONE · INTENSITY</span></div>
+                                            <div class="ov-v tnum"><span id="ov-sport-val">86</span><span id="ov-sport-unit" class="ov-unit">% HR</span></div>
+                                            <div id="ov-sport-sub" class="ov-sub tnum">평균 154 · 최고 172 BPM</div>
                                         </div>
                                     </div>
                                 </div>
 
-                                <!-- WIDGET 3B (STYLE=ACTION): CIRCULAR SPEED / ELEVATION / CADENCE GAUGE DIAL -->
+                                <!-- WIDGET 3B (STYLE=ACTION): CIRCULAR KINETIC GAUGE (HR% / PACE / SPEED / DISTANCE) -->
                                 <div class="ov-action-gauge">
                                     <svg viewBox="0 0 128 128">
                                         <circle cx="64" cy="64" r="54" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="7" stroke-dasharray="254 340" transform="rotate(135 64 64)" stroke-linecap="round" />
                                         <circle id="ov-gauge-arc" cx="64" cy="64" r="54" fill="none" stroke="var(--ov-a)" stroke-width="7" stroke-dasharray="190 340" transform="rotate(135 64 64)" stroke-linecap="round" />
                                     </svg>
                                     <div class="ov-action-center tnum">
-                                        <div id="ov-gauge-val" class="ag-val">92</div>
-                                        <div id="ov-gauge-unit" class="ag-unit">% MAX</div>
+                                        <div id="ov-gauge-val" class="ag-val">86</div>
+                                        <div id="ov-gauge-unit" class="ag-unit">% HR</div>
                                         <div id="ov-gauge-sub" class="ag-sub">SET 3/4</div>
                                     </div>
                                 </div>
 
-                                <!-- WIDGET 4: KCAL & EXPORT BRAND TAG -->
+                                <!-- WIDGET 4: KCAL & EXPORT TAG -->
                                 <div class="ov-box ov-w-kcal">
                                     <div class="ov-k" style="justify-content:flex-end;"><i class="bi bi-fire"></i><span>ACTIVE BURN</span></div>
                                     <div class="ov-v tnum"><span id="ov-kcal-val">214</span><span class="ov-unit">kcal</span></div>
-                                    <div class="ov-sub">CHRONOFIT · 1080p</div>
+                                    <div class="ov-sub">CHRONOFIT · MP4</div>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    <!-- ROW 3: LIVE STUDIO CONTROL DECK (STYLES · COLORS · WIDGETS & ALPHA) -->
+                    <!-- ROW 3: LIVE STUDIO CONTROL DECK (LAYOUT CONCEPTS · REAL 5 THEMES · REAL WIDGETS & CHROMA/SCREEN MP4 BG) -->
                     <div class="ov-deck">
                         <div class="ov-deck-card">
-                            <div class="ov-deck-label"><span>오버레이 스타일 (4종)</span><i class="bi bi-layers-fill" style="color:var(--cyan);"></i></div>
+                            <div class="ov-deck-label"><span>합성 배치 예시 (4종)</span><i class="bi bi-layers-fill" style="color:var(--cyan);"></i></div>
                             <div id="ov-style-btns" class="ov-pill-row">
-                                <button type="button" class="ov-ctl-btn active" data-ovstyle="tactical"><i class="bi bi-bounding-box"></i>코너 전술 HUD</button>
-                                <button type="button" class="ov-ctl-btn" data-ovstyle="broadcast"><i class="bi bi-layout-text-window-reverse"></i>방송형 하단 바</button>
+                                <button type="button" class="ov-ctl-btn active" data-ovstyle="tactical"><i class="bi bi-bounding-box"></i>코너 배치 HUD</button>
+                                <button type="button" class="ov-ctl-btn" data-ovstyle="broadcast"><i class="bi bi-layout-text-window-reverse"></i>하단 바 배치</button>
                                 <button type="button" class="ov-ctl-btn" data-ovstyle="minimal"><i class="bi bi-type"></i>미니멀 타이포</button>
-                                <button type="button" class="ov-ctl-btn" data-ovstyle="action"><i class="bi bi-speedometer2"></i>액션 계기판</button>
+                                <button type="button" class="ov-ctl-btn" data-ovstyle="action"><i class="bi bi-speedometer2"></i>원형 게이지</button>
                             </div>
                         </div>
 
                         <div class="ov-deck-card">
-                            <div class="ov-deck-label"><span>색상 테마 (5종)</span><i class="bi bi-palette-fill" style="color:var(--cyan);"></i></div>
+                            <div class="ov-deck-label"><span>앱 공식 컬러 테마 (5종)</span><i class="bi bi-palette-fill" style="color:var(--cyan);"></i></div>
                             <div id="ov-theme-btns" class="ov-swatch-row">
-                                <button type="button" class="ov-swatch active" data-ovtheme="cyan" title="시안 · 에메랄드" style="background:linear-gradient(135deg,#22d3ee,#34d399);"></button>
-                                <button type="button" class="ov-swatch" data-ovtheme="crimson" title="크림슨 펄스" style="background:linear-gradient(135deg,#fb7185,#fb923c);"></button>
-                                <button type="button" class="ov-swatch" data-ovtheme="lime" title="일렉트릭 라임" style="background:linear-gradient(135deg,#a3e635,#22d3ee);"></button>
-                                <button type="button" class="ov-swatch" data-ovtheme="gold" title="솔라 골드" style="background:linear-gradient(135deg,#facc15,#fb923c);"></button>
-                                <button type="button" class="ov-swatch" data-ovtheme="mono" title="퓨어 화이트" style="background:linear-gradient(135deg,#ffffff,#94a3b8);"></button>
+                                <button type="button" class="ov-swatch active" data-ovtheme="classic" title="Classic · 클래식 골드" style="background:linear-gradient(135deg,#ffd700,#f8fafc);"></button>
+                                <button type="button" class="ov-swatch" data-ovtheme="neon" title="Neon · 네온 그린" style="background:linear-gradient(135deg,#00e676,#00bcd4);"></button>
+                                <button type="button" class="ov-swatch" data-ovtheme="warm" title="Sunset · 선셋 코랄" style="background:linear-gradient(135deg,#ff4081,#fff59d);"></button>
+                                <button type="button" class="ov-swatch" data-ovtheme="mint" title="Mint · 민트" style="background:linear-gradient(135deg,#1de9b6,#38bdf8);"></button>
+                                <button type="button" class="ov-swatch" data-ovtheme="light" title="Urban · 어반 오렌지" style="background:linear-gradient(135deg,#ff6d00,#facc15);"></button>
                             </div>
                         </div>
 
                         <div class="ov-deck-card">
-                            <div class="ov-deck-label"><span>위젯 조합 &amp; 투명 배경</span><i class="bi bi-sliders" style="color:var(--cyan);"></i></div>
+                            <div class="ov-deck-label"><span>지표 조합 &amp; MP4 출력 배경</span><i class="bi bi-sliders" style="color:var(--cyan);"></i></div>
                             <div id="ov-widget-btns" class="ov-pill-row">
                                 <button type="button" class="ov-ctl-btn active" data-ovtoggle="timer">타이머</button>
                                 <button type="button" class="ov-ctl-btn active" data-ovtoggle="hr">심박수</button>
                                 <button type="button" class="ov-ctl-btn active" data-ovtoggle="graph">심박 그래프</button>
                                 <button type="button" class="ov-ctl-btn active" data-ovtoggle="sport">종목 지표</button>
                                 <button type="button" class="ov-ctl-btn active" data-ovtoggle="kcal">소모 kcal</button>
-                                <button id="ov-alpha-btn" type="button" class="ov-ctl-btn"><i class="bi bi-grid-3x3"></i>투명 배경</button>
+                                <button type="button" class="ov-ctl-btn" data-ovbg="black"><span class="ov-bg-dot" style="background:#000;"></span>블랙</button>
+                                <button type="button" class="ov-ctl-btn" data-ovbg="green"><span class="ov-bg-dot" style="background:#00e640;"></span>그린키</button>
+                                <button type="button" class="ov-ctl-btn" data-ovbg="blue"><span class="ov-bg-dot" style="background:#2563eb;"></span>블루키</button>
                             </div>
                         </div>
                     </div>
 
                     <div class="ov-meta-foot">
-                        <span id="ov-scene-desc"><i class="bi bi-camera-video-fill ic-gap" style="color:var(--cyan);"></i><strong>피트니스짐 3자 촬영</strong> · 인터벌 타이머, 5-Zone 심박 그래프, 소모 칼로리를 영상 위 원하는 위치에 합성합니다.</span>
-                        <span class="ver-pill">PRO · 1080p 투명 PNG/MOV 오버레이 추출</span>
+                        <span id="ov-scene-desc"><i class="bi bi-camera-video-fill ic-gap" style="color:var(--cyan);"></i><strong>피트니스짐 3자 촬영 (스쿼트)</strong> · 인터벌 타이머, 실시간 심박·5-Zone 그래프, 소모 칼로리 오버레이를 합성한 콘셉트 예시입니다.</span>
+                        <span class="ver-pill">무료 월 3회 · PRO 무제한 · 30/60fps MP4</span>
+                    </div>
+
+                    <div class="studio-disclaimer">
+                        <strong><i class="bi bi-info-circle ic-gap" style="color:var(--cyan);"></i>콘셉트 영상 안내 (Disclaimer):</strong>
+                        위 영상과 오버레이 미리보기는 ChronoFit의 7종 MP4 오버레이(올인원 HUD · 타이머 · 심박수 · 심박 그래프 · GPS 이동거리 · 걸음 수 · 운동 요약)를 외부 영상 편집 앱(CapCut, Premiere, VN 등)에서 합성한 활용 예시를 보여주기 위해 제작된 <strong>콘셉트 연출 화면</strong>입니다. 실제 앱 내 화면 구성 및 오버레이 출력 레이아웃은 기기·버전에 따라 상이할 수 있습니다. (영상 오버레이는 블랙 Screen 블렌딩 및 그린·블루 크로마키 MP4로 제공되며, 오운완 사진 스티커는 투명 PNG 저장을 지원합니다.)
                     </div>
                 </div>
             </div>
@@ -3002,9 +3059,10 @@
                             <div class="price-val tnum">₩0</div>
                             <p class="price-sub">무료 광고 지원 · 핵심 기능 전체 포함</p>
                             <ul class="check-list">
-                                <li><i class="bi bi-check-circle-fill"></i><span>5종 인터벌·서킷·EMOM·슈퍼세트 타이머</span></li>
+                                <li><i class="bi bi-check-circle-fill"></i><span>4종 인터벌·서킷·EMOM·프리 운동 타이머</span></li>
                                 <li><i class="bi bi-check-circle-fill"></i><span>Wear OS 연동 &amp; BLE 심박계 직결</span></li>
                                 <li><i class="bi bi-check-circle-fill"></i><span>바코드 식단 · GPS 경로 · Health Connect 1.2</span></li>
+                                <li><i class="bi bi-check-circle-fill"></i><span>오운완 HUD 오버레이 월 3회 무료 출력</span></li>
                             </ul>
                         </div>
                         <a class="btn-secondary" style="margin-top:22px; width:100%;" data-cf-cta="pricing_free" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki">무료로 시작하기</a>
@@ -3017,10 +3075,10 @@
                             <div class="price-val tnum">₩44,900<span style="font-size:0.9rem; font-weight:600; color:var(--text-muted);"> / 년</span></div>
                             <p class="price-sub">신규 14일 무료 체험 · 월간 ₩6,900 (7일 체험) 선택 가능</p>
                             <ul class="check-list">
-                                <li><i class="bi bi-check-circle-fill"></i><span>앱 내 모든 광고 완전 제거</span></li>
-                                <li><i class="bi bi-check-circle-fill"></i><span>크리에이터 텔레메트리 오버레이 추출</span></li>
-                                <li><i class="bi bi-check-circle-fill"></i><span>심화 리포트 &amp; 모든 Pro 확장 기능</span></li>
-                                <li><i class="bi bi-check-circle-fill"></i><span>체험 종료 24시간 전까지 언제든 해지 가능</span></li>
+                                <li><i class="bi bi-check-circle-fill"></i><span>앱 내 모든 광고 100% 제거</span></li>
+                                <li><i class="bi bi-check-circle-fill"></i><span>오운완 HUD 오버레이 영상 무제한 출력</span></li>
+                                <li><i class="bi bi-check-circle-fill"></i><span>커스텀 루틴 무제한 저장 &amp; 커뮤니티 공유</span></li>
+                                <li><i class="bi bi-check-circle-fill"></i><span>Pro 스튜디오 메트로놈 · 무제한 영양표 스캔</span></li>
                             </ul>
                         </div>
                         <a class="btn-primary" style="margin-top:22px; width:100%;" data-cf-cta="pricing_annual" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki">14일 무료 체험 시작</a>
@@ -3058,8 +3116,8 @@
                         <p>네. 스마트폰·폴더블·태블릿 단독으로 모든 인터벌 타이머, GPS 경로 추적, 바코드 식단, 일일 리포트 기능을 완벽하게 사용할 수 있습니다. 갤럭시 핏3, 세븐일렉, 가민, 폴라 등 표준 Bluetooth LE 심박 밴드나 가슴 스트랩도 바로 연결됩니다.</p>
                     </details>
                     <details class="faq-item">
-                        <summary>TV·태블릿·폴드·휴대폰·플립에서는 화면이 어떻게 달라지나요? <i class="bi bi-chevron-down"></i></summary>
-                        <p>ChronoFit은 기기 화면 크기에 맞춰 레이아웃을 자동 최적화합니다. 상단 라이브 프리뷰에서 TV·태블릿·폴드 펼침(스쿼트), 휴대폰·플립 접음(달리기) 탭을 눌러 워치와 연동되는 멀티 위젯 화면을 직접 확인해 보실 수 있습니다.</p>
+                        <summary>태블릿·폴드·휴대폰·플립 등 기기별로 화면이 어떻게 달라지나요? <i class="bi bi-chevron-down"></i></summary>
+                        <p>ChronoFit은 기기 화면 크기에 맞춰 모듈형 위젯 레이아웃을 자동 최적화합니다. 상단 라이브 프리뷰에서 대화면(TV 미러링·태블릿·폴드 펼침)과 휴대폰·플립 접음 화면의 멀티 위젯 구성을 콘셉트 시뮬레이션으로 미리 확인해 보실 수 있습니다.</p>
                     </details>
                     <details class="faq-item">
                         <summary>건강·식단 데이터는 서버에 저장되나요? 기기를 바꾸면 어떻게 하나요? <i class="bi bi-chevron-down"></i></summary>
@@ -3112,6 +3170,10 @@
                 </div>
             </div>
             <div>&copy; 2025-<span id="current-year"></span> ChronoLab. All rights reserved.</div>
+            <div class="footer-disclaimer-box">
+                <strong><i class="bi bi-info-circle ic-gap" style="color:var(--cyan);"></i>화면 및 콘셉트 영상 안내 (Disclaimer)</strong><br>
+                본 홈페이지에 수록된 멀티 디바이스 라이브 프리뷰, 24시간 서카디언 영상, 운동 데이터 오버레이 스튜디오 영상 및 미리보기는 ChronoFit의 주요 기능과 활용 시나리오를 직관적으로 전달하기 위해 제작된 <strong>콘셉트 연출 영상 및 시뮬레이션</strong>입니다. 실제 앱의 UI 디자인, 화면 구성, 지원 지표 및 오버레이 출력 레이아웃은 단말기 환경과 앱 버전에 따라 상이할 수 있습니다.
+            </div>
             <p class="disclaimer">ChronoFit은 만 19세 이상 성인용 일반 웰니스·피트니스 기록 앱이며 의료기기가 아닙니다. 모든 심박·영양·회복 지표는 건강 관리 참고용으로만 활용해 주시기 바랍니다.</p>
         </div>
     </footer>
@@ -3748,7 +3810,7 @@
                         + '</div>'
                         + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px;">'
                         + '  <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:6px 8px;"><div style="font-size:0.59rem;color:#64748b;font-weight:700;">안정시 심박수</div><div class="tnum" style="font-size:0.82rem;font-weight:900;color:#e11d48;">55 bpm</div></div>'
-                        + '  <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:6px 8px;"><div style="font-size:0.59rem;color:#64748b;font-weight:700;">훈련 준비도</div><div class="tnum" style="font-size:0.82rem;font-weight:900;color:#0284c7;">84 / 100</div></div>'
+                        + '  <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:6px 8px;"><div style="font-size:0.59rem;color:#64748b;font-weight:700;">회복 준비도</div><div class="tnum" style="font-size:0.82rem;font-weight:900;color:#0284c7;">84 / 100</div></div>'
                         + '</div>';
                 }
 
@@ -3772,7 +3834,7 @@
                 function buildBarcodeBreakfastHtml() {
                     return ''
                         + '<div style="display:flex;align-items:center;justify-content:space-between;">'
-                        + '  <div><div style="font-size:0.64rem;font-weight:800;color:#059669;">아침 식단 · 바코드 0.3초 인식</div>'
+                        + '  <div><div style="font-size:0.64rem;font-weight:800;color:#059669;">아침 식단 · 초고속 바코드 스캔</div>'
                         + '  <div style="font-size:0.92rem;font-weight:900;color:#0f172a;">레토르트 닭가슴살 현미 도시락</div></div>'
                         + '  <span style="padding:3px 8px;border-radius:7px;background:#10b981;color:#ffffff;font-size:0.65rem;font-weight:900;">Nutri A</span>'
                         + '</div>'
@@ -3937,12 +3999,12 @@
                         video: 'assets/chronofit-day-breakfast.mp4?v=20261229v6',
                         timePill: '08:00 · 아침 레토르트 바코드',
                         sourcePill: '초고속 바코드 V2 · Nutri-Score',
-                        title: '레토르트 간편식 바코드 스캔, 0.3초 만에 아침 기록',
+                        title: '레토르트 간편식 바코드 스캔으로 아침 즉시 기록',
                         desc: '레토르트 파우치 뒷면 바코드를 비추면 Nutri-Score A 등급과 탄·단·지 465 kcal가 계산되어 아침 식단에 즉시 합산됩니다.',
                         floatChip: '아침 +465 kcal · 단백질 38g 추가됨',
                         syncText: '바코드 식단 등록 완료',
                         clockSpan: '08:00 · 아침 식사',
-                        intake: 465, intakeSub: '바코드 0.3초 기록 · Nutri A', intakePct: 36,
+                        intake: 465, intakeSub: '바코드 즉시 기록 · Nutri A', intakePct: 36,
                         water: 0, waterSub: '오전 수분 알림 예정', waterPct: 0,
                         burnVal: '71.4 kg', burnSub: '기초대사 추산 진행 중', burnPct: 86,
                         hi: 'intake',
@@ -4221,16 +4283,14 @@
                 var styleBtns = document.querySelectorAll('#ov-style-btns .ov-ctl-btn');
                 var themeBtns = document.querySelectorAll('#ov-theme-btns .ov-swatch');
                 var toggleBtns = document.querySelectorAll('#ov-widget-btns [data-ovtoggle]');
-                var alphaBtn  = document.getElementById('ov-alpha-btn');
+                var bgBtns    = document.querySelectorAll('#ov-widget-btns [data-ovbg]');
+                var bgMarkEl  = document.getElementById('ov-bg-watermark');
                 var autoBtn   = document.getElementById('ov-auto-btn');
                 var prevBtn   = document.getElementById('ov-prev-btn');
                 var nextBtn   = document.getElementById('ov-next-btn');
 
                 function svgGpsMini() {
                     return '<svg viewBox="0 0 78 46"><path d="M 8 36 C 18 14, 34 32, 48 16 C 58 6, 66 20, 72 10" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="2.5" stroke-linecap="round"/><path d="M 8 36 C 18 14, 34 32, 48 16" fill="none" stroke="var(--ov-a)" stroke-width="2.8" stroke-linecap="round"/><circle cx="48" cy="16" r="3.5" fill="var(--ov-b)" stroke="#fff" stroke-width="1.4"/></svg>';
-                }
-                function svgElevMini() {
-                    return '<svg viewBox="0 0 78 46"><polygon points="4,42 18,34 34,26 52,15 74,7 74,42" fill="var(--ov-a)" opacity="0.22"/><polyline points="4,42 18,34 34,26 52,15 74,7" fill="none" stroke="var(--ov-a)" stroke-width="2.4" stroke-linejoin="round"/><circle cx="52" cy="15" r="3.2" fill="#fff" stroke="var(--ov-a)" stroke-width="1.5"/></svg>';
                 }
                 function svgSpeedMini() {
                     return '<svg viewBox="0 0 78 46"><path d="M 14 38 A 26 26 0 0 1 64 38" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="5" stroke-linecap="round"/><path d="M 14 38 A 26 26 0 0 1 56 18" fill="none" stroke="var(--ov-a)" stroke-width="5" stroke-linecap="round"/><line x1="39" y1="38" x2="54" y2="20" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="39" cy="38" r="3" fill="var(--ov-b)"/></svg>';
@@ -4239,96 +4299,97 @@
                     return '<svg viewBox="0 0 78 46"><rect x="10" y="24" width="8" height="16" rx="2" fill="var(--ov-a)" opacity="0.45"/><rect x="23" y="16" width="8" height="24" rx="2" fill="var(--ov-a)" opacity="0.72"/><rect x="36" y="9" width="8" height="31" rx="2" fill="var(--ov-a)"/><rect x="49" y="14" width="8" height="26" rx="2" fill="var(--ov-b)" opacity="0.86"/><rect x="62" y="19" width="8" height="21" rx="2" fill="var(--ov-b)" opacity="0.6"/></svg>';
                 }
 
+                // 100% REAL SUPPORTED CHRONOFIT METRICS ONLY (Timer, HR/5-Zone/%HR, GPS Distance/Speed/Pace/Track, Steps/SPM, Active Kcal)
                 var SPORTS = [
                     {
                         video: 'assets/chronofit-ov-squat.mp4',
-                        defaultStyle: 'tactical', defaultTheme: 'cyan',
+                        defaultStyle: 'tactical', defaultTheme: 'classic',
                         timerBadge: '3/4', timerLabel: 'INTERVAL · SET 3/4', timerSub: '바벨 스쿼트 · WORK',
                         timerMode: 'down', timerStart: 32, timerTotal: 40,
                         baseHr: 166, hrAmp: 5.5, zone: 'Z4 무산소',
-                        sportLabel: 'INTENSITY · TEMPO', sportUnit: '% MAX',
-                        sportValFn: function (t) { return String(Math.round(88 + Math.sin(t * 1.4) * 5)); },
-                        sportSubFn: function () { return '근력 인터벌 · 40s / 20s'; },
-                        gaugePctFn: function (t) { return 0.78 + Math.sin(t * 1.4) * 0.08; },
-                        gaugeSub: 'SET 3/4',
+                        sportLabel: 'HR ZONE · INTENSITY', sportUnit: '% HR',
+                        sportValFn: function (t) { return String(Math.round(86 + Math.sin(t * 1.4) * 3)); },
+                        sportSubFn: function () { return '평균 154 · 최고 172 BPM'; },
+                        gaugePctFn: function (t) { return 0.84 + Math.sin(t * 1.4) * 0.05; },
+                        gaugeSub: 'Z4 · SET 3/4',
                         kcalStart: 214, kcalRate: 0.24,
                         viz: svgBarsMini,
-                        desc: '<strong>피트니스짐 3자 촬영 (스쿼트)</strong> · 어두운 짐 배경 위에 인터벌 타이머 링, 실시간 심박 그래프, 소모 칼로리를 선명하게 오버레이합니다.'
+                        desc: '<strong>피트니스짐 3자 촬영 (스쿼트)</strong> · 인터벌 타이머, 실시간 심박·5-Zone 그래프, 소모 칼로리 오버레이를 합성한 콘셉트 예시입니다.'
                     },
                     {
                         video: 'assets/chronofit-ov-hanrun.mp4',
-                        defaultStyle: 'action', defaultTheme: 'cyan',
-                        timerBadge: 'RUN', timerLabel: 'HAN RIVER · RUN', timerSub: '서울 한강 트랙 · 10K 페이스',
+                        defaultStyle: 'action', defaultTheme: 'mint',
+                        timerBadge: 'RUN', timerLabel: 'HAN RIVER · RUN', timerSub: '한강 러닝 · GPS 경로',
                         timerMode: 'up', timerStart: 1512, timerTotal: 2700,
-                        baseHr: 164, hrAmp: 3.5, zone: 'Z4 역치',
+                        baseHr: 164, hrAmp: 3.5, zone: 'Z4 무산소',
                         sportLabel: 'PACE · GPS TRACK', sportUnit: '/km',
                         sportValFn: function (t) { var sec = 38 + Math.round(Math.sin(t * 0.7) * 3); return "4'" + String(sec).padStart(2, '0') + '"'; },
-                        sportSubFn: function (t) { return (5.42 + t * 0.0036).toFixed(2) + ' km · GPS LOCK'; },
+                        sportSubFn: function (t) { return (5.42 + t * 0.0036).toFixed(2) + ' km · 13.0 km/h'; },
                         gaugePctFn: function (t) { return 0.74 + Math.sin(t * 0.7) * 0.05; },
                         gaugeSub: '5.42 KM',
                         kcalStart: 382, kcalRate: 0.26,
                         viz: svgGpsMini,
-                        desc: '<strong>서울 한강 러닝 1인칭 POV</strong> · 손목 워치 실측 심박(164 BPM)과 GPS 페이스·이동거리·경로 트랙을 1인칭 러닝 브이로그 위에 그대로 합성합니다.'
+                        desc: '<strong>서울 한강 러닝 1인칭 POV</strong> · 워치 실측 심박, GPS 페이스·이동거리·경로 트랙, 소모 칼로리 오버레이를 합성한 콘셉트 예시입니다.'
                     },
                     {
                         video: 'assets/chronofit-ov-swiss.mp4',
-                        defaultStyle: 'broadcast', defaultTheme: 'gold',
-                        timerBadge: 'ALP', timerLabel: 'SWISS ALPS · CLIMB', timerSub: '고도 상승 · 능선 트레킹',
+                        defaultStyle: 'broadcast', defaultTheme: 'classic',
+                        timerBadge: 'GPS', timerLabel: 'ALPINE · TREKKING', timerSub: '알프스 능선 트레킹 · GPS',
                         timerMode: 'up', timerStart: 4380, timerTotal: 7200,
                         baseHr: 148, hrAmp: 4.0, zone: 'Z3 유산소',
-                        sportLabel: 'ALTITUDE · GRADE', sportUnit: 'm',
-                        sportValFn: function (t) { return Math.round(2418 + t * 0.42).toLocaleString(); },
-                        sportSubFn: function (t) { return '누적 상승 +' + Math.round(684 + t * 0.42) + 'm · 경사 11%'; },
-                        gaugePctFn: function () { return 0.82; },
-                        gaugeSub: '+11% GRADE',
+                        sportLabel: 'GPS · STEPS', sportUnit: 'km',
+                        sportValFn: function (t) { return (6.84 + t * 0.0014).toFixed(2); },
+                        sportSubFn: function (t) { return Math.round(9420 + t * 1.9).toLocaleString() + ' 걸음 · 116 SPM'; },
+                        gaugePctFn: function () { return 0.76; },
+                        gaugeSub: '9,420 걸음',
                         kcalStart: 612, kcalRate: 0.19,
-                        viz: svgElevMini,
-                        desc: '<strong>스위스 알프스 트레킹 1인칭 POV</strong> · 해발 고도, 누적 상승 고도, 경사도, 유산소 심박을 웅장한 설산 뷰를 가리지 않는 방송형 하단 바로 배치합니다.'
+                        viz: svgGpsMini,
+                        desc: '<strong>스위스 알프스 트레킹 1인칭 POV</strong> · GPS 이동거리·경로, 걸음 수·케이던스(SPM), 유산소 심박 오버레이를 합성한 콘셉트 예시입니다.'
                     },
                     {
                         video: 'assets/chronofit-ov-france.mp4',
-                        defaultStyle: 'action', defaultTheme: 'lime',
-                        timerBadge: 'BIKE', timerLabel: 'ALPS COL · CYCLING', timerSub: '프랑스 로드 라이딩',
+                        defaultStyle: 'action', defaultTheme: 'neon',
+                        timerBadge: 'GPS', timerLabel: 'ROAD · CYCLING', timerSub: '로드 사이클링 · GPS',
                         timerMode: 'up', timerStart: 2945, timerTotal: 5400,
-                        baseHr: 159, hrAmp: 4.5, zone: 'Z4 템포',
-                        sportLabel: 'SPEED · CADENCE', sportUnit: 'km/h',
+                        baseHr: 159, hrAmp: 4.5, zone: 'Z4 무산소',
+                        sportLabel: 'GPS SPEED · DIST', sportUnit: 'km/h',
                         sportValFn: function (t) { return (38.4 + Math.sin(t * 0.85) * 1.9).toFixed(1); },
-                        sportSubFn: function (t) { return (28.60 + t * 0.011).toFixed(2) + ' km · 86 RPM'; },
+                        sportSubFn: function (t) { return (28.60 + t * 0.011).toFixed(2) + ' km · GPS 경로'; },
                         gaugePctFn: function (t) { return 0.72 + Math.sin(t * 0.85) * 0.08; },
-                        gaugeSub: '86 RPM',
+                        gaugeSub: '28.60 KM',
                         kcalStart: 745, kcalRate: 0.28,
                         viz: svgSpeedMini,
-                        desc: '<strong>프랑스 로드 자전거 라이딩 1인칭 POV</strong> · 핸들바 POV 영상 위에 실시간 속도 계기판, 케이던스, 주행 거리, 심박 존을 액션캠 스타일로 오버레이합니다.'
+                        desc: '<strong>프랑스 로드 자전거 라이딩 1인칭 POV</strong> · GPS 실시간 속도(km/h) 계기판, 이동거리, 심박 존 오버레이를 합성한 콘셉트 예시입니다.'
                     },
                     {
                         video: 'assets/chronofit-ov-boxing.mp4',
-                        defaultStyle: 'tactical', defaultTheme: 'crimson',
+                        defaultStyle: 'tactical', defaultTheme: 'warm',
                         timerBadge: 'R4', timerLabel: 'BOXING · ROUND 4/6', timerSub: '샌드백 인터벌 · 3분 라운드',
                         timerMode: 'down', timerStart: 28, timerTotal: 180,
                         baseHr: 178, hrAmp: 4.2, zone: 'Z5 최대강도',
-                        sportLabel: 'PEAK ZONE · HIIT', sportUnit: '% HR',
+                        sportLabel: 'MAX HR · ZONE', sportUnit: '% HR',
                         sportValFn: function (t) { return String(Math.round(93 + Math.sin(t * 1.8) * 3)); },
-                        sportSubFn: function () { return '초고강도 무산소 · Z5 유지'; },
+                        sportSubFn: function () { return '평균 165 · 최고 184 BPM'; },
                         gaugePctFn: function (t) { return 0.91 + Math.sin(t * 1.8) * 0.04; },
                         gaugeSub: 'ROUND 4/6',
                         kcalStart: 340, kcalRate: 0.34,
                         viz: svgBarsMini,
-                        desc: '<strong>복싱 샌드백 HIIT 3자 로우앵글</strong> · 크림슨 펄스 테마로 Z5 최대강도 심박 스파이크와 라운드 카운트다운을 임팩트 있게 강조합니다.'
+                        desc: '<strong>복싱 샌드백 HIIT 3자 촬영</strong> · 라운드 인터벌 타이머, Z5 최대강도 심박 그래프, 소모 칼로리 오버레이를 합성한 콘셉트 예시입니다.'
                     },
                     {
                         video: 'assets/chronofit-ov-rowing.mp4',
-                        defaultStyle: 'minimal', defaultTheme: 'mono',
-                        timerBadge: 'ERG', timerLabel: 'ROWING · 2000M SPLIT', timerSub: '로잉머신 인터벌 · 500m 페이스',
-                        timerMode: 'up', timerStart: 412, timerTotal: 600,
+                        defaultStyle: 'minimal', defaultTheme: 'light',
+                        timerBadge: '4/5', timerLabel: 'ROWING · SET 4/5', timerSub: '실내 로잉 인터벌 · WORK',
+                        timerMode: 'down', timerStart: 48, timerTotal: 60,
                         baseHr: 171, hrAmp: 3.8, zone: 'Z4 무산소',
-                        sportLabel: 'SPLIT · STROKE RATE', sportUnit: '/500m',
-                        sportValFn: function (t) { var s = 47 + Math.round(Math.sin(t * 1.1) * 2); return '1:' + String(s).padStart(2, '0'); },
-                        sportSubFn: function (t) { return Math.round(28 + Math.sin(t * 1.1) * 2) + ' SPM · ' + Math.round(1450 + t * 4.6).toLocaleString() + ' m'; },
-                        gaugePctFn: function (t) { return 0.80 + Math.sin(t * 1.1) * 0.06; },
-                        gaugeSub: '29 SPM',
+                        sportLabel: 'HR ZONE · PEAK', sportUnit: '% HR',
+                        sportValFn: function (t) { return String(Math.round(89 + Math.sin(t * 1.1) * 3)); },
+                        sportSubFn: function () { return '평균 161 · 최고 177 BPM'; },
+                        gaugePctFn: function (t) { return 0.87 + Math.sin(t * 1.1) * 0.04; },
+                        gaugeSub: 'SET 4/5',
                         kcalStart: 295, kcalRate: 0.29,
                         viz: svgBarsMini,
-                        desc: '<strong>실내 로잉머신 인터벌 3자 앵글</strong> · 배경 박스를 없앤 미니멀 타이포 오버레이로 500m 스플릿 페이스와 스트로크(SPM), 심박을 감각적으로 녹여냅니다.'
+                        desc: '<strong>실내 로잉머신 인터벌 3자 촬영</strong> · 인터벌 타이머, 실시간 심박·최대심박 대비 강도(% HR), 소모 칼로리 오버레이를 합성한 콘셉트 예시입니다.'
                     }
                 ];
 
@@ -4471,14 +4532,29 @@
                         scheduleOvAuto();
                     });
                 });
-                if (alphaBtn) {
-                    alphaBtn.addEventListener('click', function () {
-                        var on = stageEl.getAttribute('data-alpha') !== 'true';
-                        stageEl.setAttribute('data-alpha', on ? 'true' : 'false');
-                        alphaBtn.classList.toggle('alpha-on', on);
+                var BG_LABELS = {
+                    black: 'BLACK SCREEN MP4 · 스크린(Screen) 블렌딩 합성용',
+                    green: 'CHROMA GREEN MP4 · 1클릭 크로마키 합성용',
+                    blue:  'CHROMA BLUE MP4 · 1클릭 크로마키 합성용'
+                };
+                function setBgMode(mode) {
+                    var target = (mode === 'black' || mode === 'green' || mode === 'blue') ? mode : 'video';
+                    stageEl.setAttribute('data-bg', target);
+                    bgBtns.forEach(function (b) {
+                        b.classList.toggle('alpha-on', b.getAttribute('data-ovbg') === target);
+                    });
+                    if (bgMarkEl && BG_LABELS[target]) {
+                        bgMarkEl.innerHTML = '<i class="bi bi-film ic-gap"></i>' + BG_LABELS[target];
+                    }
+                }
+                bgBtns.forEach(function (b) {
+                    b.addEventListener('click', function () {
+                        var m = b.getAttribute('data-ovbg');
+                        var cur = stageEl.getAttribute('data-bg');
+                        setBgMode(cur === m ? 'video' : m);
                         scheduleOvAuto();
                     });
-                }
+                });
                 if (prevBtn) prevBtn.addEventListener('click', function () { selectSport(ovIdx - 1, true); scheduleOvAuto(); });
                 if (nextBtn) nextBtn.addEventListener('click', function () { selectSport(ovIdx + 1, true); scheduleOvAuto(); });
                 if (autoBtn) {
@@ -4492,7 +4568,7 @@
                     });
                 }
 
-                // Deep-link QA params (?ovsport=0..5&ovstyle=tactical|broadcast|minimal|action&ovtheme=cyan|crimson|lime|gold|mono&ovalpha=1)
+                // Deep-link QA params (?ovsport=0..5&ovstyle=tactical|broadcast|minimal|action&ovtheme=classic|neon|warm|mint|light&ovbg=black|green|blue)
                 var initSport = 0;
                 var overrideStyle = null;
                 var overrideTheme = null;
@@ -4505,10 +4581,8 @@
                     }
                     if (qp.has('ovstyle')) overrideStyle = qp.get('ovstyle');
                     if (qp.has('ovtheme')) overrideTheme = qp.get('ovtheme');
-                    if (qp.get('ovalpha') === '1') {
-                        stageEl.setAttribute('data-alpha', 'true');
-                        if (alphaBtn) alphaBtn.classList.add('alpha-on');
-                    }
+                    if (qp.has('ovbg')) setBgMode(qp.get('ovbg'));
+                    else if (qp.get('ovalpha') === '1') setBgMode('green');
                 } catch (e) {}
 
                 selectSport(initSport, true);
