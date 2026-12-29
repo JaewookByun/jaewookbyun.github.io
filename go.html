@@ -35,67 +35,45 @@
             var rawLang = (params.get('lang') || navigator.language || 'en').toLowerCase().replace('_', '-');
 
             var localeKey = 'en';
-            if (rawLang === 'kr' || rawLang.indexOf('ko') === 0) {
-                localeKey = 'ko';
-            } else if (rawLang === 'jp' || rawLang.indexOf('ja') === 0) {
-                localeKey = 'ja';
-            } else if (rawLang === 'tw' || rawLang === 'hk' || rawLang.indexOf('zh-tw') === 0 || rawLang.indexOf('zh-hk') === 0 || rawLang.indexOf('zh-hant') === 0) {
-                localeKey = 'zh-tw';
-            } else if (rawLang === 'cn' || rawLang.indexOf('zh') === 0) {
-                localeKey = 'zh-cn';
-            }
+            if (rawLang === 'kr' || rawLang.indexOf('ko') === 0) localeKey = 'ko';
+            else if (rawLang === 'jp' || rawLang.indexOf('ja') === 0) localeKey = 'ja';
+            else if (rawLang === 'hk' || rawLang.indexOf('zh-hk') === 0 || rawLang.indexOf('zh-mo') === 0) localeKey = 'zh-hk';
+            else if (rawLang === 'tw' || rawLang.indexOf('zh-tw') === 0 || rawLang.indexOf('zh-hant') === 0) localeKey = 'zh-tw';
+            else if (rawLang === 'cn' || rawLang.indexOf('zh') === 0) localeKey = 'zh-cn';
+            else if (rawLang.indexOf('de') === 0) localeKey = 'de';
+            else if (rawLang === 'es-es') localeKey = 'es-es';
+            else if (rawLang.indexOf('es') === 0) localeKey = 'es';
+            else if (rawLang.indexOf('fr') === 0) localeKey = 'fr';
+            else if (rawLang.indexOf('it') === 0) localeKey = 'it';
+            else if (rawLang.indexOf('nl') === 0) localeKey = 'nl';
+            else if (rawLang === 'pt-pt') localeKey = 'pt-pt';
+            else if (rawLang.indexOf('pt') === 0) localeKey = 'pt';
+            else if (rawLang.indexOf('ru') === 0) localeKey = 'ru';
+            else if (rawLang.indexOf('id') === 0 || rawLang.indexOf('in') === 0) localeKey = 'id';
+            else if (rawLang.indexOf('ms') === 0) localeKey = 'ms';
+            else if (rawLang.indexOf('th') === 0) localeKey = 'th';
+            else if (rawLang.indexOf('vi') === 0) localeKey = 'vi';
 
             var LOCALE_CFG = {
-                'ko': {
-                    htmlLang: 'ko',
-                    appStoreUrl: 'https://apps.apple.com/kr/app/id6806621843',
-                    playHl: 'ko',
-                    webUrl: 'https://www.chronolaboratory.com/index-kr.html',
-                    title: '매쓰고치 (MathCoco) - 스토어 이동 중...',
-                    heading: '매쓰고치 (MathCoco) 스토어로 이동 중입니다...',
-                    sub: '잠시만 기다려 주세요.',
-                    manualBtn: '페이지가 안 넘어가면 여기를 누르세요'
-                },
-                'ja': {
-                    htmlLang: 'ja',
-                    appStoreUrl: 'https://apps.apple.com/jp/app/id6806621843',
-                    playHl: 'ja',
-                    webUrl: 'https://www.chronolaboratory.com/index-jp.html',
-                    title: 'マスココ (MathCoco) - ストアへ移動中...',
-                    heading: 'マスココ (MathCoco) ストアへ移動しています...',
-                    sub: '少々お待ちください。',
-                    manualBtn: '移動しない場合はこちらをタップ'
-                },
-                'zh-tw': {
-                    htmlLang: 'zh-Hant-TW',
-                    appStoreUrl: 'https://apps.apple.com/tw/app/id6806621843',
-                    playHl: 'zh_TW',
-                    webUrl: 'https://www.chronolaboratory.com/index-tw.html',
-                    title: 'MathCoco - 正在前往商店...',
-                    heading: '正在前往 MathCoco 應用程式商店...',
-                    sub: '請稍候片刻。',
-                    manualBtn: '若未自動跳轉，請點此繼續'
-                },
-                'zh-cn': {
-                    htmlLang: 'zh-Hans',
-                    appStoreUrl: 'https://apps.apple.com/app/id6806621843',
-                    playHl: 'zh_CN',
-                    webUrl: 'https://www.chronolaboratory.com/index-cn.html',
-                    title: 'MathCoco - 正在前往应用商店...',
-                    heading: '正在前往 MathCoco 应用商店...',
-                    sub: '请稍候片刻。',
-                    manualBtn: '若未自动跳转，请点此继续'
-                },
-                'en': {
-                    htmlLang: 'en',
-                    appStoreUrl: 'https://apps.apple.com/us/app/id6806621843',
-                    playHl: 'en',
-                    webUrl: 'https://www.chronolaboratory.com/index.html',
-                    title: 'MathCoco - Opening Store...',
-                    heading: 'Opening the MathCoco App Store page...',
-                    sub: 'Please wait a moment.',
-                    manualBtn: 'Tap here if you are not redirected'
-                }
+                'en': { htmlLang: 'en', appStoreUrl: 'https://apps.apple.com/us/app/id6806621843', playHl: 'en', webUrl: 'https://www.chronolaboratory.com/index.html', title: 'MathCoco - Opening Store...', heading: 'Opening the MathCoco App Store page...', sub: 'Please wait a moment.', manualBtn: 'Tap here if you are not redirected' },
+                'ko': { htmlLang: 'ko', appStoreUrl: 'https://apps.apple.com/kr/app/id6806621843', playHl: 'ko', webUrl: 'https://www.chronolaboratory.com/index-kr.html', title: '매쓰고치 (MathCoco) - 스토어 이동 중...', heading: '매쓰고치 (MathCoco) 스토어로 이동 중입니다...', sub: '잠시만 기다려 주세요.', manualBtn: '페이지가 안 넘어가면 여기를 누르세요' },
+                'ja': { htmlLang: 'ja', appStoreUrl: 'https://apps.apple.com/jp/app/id6806621843', playHl: 'ja', webUrl: 'https://www.chronolaboratory.com/index-jp.html', title: 'マスココ (MathCoco) - ストアへ移動中...', heading: 'マスココ (MathCoco) ストアへ移動しています...', sub: '少々お待ちください。', manualBtn: '移動しない場合はこちらをタップ' },
+                'zh-tw': { htmlLang: 'zh-Hant-TW', appStoreUrl: 'https://apps.apple.com/tw/app/id6806621843', playHl: 'zh_TW', webUrl: 'https://www.chronolaboratory.com/index-tw.html', title: 'MathCoco - 正在前往商店...', heading: '正在前往 MathCoco 應用程式商店...', sub: '請稍候片刻。', manualBtn: '若未自動跳轉，請點此繼續' },
+                'zh-hk': { htmlLang: 'zh-Hant-HK', appStoreUrl: 'https://apps.apple.com/hk/app/id6806621843', playHl: 'zh_HK', webUrl: 'https://www.chronolaboratory.com/index-hk.html', title: 'MathCoco - 正在前往商店...', heading: '正在前往 MathCoco 應用程式商店...', sub: '請稍候片刻。', manualBtn: '如未自動跳轉，請按此繼續' },
+                'zh-cn': { htmlLang: 'zh-Hans', appStoreUrl: 'https://apps.apple.com/app/id6806621843', playHl: 'zh_CN', webUrl: 'https://www.chronolaboratory.com/index-cn.html', title: 'MathCoco - 正在前往应用商店...', heading: '正在前往 MathCoco 应用商店...', sub: '请稍候片刻。', manualBtn: '若未自动跳转，请点此继续' },
+                'de': { htmlLang: 'de', appStoreUrl: 'https://apps.apple.com/de/app/id6806621843', playHl: 'de', webUrl: 'https://www.chronolaboratory.com/index-de.html', title: 'MathCoco - Store wird geöffnet...', heading: 'MathCoco Store-Seite wird geöffnet...', sub: 'Bitte einen Moment warten.', manualBtn: 'Hier tippen, falls keine Weiterleitung erfolgt' },
+                'es': { htmlLang: 'es', appStoreUrl: 'https://apps.apple.com/mx/app/id6806621843', playHl: 'es-419', webUrl: 'https://www.chronolaboratory.com/index-es.html', title: 'MathCoco - Abriendo tienda...', heading: 'Abriendo la página de MathCoco...', sub: 'Espera un momento.', manualBtn: 'Toca aquí si no te redirige' },
+                'es-es': { htmlLang: 'es-ES', appStoreUrl: 'https://apps.apple.com/es/app/id6806621843', playHl: 'es', webUrl: 'https://www.chronolaboratory.com/index-es-es.html', title: 'MathCoco - Abriendo tienda...', heading: 'Abriendo la página de MathCoco...', sub: 'Espera un momento.', manualBtn: 'Pulsa aquí si no se redirige' },
+                'fr': { htmlLang: 'fr', appStoreUrl: 'https://apps.apple.com/fr/app/id6806621843', playHl: 'fr', webUrl: 'https://www.chronolaboratory.com/index-fr.html', title: 'MathCoco - Ouverture de la boutique...', heading: 'Ouverture de la page MathCoco...', sub: 'Veuillez patienter.', manualBtn: 'Appuyez ici si la redirection échoue' },
+                'it': { htmlLang: 'it', appStoreUrl: 'https://apps.apple.com/it/app/id6806621843', playHl: 'it', webUrl: 'https://www.chronolaboratory.com/index-it.html', title: 'MathCoco - Apertura store...', heading: 'Apertura della pagina MathCoco...', sub: 'Attendi un momento.', manualBtn: 'Tocca qui se non vieni reindirizzato' },
+                'nl': { htmlLang: 'nl', appStoreUrl: 'https://apps.apple.com/nl/app/id6806621843', playHl: 'nl', webUrl: 'https://www.chronolaboratory.com/index-nl.html', title: 'MathCoco - Store wordt geopend...', heading: 'MathCoco-pagina wordt geopend...', sub: 'Even geduld a.u.b.', manualBtn: 'Tik hier als je niet wordt doorgestuurd' },
+                'pt': { htmlLang: 'pt-BR', appStoreUrl: 'https://apps.apple.com/br/app/id6806621843', playHl: 'pt-BR', webUrl: 'https://www.chronolaboratory.com/index-pt.html', title: 'MathCoco - Abrindo loja...', heading: 'Abrindo a página do MathCoco...', sub: 'Aguarde um momento.', manualBtn: 'Toque aqui se não for redirecionado' },
+                'pt-pt': { htmlLang: 'pt-PT', appStoreUrl: 'https://apps.apple.com/pt/app/id6806621843', playHl: 'pt-PT', webUrl: 'https://www.chronolaboratory.com/index-pt-pt.html', title: 'MathCoco - A abrir loja...', heading: 'A abrir a página do MathCoco...', sub: 'Aguarde um momento.', manualBtn: 'Toque aqui se não for redirecionado' },
+                'ru': { htmlLang: 'ru', appStoreUrl: 'https://apps.apple.com/ru/app/id6806621843', playHl: 'ru', webUrl: 'https://www.chronolaboratory.com/index-ru.html', title: 'MathCoco - Открытие магазина...', heading: 'Открытие страницы MathCoco...', sub: 'Пожалуйста, подождите.', manualBtn: 'Нажмите здесь, если переход не произошёл' },
+                'id': { htmlLang: 'id', appStoreUrl: 'https://apps.apple.com/id/app/id6806621843', playHl: 'id', webUrl: 'https://www.chronolaboratory.com/index-id.html', title: 'MathCoco - Membuka toko...', heading: 'Membuka halaman MathCoco...', sub: 'Mohon tunggu sebentar.', manualBtn: 'Ketuk di sini jika tidak dialihkan' },
+                'ms': { htmlLang: 'ms', appStoreUrl: 'https://apps.apple.com/my/app/id6806621843', playHl: 'ms', webUrl: 'https://www.chronolaboratory.com/index-ms.html', title: 'MathCoco - Membuka gedung...', heading: 'Membuka halaman MathCoco...', sub: 'Sila tunggu sebentar.', manualBtn: 'Ketik di sini jika tidak dialihkan' },
+                'th': { htmlLang: 'th', appStoreUrl: 'https://apps.apple.com/th/app/id6806621843', playHl: 'th', webUrl: 'https://www.chronolaboratory.com/index-th.html', title: 'MathCoco - กำลังเปิดร้านค้า...', heading: 'กำลังเปิดหน้า MathCoco...', sub: 'กรุณารอสักครู่', manualBtn: 'แตะที่นี่หากไม่เปลี่ยนหน้าอัตโนมัติ' },
+                'vi': { htmlLang: 'vi', appStoreUrl: 'https://apps.apple.com/vn/app/id6806621843', playHl: 'vi', webUrl: 'https://www.chronolaboratory.com/index-vi.html', title: 'MathCoco - Đang mở cửa hàng...', heading: 'Đang mở trang MathCoco...', sub: 'Vui lòng đợi giây lát.', manualBtn: 'Chạm vào đây nếu không tự chuyển hướng' }
             };
 
             var cfg = LOCALE_CFG[localeKey] || LOCALE_CFG.en;

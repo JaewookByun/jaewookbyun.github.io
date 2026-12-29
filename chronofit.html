@@ -21,7 +21,21 @@
     <link rel="alternate" hreflang="ko" href="https://www.chronolaboratory.com/chronofit-kr.html" />
     <link rel="alternate" hreflang="ja" href="https://www.chronolaboratory.com/chronofit-jp.html" />
     <link rel="alternate" hreflang="zh-Hant" href="https://www.chronolaboratory.com/chronofit-tw.html" />
+    <link rel="alternate" hreflang="zh-Hant-HK" href="https://www.chronolaboratory.com/chronofit-hk.html" />
     <link rel="alternate" hreflang="zh-Hans" href="https://www.chronolaboratory.com/chronofit-cn.html" />
+    <link rel="alternate" hreflang="de" href="https://www.chronolaboratory.com/chronofit-de.html" />
+    <link rel="alternate" hreflang="es" href="https://www.chronolaboratory.com/chronofit-es.html" />
+    <link rel="alternate" hreflang="es-ES" href="https://www.chronolaboratory.com/chronofit-es-es.html" />
+    <link rel="alternate" hreflang="fr" href="https://www.chronolaboratory.com/chronofit-fr.html" />
+    <link rel="alternate" hreflang="it" href="https://www.chronolaboratory.com/chronofit-it.html" />
+    <link rel="alternate" hreflang="nl" href="https://www.chronolaboratory.com/chronofit-nl.html" />
+    <link rel="alternate" hreflang="pt-BR" href="https://www.chronolaboratory.com/chronofit-pt.html" />
+    <link rel="alternate" hreflang="pt-PT" href="https://www.chronolaboratory.com/chronofit-pt-pt.html" />
+    <link rel="alternate" hreflang="ru" href="https://www.chronolaboratory.com/chronofit-ru.html" />
+    <link rel="alternate" hreflang="id" href="https://www.chronolaboratory.com/chronofit-id.html" />
+    <link rel="alternate" hreflang="ms" href="https://www.chronolaboratory.com/chronofit-ms.html" />
+    <link rel="alternate" hreflang="th" href="https://www.chronolaboratory.com/chronofit-th.html" />
+    <link rel="alternate" hreflang="vi" href="https://www.chronolaboratory.com/chronofit-vi.html" />
     <link rel="alternate" hreflang="x-default" href="https://www.chronolaboratory.com/chronofit.html" />
 
     <!-- Open Graph / Twitter -->
@@ -139,7 +153,12 @@
             position: absolute;
             top: calc(100% + 8px);
             right: 0;
-            min-width: 162px;
+            min-width: 224px;
+            max-height: 360px;
+            overflow-y: auto;
+            overscroll-behavior: contain;
+            scrollbar-width: thin;
+            scrollbar-color: rgba(148, 163, 184, 0.35) transparent;
             padding: 6px;
             border-radius: 16px;
             background: rgba(9, 15, 30, 0.96);
@@ -150,6 +169,9 @@
             z-index: 200;
         }
         .lang-dropdown.open .lang-menu { display: flex; flex-direction: column; gap: 2px; }
+        .lang-menu::-webkit-scrollbar { width: 6px; }
+        .lang-menu::-webkit-scrollbar-track { background: transparent; }
+        .lang-menu::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.35); border-radius: 999px; }
         .lang-menu a {
             display: flex;
             align-items: center;
@@ -2737,8 +2759,22 @@
                         <a class="dropdown-item current" href="chronofit.html" role="menuitem"><span>English</span><span class="lm-code">EN</span></a>
                         <a class="dropdown-item" href="chronofit-kr.html" role="menuitem"><span>한국어</span><span class="lm-code">KR</span></a>
                         <a class="dropdown-item" href="chronofit-jp.html" role="menuitem"><span>日本語</span><span class="lm-code">JP</span></a>
-                        <a class="dropdown-item" href="chronofit-tw.html" role="menuitem"><span>繁體中文</span><span class="lm-code">TW</span></a>
+                        <a class="dropdown-item" href="chronofit-tw.html" role="menuitem"><span>繁體中文 (台灣)</span><span class="lm-code">TW</span></a>
+                        <a class="dropdown-item" href="chronofit-hk.html" role="menuitem"><span>繁體中文 (香港)</span><span class="lm-code">HK</span></a>
                         <a class="dropdown-item" href="chronofit-cn.html" role="menuitem"><span>简体中文</span><span class="lm-code">CN</span></a>
+                        <a class="dropdown-item" href="chronofit-de.html" role="menuitem"><span>Deutsch</span><span class="lm-code">DE</span></a>
+                        <a class="dropdown-item" href="chronofit-es.html" role="menuitem"><span>Español (LATAM)</span><span class="lm-code">ES</span></a>
+                        <a class="dropdown-item" href="chronofit-es-es.html" role="menuitem"><span>Español (España)</span><span class="lm-code">ES-ES</span></a>
+                        <a class="dropdown-item" href="chronofit-fr.html" role="menuitem"><span>Français</span><span class="lm-code">FR</span></a>
+                        <a class="dropdown-item" href="chronofit-it.html" role="menuitem"><span>Italiano</span><span class="lm-code">IT</span></a>
+                        <a class="dropdown-item" href="chronofit-nl.html" role="menuitem"><span>Nederlands</span><span class="lm-code">NL</span></a>
+                        <a class="dropdown-item" href="chronofit-pt.html" role="menuitem"><span>Português (BR)</span><span class="lm-code">PT-BR</span></a>
+                        <a class="dropdown-item" href="chronofit-pt-pt.html" role="menuitem"><span>Português (PT)</span><span class="lm-code">PT-PT</span></a>
+                        <a class="dropdown-item" href="chronofit-ru.html" role="menuitem"><span>Русский</span><span class="lm-code">RU</span></a>
+                        <a class="dropdown-item" href="chronofit-id.html" role="menuitem"><span>Bahasa Indonesia</span><span class="lm-code">ID</span></a>
+                        <a class="dropdown-item" href="chronofit-ms.html" role="menuitem"><span>Bahasa Melayu</span><span class="lm-code">MS</span></a>
+                        <a class="dropdown-item" href="chronofit-th.html" role="menuitem"><span>ไทย</span><span class="lm-code">TH</span></a>
+                        <a class="dropdown-item" href="chronofit-vi.html" role="menuitem"><span>Tiếng Việt</span><span class="lm-code">VI</span></a>
                     </div>
                 </div>
                 <a class="btn-primary sm" data-cf-cta="navbar" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki">
@@ -2762,10 +2798,24 @@
             <a href="index.html">Sister App: MathCoco 2.4</a>
             <div class="drawer-lang-row">
                 <a class="dropdown-item current" href="chronofit.html">EN</a>
-                <a class="dropdown-item" href="chronofit-kr.html">한국어</a>
-                <a class="dropdown-item" href="chronofit-jp.html">日本語</a>
-                <a class="dropdown-item" href="chronofit-tw.html">繁體中文</a>
-                <a class="dropdown-item" href="chronofit-cn.html">简体中文</a>
+                <a class="dropdown-item" href="chronofit-kr.html">KR</a>
+                <a class="dropdown-item" href="chronofit-jp.html">JP</a>
+                <a class="dropdown-item" href="chronofit-tw.html">TW</a>
+                <a class="dropdown-item" href="chronofit-hk.html">HK</a>
+                <a class="dropdown-item" href="chronofit-cn.html">CN</a>
+                <a class="dropdown-item" href="chronofit-de.html">DE</a>
+                <a class="dropdown-item" href="chronofit-es.html">ES</a>
+                <a class="dropdown-item" href="chronofit-es-es.html">ES-ES</a>
+                <a class="dropdown-item" href="chronofit-fr.html">FR</a>
+                <a class="dropdown-item" href="chronofit-it.html">IT</a>
+                <a class="dropdown-item" href="chronofit-nl.html">NL</a>
+                <a class="dropdown-item" href="chronofit-pt.html">PT-BR</a>
+                <a class="dropdown-item" href="chronofit-pt-pt.html">PT-PT</a>
+                <a class="dropdown-item" href="chronofit-ru.html">RU</a>
+                <a class="dropdown-item" href="chronofit-id.html">ID</a>
+                <a class="dropdown-item" href="chronofit-ms.html">MS</a>
+                <a class="dropdown-item" href="chronofit-th.html">TH</a>
+                <a class="dropdown-item" href="chronofit-vi.html">VI</a>
             </div>
             <a href="https://play.google.com/store/apps/details?id=com.chronolab.supsiki" data-cf-cta="mobile_drawer" target="_blank" rel="noopener" style="color:var(--cyan); border-bottom:none;">Install on Google Play</a>
         </div>

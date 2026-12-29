@@ -35,64 +35,47 @@
             var rawLang = (params.get('lang') || navigator.language || 'en').toLowerCase().replace('_', '-');
 
             var LOCALES = {
-                ko: {
-                    htmlLang: 'ko',
-                    playHl: 'ko',
-                    webUrl: 'https://www.chronolaboratory.com/chronofit-kr.html',
-                    title: '크로노핏 (ChronoFit) — 스토어 이동 중...',
-                    heading: '크로노핏 (ChronoFit)으로 이동 중입니다...',
-                    sub: '잠시만 기다려 주세요.',
-                    manualBtn: '페이지가 안 넘어가면 여기를 누르세요'
-                },
-                ja: {
-                    htmlLang: 'ja',
-                    playHl: 'ja',
-                    webUrl: 'https://www.chronolaboratory.com/chronofit-jp.html',
-                    title: 'ChronoFit — Google Play へ移動中...',
-                    heading: 'ChronoFit へ移動しています...',
-                    sub: 'しばらくお待ちください。',
-                    manualBtn: '自動で移動しない場合はこちらをタップ'
-                },
-                tw: {
-                    htmlLang: 'zh-Hant-TW',
-                    playHl: 'zh-TW',
-                    webUrl: 'https://www.chronolaboratory.com/chronofit-tw.html',
-                    title: 'ChronoFit — 正在前往 Google Play...',
-                    heading: '正在前往 ChronoFit...',
-                    sub: '請稍候片刻。',
-                    manualBtn: '若未自動跳轉，請點擊此處'
-                },
-                cn: {
-                    htmlLang: 'zh-Hans',
-                    playHl: 'zh-CN',
-                    webUrl: 'https://www.chronolaboratory.com/chronofit-cn.html',
-                    title: 'ChronoFit — 正在前往 Google Play...',
-                    heading: '正在前往 ChronoFit...',
-                    sub: '请稍候片刻。',
-                    manualBtn: '如未自动跳转，请点击此处'
-                },
-                en: {
-                    htmlLang: 'en',
-                    playHl: 'en',
-                    webUrl: 'https://www.chronolaboratory.com/chronofit.html',
-                    title: 'ChronoFit — Opening Google Play...',
-                    heading: 'Opening ChronoFit...',
-                    sub: 'Please wait a moment.',
-                    manualBtn: 'Tap here if you are not redirected'
-                }
+                'en': { htmlLang: 'en', playHl: 'en', webUrl: 'https://www.chronolaboratory.com/chronofit.html', title: 'ChronoFit — Opening Google Play...', heading: 'Opening ChronoFit...', sub: 'Please wait a moment.', manualBtn: 'Tap here if you are not redirected' },
+                'ko': { htmlLang: 'ko', playHl: 'ko', webUrl: 'https://www.chronolaboratory.com/chronofit-kr.html', title: '크로노핏 (ChronoFit) — 스토어 이동 중...', heading: '크로노핏 (ChronoFit)으로 이동 중입니다...', sub: '잠시만 기다려 주세요.', manualBtn: '페이지가 안 넘어가면 여기를 누르세요' },
+                'ja': { htmlLang: 'ja', playHl: 'ja', webUrl: 'https://www.chronolaboratory.com/chronofit-jp.html', title: 'ChronoFit — Google Play へ移動中...', heading: 'ChronoFit へ移動しています...', sub: 'しばらくお待ちください。', manualBtn: '自動で移動しない場合はこちらをタップ' },
+                'tw': { htmlLang: 'zh-Hant-TW', playHl: 'zh-TW', webUrl: 'https://www.chronolaboratory.com/chronofit-tw.html', title: 'ChronoFit — 正在前往 Google Play...', heading: '正在前往 ChronoFit...', sub: '請稍候片刻。', manualBtn: '若未自動跳轉，請點擊此處' },
+                'hk': { htmlLang: 'zh-Hant-HK', playHl: 'zh-HK', webUrl: 'https://www.chronolaboratory.com/chronofit-hk.html', title: 'ChronoFit — 正在前往 Google Play...', heading: '正在前往 ChronoFit...', sub: '請稍候片刻。', manualBtn: '如未自動跳轉，請按此繼續' },
+                'cn': { htmlLang: 'zh-Hans', playHl: 'zh-CN', webUrl: 'https://www.chronolaboratory.com/chronofit-cn.html', title: 'ChronoFit — 正在前往 Google Play...', heading: '正在前往 ChronoFit...', sub: '请稍候片刻。', manualBtn: '如未自动跳转，请点击此处' },
+                'de': { htmlLang: 'de', playHl: 'de', webUrl: 'https://www.chronolaboratory.com/chronofit-de.html', title: 'ChronoFit — Google Play wird geöffnet...', heading: 'ChronoFit wird geöffnet...', sub: 'Bitte einen Moment warten.', manualBtn: 'Hier tippen, falls keine Weiterleitung erfolgt' },
+                'es': { htmlLang: 'es', playHl: 'es-419', webUrl: 'https://www.chronolaboratory.com/chronofit-es.html', title: 'ChronoFit — Abriendo Google Play...', heading: 'Abriendo ChronoFit...', sub: 'Espera un momento.', manualBtn: 'Toca aquí si no te redirige automáticamente' },
+                'es-es': { htmlLang: 'es-ES', playHl: 'es', webUrl: 'https://www.chronolaboratory.com/chronofit-es-es.html', title: 'ChronoFit — Abriendo Google Play...', heading: 'Abriendo ChronoFit...', sub: 'Espera un momento.', manualBtn: 'Pulsa aquí si no se redirige automáticamente' },
+                'fr': { htmlLang: 'fr', playHl: 'fr', webUrl: 'https://www.chronolaboratory.com/chronofit-fr.html', title: 'ChronoFit — Ouverture de Google Play...', heading: 'Ouverture de ChronoFit...', sub: 'Veuillez patienter un instant.', manualBtn: 'Appuyez ici si la redirection ne se fait pas' },
+                'it': { htmlLang: 'it', playHl: 'it', webUrl: 'https://www.chronolaboratory.com/chronofit-it.html', title: 'ChronoFit — Apertura di Google Play...', heading: 'Apertura di ChronoFit...', sub: 'Attendi un momento.', manualBtn: 'Tocca qui se non vieni reindirizzato' },
+                'nl': { htmlLang: 'nl', playHl: 'nl', webUrl: 'https://www.chronolaboratory.com/chronofit-nl.html', title: 'ChronoFit — Google Play wordt geopend...', heading: 'ChronoFit wordt geopend...', sub: 'Even geduld a.u.b.', manualBtn: 'Tik hier als je niet automatisch wordt doorgestuurd' },
+                'pt': { htmlLang: 'pt-BR', playHl: 'pt-BR', webUrl: 'https://www.chronolaboratory.com/chronofit-pt.html', title: 'ChronoFit — Abrindo o Google Play...', heading: 'Abrindo o ChronoFit...', sub: 'Aguarde um momento.', manualBtn: 'Toque aqui se não for redirecionado' },
+                'pt-pt': { htmlLang: 'pt-PT', playHl: 'pt-PT', webUrl: 'https://www.chronolaboratory.com/chronofit-pt-pt.html', title: 'ChronoFit — A abrir o Google Play...', heading: 'A abrir o ChronoFit...', sub: 'Aguarde um momento.', manualBtn: 'Toque aqui se não for redirecionado' },
+                'ru': { htmlLang: 'ru', playHl: 'ru', webUrl: 'https://www.chronolaboratory.com/chronofit-ru.html', title: 'ChronoFit — Открытие Google Play...', heading: 'Открытие ChronoFit...', sub: 'Пожалуйста, подождите.', manualBtn: 'Нажмите здесь, если переход не произошёл' },
+                'id': { htmlLang: 'id', playHl: 'id', webUrl: 'https://www.chronolaboratory.com/chronofit-id.html', title: 'ChronoFit — Membuka Google Play...', heading: 'Membuka ChronoFit...', sub: 'Mohon tunggu sebentar.', manualBtn: 'Ketuk di sini jika tidak dialihkan otomatis' },
+                'ms': { htmlLang: 'ms', playHl: 'ms', webUrl: 'https://www.chronolaboratory.com/chronofit-ms.html', title: 'ChronoFit — Membuka Google Play...', heading: 'Membuka ChronoFit...', sub: 'Sila tunggu sebentar.', manualBtn: 'Ketik di sini jika tidak dialihkan automatik' },
+                'th': { htmlLang: 'th', playHl: 'th', webUrl: 'https://www.chronolaboratory.com/chronofit-th.html', title: 'ChronoFit — กำลังเปิด Google Play...', heading: 'กำลังเปิด ChronoFit...', sub: 'กรุณารอสักครู่', manualBtn: 'แตะที่นี่หากระบบไม่เปลี่ยนหน้าอัตโนมัติ' },
+                'vi': { htmlLang: 'vi', playHl: 'vi', webUrl: 'https://www.chronolaboratory.com/chronofit-vi.html', title: 'ChronoFit — Đang mở Google Play...', heading: 'Đang mở ChronoFit...', sub: 'Vui lòng đợi giây lát.', manualBtn: 'Chạm vào đây nếu không tự động chuyển hướng' }
             };
 
             var langKey = 'en';
-            if (rawLang === 'kr' || rawLang.indexOf('ko') === 0) {
-                langKey = 'ko';
-            } else if (rawLang === 'jp' || rawLang.indexOf('ja') === 0) {
-                langKey = 'ja';
-            } else if (rawLang === 'tw' || rawLang === 'hk' || rawLang.indexOf('zh-hant') === 0 || rawLang.indexOf('zh-tw') === 0 || rawLang.indexOf('zh-hk') === 0 || rawLang.indexOf('zh-mo') === 0) {
-                langKey = 'tw';
-            } else if (rawLang === 'cn' || rawLang.indexOf('zh') === 0) {
-                langKey = 'cn';
-            }
-            var cfg = LOCALES[langKey];
+            if (rawLang === 'kr' || rawLang.indexOf('ko') === 0) langKey = 'ko';
+            else if (rawLang === 'jp' || rawLang.indexOf('ja') === 0) langKey = 'ja';
+            else if (rawLang === 'hk' || rawLang.indexOf('zh-hk') === 0 || rawLang.indexOf('zh-mo') === 0) langKey = 'hk';
+            else if (rawLang === 'tw' || rawLang.indexOf('zh-tw') === 0 || rawLang.indexOf('zh-hant') === 0) langKey = 'tw';
+            else if (rawLang === 'cn' || rawLang.indexOf('zh') === 0) langKey = 'cn';
+            else if (rawLang.indexOf('de') === 0) langKey = 'de';
+            else if (rawLang === 'es-es') langKey = 'es-es';
+            else if (rawLang.indexOf('es') === 0) langKey = 'es';
+            else if (rawLang.indexOf('fr') === 0) langKey = 'fr';
+            else if (rawLang.indexOf('it') === 0) langKey = 'it';
+            else if (rawLang.indexOf('nl') === 0) langKey = 'nl';
+            else if (rawLang === 'pt-pt') langKey = 'pt-pt';
+            else if (rawLang.indexOf('pt') === 0) langKey = 'pt';
+            else if (rawLang.indexOf('ru') === 0) langKey = 'ru';
+            else if (rawLang.indexOf('id') === 0 || rawLang.indexOf('in') === 0) langKey = 'id';
+            else if (rawLang.indexOf('ms') === 0) langKey = 'ms';
+            else if (rawLang.indexOf('th') === 0) langKey = 'th';
+            else if (rawLang.indexOf('vi') === 0) langKey = 'vi';
+            var cfg = LOCALES[langKey] || LOCALES.en;
 
             document.documentElement.lang = cfg.htmlLang;
             document.title = cfg.title;
