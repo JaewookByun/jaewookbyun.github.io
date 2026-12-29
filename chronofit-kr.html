@@ -751,26 +751,109 @@
         .z-bar.z4 { background: #fb923c; }
         .z-bar.z5 { background: #fb7185; }
 
-        /* Real App Dual Muscle Map Panel (TV / Tablet / Fold Open) */
+        /* Real App Dual Muscle Map Panel (TV / Tablet / Fold Open — Live Bio-Thermal Animation!) */
         .muscle-canvas-box {
             flex: 1;
+            position: relative;
+            overflow: hidden;
             display: flex;
             align-items: center;
             justify-content: center;
-            background: radial-gradient(circle at 50% 55%, rgba(255, 51, 88, 0.08), rgba(6, 9, 18, 0.72) 70%);
-            border: 1px solid rgba(148, 163, 184, 0.14);
+            background: radial-gradient(circle at 50% 55%, rgba(255, 51, 88, 0.12), rgba(6, 9, 18, 0.76) 72%);
+            border: 1px solid rgba(148, 163, 184, 0.16);
             border-radius: 12px;
             padding: 8px 6px;
             min-height: 180px;
+            animation: muscleAuraWork 1.9s ease-in-out infinite;
         }
-        .dual-muscle-svg { width: 100%; max-width: 224px; height: auto; max-height: 226px; display: block; }
-        .m-body { fill: rgba(148, 163, 184, 0.13); stroke: rgba(148, 163, 184, 0.34); stroke-width: 7; transition: stroke 0.3s; }
-        .m-prim { fill: #ff3358; opacity: 0.94; transition: fill 0.45s ease, opacity 0.45s ease; }
-        .m-syn  { fill: #ff9524; opacity: 0.86; transition: fill 0.45s ease, opacity 0.45s ease; }
-        .m-stab { fill: #38bdf8; opacity: 0.78; transition: fill 0.45s ease, opacity 0.45s ease; }
-        .w-panel.w-muscle[data-thermal="rest"] .m-prim { fill: #818cf8; opacity: 0.56; }
-        .w-panel.w-muscle[data-thermal="rest"] .m-syn  { fill: #60a5fa; opacity: 0.48; }
-        .w-panel.w-muscle[data-thermal="rest"] .m-stab { fill: #38bdf8; opacity: 0.40; }
+        .muscle-canvas-box::after {
+            content: "";
+            position: absolute;
+            left: 8%;
+            right: 8%;
+            height: 22%;
+            top: -24%;
+            background: linear-gradient(180deg, transparent, rgba(255, 76, 108, 0.16) 50%, transparent);
+            pointer-events: none;
+            animation: bioScanSweep 3.4s ease-in-out infinite;
+        }
+        .w-panel.w-muscle[data-thermal="rest"] .muscle-canvas-box {
+            background: radial-gradient(circle at 50% 55%, rgba(99, 102, 241, 0.13), rgba(6, 9, 18, 0.78) 72%);
+            animation: muscleAuraRest 3.6s ease-in-out infinite;
+        }
+        .w-panel.w-muscle[data-thermal="rest"] .muscle-canvas-box::after {
+            background: linear-gradient(180deg, transparent, rgba(96, 165, 250, 0.15) 50%, transparent);
+            animation-duration: 5.2s;
+        }
+        .dual-muscle-svg { width: 100%; max-width: 224px; height: auto; max-height: 226px; display: block; position: relative; z-index: 1; }
+        .m-body { fill: rgba(148, 163, 184, 0.13); stroke: rgba(148, 163, 184, 0.36); stroke-width: 7; transition: stroke 0.3s; }
+        .m-prim {
+            fill: #ff3358;
+            opacity: 0.94;
+            transition: fill 0.45s ease;
+            animation: musclePrimPulse 1.65s ease-in-out infinite;
+        }
+        .m-syn {
+            fill: #ff9524;
+            opacity: 0.86;
+            transition: fill 0.45s ease;
+            animation: muscleSynPulse 1.65s ease-in-out 0.28s infinite;
+        }
+        .m-stab {
+            fill: #38bdf8;
+            opacity: 0.78;
+            transition: fill 0.45s ease;
+            animation: muscleStabPulse 2.4s ease-in-out 0.55s infinite;
+        }
+        .w-panel.w-muscle[data-thermal="rest"] .m-prim {
+            fill: #818cf8;
+            animation: muscleRestBreath 3.4s ease-in-out infinite;
+        }
+        .w-panel.w-muscle[data-thermal="rest"] .m-syn {
+            fill: #60a5fa;
+            animation: muscleRestBreath 3.4s ease-in-out 0.45s infinite;
+        }
+        .w-panel.w-muscle[data-thermal="rest"] .m-stab {
+            fill: #38bdf8;
+            animation: muscleRestBreath 3.4s ease-in-out 0.9s infinite;
+        }
+        .w-panel.w-muscle[data-paused="true"] .muscle-canvas-box,
+        .w-panel.w-muscle[data-paused="true"] .muscle-canvas-box::after,
+        .w-panel.w-muscle[data-paused="true"] .m-prim,
+        .w-panel.w-muscle[data-paused="true"] .m-syn,
+        .w-panel.w-muscle[data-paused="true"] .m-stab {
+            animation-play-state: paused;
+        }
+        @keyframes musclePrimPulse {
+            0%, 100% { opacity: 0.62; filter: drop-shadow(0 0 2px rgba(255, 51, 88, 0.25)); }
+            50%      { opacity: 1.00; filter: drop-shadow(0 0 18px rgba(255, 51, 88, 0.92)); }
+        }
+        @keyframes muscleSynPulse {
+            0%, 100% { opacity: 0.54; filter: drop-shadow(0 0 2px rgba(255, 149, 36, 0.22)); }
+            50%      { opacity: 0.98; filter: drop-shadow(0 0 14px rgba(255, 149, 36, 0.82)); }
+        }
+        @keyframes muscleStabPulse {
+            0%, 100% { opacity: 0.52; filter: drop-shadow(0 0 2px rgba(56, 189, 248, 0.2)); }
+            50%      { opacity: 0.92; filter: drop-shadow(0 0 12px rgba(56, 189, 248, 0.72)); }
+        }
+        @keyframes muscleRestBreath {
+            0%, 100% { opacity: 0.34; filter: drop-shadow(0 0 2px rgba(129, 140, 248, 0.16)); }
+            50%      { opacity: 0.66; filter: drop-shadow(0 0 10px rgba(96, 165, 250, 0.52)); }
+        }
+        @keyframes bioScanSweep {
+            0%   { top: -24%; opacity: 0; }
+            18%  { opacity: 0.9; }
+            82%  { opacity: 0.9; }
+            100% { top: 104%; opacity: 0; }
+        }
+        @keyframes muscleAuraWork {
+            0%, 100% { box-shadow: inset 0 0 14px rgba(255, 51, 88, 0.08); }
+            50%      { box-shadow: inset 0 0 28px rgba(255, 51, 88, 0.22); }
+        }
+        @keyframes muscleAuraRest {
+            0%, 100% { box-shadow: inset 0 0 12px rgba(99, 102, 241, 0.06); }
+            50%      { box-shadow: inset 0 0 24px rgba(99, 102, 241, 0.18); }
+        }
 
         .muscle-legend {
             display: flex;
@@ -1493,7 +1576,7 @@
         section.band { padding: 54px 0; }
         .section-head { max-width: 740px; margin: 0 auto 34px; text-align: center; }
         .section-eyebrow { display: inline-block; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--cyan); margin-bottom: 10px; }
-        .section-title { margin: 0 0 12px; font-size: clamp(1.55rem, 2.8vw, 2.25rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.24; }
+        .section-title { margin: 0 0 12px; font-size: clamp(1.55rem, 2.8vw, 2.25rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.24; word-break: keep-all; }
         .section-desc { margin: 0; font-size: 0.98rem; color: var(--text-muted); }
 
         .video-frame { max-width: 920px; margin: 0 auto; background: var(--surface-strong); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 16px; box-shadow: 0 24px 64px rgba(2, 6, 23, 0.55); }
@@ -1542,10 +1625,417 @@
         .hub-src { padding: 12px 14px; border-radius: 14px; background: rgba(15, 23, 42, 0.82); border: 1px solid var(--border); }
         .hub-src strong { display: block; color: var(--text); font-size: 0.86rem; margin-bottom: 2px; }
         .hub-src span { color: var(--text-muted); font-size: 0.76rem; }
+        .hub-src.hub-more {
+            background: rgba(15, 23, 42, 0.44);
+            border: 1px dashed rgba(34, 211, 238, 0.34);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            min-height: 62px;
+        }
+        .hub-src.hub-more .hub-dots {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--cyan);
+            font-size: 1.05rem;
+            letter-spacing: 0.14em;
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+        .hub-src.hub-more span { font-size: 0.71rem; color: var(--text-muted); }
 
-        .overlay-stage { border-radius: 18px; padding: 20px; min-height: 210px; background: linear-gradient(135deg, rgba(15, 23, 42, 0.92), rgba(7, 11, 20, 0.96)), repeating-conic-gradient(#1e293b 0% 25%, #0f172a 0% 50%) 50% / 20px 20px; border: 1px solid rgba(34, 211, 238, 0.26); display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
-        .overlay-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-        .hud-pill-mini { padding: 8px 14px; border-radius: 12px; background: rgba(2, 6, 23, 0.76); border: 1px solid rgba(255, 255, 255, 0.14); }
+        /* ==============================================================
+           CREATOR TELEMETRY OVERLAY STUDIO (6 FLOW v5 SPORTS × 4 STYLES × 5 THEMES)
+           ============================================================== */
+        .ov-studio-shell {
+            background:
+                radial-gradient(640px 380px at 14% 18%, rgba(34, 211, 238, 0.14), transparent 64%),
+                radial-gradient(620px 380px at 88% 82%, rgba(251, 113, 133, 0.12), transparent 64%),
+                linear-gradient(180deg, rgba(13, 21, 40, 0.96), rgba(6, 10, 20, 0.99));
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            border-radius: 30px;
+            padding: 22px 24px 24px;
+            box-shadow: 0 34px 96px rgba(2, 6, 23, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+        }
+        .ov-top-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 14px;
+        }
+        .ov-sport-tabs {
+            display: flex;
+            gap: 6px;
+            overflow-x: auto;
+            scrollbar-width: none;
+            flex: 1;
+            min-width: 0;
+        }
+        .ov-sport-tabs::-webkit-scrollbar { display: none; }
+        .ov-sport-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 12px;
+            border-radius: 999px;
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            background: rgba(10, 16, 30, 0.80);
+            color: var(--text-muted);
+            font-size: 0.76rem;
+            font-weight: 700;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.2s ease;
+            flex-shrink: 0;
+        }
+        .ov-sport-btn:hover { color: var(--text); border-color: rgba(34, 211, 238, 0.38); }
+        .ov-sport-btn .ov-cam-tag {
+            font-size: 0.62rem;
+            font-weight: 800;
+            padding: 1px 6px;
+            border-radius: 999px;
+            background: rgba(148, 163, 184, 0.14);
+            color: var(--text-secondary);
+        }
+        .ov-sport-btn.active {
+            color: #040812;
+            background: linear-gradient(135deg, var(--cyan), var(--emerald));
+            border-color: transparent;
+            box-shadow: 0 4px 18px rgba(34, 211, 238, 0.30);
+        }
+        .ov-sport-btn.active .ov-cam-tag {
+            background: rgba(4, 8, 18, 0.16);
+            color: #040812;
+        }
+
+        /* 16:9 Live Video + Transparent Web Telemetry Canvas */
+        .ov-stage {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border-radius: 22px;
+            overflow: hidden;
+            background: #020617;
+            border: 1px solid rgba(148, 163, 184, 0.24);
+            box-shadow: 0 26px 64px rgba(0, 0, 0, 0.72);
+            margin-bottom: 16px;
+        }
+        .ov-stage[data-alpha="true"] {
+            background: repeating-conic-gradient(#1b2538 0% 25%, #0e1525 0% 50%) 0 0 / 26px 26px;
+        }
+        .ov-stage video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: opacity 0.28s ease;
+        }
+        .ov-stage[data-alpha="true"] video { opacity: 0; }
+        .ov-alpha-watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            padding: 7px 14px;
+            border-radius: 999px;
+            background: rgba(4, 8, 18, 0.72);
+            border: 1px dashed rgba(34, 211, 238, 0.45);
+            color: var(--cyan);
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.25s ease;
+            z-index: 2;
+            white-space: nowrap;
+        }
+        .ov-stage[data-alpha="true"] .ov-alpha-watermark { opacity: 1; }
+
+        /* Theme Palette Variables on Live Overlay Layer */
+        .ov-hud {
+            --ov-a: #22d3ee;
+            --ov-b: #34d399;
+            --ov-glow: rgba(34, 211, 238, 0.36);
+            --ov-card-bg: rgba(5, 10, 22, 0.68);
+            --ov-card-bd: rgba(255, 255, 255, 0.16);
+            position: absolute;
+            inset: 0;
+            z-index: 4;
+            pointer-events: none;
+            padding: 18px 20px;
+            transition: all 0.25s ease;
+        }
+        .ov-hud[data-theme="cyan"]    { --ov-a: #22d3ee; --ov-b: #34d399; --ov-glow: rgba(34, 211, 238, 0.38); }
+        .ov-hud[data-theme="crimson"] { --ov-a: #fb7185; --ov-b: #fb923c; --ov-glow: rgba(251, 113, 133, 0.40); }
+        .ov-hud[data-theme="lime"]    { --ov-a: #a3e635; --ov-b: #22d3ee; --ov-glow: rgba(163, 230, 53, 0.36); }
+        .ov-hud[data-theme="gold"]    { --ov-a: #facc15; --ov-b: #fb923c; --ov-glow: rgba(250, 204, 21, 0.38); }
+        .ov-hud[data-theme="mono"]    { --ov-a: #ffffff; --ov-b: #cbd5e1; --ov-glow: rgba(255, 255, 255, 0.28); }
+
+        /* Widget visibility toggles */
+        .ov-hud[data-hide-timer="true"] .ov-w-timer { display: none !important; }
+        .ov-hud[data-hide-hr="true"]    .ov-w-hr    { display: none !important; }
+        .ov-hud[data-hide-graph="true"] .ov-hr-spark-wrap { display: none !important; }
+        .ov-hud[data-hide-sport="true"] .ov-w-sport,
+        .ov-hud[data-hide-sport="true"] .ov-action-gauge { display: none !important; }
+        .ov-hud[data-hide-kcal="true"]  .ov-w-kcal  { display: none !important; }
+
+        /* Shared HUD Widget Glass Surface */
+        .ov-box {
+            background: var(--ov-card-bg);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid var(--ov-card-bd);
+            border-radius: 16px;
+            padding: 11px 14px;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.09);
+            color: #ffffff;
+        }
+        .ov-k {
+            font-size: 0.62rem;
+            font-weight: 800;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--ov-a);
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            white-space: nowrap;
+        }
+        .ov-v {
+            font-size: 1.72rem;
+            font-weight: 800;
+            line-height: 1.05;
+            letter-spacing: -0.03em;
+            color: #ffffff;
+            text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+            white-space: nowrap;
+        }
+        .ov-unit { font-size: 0.76rem; font-weight: 700; color: rgba(226, 232, 240, 0.84); margin-left: 3px; }
+        .ov-sub { font-size: 0.68rem; font-weight: 700; color: rgba(226, 232, 240, 0.85); margin-top: 2px; white-space: nowrap; }
+
+        /* Timer Ring inside Widget */
+        .ov-timer-flex { display: flex; align-items: center; gap: 11px; }
+        .ov-ring-mini { width: 46px; height: 46px; position: relative; flex-shrink: 0; }
+        .ov-ring-mini svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+        .ov-ring-mini span {
+            position: absolute; inset: 0;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 0.62rem; font-weight: 900; color: var(--ov-a);
+        }
+
+        /* HR Sparkline + Zone Badge */
+        .ov-hr-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+        .ov-zone-tag {
+            padding: 2px 7px;
+            border-radius: 999px;
+            font-size: 0.6rem;
+            font-weight: 900;
+            color: #040812;
+            background: var(--ov-a);
+            white-space: nowrap;
+        }
+        .ov-hr-spark-wrap {
+            width: 162px;
+            height: 36px;
+            margin-top: 6px;
+            border-radius: 8px;
+            background: rgba(2, 6, 23, 0.45);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            overflow: hidden;
+        }
+        .ov-hr-spark-wrap svg { width: 100%; height: 100%; display: block; }
+
+        /* Sport Dynamic Telemetry Widget (GPS / Elevation / Speed / Cadence SVG) */
+        .ov-sport-flex { display: flex; align-items: center; gap: 12px; }
+        .ov-sport-viz {
+            width: 78px;
+            height: 46px;
+            border-radius: 9px;
+            background: rgba(2, 6, 23, 0.50);
+            border: 1px solid rgba(255, 255, 255, 0.10);
+            flex-shrink: 0;
+            overflow: hidden;
+        }
+        .ov-sport-viz svg { width: 100%; height: 100%; display: block; }
+
+        /* Action Circular Speedometer / Altitude / Power Gauge (visible in style=action) */
+        .ov-action-gauge { display: none; }
+
+        /* ----- STYLE 1: TACTICAL 4-CORNER HUD ----- */
+        .ov-hud[data-style="tactical"] .ov-w-timer { position: absolute; top: 18px; left: 20px; }
+        .ov-hud[data-style="tactical"] .ov-w-hr    { position: absolute; top: 18px; right: 20px; min-width: 192px; }
+        .ov-hud[data-style="tactical"] .ov-w-sport { position: absolute; bottom: 18px; left: 20px; }
+        .ov-hud[data-style="tactical"] .ov-w-kcal  { position: absolute; bottom: 18px; right: 20px; text-align: right; }
+
+        /* ----- STYLE 2: BROADCAST LOWER-THIRD BAR ----- */
+        .ov-hud[data-style="broadcast"] {
+            display: flex;
+            align-items: flex-end;
+            padding: 16px 18px;
+        }
+        .ov-hud[data-style="broadcast"] .ov-hud-inner {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            padding: 11px 18px;
+            border-radius: 18px;
+            background: linear-gradient(90deg, rgba(4, 9, 20, 0.84), rgba(8, 15, 32, 0.78));
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            border-left: 4px solid var(--ov-a);
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.56);
+        }
+        .ov-hud[data-style="broadcast"] .ov-box {
+            background: transparent;
+            backdrop-filter: none;
+            border: none;
+            box-shadow: none;
+            padding: 0 12px 0 0;
+            border-radius: 0;
+            border-right: 1px solid rgba(255, 255, 255, 0.12);
+        }
+        .ov-hud[data-style="broadcast"] .ov-w-kcal { border-right: none; padding-right: 0; text-align: right; }
+        .ov-hud[data-style="broadcast"] .ov-v { font-size: 1.42rem; }
+        .ov-hud[data-style="broadcast"] .ov-hr-spark-wrap { width: 124px; height: 28px; margin-top: 3px; }
+        .ov-hud[data-style="broadcast"] .ov-ring-mini { width: 38px; height: 38px; }
+        .ov-hud[data-style="broadcast"] .ov-sport-viz { display: none; }
+
+        /* ----- STYLE 3: MINIMAL FRAMELESS TYPOGRAPHY (REELS / SHORTS CLEAN LOOK) ----- */
+        .ov-hud[data-style="minimal"] .ov-box {
+            background: transparent;
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            border: none;
+            box-shadow: none;
+            padding: 4px 2px;
+        }
+        .ov-hud[data-style="minimal"] .ov-w-timer { position: absolute; top: 20px; left: 24px; border-left: 3px solid var(--ov-a); padding-left: 12px; border-radius: 0; }
+        .ov-hud[data-style="minimal"] .ov-ring-mini { display: none; }
+        .ov-hud[data-style="minimal"] .ov-w-hr    { position: absolute; top: 20px; right: 24px; text-align: right; }
+        .ov-hud[data-style="minimal"] .ov-hr-top  { justify-content: flex-end; }
+        .ov-hud[data-style="minimal"] .ov-hr-spark-wrap { background: transparent; border: none; width: 150px; margin-left: auto; }
+        .ov-hud[data-style="minimal"] .ov-w-sport { position: absolute; bottom: 20px; left: 24px; }
+        .ov-hud[data-style="minimal"] .ov-sport-viz { background: transparent; border: none; }
+        .ov-hud[data-style="minimal"] .ov-w-kcal  { position: absolute; bottom: 20px; right: 24px; text-align: right; }
+        .ov-hud[data-style="minimal"] .ov-v { font-size: 2.05rem; text-shadow: 0 3px 18px rgba(0, 0, 0, 0.82), 0 0 22px var(--ov-glow); }
+        .ov-hud[data-style="minimal"] .ov-k,
+        .ov-hud[data-style="minimal"] .ov-sub { text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85); }
+
+        /* ----- STYLE 4: ACTION GAUGE COCKPIT (GOPRO / GARMIN VIRB DIAL) ----- */
+        .ov-hud[data-style="action"] .ov-w-timer { position: absolute; top: 18px; left: 20px; border-radius: 999px; padding: 8px 16px; }
+        .ov-hud[data-style="action"] .ov-w-hr    { position: absolute; top: 18px; right: 20px; border-radius: 18px; }
+        .ov-hud[data-style="action"] .ov-w-sport { display: none; }
+        .ov-hud[data-style="action"] .ov-action-gauge {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            bottom: 18px;
+            left: 20px;
+            width: 138px;
+            height: 138px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 50% 45%, rgba(8, 15, 32, 0.84), rgba(3, 7, 16, 0.78));
+            backdrop-filter: blur(12px);
+            border: 1.5px solid rgba(255, 255, 255, 0.16);
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.56), 0 0 24px var(--ov-glow);
+        }
+        .ov-action-gauge svg { position: absolute; inset: 5px; width: calc(100% - 10px); height: calc(100% - 10px); }
+        .ov-action-center { position: relative; z-index: 2; text-align: center; }
+        .ov-action-center .ag-val { font-size: 1.72rem; font-weight: 900; color: #fff; line-height: 1; letter-spacing: -0.04em; }
+        .ov-action-center .ag-unit { font-size: 0.62rem; font-weight: 800; color: var(--ov-a); letter-spacing: 0.08em; margin-top: 2px; }
+        .ov-action-center .ag-sub { font-size: 0.62rem; font-weight: 700; color: rgba(226, 232, 240, 0.82); margin-top: 3px; }
+        .ov-hud[data-style="action"] .ov-w-kcal { position: absolute; bottom: 18px; right: 20px; border-radius: 16px; text-align: right; }
+
+        /* Studio Control Deck below 16:9 Stage */
+        .ov-deck {
+            display: grid;
+            grid-template-columns: 1.15fr 0.75fr 1.35fr;
+            gap: 12px;
+        }
+        .ov-deck-card {
+            background: rgba(10, 17, 34, 0.82);
+            border: 1px solid rgba(148, 163, 184, 0.16);
+            border-radius: 18px;
+            padding: 12px 14px;
+        }
+        .ov-deck-label {
+            font-size: 0.68rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 9px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .ov-pill-row { display: flex; flex-wrap: wrap; gap: 6px; }
+        .ov-ctl-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 6px 10px;
+            border-radius: 10px;
+            border: 1px solid rgba(148, 163, 184, 0.20);
+            background: rgba(15, 23, 42, 0.85);
+            color: var(--text-secondary);
+            font-size: 0.73rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.18s ease;
+            white-space: nowrap;
+        }
+        .ov-ctl-btn:hover { border-color: rgba(34, 211, 238, 0.42); color: var(--text); }
+        .ov-ctl-btn.active {
+            background: rgba(34, 211, 238, 0.16);
+            border-color: var(--cyan);
+            color: var(--cyan);
+            box-shadow: 0 0 14px rgba(34, 211, 238, 0.16);
+        }
+        .ov-ctl-btn.alpha-on {
+            background: rgba(52, 211, 153, 0.18);
+            border-color: var(--emerald);
+            color: var(--emerald);
+        }
+        .ov-swatch-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+        .ov-swatch {
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            border: 2px solid rgba(255, 255, 255, 0.18);
+            cursor: pointer;
+            position: relative;
+            transition: transform 0.18s ease, box-shadow 0.18s ease;
+        }
+        .ov-swatch:hover { transform: scale(1.08); }
+        .ov-swatch.active {
+            border-color: #ffffff;
+            transform: scale(1.12);
+            box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.35);
+        }
+        .ov-meta-foot {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px solid rgba(148, 163, 184, 0.14);
+            font-size: 0.78rem;
+            color: var(--text-muted);
+        }
+        .ov-meta-foot strong { color: var(--text); }
 
         .pricing-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
         .price-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xl); padding: 28px 24px; display: flex; flex-direction: column; justify-content: space-between; }
@@ -1586,7 +2076,7 @@
             .device-chassis[data-device="fold-open"] { transform: none; }
             .tv-stand { transform: none; }
             .trust-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-            .split-2, .pricing-grid, .circadian-grid { grid-template-columns: 1fr; }
+            .split-2, .pricing-grid, .circadian-grid, .ov-deck { grid-template-columns: 1fr; }
             .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
             .nav-links { display: none; }
             .mobile-menu-btn { display: inline-flex; }
@@ -1603,7 +2093,41 @@
             .device-tabs { border-radius: 18px; width: 100%; justify-content: center; }
             .device-tab { padding: 6px 10px; font-size: 0.75rem; }
             .trust-strip, .grid-3, .day-arc-grid, .hub-sources, .circadian-story-cards { grid-template-columns: 1fr; }
-            .circadian-shell { padding: 16px 14px; border-radius: 22px; }
+            .circadian-shell, .ov-studio-shell { padding: 16px 14px; border-radius: 22px; }
+            .ov-top-bar { flex-direction: column; align-items: stretch; gap: 8px; }
+            .ov-top-bar .hud-action-group { justify-content: flex-end; }
+            .ov-sport-tabs { width: 100%; }
+            .ov-sport-btn { padding: 5px 9px; font-size: 0.7rem; gap: 4px; }
+            .ov-sport-btn .ov-cam-tag { font-size: 0.56rem; padding: 1px 4px; }
+            .ov-hud { padding: 8px; }
+            .ov-box { padding: 4px 7px; border-radius: 9px; }
+            .ov-v { font-size: 0.86rem; }
+            .ov-unit { font-size: 0.52rem; }
+            .ov-k { font-size: 0.46rem; gap: 3px; letter-spacing: 0.04em; }
+            .ov-sub { display: none; }
+            .ov-zone-tag { font-size: 0.45rem; padding: 1px 4px; }
+            .ov-ring-mini, .ov-hr-spark-wrap, .ov-sport-viz { display: none !important; }
+            .ov-hud[data-style="action"] .ov-w-timer { top: 8px; left: 8px; padding: 4px 8px; }
+            .ov-hud[data-style="action"] .ov-w-hr { top: 8px; right: 8px; }
+            .ov-hud[data-style="action"] .ov-w-kcal { bottom: 8px; right: 8px; }
+            .ov-hud[data-style="action"] .ov-action-gauge { width: 64px; height: 64px; bottom: 8px; left: 8px; }
+            .ov-hud[data-style="action"] .ag-val { font-size: 0.88rem; }
+            .ov-hud[data-style="action"] .ag-unit { font-size: 0.44rem; }
+            .ov-hud[data-style="action"] .ag-sub { display: none; }
+            .ov-hud[data-style="tactical"] .ov-w-timer { top: 8px; left: 8px; }
+            .ov-hud[data-style="tactical"] .ov-w-hr { top: 8px; right: 8px; min-width: 0; }
+            .ov-hud[data-style="tactical"] .ov-w-sport { bottom: 8px; left: 8px; }
+            .ov-hud[data-style="tactical"] .ov-w-kcal { bottom: 8px; right: 8px; }
+            .ov-hud[data-style="broadcast"] { padding: 8px; }
+            .ov-hud[data-style="broadcast"] .ov-hud-inner { padding: 5px 8px; gap: 6px; border-radius: 10px; }
+            .ov-hud[data-style="broadcast"] .ov-box { padding-right: 6px; }
+            .ov-hud[data-style="broadcast"] .ov-v { font-size: 0.82rem; }
+            .ov-hud[data-style="broadcast"] .ov-w-kcal { display: none; }
+            .ov-hud[data-style="minimal"] .ov-w-timer { top: 8px; left: 10px; padding-left: 7px; }
+            .ov-hud[data-style="minimal"] .ov-w-hr { top: 8px; right: 10px; }
+            .ov-hud[data-style="minimal"] .ov-w-sport { bottom: 8px; left: 10px; }
+            .ov-hud[data-style="minimal"] .ov-w-kcal { bottom: 8px; right: 10px; }
+            .ov-hud[data-style="minimal"] .ov-v { font-size: 0.96rem; }
             .cinema-overlay-slot { flex-wrap: wrap; gap: 8px; }
             .cinema-caption-box { max-width: 100%; }
             .mini-watch-notif { width: 82px; height: 82px; }
@@ -2292,39 +2816,171 @@
                             <div class="hub-src"><strong>Samsung Health</strong><span>심박 · 수면 · 운동 · 걸음</span></div>
                             <div class="hub-src"><strong>InBody</strong><span>체중 · 체지방률</span></div>
                             <div class="hub-src"><strong>OMRON connect</strong><span>혈압 · 심박</span></div>
-                            <div class="hub-src"><strong>Google 피트니스 · 기타</strong><span>운동 · 거리 · 칼로리</span></div>
+                            <div class="hub-src"><strong>Google 피트니스</strong><span>운동 · 거리 · 칼로리</span></div>
+                            <div class="hub-src hub-more">
+                                <strong class="hub-dots" aria-label="더 많은 연동 앱"><i class="bi bi-three-dots"></i></strong>
+                                <span>Garmin · Fitbit · Strava · Oura 등</span>
+                            </div>
+                            <div class="hub-src hub-more">
+                                <strong class="hub-dots" aria-label="제한 없는 개방형 연동"><i class="bi bi-three-dots"></i></strong>
+                                <span>모든 Health Connect 1.2 호환 앱 확장</span>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- CREATOR OVERLAY -->
-        <section class="band step-content" data-index="6">
+        <!-- CREATOR TELEMETRY OVERLAY STUDIO (6 SPORTS × 4 STYLES × 5 COLOR THEMES) -->
+        <section id="creator-overlay" class="band step-content" data-index="6">
             <div class="container">
-                <div class="bento-card split-2">
-                    <div class="overlay-stage">
-                        <div class="overlay-row">
-                            <div class="hud-pill-mini">
-                                <div style="font-size:0.68rem; color:var(--cyan); font-weight:800; letter-spacing:0.1em;">INTERVAL · SET 5/8</div>
-                                <div class="tnum" style="font-size:1.55rem; font-weight:800;">00:32</div>
-                            </div>
-                            <div class="hud-pill-mini" style="text-align:right;">
-                                <div style="font-size:0.68rem; color:#fda4af; font-weight:800;">HEART RATE · ZONE 4</div>
-                                <div class="tnum" style="font-size:1.55rem; font-weight:800;">168 <span style="font-size:0.8rem; color:var(--text-muted);">BPM</span></div>
-                            </div>
+                <div class="section-head">
+                    <span class="section-eyebrow">FOR FITNESS &amp; OUTDOOR CREATORS · 1080P TRANSPARENT OVERLAY</span>
+                    <h2 class="section-title step-title">실제 운동 데이터를 어떤 영상 위에나.<br>라이브 텔레메트리 오버레이 스튜디오.</h2>
+                    <p class="section-desc">짐 스쿼트·복싱·로잉머신의 3자 촬영부터 한강 러닝·스위스 트레킹·프랑스 라이딩의 1인칭 POV까지 — 스타일, 색상, 지표를 원하는 대로 조합해 투명 배경(1080p)으로 내보내세요.</p>
+                </div>
+
+                <div class="ov-studio-shell" aria-label="실시간 크리에이터 텔레메트리 오버레이 스튜디오">
+                    <!-- ROW 1: 6 SPORT VIDEO TABS + AUTO CYCLE -->
+                    <div class="ov-top-bar">
+                        <div id="ov-sport-tabs" class="ov-sport-tabs" role="tablist">
+                            <button type="button" class="ov-sport-btn active" data-ovsport="0"><i class="bi bi-activity"></i><span>짐 스쿼트</span><span class="ov-cam-tag">3자</span></button>
+                            <button type="button" class="ov-sport-btn" data-ovsport="1"><i class="bi bi-geo-alt-fill"></i><span>한강 러닝</span><span class="ov-cam-tag">POV</span></button>
+                            <button type="button" class="ov-sport-btn" data-ovsport="2"><i class="bi bi-triangle-fill"></i><span>스위스 트레킹</span><span class="ov-cam-tag">POV</span></button>
+                            <button type="button" class="ov-sport-btn" data-ovsport="3"><i class="bi bi-bicycle"></i><span>프랑스 라이딩</span><span class="ov-cam-tag">POV</span></button>
+                            <button type="button" class="ov-sport-btn" data-ovsport="4"><i class="bi bi-lightning-charge-fill"></i><span>복싱 HIIT</span><span class="ov-cam-tag">3자</span></button>
+                            <button type="button" class="ov-sport-btn" data-ovsport="5"><i class="bi bi-water"></i><span>로잉머신</span><span class="ov-cam-tag">3자</span></button>
                         </div>
-                        <div class="overlay-row">
-                            <span style="font-size:0.78rem; color:var(--text-secondary);"><i class="bi bi-film ic-gap" style="color:var(--cyan);"></i>투명 배경 텔레메트리 HUD 오버레이 (1080p)</span>
-                            <span class="ver-pill">PRO</span>
+                        <div class="hud-action-group">
+                            <button id="ov-prev-btn" type="button" class="hud-icon-btn" aria-label="이전 종목"><i class="bi bi-chevron-left"></i></button>
+                            <button id="ov-auto-btn" type="button" class="hud-icon-btn play"><i class="bi bi-pause-fill"></i><span>자동 순환</span></button>
+                            <button id="ov-next-btn" type="button" class="hud-icon-btn" aria-label="다음 종목"><i class="bi bi-chevron-right"></i></button>
                         </div>
                     </div>
-                    <div>
-                        <span class="section-eyebrow">For Fitness Creators</span>
-                        <h2 class="section-title step-title" style="text-align:left;">실제 운동 데이터를 영상 위에.<br>텔레메트리 오버레이 추출.</h2>
-                        <p class="section-desc" style="text-align:left;">
-                            인터벌 타이머, 실시간 심박, 심박 존, 이동거리와 소모 칼로리를 투명 HUD 오버레이로 내보내 유튜브·릴스·쇼츠 운동 영상에 그대로 얹을 수 있습니다.
-                        </p>
+
+                    <!-- ROW 2: 16:9 REAL VIDEO + LIVE WEB TELEMETRY OVERLAY -->
+                    <div id="ov-stage" class="ov-stage" data-alpha="false">
+                        <video id="ov-video" src="assets/chronofit-ov-squat.mp4" autoplay muted loop playsinline preload="metadata"></video>
+                        <div class="ov-alpha-watermark"><i class="bi bi-grid-3x3 ic-gap"></i>TRANSPARENT ALPHA OVERLAY · 1080p 60FPS EXPORT</div>
+
+                        <div id="ov-hud" class="ov-hud" data-style="tactical" data-theme="cyan">
+                            <div class="ov-hud-inner">
+                                <!-- WIDGET 1: TIMER / PHASE RING -->
+                                <div class="ov-box ov-w-timer">
+                                    <div class="ov-timer-flex">
+                                        <div class="ov-ring-mini">
+                                            <svg viewBox="0 0 46 46">
+                                                <circle cx="23" cy="23" r="19" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="3.5" />
+                                                <circle id="ov-timer-ring" cx="23" cy="23" r="19" fill="none" stroke="var(--ov-a)" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="119.38" stroke-dashoffset="36" />
+                                            </svg>
+                                            <span id="ov-timer-badge" class="tnum">3/4</span>
+                                        </div>
+                                        <div>
+                                            <div id="ov-timer-label" class="ov-k"><i class="bi bi-stopwatch"></i><span>INTERVAL · SET 3/4</span></div>
+                                            <div id="ov-timer-val" class="ov-v tnum">00:26</div>
+                                            <div id="ov-timer-sub" class="ov-sub">바벨 스쿼트 · WORK</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- WIDGET 2: LIVE HEART RATE + SCROLLING SPARKLINE -->
+                                <div class="ov-box ov-w-hr">
+                                    <div class="ov-hr-top">
+                                        <div class="ov-k"><i id="ov-hr-heart" class="bi bi-heart-fill" style="color:var(--ov-a);"></i><span>HEART RATE</span></div>
+                                        <span id="ov-zone-tag" class="ov-zone-tag">Z4 무산소</span>
+                                    </div>
+                                    <div style="margin-top:2px;">
+                                        <span id="ov-hr-val" class="ov-v tnum">166</span><span class="ov-unit">BPM</span>
+                                    </div>
+                                    <div class="ov-hr-spark-wrap">
+                                        <svg viewBox="0 0 162 36" preserveAspectRatio="none" role="img" aria-label="오버레이 실시간 심박 그래프">
+                                            <defs>
+                                                <linearGradient id="ovSparkGrad" x1="0" y1="0" x2="0" y2="1">
+                                                    <stop offset="0%" stop-color="var(--ov-a)" stop-opacity="0.42" />
+                                                    <stop offset="100%" stop-color="var(--ov-a)" stop-opacity="0.0" />
+                                                </linearGradient>
+                                            </defs>
+                                            <polygon id="ov-spark-area" fill="url(#ovSparkGrad)" points="" />
+                                            <polyline id="ov-spark-line" fill="none" stroke="var(--ov-a)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="" />
+                                            <circle id="ov-spark-dot" cx="158" cy="14" r="3" fill="#ffffff" stroke="var(--ov-a)" stroke-width="1.6" />
+                                        </svg>
+                                    </div>
+                                </div>
+
+                                <!-- WIDGET 3: SPORT-SPECIFIC METRIC + DYNAMIC VISUAL (GPS / ELEVATION / SPEED / CADENCE) -->
+                                <div class="ov-box ov-w-sport">
+                                    <div class="ov-sport-flex">
+                                        <div id="ov-sport-viz" class="ov-sport-viz"></div>
+                                        <div>
+                                            <div id="ov-sport-label" class="ov-k"><i class="bi bi-bar-chart-fill"></i><span>POWER · TEMPO</span></div>
+                                            <div class="ov-v tnum"><span id="ov-sport-val">92</span><span id="ov-sport-unit" class="ov-unit">% MAX</span></div>
+                                            <div id="ov-sport-sub" class="ov-sub tnum">누적 볼륨 2,160 kg</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- WIDGET 3B (STYLE=ACTION): CIRCULAR SPEED / ELEVATION / CADENCE GAUGE DIAL -->
+                                <div class="ov-action-gauge">
+                                    <svg viewBox="0 0 128 128">
+                                        <circle cx="64" cy="64" r="54" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="7" stroke-dasharray="254 340" transform="rotate(135 64 64)" stroke-linecap="round" />
+                                        <circle id="ov-gauge-arc" cx="64" cy="64" r="54" fill="none" stroke="var(--ov-a)" stroke-width="7" stroke-dasharray="190 340" transform="rotate(135 64 64)" stroke-linecap="round" />
+                                    </svg>
+                                    <div class="ov-action-center tnum">
+                                        <div id="ov-gauge-val" class="ag-val">92</div>
+                                        <div id="ov-gauge-unit" class="ag-unit">% MAX</div>
+                                        <div id="ov-gauge-sub" class="ag-sub">SET 3/4</div>
+                                    </div>
+                                </div>
+
+                                <!-- WIDGET 4: KCAL & EXPORT BRAND TAG -->
+                                <div class="ov-box ov-w-kcal">
+                                    <div class="ov-k" style="justify-content:flex-end;"><i class="bi bi-fire"></i><span>ACTIVE BURN</span></div>
+                                    <div class="ov-v tnum"><span id="ov-kcal-val">214</span><span class="ov-unit">kcal</span></div>
+                                    <div class="ov-sub">CHRONOFIT · 1080p</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ROW 3: LIVE STUDIO CONTROL DECK (STYLES · COLORS · WIDGETS & ALPHA) -->
+                    <div class="ov-deck">
+                        <div class="ov-deck-card">
+                            <div class="ov-deck-label"><span>오버레이 스타일 (4종)</span><i class="bi bi-layers-fill" style="color:var(--cyan);"></i></div>
+                            <div id="ov-style-btns" class="ov-pill-row">
+                                <button type="button" class="ov-ctl-btn active" data-ovstyle="tactical"><i class="bi bi-bounding-box"></i>코너 전술 HUD</button>
+                                <button type="button" class="ov-ctl-btn" data-ovstyle="broadcast"><i class="bi bi-layout-text-window-reverse"></i>방송형 하단 바</button>
+                                <button type="button" class="ov-ctl-btn" data-ovstyle="minimal"><i class="bi bi-type"></i>미니멀 타이포</button>
+                                <button type="button" class="ov-ctl-btn" data-ovstyle="action"><i class="bi bi-speedometer2"></i>액션 계기판</button>
+                            </div>
+                        </div>
+
+                        <div class="ov-deck-card">
+                            <div class="ov-deck-label"><span>색상 테마 (5종)</span><i class="bi bi-palette-fill" style="color:var(--cyan);"></i></div>
+                            <div id="ov-theme-btns" class="ov-swatch-row">
+                                <button type="button" class="ov-swatch active" data-ovtheme="cyan" title="시안 · 에메랄드" style="background:linear-gradient(135deg,#22d3ee,#34d399);"></button>
+                                <button type="button" class="ov-swatch" data-ovtheme="crimson" title="크림슨 펄스" style="background:linear-gradient(135deg,#fb7185,#fb923c);"></button>
+                                <button type="button" class="ov-swatch" data-ovtheme="lime" title="일렉트릭 라임" style="background:linear-gradient(135deg,#a3e635,#22d3ee);"></button>
+                                <button type="button" class="ov-swatch" data-ovtheme="gold" title="솔라 골드" style="background:linear-gradient(135deg,#facc15,#fb923c);"></button>
+                                <button type="button" class="ov-swatch" data-ovtheme="mono" title="퓨어 화이트" style="background:linear-gradient(135deg,#ffffff,#94a3b8);"></button>
+                            </div>
+                        </div>
+
+                        <div class="ov-deck-card">
+                            <div class="ov-deck-label"><span>위젯 조합 &amp; 투명 배경</span><i class="bi bi-sliders" style="color:var(--cyan);"></i></div>
+                            <div id="ov-widget-btns" class="ov-pill-row">
+                                <button type="button" class="ov-ctl-btn active" data-ovtoggle="timer">타이머</button>
+                                <button type="button" class="ov-ctl-btn active" data-ovtoggle="hr">심박수</button>
+                                <button type="button" class="ov-ctl-btn active" data-ovtoggle="graph">심박 그래프</button>
+                                <button type="button" class="ov-ctl-btn active" data-ovtoggle="sport">종목 지표</button>
+                                <button type="button" class="ov-ctl-btn active" data-ovtoggle="kcal">소모 kcal</button>
+                                <button id="ov-alpha-btn" type="button" class="ov-ctl-btn"><i class="bi bi-grid-3x3"></i>투명 배경</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ov-meta-foot">
+                        <span id="ov-scene-desc"><i class="bi bi-camera-video-fill ic-gap" style="color:var(--cyan);"></i><strong>피트니스짐 3자 촬영</strong> · 인터벌 타이머, 5-Zone 심박 그래프, 소모 칼로리를 영상 위 원하는 위치에 합성합니다.</span>
+                        <span class="ver-pill">PRO · 1080p 투명 PNG/MOV 오버레이 추출</span>
                     </div>
                 </div>
             </div>
@@ -2840,7 +3496,10 @@
 
                 if (ex.indoor) {
                     syncFlowVideo(isRest);
-                    if (musclePanelEl) musclePanelEl.setAttribute('data-thermal', isRest ? 'rest' : 'work');
+                    if (musclePanelEl) {
+                        musclePanelEl.setAttribute('data-thermal', isRest ? 'rest' : 'work');
+                        musclePanelEl.setAttribute('data-paused', state.playing ? 'false' : 'true');
+                    }
                     if (muscleStateTagEl) {
                         muscleStateTagEl.textContent = isRest ? '회복 냉각' : '자극 활성';
                         muscleStateTagEl.style.color = isRest ? '#818cf8' : '#ff5474';
@@ -3521,6 +4180,359 @@
 
                 renderCircadianStep(startStep);
                 scheduleNext();
+            })();
+
+            // =================================================================
+            // CREATOR LIVE TELEMETRY OVERLAY STUDIO ENGINE (6 SPORTS × 4 STYLES × 5 THEMES)
+            // =================================================================
+            (function initCreatorOverlayStudio() {
+                var stageEl = document.getElementById('ov-stage');
+                var videoEl = document.getElementById('ov-video');
+                var hudEl   = document.getElementById('ov-hud');
+                if (!stageEl || !videoEl || !hudEl) return;
+
+                var timerRingEl  = document.getElementById('ov-timer-ring');
+                var timerBadgeEl = document.getElementById('ov-timer-badge');
+                var timerLabelEl = document.getElementById('ov-timer-label');
+                var timerValEl   = document.getElementById('ov-timer-val');
+                var timerSubEl   = document.getElementById('ov-timer-sub');
+
+                var hrValEl      = document.getElementById('ov-hr-val');
+                var zoneTagEl    = document.getElementById('ov-zone-tag');
+                var sparkLineEl  = document.getElementById('ov-spark-line');
+                var sparkAreaEl  = document.getElementById('ov-spark-area');
+                var sparkDotEl   = document.getElementById('ov-spark-dot');
+
+                var sportVizEl   = document.getElementById('ov-sport-viz');
+                var sportLabelEl = document.getElementById('ov-sport-label');
+                var sportValEl   = document.getElementById('ov-sport-val');
+                var sportUnitEl  = document.getElementById('ov-sport-unit');
+                var sportSubEl   = document.getElementById('ov-sport-sub');
+
+                var gaugeArcEl   = document.getElementById('ov-gauge-arc');
+                var gaugeValEl   = document.getElementById('ov-gauge-val');
+                var gaugeUnitEl  = document.getElementById('ov-gauge-unit');
+                var gaugeSubEl   = document.getElementById('ov-gauge-sub');
+
+                var kcalValEl    = document.getElementById('ov-kcal-val');
+                var sceneDescEl  = document.getElementById('ov-scene-desc');
+
+                var sportBtns = document.querySelectorAll('#ov-sport-tabs .ov-sport-btn');
+                var styleBtns = document.querySelectorAll('#ov-style-btns .ov-ctl-btn');
+                var themeBtns = document.querySelectorAll('#ov-theme-btns .ov-swatch');
+                var toggleBtns = document.querySelectorAll('#ov-widget-btns [data-ovtoggle]');
+                var alphaBtn  = document.getElementById('ov-alpha-btn');
+                var autoBtn   = document.getElementById('ov-auto-btn');
+                var prevBtn   = document.getElementById('ov-prev-btn');
+                var nextBtn   = document.getElementById('ov-next-btn');
+
+                function svgGpsMini() {
+                    return '<svg viewBox="0 0 78 46"><path d="M 8 36 C 18 14, 34 32, 48 16 C 58 6, 66 20, 72 10" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="2.5" stroke-linecap="round"/><path d="M 8 36 C 18 14, 34 32, 48 16" fill="none" stroke="var(--ov-a)" stroke-width="2.8" stroke-linecap="round"/><circle cx="48" cy="16" r="3.5" fill="var(--ov-b)" stroke="#fff" stroke-width="1.4"/></svg>';
+                }
+                function svgElevMini() {
+                    return '<svg viewBox="0 0 78 46"><polygon points="4,42 18,34 34,26 52,15 74,7 74,42" fill="var(--ov-a)" opacity="0.22"/><polyline points="4,42 18,34 34,26 52,15 74,7" fill="none" stroke="var(--ov-a)" stroke-width="2.4" stroke-linejoin="round"/><circle cx="52" cy="15" r="3.2" fill="#fff" stroke="var(--ov-a)" stroke-width="1.5"/></svg>';
+                }
+                function svgSpeedMini() {
+                    return '<svg viewBox="0 0 78 46"><path d="M 14 38 A 26 26 0 0 1 64 38" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="5" stroke-linecap="round"/><path d="M 14 38 A 26 26 0 0 1 56 18" fill="none" stroke="var(--ov-a)" stroke-width="5" stroke-linecap="round"/><line x1="39" y1="38" x2="54" y2="20" stroke="#fff" stroke-width="2" stroke-linecap="round"/><circle cx="39" cy="38" r="3" fill="var(--ov-b)"/></svg>';
+                }
+                function svgBarsMini() {
+                    return '<svg viewBox="0 0 78 46"><rect x="10" y="24" width="8" height="16" rx="2" fill="var(--ov-a)" opacity="0.45"/><rect x="23" y="16" width="8" height="24" rx="2" fill="var(--ov-a)" opacity="0.72"/><rect x="36" y="9" width="8" height="31" rx="2" fill="var(--ov-a)"/><rect x="49" y="14" width="8" height="26" rx="2" fill="var(--ov-b)" opacity="0.86"/><rect x="62" y="19" width="8" height="21" rx="2" fill="var(--ov-b)" opacity="0.6"/></svg>';
+                }
+
+                var SPORTS = [
+                    {
+                        video: 'assets/chronofit-ov-squat.mp4',
+                        defaultStyle: 'tactical', defaultTheme: 'cyan',
+                        timerBadge: '3/4', timerLabel: 'INTERVAL · SET 3/4', timerSub: '바벨 스쿼트 · WORK',
+                        timerMode: 'down', timerStart: 32, timerTotal: 40,
+                        baseHr: 166, hrAmp: 5.5, zone: 'Z4 무산소',
+                        sportLabel: 'INTENSITY · TEMPO', sportUnit: '% MAX',
+                        sportValFn: function (t) { return String(Math.round(88 + Math.sin(t * 1.4) * 5)); },
+                        sportSubFn: function () { return '근력 인터벌 · 40s / 20s'; },
+                        gaugePctFn: function (t) { return 0.78 + Math.sin(t * 1.4) * 0.08; },
+                        gaugeSub: 'SET 3/4',
+                        kcalStart: 214, kcalRate: 0.24,
+                        viz: svgBarsMini,
+                        desc: '<strong>피트니스짐 3자 촬영 (스쿼트)</strong> · 어두운 짐 배경 위에 인터벌 타이머 링, 실시간 심박 그래프, 소모 칼로리를 선명하게 오버레이합니다.'
+                    },
+                    {
+                        video: 'assets/chronofit-ov-hanrun.mp4',
+                        defaultStyle: 'action', defaultTheme: 'cyan',
+                        timerBadge: 'RUN', timerLabel: 'HAN RIVER · RUN', timerSub: '서울 한강 트랙 · 10K 페이스',
+                        timerMode: 'up', timerStart: 1512, timerTotal: 2700,
+                        baseHr: 164, hrAmp: 3.5, zone: 'Z4 역치',
+                        sportLabel: 'PACE · GPS TRACK', sportUnit: '/km',
+                        sportValFn: function (t) { var sec = 38 + Math.round(Math.sin(t * 0.7) * 3); return "4'" + String(sec).padStart(2, '0') + '"'; },
+                        sportSubFn: function (t) { return (5.42 + t * 0.0036).toFixed(2) + ' km · GPS LOCK'; },
+                        gaugePctFn: function (t) { return 0.74 + Math.sin(t * 0.7) * 0.05; },
+                        gaugeSub: '5.42 KM',
+                        kcalStart: 382, kcalRate: 0.26,
+                        viz: svgGpsMini,
+                        desc: '<strong>서울 한강 러닝 1인칭 POV</strong> · 손목 워치 실측 심박(164 BPM)과 GPS 페이스·이동거리·경로 트랙을 1인칭 러닝 브이로그 위에 그대로 합성합니다.'
+                    },
+                    {
+                        video: 'assets/chronofit-ov-swiss.mp4',
+                        defaultStyle: 'broadcast', defaultTheme: 'gold',
+                        timerBadge: 'ALP', timerLabel: 'SWISS ALPS · CLIMB', timerSub: '고도 상승 · 능선 트레킹',
+                        timerMode: 'up', timerStart: 4380, timerTotal: 7200,
+                        baseHr: 148, hrAmp: 4.0, zone: 'Z3 유산소',
+                        sportLabel: 'ALTITUDE · GRADE', sportUnit: 'm',
+                        sportValFn: function (t) { return Math.round(2418 + t * 0.42).toLocaleString(); },
+                        sportSubFn: function (t) { return '누적 상승 +' + Math.round(684 + t * 0.42) + 'm · 경사 11%'; },
+                        gaugePctFn: function () { return 0.82; },
+                        gaugeSub: '+11% GRADE',
+                        kcalStart: 612, kcalRate: 0.19,
+                        viz: svgElevMini,
+                        desc: '<strong>스위스 알프스 트레킹 1인칭 POV</strong> · 해발 고도, 누적 상승 고도, 경사도, 유산소 심박을 웅장한 설산 뷰를 가리지 않는 방송형 하단 바로 배치합니다.'
+                    },
+                    {
+                        video: 'assets/chronofit-ov-france.mp4',
+                        defaultStyle: 'action', defaultTheme: 'lime',
+                        timerBadge: 'BIKE', timerLabel: 'ALPS COL · CYCLING', timerSub: '프랑스 로드 라이딩',
+                        timerMode: 'up', timerStart: 2945, timerTotal: 5400,
+                        baseHr: 159, hrAmp: 4.5, zone: 'Z4 템포',
+                        sportLabel: 'SPEED · CADENCE', sportUnit: 'km/h',
+                        sportValFn: function (t) { return (38.4 + Math.sin(t * 0.85) * 1.9).toFixed(1); },
+                        sportSubFn: function (t) { return (28.60 + t * 0.011).toFixed(2) + ' km · 86 RPM'; },
+                        gaugePctFn: function (t) { return 0.72 + Math.sin(t * 0.85) * 0.08; },
+                        gaugeSub: '86 RPM',
+                        kcalStart: 745, kcalRate: 0.28,
+                        viz: svgSpeedMini,
+                        desc: '<strong>프랑스 로드 자전거 라이딩 1인칭 POV</strong> · 핸들바 POV 영상 위에 실시간 속도 계기판, 케이던스, 주행 거리, 심박 존을 액션캠 스타일로 오버레이합니다.'
+                    },
+                    {
+                        video: 'assets/chronofit-ov-boxing.mp4',
+                        defaultStyle: 'tactical', defaultTheme: 'crimson',
+                        timerBadge: 'R4', timerLabel: 'BOXING · ROUND 4/6', timerSub: '샌드백 인터벌 · 3분 라운드',
+                        timerMode: 'down', timerStart: 28, timerTotal: 180,
+                        baseHr: 178, hrAmp: 4.2, zone: 'Z5 최대강도',
+                        sportLabel: 'PEAK ZONE · HIIT', sportUnit: '% HR',
+                        sportValFn: function (t) { return String(Math.round(93 + Math.sin(t * 1.8) * 3)); },
+                        sportSubFn: function () { return '초고강도 무산소 · Z5 유지'; },
+                        gaugePctFn: function (t) { return 0.91 + Math.sin(t * 1.8) * 0.04; },
+                        gaugeSub: 'ROUND 4/6',
+                        kcalStart: 340, kcalRate: 0.34,
+                        viz: svgBarsMini,
+                        desc: '<strong>복싱 샌드백 HIIT 3자 로우앵글</strong> · 크림슨 펄스 테마로 Z5 최대강도 심박 스파이크와 라운드 카운트다운을 임팩트 있게 강조합니다.'
+                    },
+                    {
+                        video: 'assets/chronofit-ov-rowing.mp4',
+                        defaultStyle: 'minimal', defaultTheme: 'mono',
+                        timerBadge: 'ERG', timerLabel: 'ROWING · 2000M SPLIT', timerSub: '로잉머신 인터벌 · 500m 페이스',
+                        timerMode: 'up', timerStart: 412, timerTotal: 600,
+                        baseHr: 171, hrAmp: 3.8, zone: 'Z4 무산소',
+                        sportLabel: 'SPLIT · STROKE RATE', sportUnit: '/500m',
+                        sportValFn: function (t) { var s = 47 + Math.round(Math.sin(t * 1.1) * 2); return '1:' + String(s).padStart(2, '0'); },
+                        sportSubFn: function (t) { return Math.round(28 + Math.sin(t * 1.1) * 2) + ' SPM · ' + Math.round(1450 + t * 4.6).toLocaleString() + ' m'; },
+                        gaugePctFn: function (t) { return 0.80 + Math.sin(t * 1.1) * 0.06; },
+                        gaugeSub: '29 SPM',
+                        kcalStart: 295, kcalRate: 0.29,
+                        viz: svgBarsMini,
+                        desc: '<strong>실내 로잉머신 인터벌 3자 앵글</strong> · 배경 박스를 없앤 미니멀 타이포 오버레이로 500m 스플릿 페이스와 스트로크(SPM), 심박을 감각적으로 녹여냅니다.'
+                    }
+                ];
+
+                var ovIdx = 0;
+                var ovAuto = true;
+                var ovElapsed = 0;
+                var ovTimerId = null;
+                var ovSparkPts = [];
+                var ovSampleAcc = 0;
+                var ovCurSrc = '';
+
+                function seedSpark(base) {
+                    ovSparkPts = [];
+                    for (var i = 0; i < 36; i++) {
+                        ovSparkPts.push(base - 4 + Math.sin(i * 0.35) * 4.5 + Math.cos(i * 0.7) * 1.8);
+                    }
+                }
+
+                function fmtTime(sec) {
+                    var s = Math.max(0, Math.floor(sec));
+                    var h = Math.floor(s / 3600);
+                    var m = Math.floor((s % 3600) / 60);
+                    var r = s % 60;
+                    if (h > 0) return h + ':' + String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
+                    return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
+                }
+
+                function setStyle(styleName) {
+                    hudEl.setAttribute('data-style', styleName);
+                    styleBtns.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-ovstyle') === styleName); });
+                }
+
+                function setTheme(themeName) {
+                    hudEl.setAttribute('data-theme', themeName);
+                    themeBtns.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-ovtheme') === themeName); });
+                }
+
+                function renderSpark(curHr) {
+                    var W = 162, H = 36;
+                    var minV = 128, maxV = 190;
+                    var pts = [];
+                    var n = ovSparkPts.length;
+                    for (var i = 0; i < n; i++) {
+                        var x = (i / (n - 1)) * (W - 6) + 2;
+                        var y = H - 4 - ((ovSparkPts[i] - minV) / (maxV - minV)) * (H - 8);
+                        y = Math.max(3, Math.min(H - 3, y));
+                        pts.push(x.toFixed(1) + ',' + y.toFixed(1));
+                    }
+                    var str = pts.join(' ');
+                    sparkLineEl.setAttribute('points', str);
+                    sparkAreaEl.setAttribute('points', '2,' + (H - 1) + ' ' + str + ' ' + (W - 4) + ',' + (H - 1));
+                    var last = pts[pts.length - 1].split(',');
+                    sparkDotEl.setAttribute('cx', last[0]);
+                    sparkDotEl.setAttribute('cy', last[1]);
+                }
+
+                function selectSport(idx, applyPreset) {
+                    ovIdx = (idx + SPORTS.length) % SPORTS.length;
+                    ovElapsed = 0;
+                    var sp = SPORTS[ovIdx];
+                    seedSpark(sp.baseHr);
+
+                    if (ovCurSrc !== sp.video) {
+                        ovCurSrc = sp.video;
+                        videoEl.setAttribute('src', sp.video);
+                        videoEl.load();
+                        var p = videoEl.play();
+                        if (p && p.catch) p.catch(function () {});
+                    }
+                    sportBtns.forEach(function (b, i) { b.classList.toggle('active', i === ovIdx); });
+                    if (applyPreset) {
+                        setStyle(sp.defaultStyle);
+                        setTheme(sp.defaultTheme);
+                    }
+                    timerBadgeEl.textContent = sp.timerBadge;
+                    timerLabelEl.innerHTML = '<i class="bi bi-stopwatch"></i><span>' + sp.timerLabel + '</span>';
+                    timerSubEl.textContent = sp.timerSub;
+                    zoneTagEl.textContent = sp.zone;
+                    sportLabelEl.innerHTML = '<i class="bi bi-bar-chart-fill"></i><span>' + sp.sportLabel + '</span>';
+                    sportUnitEl.textContent = sp.sportUnit;
+                    sportVizEl.innerHTML = sp.viz();
+                    gaugeUnitEl.textContent = sp.sportUnit.toUpperCase();
+                    gaugeSubEl.textContent = sp.gaugeSub;
+                    sceneDescEl.innerHTML = '<i class="bi bi-camera-video-fill ic-gap" style="color:var(--cyan);"></i>' + sp.desc;
+                    updateMetrics(0);
+                }
+
+                function updateMetrics(t) {
+                    var sp = SPORTS[ovIdx];
+                    var clk = sp.timerMode === 'down'
+                        ? Math.max(0, sp.timerStart - (t % Math.max(10, sp.timerStart)))
+                        : (sp.timerStart + t);
+                    timerValEl.textContent = fmtTime(clk);
+                    var prog = sp.timerMode === 'down'
+                        ? (clk / sp.timerTotal)
+                        : ((clk % sp.timerTotal) / sp.timerTotal);
+                    timerRingEl.setAttribute('stroke-dashoffset', (119.38 * (1 - Math.min(1, Math.max(0.05, prog)))).toFixed(1));
+
+                    var hr = sp.baseHr + Math.sin(t * 1.15) * sp.hrAmp + Math.cos(t * 2.3) * 1.1;
+                    hrValEl.textContent = String(Math.round(hr));
+                    renderSpark(hr);
+
+                    var sval = sp.sportValFn(t);
+                    sportValEl.textContent = sval;
+                    sportSubEl.textContent = sp.sportSubFn(t);
+
+                    gaugeValEl.textContent = sval;
+                    var gPct = Math.min(0.98, Math.max(0.18, sp.gaugePctFn(t)));
+                    gaugeArcEl.setAttribute('stroke-dasharray', (254 * gPct).toFixed(1) + ' 340');
+
+                    kcalValEl.textContent = String(Math.round(sp.kcalStart + t * sp.kcalRate));
+                }
+
+                function scheduleOvAuto() {
+                    if (ovTimerId) clearTimeout(ovTimerId);
+                    if (!ovAuto) return;
+                    ovTimerId = setTimeout(function () {
+                        selectSport(ovIdx + 1, true);
+                        scheduleOvAuto();
+                    }, 8200);
+                }
+
+                sportBtns.forEach(function (b) {
+                    b.addEventListener('click', function () {
+                        selectSport(parseInt(b.getAttribute('data-ovsport'), 10), true);
+                        scheduleOvAuto();
+                    });
+                });
+                styleBtns.forEach(function (b) {
+                    b.addEventListener('click', function () { setStyle(b.getAttribute('data-ovstyle')); scheduleOvAuto(); });
+                });
+                themeBtns.forEach(function (b) {
+                    b.addEventListener('click', function () { setTheme(b.getAttribute('data-ovtheme')); scheduleOvAuto(); });
+                });
+                toggleBtns.forEach(function (b) {
+                    b.addEventListener('click', function () {
+                        var key = b.getAttribute('data-ovtoggle');
+                        var isActive = b.classList.toggle('active');
+                        hudEl.setAttribute('data-hide-' + key, isActive ? 'false' : 'true');
+                        scheduleOvAuto();
+                    });
+                });
+                if (alphaBtn) {
+                    alphaBtn.addEventListener('click', function () {
+                        var on = stageEl.getAttribute('data-alpha') !== 'true';
+                        stageEl.setAttribute('data-alpha', on ? 'true' : 'false');
+                        alphaBtn.classList.toggle('alpha-on', on);
+                        scheduleOvAuto();
+                    });
+                }
+                if (prevBtn) prevBtn.addEventListener('click', function () { selectSport(ovIdx - 1, true); scheduleOvAuto(); });
+                if (nextBtn) nextBtn.addEventListener('click', function () { selectSport(ovIdx + 1, true); scheduleOvAuto(); });
+                if (autoBtn) {
+                    autoBtn.addEventListener('click', function () {
+                        ovAuto = !ovAuto;
+                        autoBtn.innerHTML = ovAuto
+                            ? '<i class="bi bi-pause-fill"></i><span>자동 순환</span>'
+                            : '<i class="bi bi-play-fill"></i><span>순환 켜기</span>';
+                        if (ovAuto) scheduleOvAuto();
+                        else if (ovTimerId) clearTimeout(ovTimerId);
+                    });
+                }
+
+                // Deep-link QA params (?ovsport=0..5&ovstyle=tactical|broadcast|minimal|action&ovtheme=cyan|crimson|lime|gold|mono&ovalpha=1)
+                var initSport = 0;
+                var overrideStyle = null;
+                var overrideTheme = null;
+                try {
+                    var qp = new URLSearchParams(window.location.search);
+                    if (qp.has('ovsport') && !isNaN(parseInt(qp.get('ovsport'), 10))) {
+                        initSport = parseInt(qp.get('ovsport'), 10);
+                        ovAuto = false;
+                        if (autoBtn) autoBtn.innerHTML = '<i class="bi bi-play-fill"></i><span>순환 켜기</span>';
+                    }
+                    if (qp.has('ovstyle')) overrideStyle = qp.get('ovstyle');
+                    if (qp.has('ovtheme')) overrideTheme = qp.get('ovtheme');
+                    if (qp.get('ovalpha') === '1') {
+                        stageEl.setAttribute('data-alpha', 'true');
+                        if (alphaBtn) alphaBtn.classList.add('alpha-on');
+                    }
+                } catch (e) {}
+
+                selectSport(initSport, true);
+                if (overrideStyle) setStyle(overrideStyle);
+                if (overrideTheme) setTheme(overrideTheme);
+                scheduleOvAuto();
+
+                var ovLast = performance.now();
+                function ovTick(now) {
+                    var dt = Math.min(0.2, (now - ovLast) / 1000);
+                    ovLast = now;
+                    ovElapsed += dt;
+                    ovSampleAcc += dt;
+                    if (ovSampleAcc >= 0.32) {
+                        ovSampleAcc = 0;
+                        var sp = SPORTS[ovIdx];
+                        var hr = sp.baseHr + Math.sin(ovElapsed * 1.15) * sp.hrAmp + Math.cos(ovElapsed * 2.3) * 1.1;
+                        ovSparkPts.push(hr);
+                        if (ovSparkPts.length > 36) ovSparkPts.shift();
+                    }
+                    updateMetrics(ovElapsed);
+                    requestAnimationFrame(ovTick);
+                }
+                requestAnimationFrame(ovTick);
             })();
         })();
     </script>
