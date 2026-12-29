@@ -224,7 +224,7 @@
         .heart-beat-icon { display: inline-block; transition: transform 0.12s ease; }
         .heart-beat-icon.pulse { transform: scale(1.34); }
 
-        /* TOP CENTER: HORIZONTAL SMARTWATCH WITH STRAPS */
+        /* TOP CENTER: ADAPTIVE WEARABLE SHOWCASE (WEAR OS WATCH / SMART BAND / OPTICAL ARMBAND) */
         .top-watch-showcase {
             display: flex;
             flex-direction: column;
@@ -233,7 +233,166 @@
             position: relative;
             z-index: 4;
             margin: 0 auto 10px;
+            min-height: 158px;
         }
+        .wearable-slot { display: none; align-items: center; justify-content: center; flex-direction: column; }
+        .top-watch-showcase[data-wearable="watch"] .wearable-slot[data-slot="watch"],
+        .top-watch-showcase[data-wearable="band"] .wearable-slot[data-slot="band"],
+        .top-watch-showcase[data-wearable="armband"] .wearable-slot[data-slot="armband"] {
+            display: flex;
+            animation: wearableFadeIn 0.28s ease;
+        }
+        @keyframes wearableFadeIn { from { opacity: 0; transform: translateY(4px) scale(0.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+
+        /* TOP HORIZONTAL SMART BAND (GALAXY FIT3 / BLE BAND — BLE LIVE HR NUMBER ONLY!) */
+        .h-band-assembly { display: flex; align-items: center; justify-content: center; position: relative; }
+        .h-band-strap {
+            width: 136px;
+            height: 44px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 12px 26px rgba(0, 0, 0, 0.55);
+            background:
+                repeating-linear-gradient(90deg, rgba(255,255,255,0.035) 0 4px, rgba(0,0,0,0.22) 4px 9px),
+                linear-gradient(180deg, #243248 0%, #141d2e 55%, #0c1220 100%);
+            border: 1px solid rgba(148, 163, 184, 0.22);
+        }
+        .h-band-strap.left { border-radius: 14px 0 0 14px; border-right: none; margin-right: -8px; padding-left: 14px; justify-content: flex-start; }
+        .h-band-strap.right { border-radius: 0 22px 22px 0; border-left: none; margin-left: -8px; padding-right: 16px; justify-content: flex-end; gap: 9px; }
+        .h-band-body {
+            width: 168px;
+            height: 92px;
+            border-radius: 28px;
+            background: linear-gradient(180deg, #101c34, #050811);
+            border: 5px solid #364761;
+            box-shadow: 0 18px 46px rgba(0, 0, 0, 0.78), 0 0 0 1px rgba(148, 163, 184, 0.28), 0 0 36px rgba(52, 211, 153, 0.18);
+            position: relative;
+            z-index: 3;
+            padding: 10px 16px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            text-align: center;
+        }
+        .h-band-side-btn {
+            position: absolute;
+            top: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 28px;
+            height: 4px;
+            border-radius: 3px;
+            background: #64748b;
+        }
+        .h-band-hr-row {
+            display: inline-flex;
+            align-items: baseline;
+            justify-content: center;
+            gap: 7px;
+            line-height: 1;
+        }
+        .h-band-hr-label {
+            font-size: 0.66rem;
+            font-weight: 800;
+            color: var(--text-muted);
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .h-band-hr-num {
+            font-size: 2.15rem;
+            font-weight: 800;
+            letter-spacing: -0.04em;
+            line-height: 1;
+            color: #fda4af;
+        }
+
+        /* TOP OPTICAL HR ARMBAND SENSOR (GREEN OPTICAL LED ONLY!) */
+        .h-armband-assembly { display: flex; align-items: center; justify-content: center; position: relative; }
+        .armband-strap {
+            width: 162px;
+            height: 48px;
+            background:
+                repeating-linear-gradient(135deg, rgba(255,255,255,0.05) 0 3px, rgba(0,0,0,0.22) 3px 6px),
+                linear-gradient(180deg, #273244 0%, #141c2b 55%, #0d1320 100%);
+            border: 1px solid rgba(148, 163, 184, 0.24);
+            box-shadow: 0 12px 26px rgba(0, 0, 0, 0.56);
+            position: relative;
+        }
+        .armband-strap.left { border-radius: 22px 0 0 22px; border-right: none; margin-right: -12px; }
+        .armband-strap.right { border-radius: 0 22px 22px 0; border-left: none; margin-left: -12px; }
+        .armband-stitch {
+            position: absolute;
+            left: 14px;
+            right: 14px;
+            top: 8px;
+            bottom: 8px;
+            border-top: 1px dashed rgba(148, 163, 184, 0.22);
+            border-bottom: 1px dashed rgba(148, 163, 184, 0.22);
+            pointer-events: none;
+        }
+        .armband-pod {
+            width: 96px;
+            height: 76px;
+            border-radius: 38px;
+            background: radial-gradient(circle at 38% 30%, #2a364c, #0c1220 74%);
+            border: 4px solid #3c4d66;
+            box-shadow:
+                0 18px 44px rgba(0, 0, 0, 0.8),
+                0 0 0 1px rgba(148, 163, 184, 0.28),
+                0 0 42px rgba(34, 197, 94, 0.28);
+            position: relative;
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .armband-pod-ring {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 50% 50%, rgba(34, 197, 94, 0.24), rgba(6, 12, 20, 0.92) 72%);
+            border: 1.5px solid rgba(74, 222, 128, 0.36);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .armband-led-core {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: radial-gradient(circle, #dcfce7 0%, #4ade80 42%, #16a34a 100%);
+            box-shadow: 0 0 12px #4ade80, 0 0 26px rgba(34, 197, 94, 0.85), 0 0 46px rgba(34, 197, 94, 0.45);
+            transition: transform 0.14s ease, box-shadow 0.14s ease, opacity 0.14s ease;
+        }
+        .armband-led-core.beat {
+            transform: scale(1.36);
+            box-shadow: 0 0 18px #bbf7d0, 0 0 38px rgba(74, 222, 128, 1), 0 0 64px rgba(34, 197, 94, 0.72);
+        }
+        .armband-led-halo {
+            position: absolute;
+            inset: -6px;
+            border-radius: 50%;
+            border: 2px solid rgba(74, 222, 128, 0.55);
+            animation: greenPulseRing 1.4s ease-out infinite;
+            pointer-events: none;
+        }
+        @keyframes greenPulseRing {
+            0% { transform: scale(0.76); opacity: 0.78; }
+            100% { transform: scale(1.42); opacity: 0; }
+        }
+        .wearable-sub-tag {
+            margin-top: 8px;
+            font-size: 0.68rem;
+            font-weight: 700;
+            color: var(--text-muted);
+            letter-spacing: 0.04em;
+        }
+
         .watch-horizontal-assembly { display: flex; align-items: center; justify-content: center; position: relative; }
         .h-strap { width: 148px; height: 58px; position: relative; display: flex; align-items: center; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55); }
         .h-strap.left {
@@ -427,14 +586,14 @@
             padding: 14px 13px;
             transform: none;
         }
-        /* 5. FLIP CLOSED: TRUE 1:1 SQUARE FLEXWINDOW COVER DISPLAY (TIMER ONLY!) */
+        /* 5. FLIP CLOSED: TRUE 1:1 SQUARE FLEXWINDOW COVER DISPLAY (TIMER + KCAL / ZONE / TOTAL TIME!) */
         .device-chassis[data-device="flip-closed"] {
-            max-width: 274px;
+            max-width: 286px;
             aspect-ratio: 1 / 1;
             border-radius: 34px;
             border-width: 7px;
             border-color: #36455e;
-            padding: 16px 16px 40px;
+            padding: 13px 13px 38px;
             transform: none;
             display: flex;
             flex-direction: column;
@@ -481,14 +640,18 @@
         .device-chassis[data-device="phone"] .gps-m { padding: 5px 7px; }
         .device-chassis[data-device="phone"] .gps-m .mv { font-size: 0.86rem; }
 
-        /* Flip Closed (Running): Square Cover — ONLY the crisp Interval Timer! */
+        /* Flip Closed (Running): Square Cover — Timer Dial + Compact kcal / HR Zone / Total Time! */
         .device-chassis[data-device="flip-closed"] .screen-grid { grid-template-columns: 1fr; height: 100%; }
         .device-chassis[data-device="flip-closed"] .w-panel:not(.w-timer) { display: none !important; }
-        .device-chassis[data-device="flip-closed"] .w-panel.w-timer { background: transparent; border: none; padding: 0; justify-content: center; }
-        .device-chassis[data-device="flip-closed"] .w-stats-row { display: none; }
-        .device-chassis[data-device="flip-closed"] .w-label { margin-bottom: 4px; }
-        .device-chassis[data-device="flip-closed"] .mini-dial { width: 158px; height: 158px; margin: 0 auto; }
-        .device-chassis[data-device="flip-closed"] .mini-dial-time { font-size: 2.05rem; }
+        .device-chassis[data-device="flip-closed"] .w-panel.w-timer { background: transparent; border: none; padding: 0; justify-content: space-between; gap: 4px; }
+        .device-chassis[data-device="flip-closed"] .w-stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; margin-top: 2px; }
+        .device-chassis[data-device="flip-closed"] .w-stat { padding: 4px 3px; border-radius: 9px; background: rgba(15, 23, 42, 0.84); border: 1px solid rgba(148, 163, 184, 0.16); }
+        .device-chassis[data-device="flip-closed"] .w-stat .sk { font-size: 0.54rem; }
+        .device-chassis[data-device="flip-closed"] .w-stat .sv { font-size: 0.78rem; }
+        .device-chassis[data-device="flip-closed"] .w-label { margin-bottom: 2px; font-size: 0.62rem; }
+        .device-chassis[data-device="flip-closed"] .mini-dial { width: 122px; height: 122px; margin: 0 auto; }
+        .device-chassis[data-device="flip-closed"] .mini-dial-time { font-size: 1.56rem; }
+        .device-chassis[data-device="flip-closed"] .mini-dial-sub { font-size: 0.62rem; }
 
         /* Center stack wrapper for TV & Tablet */
         .center-stack { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
@@ -741,18 +904,19 @@
         .band-strap.bot { border-radius: 0 0 18px 18px; border-top: none; margin-top: -6px; }
         .band-body {
             width: 106px;
-            height: 174px;
+            height: 162px;
             border-radius: 30px;
             background: linear-gradient(180deg, #101b32, #050811);
             border: 5px solid #364761;
             box-shadow: 0 18px 46px rgba(0, 0, 0, 0.76), 0 0 0 1px rgba(148, 163, 184, 0.25), 0 0 34px rgba(52, 211, 153, 0.16);
             position: relative;
             z-index: 2;
-            padding: 14px 10px;
+            padding: 18px 10px;
             display: flex;
             flex-direction: column;
             align-items: center;
-            justify-content: space-between;
+            justify-content: center;
+            gap: 10px;
             text-align: center;
         }
         .band-btn {
@@ -765,10 +929,572 @@
             background: #64748b;
         }
         .band-ble-pill { font-size: 0.56rem; font-weight: 800; letter-spacing: 0.08em; color: var(--emerald); background: rgba(52, 211, 153, 0.14); padding: 2px 7px; border-radius: 999px; }
-        .band-bpm { font-size: 1.95rem; font-weight: 800; line-height: 1; letter-spacing: -0.04em; color: #fda4af; }
-        .band-zone-track { width: 100%; height: 6px; border-radius: 999px; background: rgba(148,163,184,0.18); overflow: hidden; }
-        .band-zone-fill { height: 100%; width: 76%; border-radius: 999px; background: linear-gradient(90deg, #34d399, #fb923c, #fb7185); transition: width 0.25s ease; }
+        .band-bpm { font-size: 2.35rem; font-weight: 800; line-height: 1; letter-spacing: -0.04em; color: #fda4af; }
         .wearable-caption { margin-top: 10px; font-size: 0.76rem; font-weight: 700; color: var(--text-secondary); }
+
+        /* ==============================================================
+           24H CIRCADIAN FLOW SHOWCASE (WAKE TO SLEEP · GOOGLE FLOW + LIVE REPORT)
+           ============================================================== */
+        .circadian-shell {
+            background:
+                radial-gradient(640px 380px at 16% 18%, rgba(99, 102, 241, 0.18), transparent 64%),
+                radial-gradient(620px 380px at 86% 80%, rgba(34, 211, 238, 0.14), transparent 64%),
+                linear-gradient(180deg, rgba(13, 21, 40, 0.95), rgba(6, 10, 20, 0.98));
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            border-radius: 30px;
+            padding: 22px 24px 24px;
+            box-shadow: 0 34px 96px rgba(2, 6, 23, 0.76), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+            position: relative;
+            overflow: hidden;
+        }
+        .circadian-top-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 14px;
+        }
+        .circadian-timeline-tabs {
+            display: flex;
+            gap: 5px;
+            overflow-x: auto;
+            padding-bottom: 2px;
+            scrollbar-width: none;
+            flex: 1;
+            min-width: 0;
+        }
+        .circadian-timeline-tabs::-webkit-scrollbar { display: none; }
+        .c-step-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 6px 10px;
+            border-radius: 999px;
+            border: 1px solid rgba(148, 163, 184, 0.20);
+            background: rgba(10, 16, 30, 0.78);
+            color: var(--text-muted);
+            font-size: 0.73rem;
+            font-weight: 700;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: all 0.2s ease;
+            flex-shrink: 0;
+        }
+        .c-step-btn:hover { color: var(--text); border-color: rgba(34, 211, 238, 0.35); }
+        .c-step-btn.passed { color: var(--text-secondary); border-color: rgba(52, 211, 153, 0.30); }
+        .c-step-btn.active {
+            color: #040812;
+            background: linear-gradient(135deg, var(--cyan), var(--emerald));
+            border-color: transparent;
+            box-shadow: 0 4px 18px rgba(34, 211, 238, 0.32);
+        }
+        .c-step-time { font-variant-numeric: tabular-nums; opacity: 0.85; font-size: 0.71rem; }
+        .circadian-progress-track {
+            width: 100%;
+            height: 4px;
+            border-radius: 999px;
+            background: rgba(148, 163, 184, 0.16);
+            overflow: hidden;
+            margin-bottom: 18px;
+        }
+        .circadian-progress-fill {
+            height: 100%;
+            width: 11%;
+            border-radius: 999px;
+            background: linear-gradient(90deg, var(--indigo), var(--cyan), var(--emerald));
+            transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .circadian-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.24fr) minmax(320px, 0.84fr);
+            gap: 22px;
+            align-items: stretch;
+        }
+
+        /* Left Cinema Pane (Google Flow MP4 + Story Overlay) */
+        .circadian-cinema-col {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            min-width: 0;
+        }
+        .cinema-stage {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border-radius: 22px;
+            overflow: hidden;
+            background: #020617;
+            border: 1px solid rgba(148, 163, 184, 0.24);
+            box-shadow: 0 22px 54px rgba(0, 0, 0, 0.65);
+        }
+        .cinema-stage video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: filter 0.45s ease, opacity 0.3s ease;
+        }
+        .cinema-stage[data-mood="night"] video { filter: brightness(0.86) contrast(1.06) saturate(0.92); }
+        .cinema-stage::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(4, 8, 18, 0.56) 0%, rgba(4, 8, 18, 0.04) 36%, rgba(4, 8, 18, 0.12) 66%, rgba(4, 8, 18, 0.82) 100%);
+            pointer-events: none;
+        }
+        .cinema-top-hud {
+            position: absolute;
+            top: 12px;
+            left: 14px;
+            right: 14px;
+            z-index: 3;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .cinema-time-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            padding: 5px 12px;
+            border-radius: 999px;
+            background: rgba(6, 9, 18, 0.78);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            font-size: 0.75rem;
+            font-weight: 800;
+            color: #f8fafc;
+        }
+        .cinema-source-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 5px 11px;
+            border-radius: 999px;
+            background: rgba(15, 23, 42, 0.82);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(34, 211, 238, 0.36);
+            font-size: 0.71rem;
+            font-weight: 700;
+            color: var(--cyan);
+        }
+        .cinema-overlay-slot {
+            position: absolute;
+            left: 14px;
+            right: 14px;
+            bottom: 14px;
+            z-index: 3;
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: nowrap;
+        }
+        .cinema-caption-box {
+            flex: 1;
+            min-width: 0;
+        }
+        .cinema-caption-box h3 {
+            margin: 0 0 3px;
+            font-size: 1.16rem;
+            font-weight: 800;
+            letter-spacing: -0.025em;
+            color: #ffffff;
+            text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+        }
+        .cinema-caption-box p {
+            margin: 0;
+            font-size: 0.82rem;
+            color: #e2e8f0;
+            line-height: 1.45;
+            text-shadow: 0 1px 8px rgba(0, 0, 0, 0.75);
+        }
+        .cinema-floating-chip {
+            padding: 7px 12px;
+            border-radius: 13px;
+            background: rgba(6, 11, 24, 0.86);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(52, 211, 153, 0.45);
+            color: var(--emerald);
+            font-size: 0.74rem;
+            font-weight: 800;
+            white-space: nowrap;
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+            animation: popBadge 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        @keyframes popBadge { from { opacity: 0; transform: translateY(8px) scale(0.94); } to { opacity: 1; transform: translateY(0) scale(1); } }
+
+        /* Barcode Laser Sweep inside Cinema when step=breakfast */
+        .barcode-laser-overlay {
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+            pointer-events: none;
+            display: none;
+            align-items: center;
+            justify-content: center;
+        }
+        .cinema-stage[data-scene="breakfast"] .barcode-laser-overlay { display: flex; }
+        .barcode-reticle {
+            width: 48%;
+            height: 38%;
+            transform: translateY(-20%);
+            border-radius: 16px;
+            border: 2px solid rgba(52, 211, 153, 0.72);
+            box-shadow: 0 0 0 2000px rgba(2, 6, 23, 0.22), inset 0 0 22px rgba(52, 211, 153, 0.16);
+            position: relative;
+            overflow: hidden;
+        }
+        .barcode-laser-line {
+            position: absolute;
+            left: 6%;
+            right: 6%;
+            height: 2.5px;
+            background: linear-gradient(90deg, transparent, #34d399, #22d3ee, transparent);
+            box-shadow: 0 0 14px #34d399;
+            animation: scanSweep 1.8s ease-in-out infinite;
+        }
+        @keyframes scanSweep {
+            0%, 100% { top: 18%; }
+            50% { top: 82%; }
+        }
+
+        /* Conceptual Sleep Wave Overlay on Sleep Scenes */
+        .sleep-wave-overlay {
+            position: absolute;
+            top: 52px;
+            left: 14px;
+            z-index: 3;
+            display: none;
+            padding: 8px 12px;
+            border-radius: 14px;
+            background: rgba(8, 13, 28, 0.78);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(129, 140, 248, 0.42);
+            max-width: 310px;
+            white-space: nowrap;
+        }
+        .cinema-stage[data-scene="sleep"] .sleep-wave-overlay,
+        .cinema-stage[data-scene="bedtime"] .sleep-wave-overlay { display: block; animation: popBadge 0.4s ease; }
+
+        /* Story Detail Strip beneath Cinema */
+        .circadian-story-cards {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+        }
+        .c-mini-metric {
+            background: rgba(12, 20, 38, 0.82);
+            border: 1px solid rgba(148, 163, 184, 0.16);
+            border-radius: 16px;
+            padding: 12px 13px;
+            transition: border-color 0.25s ease, transform 0.25s ease;
+        }
+        .c-mini-metric.highlight {
+            border-color: rgba(34, 211, 238, 0.52);
+            box-shadow: 0 0 24px rgba(34, 211, 238, 0.12);
+        }
+        .c-mini-metric .mk { font-size: 0.69rem; color: var(--text-muted); font-weight: 700; display: flex; align-items: center; justify-content: space-between; }
+        .c-mini-metric .mv { font-size: 1.18rem; font-weight: 800; color: var(--text); margin-top: 4px; letter-spacing: -0.02em; }
+        .c-mini-metric .ms { font-size: 0.7rem; color: var(--cyan); font-weight: 600; margin-top: 2px; }
+        .c-mini-bar { width: 100%; height: 5px; border-radius: 999px; background: rgba(148, 163, 184, 0.16); overflow: hidden; margin-top: 7px; }
+        .c-mini-bar-fill { height: 100%; border-radius: 999px; transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1); }
+
+        /* Right Pane: REAL CHRONOFIT MOBILE REPORT PHONE (LUMINOUS CERAMIC AESTHETIC MATCHING REAL APP!) */
+        .app-report-phone {
+            background: linear-gradient(180deg, #1d283d, #0d1424);
+            border: 5px solid #33435c;
+            border-radius: 32px;
+            padding: 10px;
+            box-shadow: 0 26px 70px rgba(0, 0, 0, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+            display: flex;
+            flex-direction: column;
+            min-width: 0;
+        }
+        .app-report-screen {
+            background: linear-gradient(180deg, #eef3fa 0%, #f5f8fc 42%, #eef2f9 100%);
+            color: #0f172a;
+            border-radius: 23px;
+            padding: 13px 13px 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            flex: 1;
+            overflow: hidden;
+        }
+        .app-topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+        }
+        .app-topbar-left {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 0.94rem;
+            font-weight: 800;
+            color: #0f172a;
+        }
+        .app-crown-sq {
+            width: 26px;
+            height: 26px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #fde68a, #f59e0b);
+            color: #78350f;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75rem;
+        }
+        .app-sync-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 4px 9px;
+            border-radius: 999px;
+            background: #e0f2fe;
+            color: #0369a1;
+            font-size: 0.65rem;
+            font-weight: 800;
+            border: 1px solid #bae6fd;
+            transition: all 0.25s ease;
+        }
+        .app-sync-pill.pulse {
+            background: #dcfce7;
+            color: #15803d;
+            border-color: #86efac;
+            box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.16);
+        }
+        .app-date-pill {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #ffffff;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            border-radius: 14px;
+            padding: 7px 11px;
+            font-size: 0.74rem;
+            font-weight: 800;
+            color: #0f172a;
+            box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+        }
+        .app-date-pill span.sub { font-size: 0.67rem; font-weight: 700; color: #0284c7; }
+
+        /* Featured Active Card inside Real App Report */
+        .app-featured-card {
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 12px 13px;
+            border: 1px solid rgba(15, 23, 42, 0.07);
+            box-shadow: 0 8px 22px rgba(15, 23, 42, 0.07);
+            animation: cardReveal 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        @keyframes cardReveal { from { opacity: 0; transform: translateY(7px) scale(0.985); } to { opacity: 1; transform: translateY(0) scale(1); } }
+
+        /* Real Sleep Structure Hypnogram (matching user's screenshot!) */
+        .sleep-hypno-box {
+            background: #f1f5fb;
+            border-radius: 12px;
+            padding: 8px 9px;
+            margin: 8px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .sleep-hypno-row {
+            position: relative;
+            height: 8px;
+            width: 100%;
+        }
+        .sleep-seg {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            border-radius: 999px;
+            animation: segPop 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+        }
+        @keyframes segPop { from { transform: scaleX(0); opacity: 0; } to { transform: scaleX(1); opacity: 1; } }
+        .sleep-legend-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 4px;
+            margin-top: 6px;
+        }
+        .sleep-leg-item { font-size: 0.62rem; color: #475569; font-weight: 700; }
+        .sleep-leg-item strong { display: block; font-size: 0.74rem; color: #0f172a; font-weight: 800; margin-top: 1px; }
+        .sleep-dot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; margin-right: 3px; }
+
+        /* Real App Barcode Retort Food Card with Privacy Mosaic! */
+        .retort-scan-row {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 13px;
+            padding: 9px;
+            margin: 7px 0;
+        }
+        .retort-thumb {
+            width: 66px;
+            height: 72px;
+            border-radius: 10px;
+            background: linear-gradient(145deg, #dbeafe, #e2e8f0);
+            border: 1px solid #cbd5e1;
+            position: relative;
+            overflow: hidden;
+            flex-shrink: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            padding: 6px 5px;
+        }
+        .retort-mosaic-brand {
+            width: 100%;
+            height: 30px;
+            border-radius: 5px;
+            background:
+                repeating-conic-gradient(#94a3b8 0% 25%, #cbd5e1 0% 50%) 0 0 / 6px 6px,
+                linear-gradient(135deg, #38bdf8, #818cf8);
+            background-blend-mode: multiply;
+            filter: blur(1.2px);
+            position: relative;
+        }
+        .retort-mosaic-tag {
+            position: absolute;
+            top: 9px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(15, 23, 42, 0.74);
+            color: #ffffff;
+            font-size: 0.48rem;
+            font-weight: 800;
+            padding: 1px 5px;
+            border-radius: 4px;
+            white-space: nowrap;
+        }
+        .retort-barcode-lines {
+            width: 100%;
+            height: 18px;
+            background: repeating-linear-gradient(90deg, #0f172a 0 2px, #fff 2px 3.5px, #0f172a 3.5px 4.5px, #fff 4.5px 7px);
+            border-radius: 2px;
+            border: 1px solid #cbd5e1;
+        }
+        .macro-mini-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 5px;
+            margin-top: 7px;
+        }
+        .macro-mini-box {
+            background: #f1f5f9;
+            border-radius: 9px;
+            padding: 5px 6px;
+            text-align: center;
+        }
+        .macro-mini-box span { display: block; font-size: 0.58rem; color: #64748b; font-weight: 700; }
+        .macro-mini-box strong { font-size: 0.76rem; color: #0f172a; font-weight: 800; }
+
+        /* Watch Water Notification -> One-Touch Sync Card */
+        .watch-water-flow {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            margin: 6px 0;
+        }
+        .mini-watch-notif {
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 50% 40%, #162442, #050914 75%);
+            border: 4px solid #334155;
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.32);
+            color: #f8fafc;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 6px;
+            flex-shrink: 0;
+            position: relative;
+        }
+        .watch-tap-btn {
+            margin-top: 4px;
+            padding: 3px 7px;
+            border-radius: 999px;
+            background: linear-gradient(135deg, #22d3ee, #34d399);
+            color: #04101c;
+            font-size: 0.54rem;
+            font-weight: 900;
+            white-space: nowrap;
+            position: relative;
+            animation: tapPulse 1.6s ease-in-out infinite;
+        }
+        @keyframes tapPulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(34, 211, 238, 0.65); }
+            50% { transform: scale(0.92); box-shadow: 0 0 0 8px rgba(34, 211, 238, 0); }
+        }
+        .water-sync-arrow {
+            color: #0284c7;
+            font-size: 1.15rem;
+            animation: arrowSlide 1.4s ease-in-out infinite;
+            flex-shrink: 0;
+        }
+        @keyframes arrowSlide { 0%, 100% { transform: translateX(-2px); opacity: 0.55; } 50% { transform: translateX(3px); opacity: 1; } }
+
+        /* Live Snapping Report Timeline Feed */
+        .report-feed-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-size: 0.68rem;
+            font-weight: 800;
+            color: #475569;
+            padding: 0 2px;
+        }
+        .report-feed-list {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            max-height: 184px;
+            overflow-y: auto;
+            scrollbar-width: thin;
+        }
+        .report-feed-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            padding: 7px 9px;
+            border-radius: 12px;
+            background: #ffffff;
+            border: 1px solid rgba(15, 23, 42, 0.07);
+            font-size: 0.72rem;
+            color: #334155;
+            transition: all 0.25s ease;
+        }
+        .report-feed-item.latest {
+            background: #ecfeff;
+            border-color: #22d3ee;
+            color: #0f172a;
+            box-shadow: 0 4px 12px rgba(34, 211, 238, 0.16);
+            animation: snapFeed 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        @keyframes snapFeed { from { opacity: 0; transform: translateX(12px) scale(0.97); } to { opacity: 1; transform: translateX(0) scale(1); } }
+        .rfi-left { display: flex; align-items: center; gap: 7px; min-width: 0; }
+        .rfi-dot { width: 22px; height: 22px; border-radius: 7px; display: inline-flex; align-items: center; justify-content: center; font-size: 0.72rem; flex-shrink: 0; }
+        .rfi-title { font-weight: 800; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .rfi-sub { font-size: 0.61rem; color: #64748b; font-weight: 600; }
+        .rfi-val { font-weight: 800; font-size: 0.72rem; white-space: nowrap; color: #0284c7; }
 
         /* Section Common */
         section.band { padding: 54px 0; }
@@ -867,7 +1593,7 @@
             .device-chassis[data-device="fold-open"] { transform: none; }
             .tv-stand { transform: none; }
             .trust-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-            .split-2, .pricing-grid { grid-template-columns: 1fr; }
+            .split-2, .pricing-grid, .circadian-grid { grid-template-columns: 1fr; }
             .grid-3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
             .nav-links { display: none; }
             .mobile-menu-btn { display: inline-flex; }
@@ -883,7 +1609,14 @@
             .stage-shell { padding: 16px 14px; border-radius: 22px; }
             .device-tabs { border-radius: 18px; width: 100%; justify-content: center; }
             .device-tab { padding: 6px 10px; font-size: 0.75rem; }
-            .trust-strip, .grid-3, .day-arc-grid, .hub-sources { grid-template-columns: 1fr; }
+            .trust-strip, .grid-3, .day-arc-grid, .hub-sources, .circadian-story-cards { grid-template-columns: 1fr; }
+            .circadian-shell { padding: 16px 14px; border-radius: 22px; }
+            .cinema-overlay-slot { flex-wrap: wrap; gap: 8px; }
+            .cinema-caption-box { max-width: 100%; }
+            .mini-watch-notif { width: 82px; height: 82px; }
+            .watch-water-flow { gap: 7px; }
+            .h-band-strap { width: 72px; height: 38px; }
+            .armband-strap { width: 82px; height: 40px; }
             .nav-actions .btn-primary.sm { display: none; }
             .bento-card { padding: 22px 18px; }
         }
@@ -971,34 +1704,75 @@
                         </div>
                     </div>
 
-                    <!-- TOP: ENLARGED WEAR OS SMARTWATCH WITH RIBBED STRAPS -->
-                    <div class="top-watch-showcase">
-                        <div class="watch-horizontal-assembly">
-                            <div class="h-strap left" aria-hidden="true">
-                                <div class="strap-buckle"></div>
-                                <div class="strap-keeper"></div>
-                            </div>
-                            <div class="watch-lug left" aria-hidden="true"></div>
-                            <div class="top-watch-body">
-                                <div class="top-watch-crown"></div>
-                                <svg viewBox="0 0 154 154" role="img" aria-label="Wear OS 워치 라이브 링">
-                                    <circle cx="77" cy="77" r="70" fill="none" stroke="rgba(148,163,184,0.18)" stroke-width="7.5" />
-                                    <circle id="watch-ring-outer" cx="77" cy="77" r="70" fill="none" stroke="#22d3ee" stroke-width="7.5" stroke-linecap="round" />
-                                </svg>
-                                <div class="top-watch-face">
-                                    <div id="watch-phase" class="watch-phase">WORK · 1/4</div>
-                                    <div id="watch-clock" class="watch-clock tnum">00:28</div>
-                                    <div class="watch-bpm-row tnum"><i class="bi bi-heart-fill" style="font-size:0.7rem;"></i><span id="watch-bpm">158 BPM</span></div>
-                                    <div id="watch-sub-row" class="watch-sub-row tnum">세트 1/4 · Z4</div>
+                    <!-- TOP: ADAPTIVE WEARABLE SHOWCASE (WATCH / SMART BAND HR-ONLY / OPTICAL GREEN-LED ARMBAND) -->
+                    <div id="top-watch-showcase" class="top-watch-showcase" data-wearable="watch">
+                        <!-- SLOT 1: WEAR OS SMARTWATCH (TV & PHONE) -->
+                        <div class="wearable-slot" data-slot="watch">
+                            <div class="watch-horizontal-assembly">
+                                <div class="h-strap left" aria-hidden="true">
+                                    <div class="strap-buckle"></div>
+                                    <div class="strap-keeper"></div>
+                                </div>
+                                <div class="watch-lug left" aria-hidden="true"></div>
+                                <div class="top-watch-body">
+                                    <div class="top-watch-crown"></div>
+                                    <svg viewBox="0 0 154 154" role="img" aria-label="Wear OS 워치 라이브 링">
+                                        <circle cx="77" cy="77" r="70" fill="none" stroke="rgba(148,163,184,0.18)" stroke-width="7.5" />
+                                        <circle id="watch-ring-outer" cx="77" cy="77" r="70" fill="none" stroke="#22d3ee" stroke-width="7.5" stroke-linecap="round" />
+                                    </svg>
+                                    <div class="top-watch-face">
+                                        <div id="watch-phase" class="watch-phase">WORK · 1/4</div>
+                                        <div id="watch-clock" class="watch-clock tnum">00:28</div>
+                                        <div class="watch-bpm-row tnum"><i class="bi bi-heart-fill" style="font-size:0.7rem;"></i><span id="watch-bpm">158 BPM</span></div>
+                                        <div id="watch-sub-row" class="watch-sub-row tnum">세트 1/4 · Z4</div>
+                                    </div>
+                                </div>
+                                <div class="watch-lug right" aria-hidden="true"></div>
+                                <div class="h-strap right" aria-hidden="true">
+                                    <div class="strap-hole"></div>
+                                    <div class="strap-hole"></div>
+                                    <div class="strap-hole"></div>
+                                    <div class="strap-hole"></div>
                                 </div>
                             </div>
-                            <div class="watch-lug right" aria-hidden="true"></div>
-                            <div class="h-strap right" aria-hidden="true">
-                                <div class="strap-hole"></div>
-                                <div class="strap-hole"></div>
-                                <div class="strap-hole"></div>
-                                <div class="strap-hole"></div>
+                        </div>
+
+                        <!-- SLOT 2: SMART BAND (TABLET & FLIP CLOSED — BLE LIVE HR NUMBER ONLY!) -->
+                        <div class="wearable-slot" data-slot="band">
+                            <div class="h-band-assembly">
+                                <div class="h-band-strap left" aria-hidden="true">
+                                    <div class="strap-keeper" style="height:48px; margin-left:0;"></div>
+                                </div>
+                                <div class="h-band-body" role="img" aria-label="스마트 밴드 실시간 심박수 표시">
+                                    <div class="h-band-side-btn"></div>
+                                    <span class="band-ble-pill">BLE LIVE</span>
+                                    <div class="h-band-hr-row">
+                                        <span class="h-band-hr-label"><i class="bi bi-heart-fill" style="color:var(--coral);"></i>심박수</span>
+                                        <span id="top-band-bpm" class="h-band-hr-num tnum">162</span>
+                                    </div>
+                                </div>
+                                <div class="h-band-strap right" aria-hidden="true">
+                                    <div class="strap-hole" style="width:7px;height:7px;"></div>
+                                    <div class="strap-hole" style="width:7px;height:7px;"></div>
+                                    <div class="strap-hole" style="width:7px;height:7px;"></div>
+                                </div>
                             </div>
+                            <div class="wearable-sub-tag">스마트 밴드 · BLE 심박 직결</div>
+                        </div>
+
+                        <!-- SLOT 3: OPTICAL HR ARMBAND (FOLD UNFOLDED — GREEN OPTICAL LED ONLY!) -->
+                        <div class="wearable-slot" data-slot="armband">
+                            <div class="h-armband-assembly" role="img" aria-label="광학 심박 암밴드 초록색 센서 불빛">
+                                <div class="armband-strap left" aria-hidden="true"><div class="armband-stitch"></div></div>
+                                <div class="armband-pod">
+                                    <div class="armband-pod-ring">
+                                        <div class="armband-led-halo"></div>
+                                        <div id="armband-led-core" class="armband-led-core"></div>
+                                    </div>
+                                </div>
+                                <div class="armband-strap right" aria-hidden="true"><div class="armband-stitch"></div></div>
+                            </div>
+                            <div class="wearable-sub-tag">광학 심박 암밴드 · BLE PPG 센서</div>
                         </div>
                     </div>
 
@@ -1302,20 +2076,15 @@
                                 <div class="wearable-caption">Wear OS 스마트워치</div>
                             </div>
 
-                            <!-- LIVE ANIMATED VERTICAL SMART BAND (GALAXY FIT3 / BLE BAND) -->
+                            <!-- LIVE ANIMATED VERTICAL SMART BAND (GALAXY FIT3 / BLE BAND — HR NUMBER ONLY!) -->
                             <div class="v-band-unit">
                                 <div class="band-strap top" aria-hidden="true"></div>
                                 <div class="band-body">
                                     <div class="band-btn"></div>
                                     <span class="band-ble-pill">BLE LIVE</span>
                                     <div>
-                                        <div style="font-size:0.6rem; color:var(--text-muted); font-weight:700; margin-bottom:2px;"><i class="bi bi-heart-fill ic-gap" style="color:var(--coral);"></i>심박수</div>
-                                        <div id="band-bpm-val" class="band-bpm tnum">158</div>
-                                        <div id="band-zone-lbl" style="font-size:0.64rem; font-weight:800; color:var(--orange); margin-top:2px;">Z4 무산소</div>
-                                    </div>
-                                    <div style="width:100%;">
-                                        <div class="band-zone-track"><div id="band-zone-fill" class="band-zone-fill"></div></div>
-                                        <div id="band-clock-val" class="tnum" style="font-size:0.78rem; font-weight:800; color:var(--cyan); margin-top:6px;">00:28</div>
+                                        <div style="font-size:0.62rem; color:var(--text-muted); font-weight:700; margin-bottom:4px;"><i class="bi bi-heart-fill ic-gap" style="color:var(--coral);"></i>심박수</div>
+                                        <div id="band-bpm-val" class="band-bpm tnum">162</div>
                                     </div>
                                 </div>
                                 <div class="band-strap bot" aria-hidden="true"></div>
@@ -1327,54 +2096,131 @@
             </div>
         </section>
 
-        <!-- BARCODE DIET & ALL-DAY BALANCE -->
+        <!-- 24H CIRCADIAN FLOW: WAKE TO SLEEP INTERACTIVE GOOGLE FLOW + LIVE REPORT SHOWCASE -->
         <section id="nutrition" class="band step-content" data-index="4">
             <div class="container">
-                <div class="bento-card split-2">
-                    <div class="visual-panel">
-                        <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:14px;">
-                            <span style="font-size:0.78rem; font-weight:700; color:var(--cyan); letter-spacing:0.08em;">WAKE TO SLEEP · DAILY BALANCE</span>
-                            <span class="ver-pill">ALL-IN-ONE</span>
+                <div class="section-head">
+                    <span class="section-eyebrow">24H CIRCADIAN FLOW · WAKE TO SLEEP</span>
+                    <h2 class="section-title step-title">기상부터 취침까지,<br>바코드 식단과 운동·수면을 한 흐름으로.</h2>
+                    <p class="section-desc">수면 구조 분석부터 아침 인바디, 바코드 레토르트 식단, 워치 원터치 수분 기록, 점심·저녁·운동·취침까지 하루의 모든 기록이 ChronoFit 리포트에 실시간으로 쌓입니다.</p>
+                </div>
+
+                <div class="circadian-shell" aria-label="기상부터 취침까지 24시간 서카디언 하루 스토리">
+                    <div class="circadian-top-bar">
+                        <div id="circadian-tabs" class="circadian-timeline-tabs" role="tablist">
+                            <button type="button" class="c-step-btn active" data-cstep="0"><i class="bi bi-moon-stars-fill"></i><span class="c-step-time">07:00</span><span>수면</span></button>
+                            <button type="button" class="c-step-btn" data-cstep="1"><i class="bi bi-person-bounding-box"></i><span class="c-step-time">07:20</span><span>인바디</span></button>
+                            <button type="button" class="c-step-btn" data-cstep="2"><i class="bi bi-upc-scan"></i><span class="c-step-time">08:00</span><span>아침</span></button>
+                            <button type="button" class="c-step-btn" data-cstep="3"><i class="bi bi-droplet-fill"></i><span class="c-step-time">10:30</span><span>물 알림</span></button>
+                            <button type="button" class="c-step-btn" data-cstep="4"><i class="bi bi-egg-fried"></i><span class="c-step-time">12:30</span><span>점심</span></button>
+                            <button type="button" class="c-step-btn" data-cstep="5"><i class="bi bi-cup-straw"></i><span class="c-step-time">15:30</span><span>수분</span></button>
+                            <button type="button" class="c-step-btn" data-cstep="6"><i class="bi bi-sunset-fill"></i><span class="c-step-time">18:30</span><span>저녁</span></button>
+                            <button type="button" class="c-step-btn" data-cstep="7"><i class="bi bi-fire"></i><span class="c-step-time">20:00</span><span>운동</span></button>
+                            <button type="button" class="c-step-btn" data-cstep="8"><i class="bi bi-stars"></i><span class="c-step-time">23:30</span><span>취침</span></button>
                         </div>
-                        <div class="day-arc-grid">
-                            <div class="day-tile">
-                                <div class="k">식단 섭취</div>
-                                <div class="v tnum">1,840</div>
-                                <div class="s">바코드 3초 기록</div>
-                            </div>
-                            <div class="day-tile">
-                                <div class="k">운동 소모</div>
-                                <div class="v tnum" style="color:var(--coral);">620</div>
-                                <div class="s">심박 존 실측</div>
-                            </div>
-                            <div class="day-tile">
-                                <div class="k">휴식 · 수면</div>
-                                <div class="v tnum" style="color:var(--emerald);">7h 35m</div>
-                                <div class="s">수면 구조 분석</div>
-                            </div>
-                        </div>
-                        <div class="nutri-bar">
-                            <div>
-                                <div style="font-size:0.86rem; font-weight:700;">바코드 &amp; 품목보고번호 초고속 조회</div>
-                                <div style="font-size:0.76rem; color:var(--text-muted);">탄단지 매크로 · 알레르기 경고 · 공복·케톤 기록 지원</div>
-                            </div>
-                            <div class="ns-pills" aria-label="Nutri-Score A 등급">
-                                <span class="ns a">A</span><span class="ns b">B</span><span class="ns c">C</span><span class="ns d">D</span><span class="ns e">E</span>
-                            </div>
+                        <div class="hud-action-group">
+                            <button id="circadian-prev-btn" type="button" class="hud-icon-btn" aria-label="이전 장면"><i class="bi bi-chevron-left"></i></button>
+                            <button id="circadian-play-btn" type="button" class="hud-icon-btn play"><i class="bi bi-pause-fill"></i><span>자동 재생</span></button>
+                            <button id="circadian-next-btn" type="button" class="hud-icon-btn" aria-label="다음 장면"><i class="bi bi-chevron-right"></i></button>
                         </div>
                     </div>
 
-                    <div>
-                        <span class="section-eyebrow">Barcode Nutrition &amp; All-Day Flow</span>
-                        <h2 class="section-title step-title" style="text-align:left;">기상부터 취침까지,<br>바코드 식단과 운동·휴식을 한 흐름으로.</h2>
-                        <p class="section-desc" style="text-align:left;">
-                            바코드와 품목보고번호 스캔 한 번으로 영양성분과 Nutri-Score를 즉시 기록하고, 운동 소모량·수면·공복 흐름과 합쳐 하루 전체 에너지 밸런스를 객관적으로 확인하세요.
-                        </p>
-                        <ul class="check-list">
-                            <li><i class="bi bi-check-circle-fill"></i><span><strong>초고속 바코드·품목보고번호 검색:</strong> 스캔 즉시 칼로리, 탄단지, 당류·나트륨과 알레르기 주의 성분 확인</span></li>
-                            <li><i class="bi bi-check-circle-fill"></i><span><strong>기상부터 취침까지 일일 통합 리포트:</strong> 식단 섭취, 인터벌 운동 소모, 수면 단계 및 공복·케톤 흐름을 한 타임라인에 정리</span></li>
-                            <li><i class="bi bi-check-circle-fill"></i><span><strong>온디바이스 모델 자동 동기화:</strong> 식품 라벨 프레임 인식 모델을 필요 시 자동 내려받아 쾌적하게 사용</span></li>
-                        </ul>
+                    <div class="circadian-progress-track">
+                        <div id="circadian-progress-fill" class="circadian-progress-fill"></div>
+                    </div>
+
+                    <div class="circadian-grid">
+                        <!-- LEFT: GOOGLE FLOW CINEMA STAGE + LIVE CUMULATIVE DAILY KPI CARDS -->
+                        <div class="circadian-cinema-col">
+                            <div id="cinema-stage" class="cinema-stage" data-scene="sleep" data-mood="night">
+                                <video id="circadian-video" src="assets/chronofit-day-sleep.mp4" autoplay muted loop playsinline preload="metadata"></video>
+
+                                <div class="cinema-top-hud">
+                                    <span id="cinema-time-pill" class="cinema-time-pill tnum"><i class="bi bi-clock-fill" style="color:var(--cyan);"></i><span>07:00 · 기상 &amp; 수면 분석</span></span>
+                                    <span id="cinema-source-pill" class="cinema-source-pill"><i class="bi bi-arrow-repeat"></i><span>Samsung Health · Health Connect</span></span>
+                                </div>
+
+                                <!-- Conceptual Sleep Wave Overlay (Sleep & Bedtime) -->
+                                <div class="sleep-wave-overlay">
+                                    <div style="font-size:0.62rem; font-weight:800; color:#a5b4fc; letter-spacing:0.06em; margin-bottom:4px;">SLEEP ARCHITECTURE · 5h 46m · 효율 83%</div>
+                                    <div style="display:flex; gap:3px; align-items:center; height:10px;">
+                                        <span style="flex:1.1; height:6px; border-radius:99px; background:#f59e0b;"></span>
+                                        <span style="flex:2.2; height:8px; border-radius:99px; background:#7dd3fc;"></span>
+                                        <span style="flex:1.8; height:10px; border-radius:99px; background:#6366f1;"></span>
+                                        <span style="flex:1.6; height:8px; border-radius:99px; background:#0284c7;"></span>
+                                        <span style="flex:2.1; height:7px; border-radius:99px; background:#7dd3fc;"></span>
+                                        <span style="flex:1.3; height:9px; border-radius:99px; background:#6366f1;"></span>
+                                        <span style="flex:1.5; height:8px; border-radius:99px; background:#0284c7;"></span>
+                                        <span style="flex:0.8; height:6px; border-radius:99px; background:#f59e0b;"></span>
+                                    </div>
+                                </div>
+
+                                <!-- Barcode Reticle Overlay (Breakfast Barcode Scan) -->
+                                <div class="barcode-laser-overlay" aria-hidden="true">
+                                    <div class="barcode-reticle">
+                                        <div class="barcode-laser-line"></div>
+                                    </div>
+                                </div>
+
+                                <div class="cinema-overlay-slot">
+                                    <div class="cinema-caption-box">
+                                        <h3 id="cinema-title">밤사이 수면 구조, 눈 뜨자마자 리포트에 자동 기록</h3>
+                                        <p id="cinema-desc">삼성 헬스·Health Connect에 저장된 깊은 수면·REM·얕은 수면·안정시 심박 데이터가 기상과 동시에 ChronoFit 리포트에 정리됩니다.</p>
+                                    </div>
+                                    <div id="cinema-floating-chip" class="cinema-floating-chip tnum"><i class="bi bi-check-circle-fill ic-gap"></i>수면 5h 46m · 효율 83% 추가됨</div>
+                                </div>
+                            </div>
+
+                            <!-- Live Cumulative Daily Progress Strip -->
+                            <div class="circadian-story-cards">
+                                <div id="c-card-intake" class="c-mini-metric">
+                                    <div class="mk"><span>일일 섭취 (바코드·식단)</span><i class="bi bi-upc-scan" style="color:var(--cyan);"></i></div>
+                                    <div id="c-val-intake" class="mv tnum">0 <span style="font-size:0.74rem; color:var(--text-muted); font-weight:700;">kcal</span></div>
+                                    <div id="c-sub-intake" class="ms">기상 직후 공복 상태</div>
+                                    <div class="c-mini-bar"><div id="c-bar-intake" class="c-mini-bar-fill" style="width:0%; background:linear-gradient(90deg, var(--cyan), var(--emerald));"></div></div>
+                                </div>
+                                <div id="c-card-water" class="c-mini-metric">
+                                    <div class="mk"><span>일일 수분 (워치 원터치)</span><i class="bi bi-droplet-fill" style="color:#38bdf8;"></i></div>
+                                    <div id="c-val-water" class="mv tnum">0 <span style="font-size:0.74rem; color:var(--text-muted); font-weight:700;">/ 2,000 ml</span></div>
+                                    <div id="c-sub-water" class="ms">워치 수분 알림 대기</div>
+                                    <div class="c-mini-bar"><div id="c-bar-water" class="c-mini-bar-fill" style="width:0%; background:linear-gradient(90deg, #38bdf8, #22d3ee);"></div></div>
+                                </div>
+                                <div id="c-card-burn" class="c-mini-metric">
+                                    <div class="mk"><span>운동 소모 &amp; 회복</span><i class="bi bi-activity" style="color:var(--coral);"></i></div>
+                                    <div id="c-val-burn" class="mv tnum">5h 46m</div>
+                                    <div id="c-sub-burn" class="ms">수면 효율 83% · RHR 55</div>
+                                    <div class="c-mini-bar"><div id="c-bar-burn" class="c-mini-bar-fill" style="width:83%; background:linear-gradient(90deg, var(--indigo), var(--coral));"></div></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- RIGHT: REAL CHRONOFIT 2.0 MOBILE REPORT SCREEN (LIVE AUTO-LOGGING!) -->
+                        <div class="app-report-phone" aria-label="ChronoFit 실시간 모바일 리포트 화면">
+                            <div class="app-report-screen">
+                                <div class="app-topbar">
+                                    <div class="app-topbar-left">
+                                        <span class="app-crown-sq"><i class="bi bi-bar-chart-fill"></i></span>
+                                        <span>리포트</span>
+                                    </div>
+                                    <span id="app-sync-pill" class="app-sync-pill pulse"><i class="bi bi-check-circle-fill"></i><span>삼성헬스 연동 완료</span></span>
+                                </div>
+
+                                <div class="app-date-pill">
+                                    <span>오늘의 타임라인</span>
+                                    <span id="app-clock-span" class="sub tnum">00:34 → 07:30</span>
+                                </div>
+
+                                <!-- Dynamic Featured App Screen Card (Sleep / InBody / Barcode Retort / Watch Water / Meal / Workout) -->
+                                <div id="app-featured-card" class="app-featured-card"></div>
+
+                                <!-- Chronological Snapping Daily Log Feed -->
+                                <div class="report-feed-header">
+                                    <span><i class="bi bi-journal-check ic-gap" style="color:#0284c7;"></i>리포트 누적 기록</span>
+                                    <span id="report-feed-count" class="tnum" style="color:#0284c7;">1 / 9 완료</span>
+                                </div>
+                                <div id="report-feed-list" class="report-feed-list"></div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1592,27 +2438,32 @@
                 });
             }
 
-            // 5 Adaptive Form Factors (TV/Tablet/Fold-Open -> Squat; Phone/Flip-Closed -> Run)
+            // 5 Adaptive Form Factors & Wearable Pairings
             var DEVICE_CONFIG = {
                 'tv': {
                     exercise: 'squat',
+                    wearable: 'watch',
                     caption: '<strong>Wear OS 워치 + 스마트 TV</strong> · 모듈형으로 자유롭게 배치 가능'
                 },
                 'tablet': {
                     exercise: 'squat',
-                    caption: '<strong>Wear OS 워치 + 태블릿</strong> · 모듈형으로 자유롭게 배치 가능'
+                    wearable: 'band',
+                    caption: '<strong>스마트 밴드 + 태블릿</strong> · 모듈형으로 자유롭게 배치 가능'
                 },
                 'fold-open': {
                     exercise: 'squat',
-                    caption: '<strong>Wear OS 워치 + 폴드 펼침</strong> · 모듈형으로 자유롭게 배치 가능'
+                    wearable: 'armband',
+                    caption: '<strong>광학 심박 암밴드 + 폴드 펼침</strong> · 모듈형으로 자유롭게 배치 가능'
                 },
                 'phone': {
                     exercise: 'run',
+                    wearable: 'watch',
                     caption: '<strong>Wear OS 워치 + 휴대폰</strong> · 모듈형으로 자유롭게 배치 가능'
                 },
                 'flip-closed': {
                     exercise: 'run',
-                    caption: '<strong>Wear OS 워치 + 플립 접음</strong> · 모듈형으로 자유롭게 배치 가능'
+                    wearable: 'band',
+                    caption: '<strong>스마트 밴드 + 플립 접음</strong> · 모듈형으로 자유롭게 배치 가능'
                 }
             };
 
@@ -1638,21 +2489,22 @@
             var athleteStatEl = document.getElementById('athlete-stat-txt');
             var athleteMuscleMiniEl = document.getElementById('athlete-muscle-mini');
 
+            var topWearableShowcase = document.getElementById('top-watch-showcase');
+            var topBandBpmEl = document.getElementById('top-band-bpm');
+            var armbandLedEl = document.getElementById('armband-led-core');
+
             var watchOuter = document.getElementById('watch-ring-outer');
             var watchPhaseEl = document.getElementById('watch-phase');
             var watchClockEl = document.getElementById('watch-clock');
             var watchBpmEl = document.getElementById('watch-bpm');
             var watchSubEl = document.getElementById('watch-sub-row');
 
-            // Lower section Vertical Watch + Smart Band live mirrors
+            // Lower section Vertical Watch + Smart Band live mirrors (Smart Band: HR number only!)
             var vWatchOuter = document.getElementById('v-watch-ring');
             var vWatchPhase = document.getElementById('v-watch-phase');
             var vWatchClock = document.getElementById('v-watch-clock');
             var vWatchBpm   = document.getElementById('v-watch-bpm');
             var bandBpmEl   = document.getElementById('band-bpm-val');
-            var bandZoneEl  = document.getElementById('band-zone-lbl');
-            var bandFillEl  = document.getElementById('band-zone-fill');
-            var bandClockEl = document.getElementById('band-clock-val');
 
             // Companion Device widgets
             var devOuter = document.getElementById('dev-ring-outer');
@@ -1910,12 +2762,14 @@
                     vWatchBpm.textContent = bpmInt + ' BPM';
                     vWatchBpm.style.color = z.color;
                 }
+                // Top Smart Band (HR Number Only) + Lower Smart Band (HR Number Only)
+                if (topBandBpmEl) {
+                    topBandBpmEl.textContent = String(bpmInt);
+                    topBandBpmEl.style.color = z.color;
+                }
                 if (bandBpmEl) {
                     bandBpmEl.textContent = String(bpmInt);
                     bandBpmEl.style.color = z.color;
-                    bandZoneEl.textContent = z.label;
-                    bandFillEl.style.width = Math.min(100, Math.max(18, Math.round(((bpmInt - 95) / 95) * 100))) + '%';
-                    bandClockEl.textContent = clockTxt;
                 }
 
                 // Companion Timer Widget (REAL supported metrics only: kcal, HR zone, total time)
@@ -2008,6 +2862,7 @@
                 state.exercise = cfg.exercise;
                 chassisEl.setAttribute('data-device', dev);
                 viewportEl.setAttribute('data-device', dev);
+                if (topWearableShowcase) topWearableShowcase.setAttribute('data-wearable', cfg.wearable || 'watch');
                 captionEl.innerHTML = cfg.caption;
 
                 document.querySelectorAll('.device-tab').forEach(function (tab) {
@@ -2067,6 +2922,10 @@
                         heartIconEl.classList.add('pulse');
                         setTimeout(function () { heartIconEl.classList.remove('pulse'); }, 140);
                     }
+                    if (armbandLedEl) {
+                        armbandLedEl.classList.add('beat');
+                        setTimeout(function () { armbandLedEl.classList.remove('beat'); }, 150);
+                    }
                 }
 
                 if (state.playing) {
@@ -2114,6 +2973,484 @@
 
             var yr = document.getElementById('current-year');
             if (yr) yr.textContent = new Date().getFullYear();
+
+            // =================================================================
+            // 24H CIRCADIAN FLOW INTERACTIVE STORYTELLING ENGINE (9 CHAPTERS)
+            // =================================================================
+            (function initCircadianStory() {
+                var stageEl = document.getElementById('cinema-stage');
+                var videoEl = document.getElementById('circadian-video');
+                var timePillEl = document.getElementById('cinema-time-pill');
+                var srcPillEl = document.getElementById('cinema-source-pill');
+                var titleEl = document.getElementById('cinema-title');
+                var descEl = document.getElementById('cinema-desc');
+                var floatChipEl = document.getElementById('cinema-floating-chip');
+                var progFillEl = document.getElementById('circadian-progress-fill');
+
+                var cCardIntake = document.getElementById('c-card-intake');
+                var cCardWater  = document.getElementById('c-card-water');
+                var cCardBurn   = document.getElementById('c-card-burn');
+                var cValIntake  = document.getElementById('c-val-intake');
+                var cSubIntake  = document.getElementById('c-sub-intake');
+                var cBarIntake  = document.getElementById('c-bar-intake');
+                var cValWater   = document.getElementById('c-val-water');
+                var cSubWater   = document.getElementById('c-sub-water');
+                var cBarWater   = document.getElementById('c-bar-water');
+                var cValBurn    = document.getElementById('c-val-burn');
+                var cSubBurn    = document.getElementById('c-sub-burn');
+                var cBarBurn    = document.getElementById('c-bar-burn');
+
+                var appSyncEl   = document.getElementById('app-sync-pill');
+                var appClockEl  = document.getElementById('app-clock-span');
+                var appFeatEl   = document.getElementById('app-featured-card');
+                var feedCountEl = document.getElementById('report-feed-count');
+                var feedListEl  = document.getElementById('report-feed-list');
+
+                var playBtn = document.getElementById('circadian-play-btn');
+                var prevBtn = document.getElementById('circadian-prev-btn');
+                var nextBtn = document.getElementById('circadian-next-btn');
+                var tabBtns = document.querySelectorAll('#circadian-tabs .c-step-btn');
+
+                if (!stageEl || !videoEl || !appFeatEl) return;
+
+                function buildSleepCardHtml(isNightWrap) {
+                    var badgeTxt = isNightWrap ? '수면 추적 대기' : '효율 83%';
+                    var titleSub = isNightWrap ? '오늘의 회복 요약 · 23:30 취침 준비' : '수면 구조 분석';
+                    var durVal   = isNightWrap ? '목표 7h 30m' : '5시간 46분';
+                    var rangeVal = isNightWrap ? '23:30 → 07:00 예정 · 삼성헬스 자동 연동' : '00:34 → 07:30 · Samsung Health → Health Connect';
+                    return ''
+                        + '<div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">'
+                        + '  <div style="display:flex; align-items:center; gap:9px;">'
+                        + '    <span style="width:32px;height:32px;border-radius:10px;background:#e0e7ff;color:#4f46e5;display:inline-flex;align-items:center;justify-content:center;font-size:0.95rem;"><i class="bi bi-moon-fill"></i></span>'
+                        + '    <div><div style="font-size:0.65rem;font-weight:800;color:#4f46e5;">' + titleSub + '</div>'
+                        + '    <div class="tnum" style="font-size:1.08rem;font-weight:900;color:#0f172a;line-height:1.15;">' + durVal + '</div>'
+                        + '    <div class="tnum" style="font-size:0.61rem;color:#64748b;font-weight:600;">' + rangeVal + '</div></div>'
+                        + '  </div>'
+                        + '  <span style="padding:3px 9px;border-radius:999px;background:#dcfce7;color:#15803d;font-size:0.64rem;font-weight:800;white-space:nowrap;">' + badgeTxt + '</span>'
+                        + '</div>'
+                        + '<div class="sleep-hypno-box">'
+                        + '  <div class="sleep-hypno-row">'
+                        + '    <span class="sleep-seg" style="left:2%;width:5%;background:#f59e0b;animation-delay:0.04s;"></span>'
+                        + '    <span class="sleep-seg" style="left:16%;width:3%;background:#f59e0b;animation-delay:0.12s;"></span>'
+                        + '    <span class="sleep-seg" style="left:48%;width:4%;background:#f59e0b;animation-delay:0.20s;"></span>'
+                        + '    <span class="sleep-seg" style="left:66%;width:7%;background:#f59e0b;animation-delay:0.28s;"></span>'
+                        + '    <span class="sleep-seg" style="left:86%;width:12%;background:#f59e0b;animation-delay:0.36s;"></span>'
+                        + '  </div>'
+                        + '  <div class="sleep-hypno-row">'
+                        + '    <span class="sleep-seg" style="left:24%;width:12%;background:#0284c7;animation-delay:0.14s;"></span>'
+                        + '    <span class="sleep-seg" style="left:62%;width:8%;background:#0284c7;animation-delay:0.26s;"></span>'
+                        + '    <span class="sleep-seg" style="left:84%;width:6%;background:#0284c7;animation-delay:0.34s;"></span>'
+                        + '  </div>'
+                        + '  <div class="sleep-hypno-row">'
+                        + '    <span class="sleep-seg" style="left:1%;width:13%;background:#7dd3fc;animation-delay:0.06s;"></span>'
+                        + '    <span class="sleep-seg" style="left:17%;width:16%;background:#7dd3fc;animation-delay:0.16s;"></span>'
+                        + '    <span class="sleep-seg" style="left:44%;width:16%;background:#7dd3fc;animation-delay:0.24s;"></span>'
+                        + '    <span class="sleep-seg" style="left:70%;width:12%;background:#7dd3fc;animation-delay:0.32s;"></span>'
+                        + '  </div>'
+                        + '  <div class="sleep-hypno-row">'
+                        + '    <span class="sleep-seg" style="left:7%;width:11%;background:#6366f1;animation-delay:0.10s;"></span>'
+                        + '    <span class="sleep-seg" style="left:36%;width:9%;background:#6366f1;animation-delay:0.22s;"></span>'
+                        + '    <span class="sleep-seg" style="left:78%;width:5%;background:#6366f1;animation-delay:0.30s;"></span>'
+                        + '  </div>'
+                        + '</div>'
+                        + '<div class="sleep-legend-grid tnum">'
+                        + '  <div class="sleep-leg-item"><span class="sleep-dot" style="background:#6366f1;"></span>깊은 수면<strong>1h 4m</strong></div>'
+                        + '  <div class="sleep-leg-item"><span class="sleep-dot" style="background:#0284c7;"></span>REM<strong>1h 21m</strong></div>'
+                        + '  <div class="sleep-leg-item"><span class="sleep-dot" style="background:#7dd3fc;"></span>얕은 수면<strong>3h 21m</strong></div>'
+                        + '  <div class="sleep-leg-item"><span class="sleep-dot" style="background:#f59e0b;"></span>깸<strong>41m</strong></div>'
+                        + '</div>'
+                        + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px;">'
+                        + '  <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:6px 8px;"><div style="font-size:0.59rem;color:#64748b;font-weight:700;">안정시 심박수</div><div class="tnum" style="font-size:0.82rem;font-weight:900;color:#e11d48;">55 bpm</div></div>'
+                        + '  <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:6px 8px;"><div style="font-size:0.59rem;color:#64748b;font-weight:700;">훈련 준비도</div><div class="tnum" style="font-size:0.82rem;font-weight:900;color:#0284c7;">84 / 100</div></div>'
+                        + '</div>';
+                }
+
+                function buildInbodyCardHtml() {
+                    return ''
+                        + '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">'
+                        + '  <div><div style="font-size:0.65rem;font-weight:800;color:#0284c7;">아침 체성분 측정 · InBody</div>'
+                        + '  <div style="font-size:0.96rem;font-weight:900;color:#0f172a;">체중 · 체지방 자동 기록</div></div>'
+                        + '  <span style="padding:3px 8px;border-radius:999px;background:#dbeafe;color:#1d4ed8;font-size:0.62rem;font-weight:800;">Health Connect</span>'
+                        + '</div>'
+                        + '<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;">'
+                        + '  <div style="background:#f1f5f9;border-radius:12px;padding:9px 7px;text-align:center;"><div style="font-size:0.6rem;color:#64748b;font-weight:700;">체중</div><div class="tnum" style="font-size:0.96rem;font-weight:900;color:#0f172a;margin-top:2px;">71.4<span style="font-size:0.64rem;">kg</span></div><div style="font-size:0.58rem;color:#10b981;font-weight:800;">-0.3 kg</div></div>'
+                        + '  <div style="background:#eff6ff;border:1px solid #bfdbfe;border-radius:12px;padding:9px 7px;text-align:center;"><div style="font-size:0.6rem;color:#1d4ed8;font-weight:700;">체지방률</div><div class="tnum" style="font-size:0.96rem;font-weight:900;color:#1d4ed8;margin-top:2px;">14.8<span style="font-size:0.64rem;">%</span></div><div style="font-size:0.58rem;color:#10b981;font-weight:800;">-0.2%</div></div>'
+                        + '  <div style="background:#f1f5f9;border-radius:12px;padding:9px 7px;text-align:center;"><div style="font-size:0.6rem;color:#64748b;font-weight:700;">골격근량</div><div class="tnum" style="font-size:0.96rem;font-weight:900;color:#0f172a;margin-top:2px;">34.6<span style="font-size:0.64rem;">kg</span></div><div style="font-size:0.58rem;color:#0284c7;font-weight:800;">표준 이상</div></div>'
+                        + '</div>'
+                        + '<div style="margin-top:8px;padding:7px 9px;border-radius:10px;background:#f0fdf4;border:1px solid #bbf7d0;display:flex;align-items:center;justify-content:space-between;font-size:0.67rem;font-weight:700;color:#166534;">'
+                        + '  <span><i class="bi bi-hourglass-split ic-gap"></i>기상 후 20분 · 마지막 식사 12h 50m</span><span>공복 측정</span>'
+                        + '</div>';
+                }
+
+                function buildBarcodeBreakfastHtml() {
+                    return ''
+                        + '<div style="display:flex;align-items:center;justify-content:space-between;">'
+                        + '  <div><div style="font-size:0.64rem;font-weight:800;color:#059669;">아침 식단 · 바코드 0.3초 인식</div>'
+                        + '  <div style="font-size:0.92rem;font-weight:900;color:#0f172a;">레토르트 닭가슴살 현미 도시락</div></div>'
+                        + '  <span style="padding:3px 8px;border-radius:7px;background:#10b981;color:#ffffff;font-size:0.65rem;font-weight:900;">Nutri A</span>'
+                        + '</div>'
+                        + '<div class="retort-scan-row">'
+                        + '  <div class="retort-thumb" title="실제 앱 바코드 스캔 화면 (상표 모자이크 처리)">'
+                        + '    <div class="retort-mosaic-brand"></div>'
+                        + '    <span class="retort-mosaic-tag">상표 모자이크</span>'
+                        + '    <div class="retort-barcode-lines"></div>'
+                        + '  </div>'
+                        + '  <div style="flex:1;min-width:0;">'
+                        + '    <div class="tnum" style="font-size:0.64rem;color:#64748b;font-weight:700;"><i class="bi bi-upc-scan ic-gap" style="color:#0284c7;"></i>8801062 •••••• · 280g (1팩)</div>'
+                        + '    <div class="tnum" style="font-size:1.12rem;font-weight:900;color:#0f172a;margin:2px 0;">465 <span style="font-size:0.7rem;color:#64748b;">kcal</span></div>'
+                        + '    <div style="font-size:0.62rem;color:#059669;font-weight:800;"><i class="bi bi-check-circle-fill ic-gap"></i>아침 식단에 즉시 추가됨</div>'
+                        + '  </div>'
+                        + '</div>'
+                        + '<div class="macro-mini-row tnum">'
+                        + '  <div class="macro-mini-box"><span>탄수화물</span><strong>52g</strong></div>'
+                        + '  <div class="macro-mini-box"><span>단백질</span><strong style="color:#0284c7;">38g</strong></div>'
+                        + '  <div class="macro-mini-box"><span>지방</span><strong>11g</strong></div>'
+                        + '</div>';
+                }
+
+                function buildWatchWaterHtml(addedMl, totalMl, pct, label) {
+                    return ''
+                        + '<div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:4px;">'
+                        + '  <div style="min-width:0;"><div style="font-size:0.64rem;font-weight:800;color:#0284c7;">' + label + '</div>'
+                        + '  <div style="font-size:0.86rem;font-weight:900;color:#0f172a;line-height:1.25;">워치 원터치 → 모바일 즉시 반영</div></div>'
+                        + '  <span class="tnum" style="padding:3px 8px;border-radius:999px;background:#e0f2fe;color:#0369a1;font-size:0.64rem;font-weight:800;white-space:nowrap;flex-shrink:0;">+' + addedMl + ' ml</span>'
+                        + '</div>'
+                        + '<div class="watch-water-flow">'
+                        + '  <div class="mini-watch-notif">'
+                        + '    <i class="bi bi-droplet-fill" style="color:#38bdf8;font-size:0.95rem;"></i>'
+                        + '    <div style="font-size:0.56rem;font-weight:700;color:#cbd5e1;margin-top:1px;">물 마실 시간</div>'
+                        + '    <div class="watch-tap-btn tnum">+' + addedMl + 'ml 탭</div>'
+                        + '  </div>'
+                        + '  <i class="bi bi-arrow-right-circle-fill water-sync-arrow"></i>'
+                        + '  <div style="flex:1;min-width:0;background:#f0f9ff;border:1px solid #bae6fd;border-radius:13px;padding:8px 9px;">'
+                        + '    <div style="font-size:0.61rem;color:#0369a1;font-weight:800;white-space:nowrap;">모바일 수분 리포트</div>'
+                        + '    <div class="tnum" style="font-size:0.98rem;font-weight:900;color:#0f172a;margin:2px 0;white-space:nowrap;">' + totalMl.toLocaleString() + ' <span style="font-size:0.62rem;color:#64748b;">/ 2,000 ml</span></div>'
+                        + '    <div style="width:100%;height:7px;border-radius:99px;background:#dbeafe;overflow:hidden;margin-top:4px;"><div style="width:' + pct + '%;height:100%;border-radius:99px;background:linear-gradient(90deg,#0ea5e9,#22d3ee);transition:width 0.5s ease;"></div></div>'
+                        + '    <div class="tnum" style="font-size:0.6rem;color:#0284c7;font-weight:800;margin-top:3px;">일일 목표 ' + pct + '% 달성</div>'
+                        + '  </div>'
+                        + '</div>';
+                }
+
+                function buildMealCardHtml(tag, mealName, kcal, totalKcal, c, p, f, extraBadge) {
+                    return ''
+                        + '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;">'
+                        + '  <div><div style="font-size:0.64rem;font-weight:800;color:#0284c7;">' + tag + '</div>'
+                        + '  <div style="font-size:0.94rem;font-weight:900;color:#0f172a;">' + mealName + '</div></div>'
+                        + '  <span style="padding:3px 8px;border-radius:7px;background:#10b981;color:#fff;font-size:0.64rem;font-weight:900;">Nutri A</span>'
+                        + '</div>'
+                        + '<div style="display:flex;align-items:baseline;justify-content:space-between;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:8px 10px;">'
+                        + '  <div class="tnum"><strong style="font-size:1.12rem;color:#0f172a;">+' + kcal + '</strong> <span style="font-size:0.68rem;color:#64748b;font-weight:700;">kcal</span></div>'
+                        + '  <div class="tnum" style="font-size:0.68rem;font-weight:800;color:#0284c7;">오늘 누적 ' + totalKcal.toLocaleString() + ' kcal</div>'
+                        + '</div>'
+                        + '<div class="macro-mini-row tnum">'
+                        + '  <div class="macro-mini-box"><span>탄수화물</span><strong>' + c + 'g</strong></div>'
+                        + '  <div class="macro-mini-box"><span>단백질</span><strong style="color:#0284c7;">' + p + 'g</strong></div>'
+                        + '  <div class="macro-mini-box"><span>지방</span><strong>' + f + 'g</strong></div>'
+                        + '</div>'
+                        + (extraBadge ? '<div style="margin-top:7px;padding:6px 9px;border-radius:9px;background:#eef2ff;border:1px solid #c7d2fe;font-size:0.65rem;font-weight:800;color:#4338ca;"><i class="bi bi-clock-history ic-gap"></i>' + extraBadge + '</div>' : '');
+                }
+
+                function buildEveningWorkoutHtml() {
+                    return ''
+                        + '<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:7px;">'
+                        + '  <div><div style="font-size:0.64rem;font-weight:800;color:#e11d48;">저녁 워치 연동 인터벌 완료</div>'
+                        + '  <div style="font-size:0.95rem;font-weight:900;color:#0f172a;">스쿼트 · 전신 서킷 40분</div></div>'
+                        + '  <span class="tnum" style="padding:3px 8px;border-radius:999px;background:#ffe4e6;color:#be123c;font-size:0.65rem;font-weight:900;">-540 kcal</span>'
+                        + '</div>'
+                        + '<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;" class="tnum">'
+                        + '  <div style="background:#fff1f2;border-radius:11px;padding:7px 6px;text-align:center;"><div style="font-size:0.58rem;color:#9f1239;font-weight:700;">최고 심박</div><div style="font-size:0.94rem;font-weight:900;color:#e11d48;">172</div></div>'
+                        + '  <div style="background:#f8fafc;border-radius:11px;padding:7px 6px;text-align:center;"><div style="font-size:0.58rem;color:#64748b;font-weight:700;">평균 심박</div><div style="font-size:0.94rem;font-weight:900;color:#0f172a;">154</div></div>'
+                        + '  <div style="background:#ecfdf5;border-radius:11px;padding:7px 6px;text-align:center;"><div style="font-size:0.58rem;color:#047857;font-weight:700;">순 에너지</div><div style="font-size:0.94rem;font-weight:900;color:#059669;">-515</div></div>'
+                        + '</div>'
+                        + '<div style="margin-top:8px;padding:6px 9px;border-radius:9px;background:#f0fdf4;border:1px solid #bbf7d0;font-size:0.64rem;font-weight:800;color:#166534;">'
+                        + '  <i class="bi bi-check-circle-fill ic-gap"></i>섭취 1,775 − 총소모(기초+운동) 2,290 = -515 kcal 밸런스 달성'
+                        + '</div>';
+                }
+
+                var STEPS = [
+                    {
+                        scene: 'sleep', mood: 'night',
+                        video: 'assets/chronofit-day-sleep.mp4',
+                        timePill: '07:00 · 수면 & 기상',
+                        sourcePill: 'Samsung Health → Health Connect',
+                        title: '밤사이 수면 구조, 눈 뜨자마자 리포트에 자동 기록',
+                        desc: '삼성 헬스·Health Connect에 기록된 깊은 수면·REM·얕은 수면과 안정시 심박이 기상과 동시에 ChronoFit 리포트에 정리됩니다.',
+                        floatChip: '수면 5h 46m · 효율 83% 추가됨',
+                        syncText: '삼성헬스 수면 동기화',
+                        clockSpan: '00:34 → 07:30',
+                        intake: 0, intakeSub: '기상 직후 공복 상태', intakePct: 0,
+                        water: 0, waterSub: '워치 수분 알림 대기', waterPct: 0,
+                        burnVal: '5h 46m', burnSub: '효율 83% · 안정시 55 bpm', burnPct: 83,
+                        hi: 'burn',
+                        feed: { icon: 'bi-moon-fill', bg: '#e0e7ff', fg: '#4f46e5', title: '수면 구조 분석 (삼성헬스)', sub: '00:34 → 07:30 · 효율 83%', val: '5h 46m' },
+                        card: function () { return buildSleepCardHtml(false); }
+                    },
+                    {
+                        scene: 'inbody', mood: 'day',
+                        video: 'assets/chronofit-day-inbody.mp4',
+                        timePill: '07:20 · 아침 인바디 검사',
+                        sourcePill: 'InBody → Health Connect',
+                        title: '아침 공복 인바디, 체중과 체지방이 그대로 연동',
+                        desc: '인바디 체성분계로 측정한 체중 71.4kg, 체지방률 14.8%, 골격근량 34.6kg이 Health Connect를 거쳐 리포트에 딱 추가됩니다.',
+                        floatChip: '체중 71.4kg · 체지방 14.8% 추가됨',
+                        syncText: 'InBody 체성분 수신',
+                        clockSpan: '07:20 · 공복 체성분',
+                        intake: 0, intakeSub: '공복 측정 완료', intakePct: 0,
+                        water: 0, waterSub: '오전 수분 섭취 전', waterPct: 0,
+                        burnVal: '71.4 kg', burnSub: '체지방 14.8% · 근육 34.6kg', burnPct: 86,
+                        hi: 'burn',
+                        feed: { icon: 'bi-person-bounding-box', bg: '#dbeafe', fg: '#1d4ed8', title: '아침 인바디 체성분', sub: '07:20 · Health Connect 연동', val: '71.4kg · 14.8%' },
+                        card: buildInbodyCardHtml
+                    },
+                    {
+                        scene: 'breakfast', mood: 'day',
+                        video: 'assets/chronofit-day-breakfast.mp4',
+                        timePill: '08:00 · 아침 바코드 식단',
+                        sourcePill: '초고속 바코드 V2 · Nutri-Score',
+                        title: '레토르트 간편식 바코드 스캔, 0.3초 만에 아침 기록',
+                        desc: '상품 뒷면 바코드를 비추면 Nutri-Score A 등급과 탄·단·지 465 kcal가 계산되어 아침 식단과 일일 섭취량에 즉시 합산됩니다.',
+                        floatChip: '아침 +465 kcal · 단백질 38g 추가됨',
+                        syncText: '바코드 식단 등록 완료',
+                        clockSpan: '08:00 · 아침 식사',
+                        intake: 465, intakeSub: '바코드 0.3초 기록 · Nutri A', intakePct: 26,
+                        water: 0, waterSub: '오전 수분 알림 예정', waterPct: 0,
+                        burnVal: '71.4 kg', burnSub: '기초대사 추산 진행 중', burnPct: 86,
+                        hi: 'intake',
+                        feed: { icon: 'bi-upc-scan', bg: '#dcfce7', fg: '#15803d', title: '아침 · 레토르트 닭가슴살 도시락', sub: '08:00 · 바코드 스캔 · Nutri A', val: '+465 kcal' },
+                        card: buildBarcodeBreakfastHtml
+                    },
+                    {
+                        scene: 'water1', mood: 'day',
+                        video: 'assets/chronofit-day-water.mp4',
+                        timePill: '10:30 · 워치 물 알림 & 원터치',
+                        sourcePill: 'Wear OS 1-Tap → Mobile Sync',
+                        title: '손목 워치 물 알림, 원터치 한 번으로 수분 기록 끝',
+                        desc: '업무 중 워치에 울린 수분 알림을 터치해 +250ml를 기록하면 스마트폰을 꺼내지 않아도 모바일 리포트에 즉시 반영됩니다.',
+                        floatChip: '워치 원터치 +250 ml 동기화됨',
+                        syncText: '워치 수분 +250ml 수신',
+                        clockSpan: '10:30 · 오전 수분 보충',
+                        intake: 465, intakeSub: '아침 465 kcal 기록됨', intakePct: 26,
+                        water: 250, waterSub: '워치 원터치 +250ml 반영', waterPct: 13,
+                        burnVal: '71.4 kg', burnSub: '활동 대사 누적 중', burnPct: 86,
+                        hi: 'water',
+                        feed: { icon: 'bi-droplet-fill', bg: '#e0f2fe', fg: '#0284c7', title: '오전 수분 섭취 (워치 원터치)', sub: '10:30 · Wear OS 알림 탭', val: '+250 ml' },
+                        card: function () { return buildWatchWaterHtml(250, 250, 13, '10:30 · Wear OS 수분 알림'); }
+                    },
+                    {
+                        scene: 'lunch', mood: 'day',
+                        video: 'assets/chronofit-day-meal.mp4',
+                        timePill: '12:30 · 점심 식단 기록',
+                        sourcePill: '식단 매크로 · 일일 밸런스',
+                        title: '점심 식사 추가, 탄단지와 누적 칼로리가 한눈에',
+                        desc: '그릴드 연어 현미볼 690 kcal를 추가하면 오늘 누적 1,155 kcal와 단백질 섭취 달성률이 리포트에 자동으로 업데이트됩니다.',
+                        floatChip: '점심 +690 kcal · 누적 1,155 kcal',
+                        syncText: '점심 식단 추가됨',
+                        clockSpan: '12:30 · 점심 식사',
+                        intake: 1155, intakeSub: '아침+점심 · 단백질 84g', intakePct: 65,
+                        water: 750, waterSub: '점심 식사 중 수분 포함', waterPct: 38,
+                        burnVal: '71.4 kg', burnSub: '오후 활동 에너지 확보', burnPct: 86,
+                        hi: 'intake',
+                        feed: { icon: 'bi-egg-fried', bg: '#fef3c7', fg: '#b45309', title: '점심 · 그릴드 연어 현미볼', sub: '12:30 · 탄 74g · 단 46g · 지 21g', val: '+690 kcal' },
+                        card: function () { return buildMealCardHtml('12:30 · 점심 식단 기록', '그릴드 연어 현미볼', 690, 1155, 74, 46, 21, '오늘 단백질 목표 64% 달성 (84g / 130g)'); }
+                    },
+                    {
+                        scene: 'water2', mood: 'day',
+                        video: 'assets/chronofit-rest-loop.mp4',
+                        timePill: '15:30 · 오후 수분 보충',
+                        sourcePill: 'Wear OS 1-Tap → Mobile Sync',
+                        title: '오후 리프레시, 워치로 한 번 더 수분 채우기',
+                        desc: '운동 전 수분이 부족하지 않도록 오후 리마인더를 받아 +500ml를 추가하면 일일 수분 목표 63%(1,250ml)에 도달합니다.',
+                        floatChip: '오후 수분 +500 ml · 누적 1,250 ml',
+                        syncText: '워치 수분 +500ml 수신',
+                        clockSpan: '15:30 · 오후 수분 보충',
+                        intake: 1155, intakeSub: '오후 간식 없이 안정 유지', intakePct: 65,
+                        water: 1250, waterSub: '일일 목표 63% 달성', waterPct: 63,
+                        burnVal: '71.4 kg', burnSub: '저녁 운동 준비 완료', burnPct: 86,
+                        hi: 'water',
+                        feed: { icon: 'bi-cup-straw', bg: '#e0f2fe', fg: '#0284c7', title: '오후 수분 보충 (워치 원터치)', sub: '15:30 · 누적 1,250 ml', val: '+500 ml' },
+                        card: function () { return buildWatchWaterHtml(500, 1250, 63, '15:30 · 오후 수분 리마인더'); }
+                    },
+                    {
+                        scene: 'dinner', mood: 'day',
+                        video: 'assets/chronofit-day-meal.mp4',
+                        timePill: '18:30 · 저녁 식단 & 단식 시작',
+                        sourcePill: '바코드 식단 · 야간 단식 타이머',
+                        title: '저녁 식사 마무리와 동시에 야간 단식 타이머 자동 시작',
+                        desc: '저녁 620 kcal를 기록해 하루 총 섭취 1,775 kcal·단백질 132g을 완성하면 마지막 식사 기준 단식 시계가 자동으로 출발합니다.',
+                        floatChip: '저녁 +620 kcal · 야간 단식 시작',
+                        syncText: '저녁 식단 · 단식 개시',
+                        clockSpan: '18:30 · 마지막 식사 완료',
+                        intake: 1775, intakeSub: '3끼 완결 · 단백질 132g', intakePct: 98,
+                        water: 1650, waterSub: '일일 목표 83% 달성', waterPct: 83,
+                        burnVal: '단식 00:00', burnSub: '마지막 식사 기준 카운트 시작', burnPct: 90,
+                        hi: 'intake',
+                        feed: { icon: 'bi-sunset-fill', bg: '#ffedd5', fg: '#c2410c', title: '저녁 · 수비드 닭가슴살 샐러드', sub: '18:30 · 단백질 48g · 야간 단식 개시', val: '+620 kcal' },
+                        card: function () { return buildMealCardHtml('18:30 · 저녁 식단 완료', '수비드 닭가슴살 아보카도 샐러드', 620, 1775, 42, 48, 22, '마지막 식사 기록 완료 → 야간 단식 타이머 자동 시작'); }
+                    },
+                    {
+                        scene: 'workout', mood: 'day',
+                        video: 'assets/chronofit-squat-loop.mp4',
+                        timePill: '20:00 · 저녁 워치 연동 운동',
+                        sourcePill: 'Wear OS · Shared-Clock v3',
+                        title: '저녁 인터벌 운동 완료, 오늘의 에너지 밸런스 완성',
+                        desc: 'Wear OS 워치와 함께 스쿼트 인터벌 40분을 완주하면 실측 심박 존과 소모 540 kcal가 리포트에 합산되어 하루 순 에너지를 보여줍니다.',
+                        floatChip: '운동 -540 kcal · 최고 172 BPM',
+                        syncText: '운동 세션 리포트 반영',
+                        clockSpan: '20:00 → 20:40 · 인터벌 완료',
+                        intake: 1775, intakeSub: '섭취 1,775 kcal 완료', intakePct: 98,
+                        water: 2000, waterSub: '운동 중 수분 포함 100% 달성', waterPct: 100,
+                        burnVal: '540 kcal', burnSub: '최고 172 BPM · 순 에너지 -515', burnPct: 100,
+                        hi: 'burn',
+                        feed: { icon: 'bi-fire', bg: '#ffe4e6', fg: '#be123c', title: '저녁 운동 · 스쿼트 인터벌 40분', sub: '20:00 · 평균 154 / 최고 172 BPM', val: '-540 kcal' },
+                        card: buildEveningWorkoutHtml
+                    },
+                    {
+                        scene: 'bedtime', mood: 'night',
+                        video: 'assets/chronofit-day-sleep.mp4',
+                        timePill: '23:30 · 취침 & 24시간 순환',
+                        sourcePill: 'Circadian Complete · 수면 대기',
+                        title: '하루의 모든 기록을 닫고, 깊은 회복 수면으로',
+                        desc: '기상·인바디·3끼 바코드 식단·수분 2.0L·저녁 운동이 한 장의 리포트로 완성됩니다. 이제 워치를 찬 채 취침하면 내일 아침 새로운 수면 구조가 다시 시작됩니다.',
+                        floatChip: '24시간 서카디언 9/9 완료',
+                        syncText: '오늘 리포트 완성 ✓',
+                        clockSpan: '23:30 · 야간 단식 5h 진행 중',
+                        intake: 1775, intakeSub: '탄·단·지 밸런스 완료', intakePct: 100,
+                        water: 2000, waterSub: '일일 목표 2,000 ml 100%', waterPct: 100,
+                        burnVal: '9 / 9 완료', burnSub: '내일 07:00 수면 분석 자동 연결', burnPct: 100,
+                        hi: 'burn',
+                        feed: { icon: 'bi-stars', bg: '#e0e7ff', fg: '#4338ca', title: '취침 모드 진입 (단식 5h 경과)', sub: '23:30 · 수면 추적 자동 대기', val: '하루 완료' },
+                        card: function () { return buildSleepCardHtml(true); }
+                    }
+                ];
+
+                var curIdx = 0;
+                var autoPlay = true;
+                var curVideoSrc = '';
+                var timerId = null;
+
+                function renderCircadianStep(idx) {
+                    curIdx = (idx + STEPS.length) % STEPS.length;
+                    var s = STEPS[curIdx];
+
+                    stageEl.setAttribute('data-scene', s.scene);
+                    stageEl.setAttribute('data-mood', s.mood);
+                    if (curVideoSrc !== s.video) {
+                        curVideoSrc = s.video;
+                        videoEl.setAttribute('src', s.video);
+                        videoEl.load();
+                        var p = videoEl.play();
+                        if (p && p.catch) p.catch(function () {});
+                    }
+
+                    timePillEl.innerHTML = '<i class="bi bi-clock-fill" style="color:var(--cyan);"></i><span>' + s.timePill + '</span>';
+                    srcPillEl.innerHTML = '<i class="bi bi-arrow-repeat"></i><span>' + s.sourcePill + '</span>';
+                    titleEl.textContent = s.title;
+                    descEl.textContent = s.desc;
+
+                    // Re-trigger pop animation on floating chip & featured card
+                    floatChipEl.style.animation = 'none';
+                    floatChipEl.offsetHeight;
+                    floatChipEl.style.animation = '';
+                    floatChipEl.innerHTML = '<i class="bi bi-check-circle-fill ic-gap"></i>' + s.floatChip;
+
+                    progFillEl.style.width = (((curIdx + 1) / STEPS.length) * 100).toFixed(1) + '%';
+
+                    tabBtns.forEach(function (b, i) {
+                        b.classList.toggle('active', i === curIdx);
+                        b.classList.toggle('passed', i < curIdx);
+                    });
+
+                    // Cumulative Daily KPI Strip
+                    cValIntake.innerHTML = s.intake.toLocaleString() + ' <span style="font-size:0.74rem; color:var(--text-muted); font-weight:700;">kcal</span>';
+                    cSubIntake.textContent = s.intakeSub;
+                    cBarIntake.style.width = s.intakePct + '%';
+
+                    cValWater.innerHTML = s.water.toLocaleString() + ' <span style="font-size:0.74rem; color:var(--text-muted); font-weight:700;">/ 2,000 ml</span>';
+                    cSubWater.textContent = s.waterSub;
+                    cBarWater.style.width = s.waterPct + '%';
+
+                    cValBurn.textContent = s.burnVal;
+                    cSubBurn.textContent = s.burnSub;
+                    cBarBurn.style.width = s.burnPct + '%';
+
+                    cCardIntake.classList.toggle('highlight', s.hi === 'intake');
+                    cCardWater.classList.toggle('highlight', s.hi === 'water');
+                    cCardBurn.classList.toggle('highlight', s.hi === 'burn');
+
+                    // Right Real App Screen
+                    appSyncEl.innerHTML = '<i class="bi bi-check-circle-fill"></i><span>' + s.syncText + '</span>';
+                    appClockEl.textContent = s.clockSpan;
+
+                    appFeatEl.style.animation = 'none';
+                    appFeatEl.offsetHeight;
+                    appFeatEl.style.animation = '';
+                    appFeatEl.innerHTML = s.card();
+
+                    // Chronological Snapping Feed (newest on top so user immediately sees it snap in!)
+                    feedCountEl.textContent = (curIdx + 1) + ' / ' + STEPS.length + ' 기록됨';
+                    var feedHtml = '';
+                    for (var k = curIdx; k >= 0; k--) {
+                        var fd = STEPS[k].feed;
+                        var isLatest = (k === curIdx);
+                        feedHtml += '<div class="report-feed-item' + (isLatest ? ' latest' : '') + '">'
+                            + '<div class="rfi-left">'
+                            + '  <span class="rfi-dot" style="background:' + fd.bg + ';color:' + fd.fg + ';"><i class="bi ' + fd.icon + '"></i></span>'
+                            + '  <div style="min-width:0;"><div class="rfi-title">' + fd.title + '</div><div class="rfi-sub">' + fd.sub + '</div></div>'
+                            + '</div>'
+                            + '<span class="rfi-val tnum">' + fd.val + '</span>'
+                            + '</div>';
+                    }
+                    feedListEl.innerHTML = feedHtml;
+                    feedListEl.scrollTop = 0;
+                }
+
+                function scheduleNext() {
+                    if (timerId) clearTimeout(timerId);
+                    if (!autoPlay) return;
+                    timerId = setTimeout(function () {
+                        renderCircadianStep(curIdx + 1);
+                        scheduleNext();
+                    }, 5600);
+                }
+
+                tabBtns.forEach(function (btn) {
+                    btn.addEventListener('click', function () {
+                        var idx = parseInt(btn.getAttribute('data-cstep'), 10);
+                        renderCircadianStep(idx);
+                        scheduleNext();
+                    });
+                });
+                if (prevBtn) prevBtn.addEventListener('click', function () { renderCircadianStep(curIdx - 1); scheduleNext(); });
+                if (nextBtn) nextBtn.addEventListener('click', function () { renderCircadianStep(curIdx + 1); scheduleNext(); });
+                if (playBtn) {
+                    playBtn.addEventListener('click', function () {
+                        autoPlay = !autoPlay;
+                        playBtn.innerHTML = autoPlay
+                            ? '<i class="bi bi-pause-fill"></i><span>자동 재생</span>'
+                            : '<i class="bi bi-play-fill"></i><span>이어 보기</span>';
+                        if (autoPlay) {
+                            videoEl.play().catch(function () {});
+                            scheduleNext();
+                        } else {
+                            if (timerId) clearTimeout(timerId);
+                        }
+                    });
+                }
+
+                // Allow deep-link QA testing via ?cstep=0..8
+                var startStep = 0;
+                try {
+                    var cs = new URLSearchParams(window.location.search).get('cstep');
+                    if (cs !== null && !isNaN(parseInt(cs, 10))) {
+                        startStep = parseInt(cs, 10);
+                        autoPlay = false;
+                        if (playBtn) playBtn.innerHTML = '<i class="bi bi-play-fill"></i><span>이어 보기</span>';
+                    }
+                } catch (e) {}
+
+                renderCircadianStep(startStep);
+                scheduleNext();
+            })();
         })();
     </script>
     <script type="module">
