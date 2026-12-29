@@ -3333,14 +3333,14 @@
                 <div class="section-head">
                     <span class="section-eyebrow">BARCODE DIETARY SAFETY · 34 ALLERGENS · 9 VEGAN TIERS · 2 HALAL LEVELS · 19 LANGUAGES</span>
                     <h2 class="section-title step-title">바코드 한 번으로 내 식단 기준을 즉시 판정.<br>한국인·외국인 관점과 표시의 한계까지 투명하게.</h2>
-                    <p class="section-desc">돼지고기를 피하는 유학생, 할랄·9단계 비건·알레르기 민감 사용자까지 — 한국어 원재료표 깊은 곳까지 교차검증하고, 19개 앱 언어 자동 번역과 현실의 데이터 한계까지 정직하게 안내합니다.</p>
+                    <p class="section-desc">돼지고기를 피하는 사용자부터 할랄·9단계 비건·알레르기 민감 사용자까지 — 한국어 원재료표 깊은 곳까지 교차검증하고, 19개 앱 언어 자동 번역과 현실의 데이터 한계까지 정직하게 안내합니다.</p>
                 </div>
 
                 <div class="safety-shell" aria-label="바코드 식단 안전 판정 케이스별 콘셉트 스튜디오">
                     <!-- ROW 1: 5 SAFETY CASE TABS + KOREAN / FOREIGNER PERSPECTIVE TOGGLE -->
                     <div class="safety-top-bar">
                         <div id="safety-tabs" class="safety-tabs" role="tablist">
-                            <button type="button" class="safety-tab-btn active" data-scase="0"><i class="bi bi-slash-circle"></i><span>돼지고기 비섭취</span><span class="st-badge">미얀마 유학생</span></button>
+                            <button type="button" class="safety-tab-btn active" data-scase="0"><i class="bi bi-slash-circle"></i><span>돼지고기 비섭취</span><span class="st-badge">돈골·돈지</span></button>
                             <button type="button" class="safety-tab-btn" data-scase="1"><i class="bi bi-shield-exclamation"></i><span>할랄 2단계</span><span class="st-badge">실용·엄격</span></button>
                             <button type="button" class="safety-tab-btn" data-scase="2"><i class="bi bi-flower1"></i><span>비건·채식 9단계</span><span class="st-badge">9 Tiers</span></button>
                             <button type="button" class="safety-tab-btn" data-scase="3"><i class="bi bi-exclamation-triangle-fill"></i><span>알레르기 민감</span><span class="st-badge">직접·혼입</span></button>
@@ -3358,7 +3358,7 @@
                             <div class="safety-video-stage">
                                 <video id="safety-video" src="assets/chronofit-scan-pork.mp4" autoplay muted loop playsinline preload="metadata"></video>
                                 <div class="safety-vid-top">
-                                    <span id="safety-persona-pill" class="safety-persona-pill"><i class="bi bi-person-badge"></i><span>미얀마 유학생 · 서울 편의점</span></span>
+                                    <span id="safety-persona-pill" class="safety-persona-pill"><i class="bi bi-person-badge"></i><span>돼지고기 비섭취 · 편의점</span></span>
                                     <span id="safety-profile-pill" class="safety-profile-pill"><i class="bi bi-sliders"></i><span>돼지고기 제외</span></span>
                                 </div>
                                 <div class="safety-vid-bottom">
@@ -4935,10 +4935,10 @@
                     var data = null;
 
                     if (state.caseIdx === 0) {
-                        // CASE 1: MYANMAR STUDENT — NO PORK
+                        // CASE 1: NO PORK RESTRICTION
                         data = {
                             video: 'assets/chronofit-scan-pork.mp4',
-                            persona: ko ? '미얀마 유학생 · 서울 편의점' : 'Myanmar Student · Seoul CVS',
+                            persona: ko ? '돼지고기 비섭취 · 편의점' : 'No-Pork Shopper · Seoul CVS',
                             profile: ko ? '돼지고기 비섭취 (PORK)' : 'No Pork Restriction',
                             sTitle: ko ? '겉보기엔 매운 컵라면 — 숨은 돈골·돈지를 1초 만에 차단' : 'Hidden Pork Broth Inside Korean Cup Ramen — Blocked Instantly',
                             sDesc: ko
@@ -4959,12 +4959,12 @@
                                 ? '면: 소맥분, 팜유, 감자전분 · 스프: 정제소금, 김치분말, <span class="ing-hit-avoid">돈골농축액</span>(국산), <span class="ing-hit-avoid">정제돈지</span>, 고춧가루, 마늘분말'
                                 : 'Noodles: Wheat flour, Palm oil · Soup base: Kimchi powder, <span class="ing-hit-avoid">돈골농축액 (Pork bone extract)</span>, <span class="ing-hit-avoid">정제돈지 (Refined lard)</span>, Red pepper',
                             subHtml: '<div class="safety-sub-head"><span><i class="bi bi-translate ic-gap"></i>'
-                                + (ko ? '한국인 vs 외국인 핵심 포인트' : 'Why This Matters for International Students')
+                                + (ko ? '한국인 vs 외국인 핵심 포인트' : 'Why This Matters for International Shoppers')
                                 + '</span><span>NO PORK</span></div>'
                                 + '<p class="safety-sub-note">'
                                 + (ko
-                                    ? '한국인에게는 익숙한 <strong>돈골·돈지·돈피·라드·젤라틴</strong> 표기가 외국인 유학생에게는 매우 낯섭니다. 우측 상단 <strong>외국인 관점(EN)</strong>을 눌러 한글 원재료가 모국어 경고 칩으로 어떻게 바뀌는지 확인해 보세요.'
-                                    : 'Korean labels rarely write "Pork" in English — instead they list <strong>돈골 (pork bone)</strong>, <strong>돈지 (lard)</strong>, or <strong>젤라틴 (gelatin)</strong>. ChronoFit parses the Korean tree and alerts students in their own app language.')
+                                    ? '한국인에게는 익숙한 <strong>돈골·돈지·돈피·라드·젤라틴</strong> 표기가 외국인 사용자에게는 매우 낯섭니다. 우측 상단 <strong>외국인 관점(EN)</strong>을 눌러 한글 원재료가 모국어 경고 칩으로 어떻게 바뀌는지 확인해 보세요.'
+                                    : 'Korean labels rarely write "Pork" in English — instead they list <strong>돈골 (pork bone)</strong>, <strong>돈지 (lard)</strong>, or <strong>젤라틴 (gelatin)</strong>. ChronoFit parses the Korean tree and alerts shoppers in their own app language.')
                                 + '</p>'
                         };
                     } else if (state.caseIdx === 1) {
