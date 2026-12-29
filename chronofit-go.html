@@ -12,7 +12,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.chronolaboratory.com/chronofit-go.html">
     <meta property="og:title" content="크로노핏 (ChronoFit) 2.0 — 워치 연동 인터벌 운동과 바코드 식단을 하나로">
-    <meta property="og:description" content="기상부터 취침까지 식단, 운동, 휴식을 하나로 묶는 피트니스 플랫폼. Wear OS 워치·폴더블·태블릿·TV 다중 뷰 콕핏과 로컬 우선 프라이버시.">
+    <meta property="og:description" content="기상부터 취침까지 식단, 운동, 휴식을 하나로 묶는 피트니스 플랫폼. Wear OS 워치·폴더블·태블릿·TV 멀티 위젯과 바코드 식단, 로컬 우선 프라이버시.">
     <meta property="og:image" content="https://i.ytimg.com/vi/3d8Moa9TjdM/maxresdefault.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://i.ytimg.com/vi/3d8Moa9TjdM/maxresdefault.jpg">
@@ -33,25 +33,66 @@
 
             var params = new URLSearchParams(window.location.search || '');
             var rawLang = (params.get('lang') || navigator.language || 'en').toLowerCase().replace('_', '-');
-            var isKo = rawLang === 'kr' || rawLang.indexOf('ko') === 0;
 
-            var cfg = isKo ? {
-                htmlLang: 'ko',
-                playHl: 'ko',
-                webUrl: 'https://www.chronolaboratory.com/chronofit-kr.html',
-                title: '크로노핏 (ChronoFit) — 스토어 이동 중...',
-                heading: '크로노핏 (ChronoFit)으로 이동 중입니다...',
-                sub: '잠시만 기다려 주세요.',
-                manualBtn: '페이지가 안 넘어가면 여기를 누르세요'
-            } : {
-                htmlLang: 'en',
-                playHl: 'en',
-                webUrl: 'https://www.chronolaboratory.com/chronofit.html',
-                title: 'ChronoFit — Opening Google Play...',
-                heading: 'Opening ChronoFit...',
-                sub: 'Please wait a moment.',
-                manualBtn: 'Tap here if you are not redirected'
+            var LOCALES = {
+                ko: {
+                    htmlLang: 'ko',
+                    playHl: 'ko',
+                    webUrl: 'https://www.chronolaboratory.com/chronofit-kr.html',
+                    title: '크로노핏 (ChronoFit) — 스토어 이동 중...',
+                    heading: '크로노핏 (ChronoFit)으로 이동 중입니다...',
+                    sub: '잠시만 기다려 주세요.',
+                    manualBtn: '페이지가 안 넘어가면 여기를 누르세요'
+                },
+                ja: {
+                    htmlLang: 'ja',
+                    playHl: 'ja',
+                    webUrl: 'https://www.chronolaboratory.com/chronofit-jp.html',
+                    title: 'ChronoFit — Google Play へ移動中...',
+                    heading: 'ChronoFit へ移動しています...',
+                    sub: 'しばらくお待ちください。',
+                    manualBtn: '自動で移動しない場合はこちらをタップ'
+                },
+                tw: {
+                    htmlLang: 'zh-Hant-TW',
+                    playHl: 'zh-TW',
+                    webUrl: 'https://www.chronolaboratory.com/chronofit-tw.html',
+                    title: 'ChronoFit — 正在前往 Google Play...',
+                    heading: '正在前往 ChronoFit...',
+                    sub: '請稍候片刻。',
+                    manualBtn: '若未自動跳轉，請點擊此處'
+                },
+                cn: {
+                    htmlLang: 'zh-Hans',
+                    playHl: 'zh-CN',
+                    webUrl: 'https://www.chronolaboratory.com/chronofit-cn.html',
+                    title: 'ChronoFit — 正在前往 Google Play...',
+                    heading: '正在前往 ChronoFit...',
+                    sub: '请稍候片刻。',
+                    manualBtn: '如未自动跳转，请点击此处'
+                },
+                en: {
+                    htmlLang: 'en',
+                    playHl: 'en',
+                    webUrl: 'https://www.chronolaboratory.com/chronofit.html',
+                    title: 'ChronoFit — Opening Google Play...',
+                    heading: 'Opening ChronoFit...',
+                    sub: 'Please wait a moment.',
+                    manualBtn: 'Tap here if you are not redirected'
+                }
             };
+
+            var langKey = 'en';
+            if (rawLang === 'kr' || rawLang.indexOf('ko') === 0) {
+                langKey = 'ko';
+            } else if (rawLang === 'jp' || rawLang.indexOf('ja') === 0) {
+                langKey = 'ja';
+            } else if (rawLang === 'tw' || rawLang === 'hk' || rawLang.indexOf('zh-hant') === 0 || rawLang.indexOf('zh-tw') === 0 || rawLang.indexOf('zh-hk') === 0 || rawLang.indexOf('zh-mo') === 0) {
+                langKey = 'tw';
+            } else if (rawLang === 'cn' || rawLang.indexOf('zh') === 0) {
+                langKey = 'cn';
+            }
+            var cfg = LOCALES[langKey];
 
             document.documentElement.lang = cfg.htmlLang;
             document.title = cfg.title;
