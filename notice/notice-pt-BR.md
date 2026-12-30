@@ -1,4 +1,4 @@
-![Banner ChronoFit 2.0](https://www.chronolaboratory.com/notice/2.0/hero-2.0-pt-BR.jpg)
+![Banner ChronoFit 2.0](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/hero-2.0-pt-BR.jpg)
 
 # Atualização oficial ChronoFit 2.0
 
@@ -13,7 +13,7 @@ O ChronoFit chegou à **nova geração 2.0 completamente redesenhada**. Timer de
 
 ## 1. Assistentes de 1 pergunta e timer multimodo de precisão
 
-![Assistente de Intervalo](https://www.chronolaboratory.com/notice/2.0/01-wizard-timer-pt-BR.jpg)
+![Assistente de Intervalo](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/01-wizard-timer-pt-BR.jpg)
 
 - **Prévia visual 50/50 ao vivo**: acompanhe o ritmo completo nos 3 anéis concêntricos enquanto ajusta um item por tela.
 - **Todos os estilos de treino**: Intervalo Básico, Circuito HIIT, EMOM, AMRAP, Treino Livre e blocos de Superséries.
@@ -23,7 +23,7 @@ O ChronoFit chegou à **nova geração 2.0 completamente redesenhada**. Timer de
 
 ## 2. Wear OS, Galaxy Fit3 e BLE: FC ao vivo e recuperação
 
-![Gráfico Cardíaco Wearable](https://www.chronolaboratory.com/notice/2.0/02-wearable-chart-pt-BR.jpg)
+![Gráfico Cardíaco Wearable](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/02-wearable-chart-pt-BR.jpg)
 
 - **Ampla compatibilidade**: sincronização nativa Wear OS, ponte de pulso Galaxy Fit3, sensores BLE e máquinas FTMS.
 - **Gráfico Ghost Pace ao vivo**: sobreponha a série anterior nas 5 zonas (Z1–Z5) para comparar seu ritmo na hora.
@@ -33,7 +33,7 @@ O ChronoFit chegou à **nova geração 2.0 completamente redesenhada**. Timer de
 
 ## 3. Painel Bento multi-widget e Estúdio HUD 60fps
 
-![Painel Bento e HUD](https://www.chronolaboratory.com/notice/2.0/03-bento-hud-pt-BR.jpg)
+![Painel Bento e HUD](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/03-bento-hud-pt-BR.jpg)
 
 - **Layout por aparelho**: organize timer, gráfico cardíaco, mapa muscular, GPS e vídeos no celular, dobrável ou tablet, salvos por rotina.
 - **Vídeos HUD e adesivos PNG**: exporte vídeos 1080p/60fps ou adesivos transparentes em 9:16, 4:5 e 1:1 com um toque.
@@ -42,7 +42,7 @@ O ChronoFit chegou à **nova geração 2.0 completamente redesenhada**. Timer de
 
 ## 4. Jejum, hidratação e equilíbrio energético diário
 
-![Jejum e Hidratação](https://www.chronolaboratory.com/notice/2.0/04-nutrition-metabolic-pt-BR.jpg)
+![Jejum e Hidratação](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/04-nutrition-metabolic-pt-BR.jpg)
 
 - **Painel diário unificado**: controle jejum intermitente, hidratação, peso e balanço diário em uma única tela.
 - **Comece em 60 segundos sem cadastro**: use no modo visitante imediatamente e conecte o Google quando quiser.

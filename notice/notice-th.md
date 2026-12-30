@@ -1,4 +1,4 @@
-![แบนเนอร์ ChronoFit 2.0](https://www.chronolaboratory.com/notice/2.0/hero-2.0-th.jpg)
+![แบนเนอร์ ChronoFit 2.0](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/hero-2.0-th.jpg)
 
 # ประกาศอัปเดตอย่างเป็นทางการ ChronoFit 2.0
 
@@ -13,7 +13,7 @@ ChronoFit ก้าวสู่ **เจเนอเรชัน 2.0 โฉม�
 
 ## 1. วิซาร์ดสดทีละ 1 คำถามและตัวจับเวลาหลายโหมด
 
-![วิซาร์ดจับเวลา](https://www.chronolaboratory.com/notice/2.0/01-wizard-timer-th.jpg)
+![วิซาร์ดจับเวลา](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/01-wizard-timer-th.jpg)
 
 - **พรีวิวภาพ 50/50 แบบเรียลไทม์**: เห็นจังหวะการฝึกทั้งหมดบนวงแหวน 3 ชั้นและไทม์ไลน์ขณะตั้งค่าทีละขั้นตอน
 - **รองรับทุกรูปแบบการฝึก**: Basic Interval, Circuit HIIT, EMOM, AMRAP, Free Workout และการต่อบล็อก Superset
@@ -23,7 +23,7 @@ ChronoFit ก้าวสู่ **เจเนอเรชัน 2.0 โฉม�
 
 ## 2. Wear OS, Galaxy Fit3 และ BLE: ชีพจรสดและการฟื้นตัว
 
-![กราฟชีพจรเรียลไทม์](https://www.chronolaboratory.com/notice/2.0/02-wearable-chart-th.jpg)
+![กราฟชีพจรเรียลไทม์](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/02-wearable-chart-th.jpg)
 
 - **รองรับอุปกรณ์สวมใส่หลากหลาย**: ซิงก์นาฬิกา Wear OS, บริดจ์ชีพจร Galaxy Fit3, สายคาดอก BLE และเครื่องออกกำลังกาย FTMS
 - **กราฟ Ghost Pace แบบเรียลไทม์**: เทียบเส้นชีพจรเซตปัจจุบันกับเซตก่อนหน้าบนโซน Z1–Z5 ได้ทันที
@@ -33,7 +33,7 @@ ChronoFit ก้าวสู่ **เจเนอเรชัน 2.0 โฉม�
 
 ## 3. ค็อกพิต Bento หลายวิดเจ็ตและสตูดิโอวิดีโอ HUD 60fps
 
-![ค็อกพิตและวิดีโอ HUD](https://www.chronolaboratory.com/notice/2.0/03-bento-hud-th.jpg)
+![ค็อกพิตและวิดีโอ HUD](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/03-bento-hud-th.jpg)
 
 - **จัดหน้าจอตามอุปกรณ์**: วางตัวจับเวลา กราฟชีพจร แผนที่กล้ามเนื้อ แผนที่ GPS และวิดีโอได้อย่างอิสระทั้งบนมือถือ จอพับ และแท็บเล็ต พร้อมบันทึกแยกรูทีน
 - **วิดีโอ HUD และสติกเกอร์โปร่งใส**: ส่งออกคลิป 1080p/60fps หรือสติกเกอร์ PNG โปร่งใสในสัดส่วน 9:16, 4:5 และ 1:1 ในแตะเดียว
@@ -42,7 +42,7 @@ ChronoFit ก้าวสู่ **เจเนอเรชัน 2.0 โฉม�
 
 ## 4. ฟาสติ้ง การดื่มน้ำ และสมดุลพลังงานประจำวัน
 
-![ฟาสติ้งและสมดุลรายวัน](https://www.chronolaboratory.com/notice/2.0/04-nutrition-metabolic-th.jpg)
+![ฟาสติ้งและสมดุลรายวัน](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/04-nutrition-metabolic-th.jpg)
 
 - **แดชบอร์ดประจำวันครบจบในหน้าเดียว**: ติดตามช่วงฟาสติ้ง เป้าหมายการดื่มน้ำ แนวโน้มน้ำหนัก และสมดุลรายวันอย่างเป็นระเบียบ
 - **เริ่มได้ใน 60 วินาทีโดยไม่ต้องลงทะเบียน**: ใช้งานโหมดผู้เยี่ยมชมได้ทันที และเชื่อมต่อบัญชี Google ภายหลังได้ตลอดเวลาในการตั้งค่า

@@ -1,4 +1,4 @@
-![Sepanduk ChronoFit 2.0](https://www.chronolaboratory.com/notice/2.0/hero-2.0-ms.jpg)
+![Sepanduk ChronoFit 2.0](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/hero-2.0-ms.jpg)
 
 # Kemas Kini Rasmi ChronoFit 2.0
 
@@ -13,7 +13,7 @@ ChronoFit kini hadir dalam **generasi 2.0 serba baharu**. Pemasa selang berketep
 
 ## 1. Wizard Langsung 1 Soalan & Pemasa Pelbagai Mod
 
-![Wizard Selang](https://www.chronolaboratory.com/notice/2.0/01-wizard-timer-ms.jpg)
+![Wizard Selang](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/01-wizard-timer-ms.jpg)
 
 - **Pratonton Visual 50/50**: lihat rentak keseluruhan pada pemasa 3 gegelung sambil menetapkan satu perkara setiap skrin.
 - **Pelbagai Gaya Latihan**: menyokong Selang Asas, Litar HIIT, EMOM, AMRAP, Latihan Bebas dan rangkaian Superset.
@@ -23,7 +23,7 @@ ChronoFit kini hadir dalam **generasi 2.0 serba baharu**. Pemasa selang berketep
 
 ## 2. Wear OS, Galaxy Fit3 & BLE: HR Langsung & Pemulihan
 
-![Carta Kadar Jantung](https://www.chronolaboratory.com/notice/2.0/02-wearable-chart-ms.jpg)
+![Carta Kadar Jantung](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/02-wearable-chart-ms.jpg)
 
 - **Sokongan Peranti Meluas**: segerak Wear OS, jambatan HR Galaxy Fit3, pengesan kadar jantung BLE dan mesin FTMS.
 - **Carta Ghost Pace Langsung**: tindih graf set terdahulu merentasi 5 zon (Z1–Z5) untuk membandingkan rentak serta-merta.
@@ -33,7 +33,7 @@ ChronoFit kini hadir dalam **generasi 2.0 serba baharu**. Pemasa selang berketep
 
 ## 3. Kokpit Bento Pelbagai Widget & Studio HUD 60fps
 
-![Kokpit Bento dan HUD](https://www.chronolaboratory.com/notice/2.0/03-bento-hud-ms.jpg)
+![Kokpit Bento dan HUD](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/03-bento-hud-ms.jpg)
 
 - **Susun Atur Mengikut Peranti**: atur pemasa, carta HR, peta otot, GPS dan video pada telefon, foldable atau tablet dan simpan bagi setiap rutin.
 - **Video HUD & Pelekat PNG**: eksport klip 1080p/60fps atau pelekat PNG lutsinar dalam nisbah 9:16, 4:5 dan 1:1 dengan satu ketikan.
@@ -42,7 +42,7 @@ ChronoFit kini hadir dalam **generasi 2.0 serba baharu**. Pemasa selang berketep
 
 ## 4. Puasa, Hidrasi & Imbangan Tenaga Harian
 
-![Puasa dan Hidrasi](https://www.chronolaboratory.com/notice/2.0/04-nutrition-metabolic-ms.jpg)
+![Puasa dan Hidrasi](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/04-nutrition-metabolic-ms.jpg)
 
 - **Papan Pemuka Harian Bersepadu**: pantau tempoh puasa berkala, sasaran air, trend berat dan imbangan tenaga harian.
 - **Mula Dalam 60 Saat Tanpa Akaun**: terus guna dalam mod tetamu dan pautkan akaun Google bila-bila masa dalam Tetapan.

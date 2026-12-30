@@ -1,4 +1,4 @@
-![크로노핏 2.0 런칭 배너](https://www.chronolaboratory.com/notice/2.0/hero-2.0-ko.jpg)
+![크로노핏 2.0 런칭 배너](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/hero-2.0-ko.jpg)
 
 # 크로노핏 2.0 정식 업데이트 안내
 
@@ -13,7 +13,7 @@
 
 ## 1. 1문항 라이브 위저드 & 정밀 멀티 모드 타이머
 
-![인터벌 위저드 및 타이머](https://www.chronolaboratory.com/notice/2.0/01-wizard-timer-ko.jpg)
+![인터벌 위저드 및 타이머](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/01-wizard-timer-ko.jpg)
 
 - **실시간 50/50 라이브 프리뷰**: 상단 3중 동심원 타이머와 비례 타임라인으로 전체 운동 리듬을 눈으로 먼저 확인하며 한 화면에 한 가지씩 직관적으로 설정합니다.
 - **모든 트레이닝 방식 지원**: 기본 인터벌, 서킷 HIIT, EMOM, AMRAP, 프리 워크아웃, 슈퍼세트 블럭 연결까지 완벽히 지원합니다.
@@ -23,7 +23,7 @@
 
 ## 2. 워치 · 갤럭시 핏3 · BLE 실시간 심박 차트 & 회복 분석
 
-![웨어러블 및 실시간 차트](https://www.chronolaboratory.com/notice/2.0/02-wearable-chart-ko.jpg)
+![웨어러블 및 실시간 차트](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/02-wearable-chart-ko.jpg)
 
 - **폭넓은 웨어러블 연동**: Wear OS 갤럭시 워치 독립 동기화, 갤럭시 핏3 실시간 심박 브릿지, 표준 BLE 심박계·FTMS 피트니스 머신을 모두 지원합니다.
 - **고스트 페이스(Ghost Pace) 실시간 차트**: 5단계 심박 존(Z1~Z5)과 직전 세트 심박 곡선을 겹쳐 현재 페이스를 즉시 비교합니다.
@@ -33,7 +33,7 @@
 
 ## 3. 멀티 위젯 벤토 콕핏 & 60fps 오운완 HUD 스튜디오
 
-![벤토 콕핏 및 오운완 HUD](https://www.chronolaboratory.com/notice/2.0/03-bento-hud-ko.jpg)
+![벤토 콕핏 및 오운완 HUD](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/03-bento-hud-ko.jpg)
 
 - **기기별 맞춤 멀티 위젯**: 휴대폰, Z Fold, Z Flip, 태블릿, 가로·세로 화면에 맞춰 타이머·심박 차트·근육 자극 맵·지도·참고 영상을 자유롭게 배치하고 루틴별로 저장할 수 있습니다.
 - **오운완 HUD 영상 & 투명 스티커**: 실시간 심박 존 게이지, 타이머, 칼로리, 이동 경로를 1080p/60fps 영상에 합성하거나 투명 PNG 스티커로 추출해 9:16·4:5·1:1 비율로 바로 공유합니다.
@@ -42,7 +42,7 @@
 
 ## 4. 온디바이스 영양성분표 스캔 & 식단·단식 통합
 
-![식단 스캔 및 대사 관리](https://www.chronolaboratory.com/notice/2.0/04-nutrition-metabolic-ko.jpg)
+![식단 스캔 및 대사 관리](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/04-nutrition-metabolic-ko.jpg)
 
 - **즉시 식품 검색 & 기기 내 영양표 스캔**: 초성·바코드·품목보고번호로 식품을 빠르게 찾고, 서버 대기 없이 기기 내에서 영양성분표와 원재료 영역을 바로 인식합니다.
 - **생활 리듬 한눈에 관리**: Nutri-Score 등급, 알레르기·식이 적합성 체크, 간헐적 단식 타이머, 수분·체중 기록을 하나의 대시보드에서 관리합니다.

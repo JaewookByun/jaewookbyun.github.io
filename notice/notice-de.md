@@ -1,4 +1,4 @@
-![ChronoFit 2.0 Banner](https://www.chronolaboratory.com/notice/2.0/hero-2.0-de.jpg)
+![ChronoFit 2.0 Banner](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/hero-2.0-de.jpg)
 
 # ChronoFit 2.0 — Offizielles Update
 
@@ -13,7 +13,7 @@ ChronoFit startet in die **komplett neu gestaltete Generation 2.0**. Präziser I
 
 ## 1. 1-Frage-Live-Assistent & präziser Multi-Mode-Timer
 
-![Intervall-Assistent](https://www.chronolaboratory.com/notice/2.0/01-wizard-timer-de.jpg)
+![Intervall-Assistent](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/01-wizard-timer-de.jpg)
 
 - **Echtzeit-50/50-Vorschau**: Verfolgen Sie den kompletten Trainingsrhythmus im 3-Ring-Timer und auf der Zeitleiste, während Sie Schritt für Schritt konfigurieren.
 - **Alle Trainingsmodi**: Vollständige Unterstützung für Basis-Intervall, Zirkel-HIIT, EMOM, AMRAP, Freies Training und Supersatz-Blöcke.
@@ -23,7 +23,7 @@ ChronoFit startet in die **komplett neu gestaltete Generation 2.0**. Präziser I
 
 ## 2. Wear OS, Galaxy Fit3 & BLE Live-Herzfrequenz & Erholung
 
-![Wearable-Live-Chart](https://www.chronolaboratory.com/notice/2.0/02-wearable-chart-de.jpg)
+![Wearable-Live-Chart](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/02-wearable-chart-de.jpg)
 
 - **Breite Sensor-Unterstützung**: Native Wear-OS-Synchronisation, Galaxy-Fit3-Herzfrequenzbrücke sowie BLE-HF-Sensoren und FTMS-Geräte.
 - **Ghost-Pace-Live-Diagramm**: Vergleichen Sie Ihren aktuellen Satz in den Zonen Z1–Z5 direkt mit der Kurve des vorherigen Satzes.
@@ -33,7 +33,7 @@ ChronoFit startet in die **komplett neu gestaltete Generation 2.0**. Präziser I
 
 ## 3. Multi-Widget-Bento-Cockpit & 60fps-HUD-Studio
 
-![Bento-Cockpit und HUD](https://www.chronolaboratory.com/notice/2.0/03-bento-hud-de.jpg)
+![Bento-Cockpit und HUD](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/03-bento-hud-de.jpg)
 
 - **Gerätegerechte Layouts**: Ordnen Sie Timer, HF-Diagramm, Muskelkarte, GPS-Karte und Referenzvideos für Smartphone, Foldable und Tablet frei an und speichern Sie Layouts pro Routine.
 - **HUD-Videos & PNG-Sticker**: Exportieren Sie 1080p/60fps-MP4-Clips mit Live-HF-Zonen, Timer und Kalorien oder transparente PNG-Sticker in 9:16, 4:5 und 1:1.
@@ -42,7 +42,7 @@ ChronoFit startet in die **komplett neu gestaltete Generation 2.0**. Präziser I
 
 ## 4. Intervallfasten, Wasser & tägliche Energiebalance
 
-![Fasten und Energiebalance](https://www.chronolaboratory.com/notice/2.0/04-nutrition-metabolic-de.jpg)
+![Fasten und Energiebalance](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/04-nutrition-metabolic-de.jpg)
 
 - **Ein Dashboard für den Alltag**: Intervallfasten, Trinkziele, Gewichtstrend und Energiebalance übersichtlich an einem Ort.
 - **In 60 Sekunden ohne Konto starten**: Direkt im Gastmodus loslegen und bei Bedarf später ein Google-Konto in den Einstellungen verknüpfen.

@@ -1,4 +1,4 @@
-![Banner ChronoFit 2.0](https://www.chronolaboratory.com/notice/2.0/hero-2.0-es.jpg)
+![Banner ChronoFit 2.0](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/hero-2.0-es.jpg)
 
 # Actualización oficial de ChronoFit 2.0
 
@@ -13,7 +13,7 @@ ChronoFit llega con una **generación 2.0 completamente renovada**. Temporizador
 
 ## 1. Asistentes de 1 pregunta y temporizador multimodo
 
-![Asistente de intervalos](https://www.chronolaboratory.com/notice/2.0/01-wizard-timer-es.jpg)
+![Asistente de intervalos](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/01-wizard-timer-es.jpg)
 
 - **Vista previa 50/50 en vivo**: observa el ritmo completo en el temporizador de 3 anillos mientras configuras una opción por pantalla.
 - **Todos los estilos de entrenamiento**: Intervalo Básico, Circuito HIIT, EMOM, AMRAP, Libre y bloques de Superseries.
@@ -23,7 +23,7 @@ ChronoFit llega con una **generación 2.0 completamente renovada**. Temporizador
 
 ## 2. Wear OS, Galaxy Fit3 y BLE: FC en vivo y recuperación
 
-![Gráfico cardiaco wearable](https://www.chronolaboratory.com/notice/2.0/02-wearable-chart-es.jpg)
+![Gráfico cardiaco wearable](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/02-wearable-chart-es.jpg)
 
 - **Amplia compatibilidad**: sincronización Wear OS, puente de pulso Galaxy Fit3, bandas BLE y máquinas FTMS.
 - **Gráfico Ghost Pace en vivo**: superpone la curva de tu serie anterior sobre las 5 zonas (Z1–Z5) para comparar tu ritmo al instante.
@@ -33,7 +33,7 @@ ChronoFit llega con una **generación 2.0 completamente renovada**. Temporizador
 
 ## 3. Panel Bento multi-widget y Estudio de Video HUD 60fps
 
-![Panel Bento y HUD](https://www.chronolaboratory.com/notice/2.0/03-bento-hud-es.jpg)
+![Panel Bento y HUD](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/03-bento-hud-es.jpg)
 
 - **Diseño por dispositivo**: organiza cronómetro, pulso, mapa muscular, GPS y videos en teléfono, plegable o tablet, guardados por rutina.
 - **Videos HUD y stickers PNG**: exporta clips 1080p/60fps o stickers transparentes en 9:16, 4:5 y 1:1 con un toque.
@@ -42,7 +42,7 @@ ChronoFit llega con una **generación 2.0 completamente renovada**. Temporizador
 
 ## 4. Ayuno, hidratación y balance energético diario
 
-![Ayuno e hidratación](https://www.chronolaboratory.com/notice/2.0/04-nutrition-metabolic-es.jpg)
+![Ayuno e hidratación](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/04-nutrition-metabolic-es.jpg)
 
 - **Panel diario unificado**: controla ventanas de ayuno, agua, peso y balance diario sin cambiar de app.
 - **Comienza en 60 segundos sin cuenta**: entra en modo invitado de inmediato y vincula Google después si lo prefieres.

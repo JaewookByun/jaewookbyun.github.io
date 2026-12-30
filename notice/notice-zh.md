@@ -1,4 +1,4 @@
-![ChronoFit 2.0横幅](https://www.chronolaboratory.com/notice/2.0/hero-2.0-zh-CN.jpg)
+![ChronoFit 2.0横幅](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/hero-2.0-zh-CN.jpg)
 
 # ChronoFit 2.0 正式更新公告
 
@@ -13,7 +13,7 @@ ChronoFit 迎来**全新 2.0 世代**升级。我们将精准间歇计时、穿�
 
 ## 1. 单题实时预览向导与精准多模式计时器
 
-![间歇向导与计时器](https://www.chronolaboratory.com/notice/2.0/01-wizard-timer-zh-CN.jpg)
+![间歇向导与计时器](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/01-wizard-timer-zh-CN.jpg)
 
 - **实时 50/50 视觉预览**：借助上方三环同心圆计时器与比例时间轴，边看完整节奏边逐项直观配置。
 - **全面覆盖训练模式**：完整支持基础间歇、循环 HIIT、EMOM、AMRAP、自由训练及超级组模块串联。
@@ -23,7 +23,7 @@ ChronoFit 迎来**全新 2.0 世代**升级。我们将精准间歇计时、穿�
 
 ## 2. Wear OS、Galaxy Fit3 与 BLE 实时心率及恢复分析
 
-![穿戴设备与心率图表](https://www.chronolaboratory.com/notice/2.0/02-wearable-chart-zh-CN.jpg)
+![穿戴设备与心率图表](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/02-wearable-chart-zh-CN.jpg)
 
 - **广泛穿戴设备兼容**：支持 Wear OS 手表独立同步、Galaxy Fit3 实时心率桥接以及标准 BLE 心率带与 FTMS 健身器械。
 - **幽灵配速(Ghost Pace)实时对比**：在 Z1–Z5 五区心率图上叠加前一组心率曲线，即时掌握当前强度。
@@ -33,7 +33,7 @@ ChronoFit 迎来**全新 2.0 世代**升级。我们将精准间歇计时、穿�
 
 ## 3. 多组件 Bento 驾驶舱与 60fps 运动 HUD 工作室
 
-![多组件驾驶舱与HUD视频](https://www.chronolaboratory.com/notice/2.0/03-bento-hud-zh-CN.jpg)
+![多组件驾驶舱与HUD视频](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/03-bento-hud-zh-CN.jpg)
 
 - **多终端自由布局**：针对手机、折叠屏与平板自由排列计时器、心率图表、肌肉激活图、地图与参考视频，并按训练计划独立保存。
 - **一键生成 HUD 视频与透明贴纸**：将实时心率区间、计时、热量与轨迹合成为 1080p/60fps MP4 或透明 PNG 贴纸，支持 9:16、4:5、1:1 比例。
@@ -42,7 +42,7 @@ ChronoFit 迎来**全新 2.0 世代**升级。我们将精准间歇计时、穿�
 
 ## 4. 轻断食、饮水与每日能量平衡
 
-![断食与能量平衡](https://www.chronolaboratory.com/notice/2.0/04-nutrition-metabolic-zh-CN.jpg)
+![断食与能量平衡](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/04-nutrition-metabolic-zh-CN.jpg)
 
 - **一站式生活节律面板**：在同一仪表盘追踪间歇性断食、饮水进度、体重变化与每日能量收支。
 - **免注册 60 秒即刻开练**：支持游客模式立即启动，需要时可随时在设置中绑定 Google 账号。

@@ -1,4 +1,4 @@
-![Баннер ChronoFit 2.0](https://www.chronolaboratory.com/notice/2.0/hero-2.0-ru.jpg)
+![Баннер ChronoFit 2.0](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/hero-2.0-ru.jpg)
 
 # Официальное обновление ChronoFit 2.0
 
@@ -13,7 +13,7 @@ ChronoFit перешёл на **полностью обновлённое пок
 
 ## 1. Живой мастер 1-вопрос и точный мультирежимный таймер
 
-![Мастер интервалов](https://www.chronolaboratory.com/notice/2.0/01-wizard-timer-ru.jpg)
+![Мастер интервалов](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/01-wizard-timer-ru.jpg)
 
 - **Визуальный предпросмотр 50/50**: видите весь ритм тренировки на трёхкольцевом таймере и шкале времени, настраивая по одному параметру на экран.
 - **Все форматы тренировок**: базовые интервалы, круговой HIIT, EMOM, AMRAP, свободная тренировка и цепочки суперсетов.
@@ -23,7 +23,7 @@ ChronoFit перешёл на **полностью обновлённое пок
 
 ## 2. Wear OS, Galaxy Fit3 и BLE: живой пульс и восстановление
 
-![График пульса с часов](https://www.chronolaboratory.com/notice/2.0/02-wearable-chart-ru.jpg)
+![График пульса с часов](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/02-wearable-chart-ru.jpg)
 
 - **Широкая поддержка датчиков**: часы Wear OS, мост пульса Galaxy Fit3, стандартные BLE-пульсометры и тренажёры FTMS.
 - **График Ghost Pace**: наложение кривой предыдущего подхода поверх 5 зон (Z1–Z5) для мгновенного сравнения темпа.
@@ -33,7 +33,7 @@ ChronoFit перешёл на **полностью обновлённое пок
 
 ## 3. Мультивиджет-кокпит Bento и Видеостудия HUD 60fps
 
-![Кокпит Bento и HUD](https://www.chronolaboratory.com/notice/2.0/03-bento-hud-ru.jpg)
+![Кокпит Bento и HUD](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/03-bento-hud-ru.jpg)
 
 - **Гибкие раскладки под каждый экран**: расставляйте таймер, график пульса, карту мышц, GPS и видео на смартфоне, Fold или планшете с сохранением для каждой программы.
 - **Видео HUD и прозрачные стикеры**: экспорт роликов 1080p/60fps и прозрачных PNG-стикеров в форматах 9:16, 4:5 и 1:1 в одно нажатие.
@@ -42,7 +42,7 @@ ChronoFit перешёл на **полностью обновлённое пок
 
 ## 4. Голодание, вода и дневной энергобаланс
 
-![Голодание и баланс](https://www.chronolaboratory.com/notice/2.0/04-nutrition-metabolic-ru.jpg)
+![Голодание и баланс](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/04-nutrition-metabolic-ru.jpg)
 
 - **Единая панель дня**: интервальное голодание, цели по воде, динамика веса и энергетический баланс на одном экране.
 - **Старт за 60 секунд без входа**: начинайте сразу в гостевом режиме, а при желании привяжите аккаунт Google позже в настройках.

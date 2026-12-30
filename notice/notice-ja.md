@@ -1,4 +1,4 @@
-![ChronoFit 2.0 バナー](https://www.chronolaboratory.com/notice/2.0/hero-2.0-ja.jpg)
+![ChronoFit 2.0 バナー](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/hero-2.0-ja.jpg)
 
 # ChronoFit 2.0 正式アップデートのご案内
 
@@ -13,7 +13,7 @@ ChronoFitが**全面刷新された2.0世代**へ進化しました。高精度�
 
 ## 1. 1画面1問ライブウィザード & 高精度マルチモードタイマー
 
-![インターバルウィザード](https://www.chronolaboratory.com/notice/2.0/01-wizard-timer-ja.jpg)
+![インターバルウィザード](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/01-wizard-timer-ja.jpg)
 
 - **リアルタイム50/50プレビュー**: 上部の3重同心円タイマーとタイムラインで進行リズムを確認しながら、1画面1項目ずつ迷わず設定できます。
 - **多彩なトレーニング方式**: ベーシックインターバル、サーキットHIIT、EMOM、AMRAP、フリーワークアウト、スーパーセット連結に完全対応します。
@@ -23,7 +23,7 @@ ChronoFitが**全面刷新された2.0世代**へ進化しました。高精度�
 
 ## 2. Wear OS・Galaxy Fit3・BLEリアルタイム心拍 & 回復分析
 
-![ウェアラブル心拍チャート](https://www.chronolaboratory.com/notice/2.0/02-wearable-chart-ja.jpg)
+![ウェアラブル心拍チャート](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/02-wearable-chart-ja.jpg)
 
 - **幅広いウェアラブル連携**: Wear OSウォッチ同期、Galaxy Fit3心拍ブリッジ、標準BLE心拍計・FTMSマシンに対応します。
 - **ゴーストペース比較チャート**: Z1〜Z5心拍ゾーン上に前回セットの心拍曲線を重ね、現在のペースをリアルタイム比較できます。
@@ -33,7 +33,7 @@ ChronoFitが**全面刷新された2.0世代**へ進化しました。高精度�
 
 ## 3. マルチウィジェットコックピット & 60fps動画HUDスタジオ
 
-![マルチウィジェットとHUD動画](https://www.chronolaboratory.com/notice/2.0/03-bento-hud-ja.jpg)
+![マルチウィジェットとHUD動画](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/03-bento-hud-ja.jpg)
 
 - **端末別カスタム配置**: スマホ・折りたたみ端末・タブレットに合わせてタイマー・心拍チャート・筋肉マップ・地図・参考動画を自由に配置し、ルーティン別に保存できます。
 - **ワンタップHUD動画 & ステッカー**: 心拍ゾーン・タイマー・消費カロリー・ルートを1080p/60fps動画へ合成、または透過PNGステッカーとして9:16・4:5・1:1で即出力できます。
@@ -42,7 +42,7 @@ ChronoFitが**全面刷新された2.0世代**へ進化しました。高精度�
 
 ## 4. ファスティング・水分・1日のエネルギーバランス
 
-![ファスティングとエネルギー管理](https://www.chronolaboratory.com/notice/2.0/04-nutrition-metabolic-ja.jpg)
+![ファスティングとエネルギー管理](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/04-nutrition-metabolic-ja.jpg)
 
 - **生活リズムを一元管理**: 断食タイマー、水分目標、体重推移、日々のエネルギーバランスを見やすいダッシュボードで管理します。
 - **アカウント登録不要で60秒スタート**: ゲストモードですぐに始められ、必要な時だけ設定からGoogleアカウントを連携できます。

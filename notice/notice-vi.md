@@ -1,4 +1,4 @@
-![Biểu ngữ ChronoFit 2.0](https://www.chronolaboratory.com/notice/2.0/hero-2.0-vi.jpg)
+![Biểu ngữ ChronoFit 2.0](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/hero-2.0-vi.jpg)
 
 # Thông báo cập nhật chính thức ChronoFit 2.0
 
@@ -13,7 +13,7 @@ ChronoFit chính thức bước sang **thế hệ 2.0 hoàn toàn mới**. Hẹn
 
 ## 1. Trình thiết lập 1 câu hỏi trực quan & hẹn giờ đa chế độ
 
-![Trình thiết lập hẹn giờ](https://www.chronolaboratory.com/notice/2.0/01-wizard-timer-vi.jpg)
+![Trình thiết lập hẹn giờ](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/01-wizard-timer-vi.jpg)
 
 - **Xem trước 50/50 trực tiếp**: quan sát trọn nhịp tập trên đồng hồ 3 vòng và dòng thời gian trong khi chỉnh từng bước một.
 - **Đầy đủ phương pháp tập**: Cơ bản, Mạch HIIT, EMOM, AMRAP, Tự do và chuỗi khối Superset.
@@ -23,7 +23,7 @@ ChronoFit chính thức bước sang **thế hệ 2.0 hoàn toàn mới**. Hẹn
 
 ## 2. Wear OS, Galaxy Fit3 & BLE: Nhịp tim trực tiếp & hồi phục
 
-![Biểu đồ nhịp tim](https://www.chronolaboratory.com/notice/2.0/02-wearable-chart-vi.jpg)
+![Biểu đồ nhịp tim](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/02-wearable-chart-vi.jpg)
 
 - **Kết nối đa thiết bị đeo**: đồng bộ Wear OS, cầu nối nhịp tim Galaxy Fit3, dây đo BLE và máy tập FTMS.
 - **Biểu đồ Ghost Pace trực tiếp**: chồng đường nhịp tim hiệp trước lên 5 vùng (Z1–Z5) để so sánh cường độ ngay lập tức.
@@ -33,7 +33,7 @@ ChronoFit chính thức bước sang **thế hệ 2.0 hoàn toàn mới**. Hẹn
 
 ## 3. Bảng điều khiển đa Widget Bento & Studio HUD 60fps
 
-![Bố cục Bento và HUD](https://www.chronolaboratory.com/notice/2.0/03-bento-hud-vi.jpg)
+![Bố cục Bento và HUD](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/03-bento-hud-vi.jpg)
 
 - **Bố cục linh hoạt theo thiết bị**: sắp xếp đồng hồ, biểu đồ tim, bản đồ cơ, GPS và video trên điện thoại, máy gập hay máy tính bảng rồi lưu theo từng giáo án.
 - **Video HUD & nhãn PNG trong suốt**: xuất clip 1080p/60fps hoặc nhãn PNG tỷ lệ 9:16, 4:5 và 1:1 chỉ với một chạm.
@@ -42,7 +42,7 @@ ChronoFit chính thức bước sang **thế hệ 2.0 hoàn toàn mới**. Hẹn
 
 ## 4. Nhịn ăn, nước uống & cân bằng năng lượng hàng ngày
 
-![Nhịn ăn và cân bằng](https://www.chronolaboratory.com/notice/2.0/04-nutrition-metabolic-vi.jpg)
+![Nhịn ăn và cân bằng](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/04-nutrition-metabolic-vi.jpg)
 
 - **Bảng theo dõi hàng ngày thống nhất**: quản lý khung giờ nhịn ăn gián đoạn, lượng nước, cân nặng và cân bằng năng lượng trên cùng một màn hình.
 - **Bắt đầu trong 60 giây không cần tài khoản**: dùng ngay chế độ khách và liên kết Google bất cứ lúc nào trong Cài đặt.

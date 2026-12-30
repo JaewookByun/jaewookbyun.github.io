@@ -1,4 +1,4 @@
-![ChronoFit 2.0 Launch Banner](https://www.chronolaboratory.com/notice/2.0/hero-2.0-en.jpg)
+![ChronoFit 2.0 Launch Banner](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/hero-2.0-en.jpg)
 
 # ChronoFit 2.0 Official Update
 
@@ -13,7 +13,7 @@ ChronoFit has arrived in a **completely redesigned 2.0 generation**. Precision i
 
 ## 1. 1-Question Live Wizards & Precision Multi-Mode Timer
 
-![Interval Wizard and Timer](https://www.chronolaboratory.com/notice/2.0/01-wizard-timer-en.jpg)
+![Interval Wizard and Timer](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/01-wizard-timer-en.jpg)
 
 - **Real-Time 50/50 Visual Preview**: Watch your entire interval rhythm on the 3-ring concentric timer and interactive timeline while configuring one step per screen.
 - **Every Training Style Covered**: Full support for Basic Interval, Circuit HIIT, EMOM, AMRAP, Free Workout, and custom Superset block chains.
@@ -23,7 +23,7 @@ ChronoFit has arrived in a **completely redesigned 2.0 generation**. Precision i
 
 ## 2. Wear OS, Galaxy Fit3 & BLE Live Heart-Rate & Recovery
 
-![Wearable and Live Chart](https://www.chronolaboratory.com/notice/2.0/02-wearable-chart-en.jpg)
+![Wearable and Live Chart](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/02-wearable-chart-en.jpg)
 
 - **Broad Wearable Support**: Native Wear OS watch sync, Galaxy Fit3 live HR bridge, and standard BLE heart-rate monitors & FTMS fitness machines.
 - **Ghost Pace Live Chart**: Overlay your previous set's heart-rate curve across 5 physiological zones (Z1–Z5) to gauge effort in real time.
@@ -33,7 +33,7 @@ ChronoFit has arrived in a **completely redesigned 2.0 generation**. Precision i
 
 ## 3. Multi-Widget Bento Cockpit & 60fps Workout HUD Studio
 
-![Bento Cockpit and 60fps HUD](https://www.chronolaboratory.com/notice/2.0/03-bento-hud-en.jpg)
+![Bento Cockpit and 60fps HUD](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/03-bento-hud-en.jpg)
 
 - **Adaptive Device Layouts**: Arrange timers, live HR charts, muscle activation maps, GPS maps, and reference clips across Phone, Z Fold, Z Flip, and Tablet — saved per routine.
 - **One-Tap HUD Videos & Stickers**: Composite live HR zones, elapsed timer, calories, and route onto 1080p/60fps MP4 clips or transparent PNG stickers in 9:16, 4:5, and 1:1 ratios.
@@ -42,7 +42,7 @@ ChronoFit has arrived in a **completely redesigned 2.0 generation**. Precision i
 
 ## 4. Fasting, Hydration & Daily Energy Balance
 
-![Fasting and Energy Balance](https://www.chronolaboratory.com/notice/2.0/04-nutrition-metabolic-en.jpg)
+![Fasting and Energy Balance](https://raw.githubusercontent.com/JaewookByun/jaewookbyun.github.io/main/notice/2.0/04-nutrition-metabolic-en.jpg)
 
 - **Unified Daily Dashboard**: Track intermittent fasting windows, hydration targets, weight trends, and daily energy balance in one clean view.
 - **Start in 60 Seconds Without Sign-In**: Jump straight in with guest mode and optionally link your Google account anytime in Settings.
