@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
+
     <!-- Google Analytics (GA4) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
     <script>
@@ -85,633 +86,627 @@
     }
     </script>
 
-    <!-- CSS Libraries -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800;900&family=Inter:wght@400;600;700;800;900&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Fonts (Strictly 2 Font Families Max, Zero Render-Blocking Frameworks) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-    <!-- PDF.js Library (Live PDF Worksheet Renderer) -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-
-    <link rel="stylesheet" href="assets/mathcoco.css?v=20261222">
+    <link rel="stylesheet" href="assets/mathcoco-v3.css?v=20270102-v3">
 </head>
 <body>
+    <a class="mc-skip-link" href="#main-content">本文へスキップ</a>
+    <div id="mc-scroll-sentinel" class="mc-scroll-sentinel" aria-hidden="true"></div>
 
-    <!-- Fixed Navbar -->
-    <nav class="navbar navbar-expand-lg fixed-top">
-        <div class="container">
-            <a class="navbar-brand d-flex align-items-center fw-bold fs-4 text-dark" href="index-jp.html">
-                <img src="mathcoco/icon-192.png" alt="MathCoco（マスココ） ロゴ" width="36" height="36" class="me-2 rounded-3 shadow-sm">
-                <span style="font-weight: 900; letter-spacing: -0.02em;">ChronoLab</span>
-            </a>
+    <header class="mc-nav">
+        <div class="mc-container mc-nav-inner">
+            <div class="mc-nav-left">
+                <a class="mc-brand" href="index-jp.html">
+                    <img src="mathcoco/icon-192.png" alt="" width="34" height="34" class="mc-brand-icon">
+                    <span>マスココ</span>
+                </a>
 
-            <button class="navbar-toggler border-0 shadow-none px-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="メニューを開く">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                <nav class="mc-app-switch" aria-label="ChronoLab アプリ切替">
+                    <a href="index-jp.html" aria-current="page">MathCoco（マスココ）</a>
+                    <a href="chronofit-jp.html">ChronoFit</a>
+                </nav>
 
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav nav-app-switcher me-auto ms-lg-4 mt-2 mt-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="index-jp.html">⏰ MathCoco（マスココ）</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="chronofit-jp.html">🏋️ ChronoFit</a>
-                    </li>
+                <nav aria-label="主なセクション">
+                    <ul class="mc-nav-links">
+                        <li><a href="#web-taste-section">Web体験</a></li>
+                        <li><a href="#pdf-bank-section">PDF問題バンク</a></li>
+                        <li><a href="#curriculum-section">カリキュラム</a></li>
+                        <li><a href="#safety-section">安心設計</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="mc-nav-right">
+                <button
+                    type="button"
+                    id="mc-lang-trigger"
+                    class="mc-lang-btn"
+                    popovertarget="mc-lang-menu"
+                    popovertargetaction="toggle"
+                    aria-expanded="false"
+                    aria-controls="mc-lang-menu"
+                    aria-label="言語を選択（日本語）">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M2 12h20"/>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                    </svg>
+                    <span>日本語</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 12 15 18 9"/>
+                    </svg>
+                </button>
+                <ul id="mc-lang-menu" class="mc-lang-popover" popover="auto">
+                    <li><a href="index.html">English (EN)</a></li>
+                    <li><a href="index-kr.html">한국어 (매쓰고치)</a></li>
+                    <li><a href="index-jp.html" aria-current="true">日本語 (JP)</a></li>
+                    <li><a href="index-tw.html">繁體中文 (台灣) (TW)</a></li>
+                    <li><a href="index-hk.html">繁體中文 (香港) (HK)</a></li>
+                    <li><a href="index-cn.html">简体中文 (CN)</a></li>
+                    <li><a href="index-de.html">Deutsch (DE)</a></li>
+                    <li><a href="index-es.html">Español (LATAM) (ES)</a></li>
+                    <li><a href="index-es-es.html">Español (España) (ES-ES)</a></li>
+                    <li><a href="index-fr.html">Français (FR)</a></li>
+                    <li><a href="index-it.html">Italiano (IT)</a></li>
+                    <li><a href="index-nl.html">Nederlands (NL)</a></li>
+                    <li><a href="index-pt.html">Português (BR) (PT-BR)</a></li>
+                    <li><a href="index-pt-pt.html">Português (PT) (PT-PT)</a></li>
+                    <li><a href="index-ru.html">Русский (RU)</a></li>
+                    <li><a href="index-id.html">Bahasa Indonesia (ID)</a></li>
+                    <li><a href="index-ms.html">Bahasa Melayu (MS)</a></li>
+                    <li><a href="index-th.html">ไทย (TH)</a></li>
+                    <li><a href="index-vi.html">Tiếng Việt (VI)</a></li>
                 </ul>
 
-                <div class="ms-auto d-flex flex-wrap align-items-center gap-2 mt-3 mt-lg-0">
-                    <div class="dropdown position-relative">
-                        <button class="btn btn-light dropdown-toggle btn-sm rounded-pill border px-3 fw-bold" type="button" data-bs-toggle="dropdown">
-                            🌐 日本語
-                        </button>
-                        <ul class="dropdown-menu dropdown-menu-start dropdown-menu-lg-end border-0 shadow rounded-4" style="max-height: 360px; overflow-y: auto;">
-                            <li><a class="dropdown-item" href="index.html">English (EN)</a></li>
-                            <li><a class="dropdown-item" href="index-kr.html">한국어 (매쓰고치)</a></li>
-                            <li><a class="dropdown-item active fw-bold" href="index-jp.html">日本語 (JP)</a></li>
-                            <li><a class="dropdown-item" href="index-tw.html">繁體中文 (台灣) (TW)</a></li>
-                            <li><a class="dropdown-item" href="index-hk.html">繁體中文 (香港) (HK)</a></li>
-                            <li><a class="dropdown-item" href="index-cn.html">简体中文 (CN)</a></li>
-                            <li><a class="dropdown-item" href="index-de.html">Deutsch (DE)</a></li>
-                            <li><a class="dropdown-item" href="index-es.html">Español (LATAM) (ES)</a></li>
-                            <li><a class="dropdown-item" href="index-es-es.html">Español (España) (ES-ES)</a></li>
-                            <li><a class="dropdown-item" href="index-fr.html">Français (FR)</a></li>
-                            <li><a class="dropdown-item" href="index-it.html">Italiano (IT)</a></li>
-                            <li><a class="dropdown-item" href="index-nl.html">Nederlands (NL)</a></li>
-                            <li><a class="dropdown-item" href="index-pt.html">Português (BR) (PT-BR)</a></li>
-                            <li><a class="dropdown-item" href="index-pt-pt.html">Português (PT) (PT-PT)</a></li>
-                            <li><a class="dropdown-item" href="index-ru.html">Русский (RU)</a></li>
-                            <li><a class="dropdown-item" href="index-id.html">Bahasa Indonesia (ID)</a></li>
-                            <li><a class="dropdown-item" href="index-ms.html">Bahasa Melayu (MS)</a></li>
-                            <li><a class="dropdown-item" href="index-th.html">ไทย (TH)</a></li>
-                            <li><a class="dropdown-item" href="index-vi.html">Tiếng Việt (VI)</a></li>
-                        </ul>
-                    </div>
+                <a href="mailto:chrono.lab.sole@gmail.com" class="mc-nav-support">お問い合わせ</a>
 
-                    <a href="mailto:chrono.lab.sole@gmail.com" class="btn btn-clay btn-support-email btn-sm px-3">
-                        <i class="bi bi-envelope-fill me-1"></i> お問い合わせ
-                    </a>
-                </div>
+                <button
+                    type="button"
+                    id="mc-nav-toggle"
+                    class="mc-nav-toggle"
+                    aria-expanded="false"
+                    aria-controls="mc-mobile-drawer"
+                    aria-label="メニューを開く">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="4" y1="7" x2="20" y2="7"/>
+                        <line x1="4" y1="12" x2="20" y2="12"/>
+                        <line x1="4" y1="17" x2="20" y2="17"/>
+                    </svg>
+                </button>
             </div>
         </div>
-    </nav>
 
-    <!-- Hero Section & Click-to-Play 3D Shorts Carousel -->
-    <section class="hero-section">
-        <div class="container">
-            <div class="row align-items-center g-4 g-lg-5">
-                
-                <!-- 左側：キャッチコピー & ストアCTA -->
-                <div class="col-lg-6 text-center text-lg-start" data-aos="fade-up">
-                    <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start mb-3">
-                        <span class="badge hero-badge px-3 py-2 rounded-pill">
-                            👁️ 見て · 👂 聴いて · ✋ さわって原理がわかる算数アプリ
-                        </span>
-                        <span class="badge new-v16-pill px-3 py-2 rounded-pill">
-                            v2.4 アップデート：かず探検新設 · 登録前20種無料体験 · PINロックフィルター · 4K自由飛行
-                        </span>
-                        <span class="badge release-pill px-3 py-2 rounded-pill">
-                            iOS · Android 好評配信中
-                        </span>
-                    </div>
+        <div id="mc-mobile-drawer" class="mc-mobile-drawer">
+            <nav class="mc-mobile-drawer-links" aria-label="主なセクション">
+                <a href="#web-taste-section">Web体験</a>
+                <a href="#pdf-bank-section">PDF問題バンク</a>
+                <a href="#curriculum-section">カリキュラム</a>
+                <a href="#safety-section">安心設計</a>
+            </nav>
+            <div class="mc-mobile-drawer-actions">
+                <a href="chronofit-jp.html" class="mc-text-action">ChronoFit</a>
+                <a href="mailto:chrono.lab.sole@gmail.com" class="mc-btn-ink">お問い合わせ</a>
+            </div>
+        </div>
+    </header>
 
-                    <h1 class="hero-headline mb-3">
-                        見て・聴いて・さわって<br>
-                        <span class="highlight">しくみからわかる算数、マスココ 2.4</span>
+    <main id="main-content">
+        <!-- 1. Hero Section & Wide 5-Card 3D Shorts Stage -->
+        <section class="mc-hero" aria-labelledby="hero-heading">
+            <div class="mc-container">
+                <div class="mc-hero-head">
+                    <h1 id="hero-heading" class="mc-hero-title">
+                        見て・聴いて・さわって <span class="mc-hero-accent">しくみからわかる算数</span>、<img src="mathcoco/icon-192.png" alt="" width="56" height="56" class="mc-inline-mark">マスココ 2.4
                     </h1>
 
-                    <p class="lead text-secondary mb-4" style="line-height: 1.85; font-size: 1.03rem;">
-                        <strong>かず探検（かずかぞえ・いくつといくつ・じゅんばん数え・10のペア消し）</strong>から、<strong>25種フラクタル・マッチ棒道場・タングラム・3D積み木・自由図形かぞえ</strong>、<strong>フラッシュ暗算13段階</strong>・四則計算35ステップ・<strong>4K 3D天文台（自由飛行）</strong>まで4領域30単元と全14種PDF問題バンクをひとつにまとめました。
-                    </p>
+                    <p class="mc-hero-lead">かず探検（かずかぞえ・いくつといくつ・じゅんばん数え・10のペア消し）から、25種フラクタル・マッチ棒道場・タングラム・3D積み木・自由図形かぞえ、フラッシュ暗算13段階・四則計算35ステップ・4K 3D天文台（自由飛行）まで4領域30単元と全14種PDF問題バンクをひとつにまとめました。</p>
 
-                    <!-- ストアダウンロードボタン -->
-                    <div class="d-flex flex-column flex-sm-row flex-wrap gap-3 justify-content-center justify-content-lg-start align-items-stretch align-items-sm-center mb-3">
-                        <a href="https://apps.apple.com/jp/app/id6806621843" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-appstore">
-                            <i class="bi bi-apple fs-3"></i>
-                            <div class="text-start" style="line-height: 1.15;">
-                                <div style="font-size: 0.68rem; opacity: 0.85;">Download on the</div>
-                                <div style="font-size: 1.05rem; font-weight: 800;">App Store</div>
-                            </div>
+                    <div class="mc-store-row">
+                        <a href="https://apps.apple.com/jp/app/id6806621843" target="_blank" rel="noopener noreferrer" class="mc-store-btn mc-store-btn-primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94.99-3.07-.96.04-2.13.64-2.82 1.45-.61.7-.15 1.85-.01 2.96 1.07.08 2.17-.53 2.84-1.34"/>
+                            </svg>
+                            <span>App Storeからダウンロード</span>
                         </a>
 
-                        <a href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-googleplay">
-                            <i class="bi bi-google-play fs-3" style="color: #00B894;"></i>
-                            <div class="text-start" style="line-height: 1.15;">
-                                <div style="font-size: 0.68rem; color: #64748B;">Google Play で手に入れよう</div>
-                                <div style="font-size: 1.05rem; font-weight: 800; color: #1E1B4B;">Google Play</div>
-                            </div>
+                        <a href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer" class="mc-store-btn mc-store-btn-secondary">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M3.6 2.6A1.3 1.3 0 0 0 3 3.7v16.6a1.3 1.3 0 0 0 .6 1.1l9.5-9.4L3.6 2.6z" fill="#0A755C"/>
+                                <path d="M16.2 8.9 5 2.5l8.1 9.5 3.1-3.1z" fill="#1D4ED8"/>
+                                <path d="M16.2 15.1 13.1 12 5 21.5l11.2-6.4z" fill="#C2412D"/>
+                                <path d="M20.4 11.3 16.2 8.9 13.1 12l3.1 3.1 4.2-2.4a1.1 1.1 0 0 0 0-1.4z" fill="#A86008"/>
+                            </svg>
+                            <span>Google Playで手に入れよう</span>
                         </a>
                     </div>
 
-                    <div class="text-muted small mt-2">
-                        100% 広告なし · 端末内完結の安心設計 · 登録前20種無料体験 · 保護者確認の選択式ランキング
-                    </div>
+                    <p class="mc-hero-note">100% 広告なし · 端末内完結の安心設計 · 登録前20種無料体験 · 保護者確認の選択式ランキング</p>
                 </div>
 
-                <!-- Right: Click-to-Play 3D Shorts Carousel Showroom -->
-                <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="150">
-                    <div class="shorts-carousel-section">
-                        <!-- 3D Peek Carousel Stage -->
-                        <div id="shorts-carousel-stage" class="shorts-carousel-stage" aria-label="MathCoco 紹介動画"></div>
+                <div class="mc-shorts-showcase">
+                    <div id="shorts-carousel-stage" class="mc-shorts-stage" aria-label="MathCoco 紹介動画"></div>
 
-                        <!-- Prev / Dots / Next Controls -->
-                        <div class="shorts-carousel-controls">
-                            <button type="button" class="shorts-arrow-btn" onclick="stepShortsCarousel(-1)" aria-label="前の動画">
-                                ‹
+                    <div class="mc-shorts-bar">
+                        <div class="mc-shorts-arrows">
+                            <button type="button" class="mc-circle-btn" onclick="stepShortsCarousel(-1)" aria-label="前の動画">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="15 18 9 12 15 6"/>
+                                </svg>
                             </button>
-                            <div id="shorts-carousel-dots" class="shorts-dots" role="tablist" aria-label="動画を選択"></div>
-                            <button type="button" class="shorts-arrow-btn" onclick="stepShortsCarousel(1)" aria-label="次の動画">
-                                ›
+                            <button type="button" class="mc-circle-btn" onclick="stepShortsCarousel(1)" aria-label="次の動画">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="9 18 15 12 9 6"/>
+                                </svg>
                             </button>
                         </div>
 
-                        <!-- Active Video Label & Direct YouTube Link -->
-                        <div class="shorts-caption-bar">
-                            <span id="shorts-active-label" class="shorts-active-pill"></span>
-                            <a id="shorts-yt-external" href="#" target="_blank" rel="noopener noreferrer" class="shorts-yt-link">
-                                <i class="bi bi-youtube"></i> YouTubeで見る
-                            </a>
+                        <div class="mc-shorts-status">
+                            <span id="shorts-counter" class="mc-shorts-counter">01 / 25</span>
+                            <span id="shorts-active-label" class="mc-shorts-label">上・前・右の3方向から見た立体ブロックは何個？</span>
                         </div>
-                        <div class="text-center text-muted mt-2" style="font-size: 0.78rem; font-weight: 600;">
-                            ▶ 動画タップで音声付き再生 • 左右のカードで切り替え
-                        </div>
-                        <div class="doc-series-strip">
-                            <a href="https://youtu.be/CyEbemD1Ip0" target="_blank" rel="noopener noreferrer" class="doc-series-link">
-                                <i class="bi bi-play-circle-fill"></i> 本編16:9を見る：北極点の白夜と極夜、どちらが長い？ (3:26)
-                            </a>
-                        </div>
-                    </div>
-                </div>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- Webインタラクティブ体験セクション (WASM) -->
-    <section id="web-taste-section" class="web-taste-section">
-        <div class="container">
-            <div class="web-taste-stack">
-                <!-- 1. マスココ プレイ 20種の無料算数体験ハブ -->
-                <div class="web-taste-card" data-aos="fade-up">
-                    <div class="web-taste-emblem" aria-hidden="true">
-                        <img src="demo/play/composeResources/wooagong.shared.generated.resources/drawable/icon_cray_study.webp" alt="マスココ プレイ 20種の無料算数体験ハブ">
-                        <span class="web-taste-live-dot"></span>
-                    </div>
-                    <div class="web-taste-body">
-                        <div class="web-taste-eyebrow">
-                            v2.4 · インストール・ログイン不要 · 世界リアルタイムランキング
-                        </div>
-                        <h2 class="web-taste-title">マスココ プレイ · 20種の無料算数体験ハブ</h2>
-                        <p class="web-taste-desc">
-                            かずかぞえ・10のペア消し・じゅんばん数えの20秒おためし、いくつといくつ、フラッシュ暗算Lv.1（5問）、九九81、四則計算4種、時計・カレンダー6種、自由図形・3D積み木・三面図まで手書きで解いて世界ランキングに挑戦できます。
-                        </p>
-                        <div class="web-taste-chips">
-                            <span class="web-taste-chip">かず探検 3種</span>
-                            <span class="web-taste-chip">計算・暗算 7種</span>
-                            <span class="web-taste-chip">時計・暦 6種</span>
-                            <span class="web-taste-chip">図形・3D 4種</span>
-                            <span class="web-taste-chip">手書き・リアルタイム順位</span>
-                        </div>
-                    </div>
-                    <div class="web-taste-action">
-                        <a href="demo/play/jp.html" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-web-taste-launch">
-                            <span>20種を無料で遊ぶ</span>
-                            <i class="bi bi-box-arrow-up-right" style="font-size: 0.9rem;"></i>
+                        <a id="shorts-yt-external" href="https://youtube.com/shorts/Hw70vTKIuOU" target="_blank" rel="noopener noreferrer" class="mc-shorts-yt">
+                            <span>YouTubeで見る</span>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                <polyline points="15 3 21 3 21 9"/>
+                                <line x1="10" y1="14" x2="21" y2="3"/>
+                            </svg>
                         </a>
-                        <div class="web-taste-hint">新しいタブで開きます · PC・タブレット・スマホ対応</div>
                     </div>
-                </div>
-
-                <!-- 2. 3D ミニてんもんだい 1ぷんかん うちゅう たいけん -->
-                <div class="web-taste-card web-taste-card-cosmic" data-aos="fade-up" data-aos-delay="60">
-                    <div class="web-taste-emblem" aria-hidden="true">
-                        <svg width="58" height="58" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <defs>
-                                <radialGradient id="obsEarthJp" cx="35%" cy="32%" r="68%">
-                                    <stop offset="0%" stop-color="#38BDF8"/>
-                                    <stop offset="55%" stop-color="#0284C7"/>
-                                    <stop offset="100%" stop-color="#1E3A8A"/>
-                                </radialGradient>
-                            </defs>
-                            <ellipse cx="32" cy="34" rx="28" ry="11" transform="rotate(-18 32 34)" stroke="#7DD3FC" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
-                            <circle cx="31" cy="33" r="18" fill="url(#obsEarthJp)"/>
-                            <path d="M23 23C27 21 31 23 30 27C29 31 24 31 22 35C20 38 17 36 17 32C17 28 19 25 23 23Z" fill="#34D399" fill-opacity="0.9"/>
-                            <path d="M35 28C39 27 44 30 43 35C42 39 37 42 34 39C32 36 32 30 35 28Z" fill="#10B981" fill-opacity="0.88"/>
-                            <circle cx="51" cy="22" r="5.2" fill="#FEF08A"/>
-                            <circle cx="52.6" cy="21.4" r="4.6" fill="#0F172A" fill-opacity="0.42"/>
-                            <circle cx="13" cy="17" r="1.6" fill="#FEF08A"/>
-                            <circle cx="50" cy="46" r="1.4" fill="#BAE6FD"/>
-                        </svg>
-                        <span class="web-taste-live-dot"></span>
-                    </div>
-                    <div class="web-taste-body">
-                        <div class="web-taste-eyebrow">
-                            🌌 インストール・ログイン不要の無料3D宇宙Web体験
-                        </div>
-                        <h2 class="web-taste-title">3D ミニてんもんだい · 1分間うちゅう体験</h2>
-                        <p class="web-taste-desc">
-                            地球と月を360°回転してリアルタイムの月の満ち欠けや太陽系8惑星を観察し、30秒後に衛星HDからマットクレイへ変身する演出までブラウザで体験できます。
-                        </p>
-                        <div class="web-taste-chips">
-                            <span class="web-taste-chip">🌍 地球・月 360°</span>
-                            <span class="web-taste-chip">◎ ココ位置さがし</span>
-                            <span class="web-taste-chip">🪐 太陽系 1x〜3x再生</span>
-                            <span class="web-taste-chip">🎨 30秒クレイ変身</span>
-                        </div>
-                    </div>
-                    <div class="web-taste-action">
-                        <a href="demo/observatory/jp.html" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-web-taste-cosmic">
-                            <span>🚀 1分間体験する</span>
-                            <i class="bi bi-box-arrow-up-right" style="font-size: 0.9rem;"></i>
+                    <div class="mc-doc-row">
+                        <a href="https://youtu.be/CyEbemD1Ip0" target="_blank" rel="noopener noreferrer" class="mc-doc-link">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polygon points="10 8 16 12 10 16 10 8"/>
+                            </svg>
+                            <span>本編16:9を見る：北極点の白夜と極夜、どちらが長い？ (3:26)</span>
                         </a>
-                        <div class="web-taste-hint">新しいタブで開きます · PC・タブレット・スマホ対応</div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- マスココの設計思想：アプリにしかできない3つの答え -->
-    <section id="philosophy-section" class="philosophy-section">
-        <div class="container text-center">
-            <div data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">
-                    💡 マスココの設計思想
-                </span>
-                <h2 class="fw-bold display-6 mb-3" style="color: #1E1B4B;">
-                    紙の本ではなく、<span style="color: var(--brand-purple);">「アプリにしかできないこと」</span>3つの答え
-                </h2>
-                <p class="philosophy-quote-lead">
-                    時間・計算・図形・数感覚を本当の意味で身につけるために徹底的に考え抜き、たどり着いた<strong>3つの答え</strong>をマスココ 2.4 にひとつに結びました。
-                </p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="50">
-                    <div class="philosophy-card">
-                        <div class="philosophy-num">01</div>
-                        <h4>頭の中のイメージを目の前に生き生きと映し出す自由さ</h4>
-                        <p>時計・カレンダーと連動する太陽・地球・月の3D天体運行や16種のCPA視覚教具が、見えにくい算数の原理を目の前に描き出します。</p>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="120">
-                    <div class="philosophy-card">
-                        <div class="philosophy-num">02</div>
-                        <h4>さわればすぐ反応し、動きで納得できる生きた教具</h4>
-                        <p>時計の針を動かし、地球を公転させ、くり上がりやわり算の筆算を画面に直接書けば、オフラインでも即座に反応・採点します。</p>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="190">
-                    <div class="philosophy-card">
-                        <div class="philosophy-num">03</div>
-                        <h4>ステップごとに新しい問題を無限に生み出せる仕組み</h4>
-                        <p>時計・時間・カレンダークイズから四則計算35ステップ、毎日5分の自動問題再生、無制限PDF問題バンク＆解答プリントまで広がります。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        <!-- 2. Dark Atmospheric Glass Web Taste Showcase (Multi-Plane Parallax) -->
+        <section id="web-taste-section" class="mc-cosmos-section" aria-labelledby="web-taste-heading">
+            <div class="mc-cosmos-bg-layer" aria-hidden="true"></div>
+            <div class="mc-cosmos-mid-layer" aria-hidden="true"></div>
+            <div class="mc-cosmos-scrim" aria-hidden="true"></div>
 
-<!-- Unlimited Printable PDF Worksheet Bank -->
-    <section id="pdf-bank-section" class="pdf-showcase-section">
-        <div class="container">
-            <div class="text-center mb-4" data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">
-                    🖨️ 画面と紙のいいとこ取り • 無制限のおうちプリント作成
-                </span>
-                <h2 class="fw-bold display-6 mb-3" style="color: #1E1B4B; line-height: 1.35;">
-                    タブレット学習だけでは少し心配ですか？<br>
-                    <span style="color: var(--brand-purple);">おうちで問題プリント＆赤ペン解答集を何枚でも印刷！</span>
-                </h2>
-                <p class="text-muted mx-auto mb-4" style="max-width: 740px; line-height: 1.8; font-size: 1.02rem;">
-                    画面でしくみを理解したあとは、えんぴつを持って紙の上でじっくり定着。<br class="d-none d-md-inline">
-                    四則計算はもちろん、<strong>時計・時間・カレンダークイズやCPA視覚教具入り</strong>の練習プリントと詳しい解答PDFを無制限に印刷できます。
-                </p>
-
-                <!-- 4 Key Customization Highlights -->
-                <div class="row g-3 justify-content-center mx-auto mb-4 text-start" style="max-width: 980px;">
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">📐</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">A4〜A0 • 縦横対応</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">用紙サイズと向きを自由に選択</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">🔢</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">問題数を自由に調整</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">お子さまの集中力に合わせて設定</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">💡</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">視覚サポート枠</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">繰り上がり枠・「商の見当」ヒント</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">🖍️</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">赤ペン解答集を同時作成</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">筆算の途中式までわかりやすく収録</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Live PDF Worksheet Showroom (pdfs/ja/manifest.json — 全14クイズ · 105ステップ · 257種) -->
-            <div class="pdf-library-card" data-aos="zoom-in">
-                <div class="pdf-spec-meta-bar">
-                    <span class="pdf-spec-chip">📐 A4 縦向き · 10問固定</span>
-                    <span class="pdf-spec-chip">🖍️ 問題プリント + 赤ペン解答集（2ページ）</span>
-                    <span class="pdf-spec-chip">📚 全14クイズ · 105ステップ · 全<strong id="pdf-total-count">257</strong>種</span>
+            <div class="mc-container mc-cosmos-content">
+                <div class="mc-section-head" data-reveal>
+                    <h2 id="web-taste-heading" class="mc-section-title">インストール不要でブラウザから今すぐ体験</h2>
+                    <p class="mc-section-desc">会員登録やアプリ導入なしで、マスココ 2.4の算数クイズ20種と3Dミニ天文台をそのまま手書き・操作で試せます。</p>
                 </div>
 
-                <!-- 1. 14 Quiz Tabs (四則・暗算 5 + 時計・時間・カレンダー 6 + 図形 3) -->
-                <div class="pdf-subject-tabs" id="pdf-subject-tabs">
-                    <div class="pdf-tab-row">
-                        <span class="pdf-tab-group-label">四則計算・暗算</span>
-                        <button type="button" class="pdf-subject-btn active" data-subj="add" onclick="selectPdfSubject('add', this)">
-                            ➕ たし算 <span class="count-pill" id="count-add">30</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="sub" onclick="selectPdfSubject('sub', this)">
-                            ➖ ひき算 <span class="count-pill" id="count-sub">33</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="mul" onclick="selectPdfSubject('mul', this)">
-                            ✖️ かけ算 <span class="count-pill" id="count-mul">29</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="div" onclick="selectPdfSubject('div', this)">
-                            ➗ わり算 <span class="count-pill" id="count-div">23</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="flash-anzan" onclick="selectPdfSubject('flash-anzan', this)">
-                            🧮 フラッシュ暗算 <span class="count-pill" id="count-flash-anzan">25</span>
-                        </button>
-                    </div>
-                    <div class="pdf-tab-row">
-                        <span class="pdf-tab-group-label">時計・時間・カレンダー</span>
-                        <button type="button" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" onclick="selectPdfSubject('clock', this)">
-                            ⏰ 時計の読み方 <span class="count-pill" id="count-clock">14</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="duration" onclick="selectPdfSubject('duration', this)">
-                            ⏱️ 時間の計算 <span class="count-pill" id="count-duration">22</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="timeop" onclick="selectPdfSubject('timeop', this)">
-                            🕒 とけいの計算 <span class="count-pill" id="count-timeop">21</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="cal-period" onclick="selectPdfSubject('cal-period', this)">
-                            📆 きかん計算 <span class="count-pill" id="count-cal-period">12</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="cal-datecalc" onclick="selectPdfSubject('cal-datecalc', this)">
-                            📅 ひづけ計算 <span class="count-pill" id="count-cal-datecalc">10</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="cal-datefind" onclick="selectPdfSubject('cal-datefind', this)">
-                            🔍 ひづけさがし <span class="count-pill" id="count-cal-datefind">4</span>
-                        </button>
-                    </div>
-                    <div class="pdf-tab-row">
-                        <span class="pdf-tab-group-label">図形・空間推理</span>
-                        <button type="button" class="pdf-subject-btn" data-subj="cubes" onclick="selectPdfSubject('cubes', this)">
-                            🧊 積み木かぞえ <span class="count-pill" id="count-cubes">10</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="triview" onclick="selectPdfSubject('triview', this)">
-                            📐 三面図クイズ <span class="count-pill" id="count-triview">12</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="shapecount" onclick="selectPdfSubject('shapecount', this)">
-                            🔺 図形かぞえ <span class="count-pill" id="count-shapecount">12</span>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- 2. Level & Option Selector Toolbar -->
-                <div class="pdf-selector-toolbar">
-                    <div class="pdf-select-group">
-                        <label for="pdf-stage-select" class="small fw-bold text-secondary mb-0">ステップ</label>
-                        <select id="pdf-stage-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfStageChange()">
-                        </select>
-
-                        <label for="pdf-num-select" class="small fw-bold text-secondary mb-0 ms-1">オプション</label>
-                        <select id="pdf-num-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfNumberChange()">
-                        </select>
-                    </div>
-
-                    <div class="d-flex align-items-center gap-2">
-                        <button type="button" id="pdf-prev-btn" class="pdf-nav-btn" onclick="stepPdfItem(-1)" title="前のプリント">
-                            <i class="bi bi-chevron-left"></i> 前へ
-                        </button>
-                        <button type="button" id="pdf-random-btn" class="pdf-nav-btn" onclick="pickRandomPdfItem()" title="ランダムに選ぶ">
-                            🎲 ランダム
-                        </button>
-                        <button type="button" id="pdf-next-btn" class="pdf-nav-btn" onclick="stepPdfItem(1)" title="次のプリント">
-                            次へ <i class="bi bi-chevron-right"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- 3. Dual Page Live PDF Stage (Page 1: Worksheet / Page 2: Red-Pen Solution Key) -->
-                <div class="pdf-paper-stage">
-                    <div class="row g-3 justify-content-center" id="pdf-pages-row">
-                        <!-- Page 1: Student Worksheet -->
-                        <div class="col-md-6" id="pdf-col-page1">
-                            <div class="pdf-sheet-box">
-                                <div class="d-flex justify-content-between align-items-center mb-2 px-1">
-                                    <span class="badge bg-dark rounded-pill px-3 py-1">📄 1ページ目 : 問題プリント</span>
-                                    <span class="text-muted small fw-bold font-monospace" id="current-pdf-title">たし算 · Lv.1 · 具体物・総合ミックス</span>
+                <div class="mc-glass-grid">
+                    <article class="mc-glass-card" data-reveal>
+                        <div>
+                            <div class="mc-glass-top">
+                                <div class="mc-glass-emblem" aria-hidden="true">
+                                    <img src="demo/play/composeResources/wooagong.shared.generated.resources/drawable/icon_cray_study.webp" alt="" width="44" height="44" loading="lazy">
                                 </div>
-                                <div class="pdf-canvas-wrap" onclick="openCurrentPdfInNewTab()" title="クリックして新しいタブでPDFを開く">
+                                <div>
+                                    <h3 class="mc-glass-title">マスココ プレイ · 20種の無料算数体験ハブ</h3>
+                                    <p class="mc-glass-meta">v2.4 · インストール・ログイン不要 · 世界リアルタイムランキング</p>
+                                </div>
+                            </div>
+
+                            <p class="mc-glass-desc">かずかぞえ・10のペア消し・じゅんばん数えの20秒おためし、いくつといくつ、フラッシュ暗算Lv.1（5問）、九九81、四則計算4種、時計・カレンダー6種、自由図形・3D積み木・三面図まで手書きで解いて世界ランキングに挑戦できます。</p>
+                            <p class="mc-glass-spec">かず探検 3種 · 計算・暗算 7種 · 時計・暦 6種 · 図形・3D 4種 · 手書き・リアルタイム順位</p>
+                        </div>
+
+                        <div class="mc-glass-footer">
+                            <a href="demo/play/jp.html" target="_blank" rel="noopener noreferrer" class="mc-glass-cta">
+                                <span>20種を無料で遊ぶ</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7 17L17 7"/>
+                                    <polyline points="7 7 17 7 17 17"/>
+                                </svg>
+                            </a>
+                            <span class="mc-glass-hint">新しいタブで開きます · PC・タブレット・スマホ対応</span>
+                        </div>
+                    </article>
+
+                    <article class="mc-glass-card" data-reveal>
+                        <div>
+                            <div class="mc-glass-top">
+                                <div class="mc-glass-emblem" aria-hidden="true">
+                                    <svg width="40" height="40" viewBox="0 0 64 64" fill="none">
+                                        <ellipse cx="32" cy="34" rx="26" ry="10" transform="rotate(-18 32 34)" stroke="#ADC9EB" stroke-opacity="0.72" stroke-width="2" stroke-dasharray="4 3"/>
+                                        <circle cx="31" cy="33" r="16" fill="#38BDF8" fill-opacity="0.22" stroke="#DAE2FD" stroke-width="2"/>
+                                        <path d="M22 25c4-2 8 0 7 4s-5 4-7 7c-2 2-4 0-4-3 0-4 1-6 4-8Z" fill="#34D399" fill-opacity="0.88"/>
+                                        <path d="M35 28c4-1 8 2 7 7s-5 6-8 4c-2-2-2-9 1-11Z" fill="#34D399" fill-opacity="0.74"/>
+                                        <circle cx="51" cy="21" r="4.5" fill="#F8FAFC"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="mc-glass-title">3D ミニてんもんだい · 1分間うちゅう体験</h3>
+                                    <p class="mc-glass-meta">インストール・ログイン不要の無料3D宇宙Web体験</p>
+                                </div>
+                            </div>
+
+                            <p class="mc-glass-desc">地球と月を360°回転してリアルタイムの月の満ち欠けや太陽系8惑星を観察し、30秒後に衛星HDからマットクレイへ変身する演出までブラウザで体験できます。</p>
+                            <p class="mc-glass-spec">地球・月 360° · ◎ ココ位置さがし · 太陽系 1x〜3x再生 · 30秒クレイ変身</p>
+                        </div>
+
+                        <div class="mc-glass-footer">
+                            <a href="demo/observatory/jp.html" target="_blank" rel="noopener noreferrer" class="mc-glass-cta">
+                                <span>1分間体験する</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7 17L17 7"/>
+                                    <polyline points="7 7 17 7 17 17"/>
+                                </svg>
+                            </a>
+                            <span class="mc-glass-hint">新しいタブで開きます · PC・タブレット・スマホ対応</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Design Philosophy (Asymmetric 2-Column Editorial Split) -->
+        <section id="philosophy-section" class="mc-section" aria-labelledby="philosophy-heading">
+            <div class="mc-container">
+                <div class="mc-split-editorial">
+                    <div class="mc-sticky-lead" data-reveal>
+                        <h2 id="philosophy-heading" class="mc-section-title">紙の本ではなく、「アプリにしかできないこと」3つの答え</h2>
+                        <p class="mc-section-desc">時間・計算・図形・数感覚を本当の意味で身につけるために徹底的に考え抜き、たどり着いた3つの答えをマスココ 2.4 にひとつに結びました。</p>
+                    </div>
+
+                    <div class="mc-editorial-list">
+                        <article class="mc-editorial-row" data-reveal>
+                            <h3>頭の中のイメージを目の前に生き生きと映し出す自由さ</h3>
+                            <p>時計・カレンダーと連動する太陽・地球・月の3D天体運行や16種のCPA視覚教具が、見えにくい算数の原理を目の前に描き出します。</p>
+                        </article>
+
+                        <article class="mc-editorial-row" data-reveal>
+                            <h3>さわればすぐ反応し、動きで納得できる生きた教具</h3>
+                            <p>時計の針を動かし、地球を公転させ、くり上がりやわり算の筆算を画面に直接書けば、オフラインでも即座に反応・採点します。</p>
+                        </article>
+
+                        <article class="mc-editorial-row" data-reveal>
+                            <h3>ステップごとに新しい問題を無限に生み出せる仕組み</h3>
+                            <p>時計・時間・カレンダークイズから四則計算35ステップ、毎日5分の自動問題再生、無制限PDF問題バンク＆解答プリントまで広がります。</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Printable PDF Worksheet Bank (Lazy pdf.js + Real 2-Page Preview) -->
+        <section id="pdf-bank-section" class="mc-section mc-section-subtle mc-deferred-section" aria-labelledby="pdf-bank-heading">
+            <div class="mc-container">
+                <div class="mc-section-head mc-section-head-center" data-reveal>
+                    <h2 id="pdf-bank-heading" class="mc-section-title">タブレット学習だけでは少し心配ですか？ おうちで問題プリント＆赤ペン解答集を何枚でも印刷！</h2>
+                    <p class="mc-section-desc">画面でしくみを理解したあとは、えんぴつを持って紙の上でじっくり定着。 四則計算はもちろん、時計・時間・カレンダークイズやCPA視覚教具入りの練習プリントと詳しい解答PDFを無制限に印刷できます。</p>
+                </div>
+
+                <div class="mc-pdf-features" data-reveal>
+                    <div class="mc-pdf-feature">
+                        <h3>A4〜A0 • 縦横対応</h3>
+                        <p>用紙サイズと向きを自由に選択</p>
+                    </div>
+                    <div class="mc-pdf-feature">
+                        <h3>問題数を自由に調整</h3>
+                        <p>お子さまの集中力に合わせて設定</p>
+                    </div>
+                    <div class="mc-pdf-feature">
+                        <h3>視覚サポート枠</h3>
+                        <p>繰り上がり枠・「商の見当」ヒント</p>
+                    </div>
+                    <div class="mc-pdf-feature">
+                        <h3>赤ペン解答集を同時作成</h3>
+                        <p>筆算の途中式までわかりやすく収録</p>
+                    </div>
+                </div>
+
+                <div class="mc-pdf-desk" data-reveal>
+                    <div class="mc-pdf-summary-row">
+                        <p class="mc-pdf-summary">A4 縦向き · 10問固定 · 問題プリント + 赤ペン解答集（2ページ） · 全14クイズ · 105ステップ · 全<strong id="pdf-total-count">257</strong>種</p>
+                    </div>
+
+                    <div class="mc-pdf-tabs" id="pdf-subject-tabs" role="tablist" aria-label="PDF問題バンク">
+                        <div class="mc-pdf-tab-row">
+                            <span class="mc-pdf-group-label">
+                                <span class="mc-domain-dot mc-domain-dot-arithmetic" aria-hidden="true"></span>
+                                <span>四則計算・暗算</span>
+                            </span>
+                            <div class="mc-segmented-strip">
+                                <button type="button" role="tab" class="pdf-subject-btn active" data-subj="add" aria-selected="true" onclick="selectPdfSubject('add', this)">
+                                    たし算 <span class="count-pill" id="count-add">30</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="sub" aria-selected="false" onclick="selectPdfSubject('sub', this)">
+                                    ひき算 <span class="count-pill" id="count-sub">33</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="mul" aria-selected="false" onclick="selectPdfSubject('mul', this)">
+                                    かけ算 <span class="count-pill" id="count-mul">29</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="div" aria-selected="false" onclick="selectPdfSubject('div', this)">
+                                    わり算 <span class="count-pill" id="count-div">23</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="flash-anzan" aria-selected="false" onclick="selectPdfSubject('flash-anzan', this)">
+                                    フラッシュ暗算 <span class="count-pill" id="count-flash-anzan">25</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="mc-pdf-tab-row">
+                            <span class="mc-pdf-group-label">
+                                <span class="mc-domain-dot mc-domain-dot-time" aria-hidden="true"></span>
+                                <span>時計・時間・カレンダー</span>
+                            </span>
+                            <div class="mc-segmented-strip">
+                                <button type="button" role="tab" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" aria-selected="false" onclick="selectPdfSubject('clock', this)">
+                                    時計の読み方 <span class="count-pill" id="count-clock">14</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="duration" aria-selected="false" onclick="selectPdfSubject('duration', this)">
+                                    時間の計算 <span class="count-pill" id="count-duration">22</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="timeop" aria-selected="false" onclick="selectPdfSubject('timeop', this)">
+                                    とけいの計算 <span class="count-pill" id="count-timeop">21</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cal-period" aria-selected="false" onclick="selectPdfSubject('cal-period', this)">
+                                    きかん計算 <span class="count-pill" id="count-cal-period">12</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cal-datecalc" aria-selected="false" onclick="selectPdfSubject('cal-datecalc', this)">
+                                    ひづけ計算 <span class="count-pill" id="count-cal-datecalc">10</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cal-datefind" aria-selected="false" onclick="selectPdfSubject('cal-datefind', this)">
+                                    ひづけさがし <span class="count-pill" id="count-cal-datefind">4</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="mc-pdf-tab-row">
+                            <span class="mc-pdf-group-label">
+                                <span class="mc-domain-dot mc-domain-dot-geometry" aria-hidden="true"></span>
+                                <span>図形・空間推理</span>
+                            </span>
+                            <div class="mc-segmented-strip">
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cubes" aria-selected="false" onclick="selectPdfSubject('cubes', this)">
+                                    積み木かぞえ <span class="count-pill" id="count-cubes">10</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="triview" aria-selected="false" onclick="selectPdfSubject('triview', this)">
+                                    三面図クイズ <span class="count-pill" id="count-triview">12</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="shapecount" aria-selected="false" onclick="selectPdfSubject('shapecount', this)">
+                                    図形かぞえ <span class="count-pill" id="count-shapecount">12</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mc-pdf-toolbar">
+                        <div class="mc-pdf-selects">
+                            <div class="mc-select-field">
+                                <label for="pdf-stage-select">ステップ</label>
+                                <select id="pdf-stage-select" class="mc-select" onchange="onPdfStageChange()"></select>
+                            </div>
+                            <div class="mc-select-field">
+                                <label for="pdf-num-select">オプション</label>
+                                <select id="pdf-num-select" class="mc-select" onchange="onPdfNumberChange()"></select>
+                            </div>
+                        </div>
+
+                        <div class="mc-pdf-nav-group">
+                            <button type="button" id="pdf-prev-btn" class="pdf-nav-btn" onclick="stepPdfItem(-1)">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="15 18 9 12 15 6"/>
+                                </svg>
+                                <span>前へ</span>
+                            </button>
+                            <button type="button" id="pdf-random-btn" class="pdf-nav-btn" onclick="pickRandomPdfItem()">
+                                <span>ランダム</span>
+                            </button>
+                            <button type="button" id="pdf-next-btn" class="pdf-nav-btn" onclick="stepPdfItem(1)">
+                                <span>次へ</span>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="9 18 15 12 9 6"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="mc-pdf-stage">
+                        <div class="mc-pdf-pages">
+                            <div class="mc-pdf-col" id="pdf-col-page1">
+                                <div class="mc-sheet-header">
+                                    <span class="mc-sheet-label">1ページ目 : 問題プリント</span>
+                                    <span class="mc-sheet-title" id="current-pdf-title">たし算 · Lv.1 · 具体物・総合ミックス</span>
+                                </div>
+                                <button type="button" class="mc-canvas-trigger is-loading" data-loading-label="実物PDFを読み込み中..." onclick="openCurrentPdfInNewTab()" aria-label="1ページ目の問題プリントPDFを新しいタブで開く">
                                     <canvas id="pdfCanvasPage1"></canvas>
-                                </div>
+                                </button>
                             </div>
-                        </div>
 
-                        <!-- Page 2: Red-Pen Solution Key -->
-                        <div class="col-md-6" id="pdf-col-page2">
-                            <div class="pdf-sheet-box">
-                                <div class="d-flex justify-content-between align-items-center mb-2 px-1">
-                                    <span class="badge bg-danger rounded-pill px-3 py-1">🖍️ 2ページ目 : 赤ペン解答集</span>
-                                    <span class="text-danger small fw-bold">途中式・丸つけガイド付き</span>
+                            <div class="mc-pdf-col" id="pdf-col-page2">
+                                <div class="mc-sheet-header">
+                                    <span class="mc-sheet-label mc-sheet-label-answer">2ページ目 : 赤ペン解答集</span>
+                                    <span class="mc-sheet-title">途中式・丸つけガイド付き</span>
                                 </div>
-                                <div class="pdf-canvas-wrap" onclick="openCurrentPdfInNewTab()" title="クリックして新しいタブでPDFを開く">
+                                <button type="button" class="mc-canvas-trigger is-loading" data-loading-label="実物PDFを読み込み中..." onclick="openCurrentPdfInNewTab()" aria-label="2ページ目の赤ペン解答PDFを新しいタブで開く">
                                     <canvas id="pdfCanvasPage2"></canvas>
-                                </div>
+                                </button>
                             </div>
                         </div>
+
+                        <div id="pdf-status-msg" class="mc-pdf-status" hidden></div>
                     </div>
 
-                    <!-- Status / Loading Message -->
-                    <div id="pdf-status-msg" class="text-center text-muted small py-2 d-none"></div>
+                    <div class="mc-pdf-footer">
+                        <p class="mc-pdf-tip">上のプリント画面または右のボタンをクリックすると、会員登録なしで今すぐお試し印刷できます！</p>
+                        <div class="mc-pdf-actions">
+                            <a id="pdf-open-btn" href="pdfs/ja/add/add_lv01__c-mix_a4_p10.pdf" target="_blank" rel="noopener noreferrer" class="mc-btn-ink">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="6 9 6 2 18 2 18 9"/>
+                                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                                    <rect x="6" y="14" width="12" height="8"/>
+                                </svg>
+                                <span>PDFを開く・印刷する</span>
+                            </a>
+                            <a id="pdf-download-btn" href="pdfs/ja/add/add_lv01__c-mix_a4_p10.pdf" download="add_lv01__c-mix_a4_p10.pdf" class="mc-text-action">
+                                <span>PDFを保存</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curriculum (v2.4 Spotlight + 2-Column Domain Grid) -->
+        <section id="curriculum-section" class="mc-section mc-deferred-section" aria-labelledby="curriculum-heading">
+            <div class="mc-container">
+                <div class="mc-section-head" data-reveal>
+                    <h2 id="curriculum-heading" class="mc-section-title">マスココ 2.4 の特別な学び場</h2>
+                    <p class="mc-section-desc">かず探検・四則計算・フラッシュ暗算・3D図形＆フラクタル・4K天文台自由飛行・全14種PDFとQR採点までひとつに。</p>
                 </div>
 
-                <!-- 4. Bottom Print & Download Action Bar -->
-                <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mt-3 px-2">
-                    <span class="text-muted small">
-                        💡 上のプリント画面または右のボタンをクリックすると、会員登録なしで今すぐお試し印刷できます！
-                    </span>
-                    <div class="d-flex flex-wrap gap-2">
-                        <a id="pdf-open-btn" href="pdfs/ja/add/add_lv01__c-mix_a4_p10.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-learn-minute btn-sm px-4 py-2">
-                            <i class="bi bi-printer-fill"></i> PDFを開く・印刷する
+                <div class="mc-spotlight" data-reveal>
+                    <div>
+                        <h3>かず探検セクション・登録前20種無料体験と単元・レベルPINロック</h3>
+                        <p>かずかぞえ・いくつといくつ・じゅんばん数え・10のペア消しをまとめたかず探検セクションを新設しました。登録前の案内画面から20種のLv.1実体験や4K天文台・CPA・PDFプレビューを直接試せるほか、単元やレベルを長押しでPINロックしてフィルターで非表示整理する機能、自由方向の4K天文台フライト、4体目の黄金チョウペットも加わりました。</p>
+                    </div>
+                    <ul class="mc-spotlight-list">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>かず探検 4単元新設</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>登録前 20種の無料体験</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>単元・レベル長押しPINロック</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>4K天文台 自由飛行・夜間光学</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>自由図形かぞえ・フラクタル25種</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>4種8ビットペット・4フルーツ2048</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mc-curriculum-grid">
+                    <article class="mc-domain-row" data-domain="time" data-reveal>
+                        <span class="mc-domain-meta">時間探検 9単元</span>
+                        <h3>時計・時間計算・カレンダー・日付</h3>
+                        <p>5ステップ時計ガイド＆7段階クイズ、12・24時間連動教具の18段階時間計算に加え、連動カレンダーの読み方ときかん・ひづけ計算（15段階）まで体系的に網羅します。</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="time" data-reveal>
+                        <span class="mc-domain-meta">4K 3D天文台＆自由飛行</span>
+                        <h3>3D天文台・大気ラボ・自由方向フライト</h3>
+                        <p>太陽系・冥王星・極軌道・地球大気密度（0〜250%）実験に加え、方位と高度を操縦できる3D自由飛行モード（3Dミニ地球儀・夜間光学・雲・オーロラ・日付変更線）、選択衛星地図とアンビエントBGM 3曲を搭載。</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="arithmetic" data-reveal>
+                        <span class="mc-domain-meta">計算・暗算 8単元</span>
+                        <h3>いくつといくつ・四則35段・フラッシュ暗算</h3>
+                        <p>なぞって合わせる「いくつといくつ」から、たし算(9)・ひき算(10)・かけ算(9)・わり算(7)の35ステップ、81マス九九スピードラン、16種CPA教具、フラッシュ暗算13段階、マッチ棒計算道場7段階に対応します。</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="geometry" data-reveal>
+                        <span class="mc-domain-meta">図形・フラクタル 9単元</span>
+                        <h3>タングラム・3D積み木・自由図形・フラクタル</h3>
+                        <p>タングラム道場(7)、3D積み木探検・かぞえ(5)・三面図推理(6)、立体分解図形かぞえ(6)、非対称分割の自由図形かぞえ、マッチ棒図形道場(7)、25種フラクタルギャラリーで空間思考力を育みます。</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="number" data-reveal>
+                        <span class="mc-domain-meta">14種PDF＆QR採点</span>
+                        <h3>無制限PDF問題バンク・テスト用紙・QR採点</h3>
+                        <p>四則計算・フラッシュ暗算・時計・カレンダー・図形の全14種（105段階）プリントと赤ペン解答を無制限印刷。アプリ内テスト用紙採点モードと印刷した紙プリントのQRコード採点・報酬連動に対応します。</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="number" data-reveal>
+                        <span class="mc-domain-meta">かず探検・4種ペット・PINロック</span>
+                        <h3>かず探検・4種ペット・PINロック・選択式順位</h3>
+                        <p>かずかぞえ・じゅんばん数え・10のペア消しのかず探検3単元、時計・サイコロ・プリズムガメ・黄金チョウの4種ペットと4フルーツ2048、長押しPINロック＆非表示フィルター、保護者確認の選択式ランキングを5言語で提供します。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Safety Promises & 1:1 Support (Asymmetric Split) -->
+        <section id="safety-section" class="mc-section mc-section-subtle mc-deferred-section" aria-labelledby="safety-heading">
+            <div class="mc-container">
+                <div class="mc-section-head" data-reveal>
+                    <h2 id="safety-heading" class="mc-section-title">マスココが守る安心学習の3つのお約束</h2>
+                </div>
+
+                <div class="mc-safety-split">
+                    <div class="mc-safety-list">
+                        <article class="mc-safety-item" data-reveal>
+                            <h3>100% 広告なし（Ad-Free）</h3>
+                            <p>集中の妨げになるバナー広告・動画広告や、外部へ行動を送信するトラッキングSDKは一切含みません。</p>
+                        </article>
+
+                        <article class="mc-safety-item" data-reveal>
+                            <h3>端末内完結が基本・選択式匿名ランキング</h3>
+                            <p>会員登録不要で学習・手書き・QR採点・応援ボイスは端末内完結。オンラインランキングは初期オフで、保護者確認後に匿名ニックネームでのみ参加・即時削除できます。</p>
+                        </article>
+
+                        <article class="mc-safety-item" data-reveal>
+                            <h3>保護者ゲート＆大人プロフィールPIN</h3>
+                            <p>かけ算認証ロック（Parental Gate）と大人プロフィールPINで設定・課金・家族ミッション・外部リンクをしっかり保護します。</p>
+                        </article>
+                    </div>
+
+                    <aside class="mc-support-panel" data-reveal aria-label="お問い合わせ・カスタマーサポート">
+                        <h3>お問い合わせ・カスタマーサポート</h3>
+                        <p>アプリの使い方やサブスクリプションに関するご質問、ご要望などがございましたら、お気軽にご連絡ください。開発者が丁寧に対応いたします。</p>
+                        <a href="mailto:chrono.lab.sole@gmail.com" class="mc-btn-support-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                                <polyline points="3 7 12 13 21 7"/>
+                            </svg>
+                            <span>サポートへメールを送る</span>
                         </a>
-                        <a id="pdf-download-btn" href="pdfs/ja/add/add_lv01__c-mix_a4_p10.pdf" download="add_lv01__c-mix_a4_p10.pdf" class="btn btn-clay btn-googleplay btn-sm px-3 py-2" style="min-height: 40px;">
-                            <i class="bi bi-download"></i> PDFを保存
-                        </a>
-                    </div>
+                        <a href="mailto:chrono.lab.sole@gmail.com" class="mc-support-email">chrono.lab.sole@gmail.com</a>
+                    </aside>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- マスココ 2.4 学習ワールド -->
-    <section class="py-5">
-        <div class="container py-4">
-            <div class="text-center mb-5" data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">MathCoco 2.4 全カリキュラム · 4領域 30単元</span>
-                <h2 class="fw-bold display-6 mb-2" style="color: #1E1B4B;">マスココ 2.4 の特別な学び場</h2>
-                <p class="text-muted mb-0">かず探検・四則計算・フラッシュ暗算・3D図形＆フラクタル・4K天文台自由飛行・全14種PDFとQR採点までひとつに。</p>
-            </div>
-
-            <!-- v2.4 NEW スポットライト -->
-            <div class="v21-spotlight-card" data-aos="fade-up">
-                <span class="v21-spotlight-badge">v2.4 NEW · かず探検新設 · 登録前20種体験 · PINロックフィルター · 4種ペット</span>
-                <h3 class="fw-bold mb-2" style="color: #1E1B4B;">かず探検セクション・登録前20種無料体験と単元・レベルPINロック</h3>
-                <p class="text-muted mb-0" style="line-height: 1.7;">
-                    <strong>かずかぞえ・いくつといくつ・じゅんばん数え・10のペア消し</strong>をまとめた<strong>かず探検</strong>セクションを新設しました。登録前の案内画面から<strong>20種のLv.1実体験</strong>や4K天文台・CPA・PDFプレビューを直接試せるほか、単元やレベルを長押しで<strong>PINロックしてフィルターで非表示整理</strong>する機能、<strong>自由方向の4K天文台フライト</strong>、4体目の<strong>黄金チョウ</strong>ペットも加わりました。
-                </p>
-                <div class="v21-pill-list">
-                    <span class="v21-pill">かず探検 4単元新設</span>
-                    <span class="v21-pill">登録前 20種の無料体験</span>
-                    <span class="v21-pill">単元・レベル長押しPINロック</span>
-                    <span class="v21-pill">4K天文台 自由飛行・夜間光学</span>
-                    <span class="v21-pill">自由図形かぞえ・フラクタル25種</span>
-                    <span class="v21-pill">4種8ビットペット・4フルーツ2048</span>
+    <footer class="mc-footer">
+        <div class="mc-container mc-footer-inner">
+            <div>
+                <p class="mc-footer-brand">ChronoLab</p>
+                <div class="mc-footer-legal">
+                    <span>© 2026 ChronoLab. All rights reserved.</span>
+                    <a href="terms-mathcoco.html?lang=ja">利用規約</a>
+                    <a href="privacy-mathcoco.html?lang=ja">プライバシーポリシー</a>
                 </div>
             </div>
 
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
-                    <div class="feature-box">
-                        <span class="playground-tag">学び場 01 • 時間探検 9単元</span>
-                        <div class="fs-1 mb-2">⏰</div>
-                        <h4 class="fw-bold mb-2">時計・時間計算・カレンダー・日付</h4>
-                        <p class="text-muted small mb-0">5ステップ時計ガイド＆7段階クイズ、12・24時間連動教具の18段階時間計算に加え、連動カレンダーの読み方ときかん・ひづけ計算（15段階）まで体系的に網羅します。</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="feature-box">
-                        <span class="playground-tag">学び場 02 • 4K 3D天文台＆自由飛行</span>
-                        <div class="fs-1 mb-2">🌌</div>
-                        <h4 class="fw-bold mb-2">3D天文台・大気ラボ・自由方向フライト</h4>
-                        <p class="text-muted small mb-0">太陽系・冥王星・極軌道・地球大気密度（0〜250%）実験に加え、方位と高度を操縦できる3D自由飛行モード（3Dミニ地球儀・夜間光学・雲・オーロラ・日付変更線）、選択衛星地図とアンビエントBGM 3曲を搭載。</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
-                    <div class="feature-box">
-                        <span class="playground-tag">学び場 03 • 計算・暗算 8単元</span>
-                        <div class="fs-1 mb-2">✍️</div>
-                        <h4 class="fw-bold mb-2">いくつといくつ・四則35段・フラッシュ暗算</h4>
-                        <p class="text-muted small mb-0">なぞって合わせる「いくつといくつ」から、たし算(9)・ひき算(10)・かけ算(9)・わり算(7)の35ステップ、81マス九九スピードラン、16種CPA教具、フラッシュ暗算13段階、マッチ棒計算道場7段階に対応します。</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="feature-box">
-                        <span class="playground-tag">学び場 04 • 図形・フラクタル 9単元</span>
-                        <div class="fs-1 mb-2">🧊</div>
-                        <h4 class="fw-bold mb-2">タングラム・3D積み木・自由図形・フラクタル</h4>
-                        <p class="text-muted small mb-0">タングラム道場(7)、3D積み木探検・かぞえ(5)・三面図推理(6)、立体分解図形かぞえ(6)、非対称分割の自由図形かぞえ、マッチ棒図形道場(7)、25種フラクタルギャラリーで空間思考力を育みます。</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
-                    <div class="feature-box">
-                        <span class="playground-tag">学び場 05 • 14種PDF＆QR採点</span>
-                        <div class="fs-1 mb-2">🖨️</div>
-                        <h4 class="fw-bold mb-2">無制限PDF問題バンク・テスト用紙・QR採点</h4>
-                        <p class="text-muted small mb-0">四則計算・フラッシュ暗算・時計・カレンダー・図形の全14種（105段階）プリントと赤ペン解答を無制限印刷。アプリ内テスト用紙採点モードと印刷した紙プリントのQRコード採点・報酬連動に対応します。</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="feature-box">
-                        <span class="playground-tag">学び場 06 • かず探検・4種ペット・PINロック</span>
-                        <div class="fs-1 mb-2">🦋</div>
-                        <h4 class="fw-bold mb-2">かず探検・4種ペット・PINロック・選択式順位</h4>
-                        <p class="text-muted small mb-0">かずかぞえ・じゅんばん数え・10のペア消しのかず探検3単元、時計・サイコロ・プリズムガメ・黄金チョウの4種ペットと4フルーツ2048、長押しPINロック＆非表示フィルター、保護者確認の選択式ランキングを5言語で提供します。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 安心学習の3つのお約束 -->
-    <section class="py-5 bg-white border-top border-bottom">
-        <div class="container text-center">
-            <h2 class="fw-bold mb-4">マスココが守る安心学習の3つのお約束</h2>
-            <div class="row g-4 justify-content-center">
-                <div class="col-md-4">
-                    <div class="p-4 rounded-4 bg-light h-100">
-                        <div class="fs-1 mb-2">🚫</div>
-                        <h5 class="fw-bold mb-2">100% 広告なし（Ad-Free）</h5>
-                        <p class="text-muted small mb-0">集中の妨げになるバナー広告・動画広告や、外部へ行動を送信するトラッキングSDKは一切含みません。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4 rounded-4 bg-light h-100">
-                        <div class="fs-1 mb-2">🔒</div>
-                        <h5 class="fw-bold mb-2">端末内完結が基本・選択式匿名ランキング</h5>
-                        <p class="text-muted small mb-0">会員登録不要で学習・手書き・QR採点・応援ボイスは端末内完結。オンラインランキングは初期オフで、保護者確認後に匿名ニックネームでのみ参加・即時削除できます。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4 rounded-4 bg-light h-100">
-                        <div class="fs-1 mb-2">🛡️</div>
-                        <h5 class="fw-bold mb-2">保護者ゲート＆大人プロフィールPIN</h5>
-                        <p class="text-muted small mb-0">かけ算認証ロック（Parental Gate）と大人プロフィールPINで設定・課金・家族ミッション・外部リンクをしっかり保護します。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 1:1 Customer Support -->
-    <section class="py-5" style="background-color: #FAF5FF;">
-        <div class="container text-center">
-            <div class="p-4 p-lg-5 rounded-4 bg-white border shadow-sm mx-auto" style="max-width: 680px;">
-                <div class="fs-1 mb-2">💬</div>
-                <h3 class="fw-bold mb-2 text-dark">お問い合わせ・カスタマーサポート</h3>
-                <p class="text-muted mb-4 small">
-                    アプリの使い方やサブスクリプションに関するご質問、ご要望などがございましたら、お気軽にご連絡ください。開発者が丁寧に対応いたします。
-                </p>
-                <a href="mailto:chrono.lab.sole@gmail.com" class="btn btn-clay btn-support-email btn-lg px-4">
-                    <i class="bi bi-envelope-fill me-2 fs-5"></i> サポートへメールを送る →
+            <div class="mc-footer-social">
+                <a href="https://www.youtube.com/channel/UC-zGvD1omPF6EgnLncM4gJA" target="_blank" rel="noopener noreferrer" class="mc-icon-link" aria-label="MathCoco（マスココ）公式YouTube">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+                    </svg>
+                </a>
+                <a href="mailto:chrono.lab.sole@gmail.com" class="mc-icon-link" aria-label="メールでお問い合わせ">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="5" width="18" height="14" rx="2"/>
+                        <polyline points="3 7 12 13 21 7"/>
+                    </svg>
                 </a>
             </div>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-white py-5 border-top">
-        <div class="container text-center">
-            <h5 class="fw-bold mb-3">ChronoLab</h5>
-            <div class="d-flex justify-content-center gap-3 mb-4">
-                <a href="https://www.youtube.com/channel/UC-zGvD1omPF6EgnLncM4gJA" target="_blank" rel="noopener noreferrer" class="text-secondary fs-4" aria-label="MathCoco（マスココ）公式YouTube"><i class="bi bi-youtube"></i></a>
-                <a href="mailto:chrono.lab.sole@gmail.com" class="text-secondary fs-4" aria-label="メールでお問い合わせ"><i class="bi bi-envelope"></i></a>
-            </div>
-            <p class="text-muted small mb-0">
-                © 2026 ChronoLab. All rights reserved.<br>
-                <a href="terms-mathcoco.html?lang=ja" class="text-decoration-none text-muted">利用規約</a> | 
-                <a href="privacy-mathcoco.html?lang=ja" class="text-decoration-none text-muted">プライバシーポリシー</a>
-            </p>
-        </div>
     </footer>
-
-    <!-- JS Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
     <script>
         window.MATHCOCO_CONFIG = {
@@ -719,147 +714,139 @@
             pdfManifestUrl: 'pdfs/ja/manifest.json',
             stageLabel: (st) => `ステップ${st}`,
             emptyStageText: 'ステップなし',
-            pdfErrorHtml: (url, folder, fn) => `📂 <code>${url}</code> が見つかりませんでした。<code>${folder}/</code> フォルダに <strong>${fn}</strong> があるかご確認ください。`,
+            pdfErrorHtml: (url, folder, fn) => `<code>${url}</code> が見つかりませんでした。<code>${folder}/</code> フォルダに <strong>${fn}</strong> があるかご確認ください。`,
             switchVideoAria: (label) => `${label} の動画へ切り替え`,
+            playVideoAria: (label) => `${label} を再生`,
             longformVideoId: null,
             shortsList: [
                 {
-                    label: '📐 上・前・右の3方向から見た立体ブロックは何個？',
+                    label: '上・前・右の3方向から見た立体ブロックは何個？',
                     title: '上・前・右の3方向から見た立体ブロック、もとは何個？ | MathCoco',
                     url: 'https://youtube.com/shorts/Hw70vTKIuOU'
                 },
                 {
-                    label: '🔺 三角形は全部でいくつ？図形かぞえクイズ',
+                    label: '三角形は全部でいくつ？図形かぞえクイズ',
                     title: '三角形は全部でいくつ？図形クイズ | MathCoco',
                     url: 'https://youtube.com/shorts/MxboyVEUIHk'
                 },
                 {
-                    label: '🧊 積み木はいくつ？3D立体ブロック問題',
+                    label: '積み木はいくつ？3D立体ブロック問題',
                     title: '積み木はいくつ？立体問題 | MathCoco',
                     url: 'https://youtube.com/shorts/ADlaTD2zs-E'
                 },
                 {
-                    label: '🪐 地球1,300個分の木星、1日がたった10時間！？',
+                    label: '地球1,300個分の木星、1日がたった10時間！？',
                     title: '地球1,300個分の巨大惑星なのに、1日がたった10時間！？ | MathCoco',
                     url: 'https://youtube.com/shorts/BEnTNIar_V0'
                 },
                 {
-                    label: '🌗 昼が42年、夜が42年つづく惑星があります',
+                    label: '昼が42年、夜が42年つづく惑星があります',
                     title: '昼が42年、夜が42年つづく惑星があります | MathCoco',
                     url: 'https://youtube.com/shorts/9TwORuthDak'
                 },
                 {
-                    label: '🔥 金星では「1日」が「1年」より長い',
+                    label: '金星では「1日」が「1年」より長い',
                     title: '金星では「1日」が「1年」より長いんです | MathCoco',
                     url: 'https://youtube.com/shorts/QAt6wkmsy9E'
                 },
                 {
-                    label: '💍 土星の雲の上から空を見上げると',
+                    label: '土星の雲の上から空を見上げると',
                     title: '土星の雲の上から空を見上げると | MathCoco 3Dミニ天文台',
                     url: 'https://youtube.com/shorts/E47Zb7Gpgko'
                 },
                 {
-                    label: '🌕 月からは地球が一生、絶対に沈みません',
+                    label: '月からは地球が一生、絶対に沈みません',
                     title: '月からは地球が一生、絶対に沈みません | MathCoco',
                     url: 'https://youtube.com/shorts/frf79GW4XYA'
                 },
                 {
-                    label: '📆 西暦2100年は2月29日が消える！？3D解明',
+                    label: '西暦2100年は2月29日が消える！？3D解明',
                     title: '西暦2100年は4の倍数なのに2月29日が消える！？3Dで完全解明 | MathCoco',
                     url: 'https://youtube.com/shorts/h0xaCbXFj4k'
                 },
                 {
-                    label: '🏺 5000年前、望遠鏡なしで1年365日を当てた方法',
+                    label: '5000年前、望遠鏡なしで1年365日を当てた方法',
                     title: '5000年前、望遠鏡なしで1年365日を当てた方法 | MathCoco',
                     url: 'https://youtube.com/shorts/uIwLzMCp5PA'
                 },
                 {
-                    label: '🌍 1年はなぜ「だいたい」365日なの？',
+                    label: '1年はなぜ「だいたい」365日なの？',
                     title: '1年はなぜ「だいたい」365日なの？ | MathCoco 3Dミニ天文台',
                     url: 'https://youtube.com/shorts/G5QlAGqOWKg'
                 },
                 {
-                    label: '⚖️ 北極 vs 赤道 体重計の値は同じ？○×クイズ',
+                    label: '北極 vs 赤道 体重計の値は同じ？○×クイズ',
                     title: '北極 vs 赤道 体重計の値は同じ？○×5秒クイズ | MathCoco',
                     url: 'https://youtube.com/shorts/NayEdkiSTQs'
                 },
                 {
-                    label: '🧭 北極点の白夜と極夜、どちらが長い？',
+                    label: '北極点の白夜と極夜、どちらが長い？',
                     title: '北極点の「極夜」と「白夜」どちらが長い？3Dミニ天文台クイズ | MathCoco',
                     url: 'https://youtube.com/shorts/vd88Z-aqhfg'
                 },
                 {
-                    label: '🌌 南極点の極夜は何日続く？',
+                    label: '南極点の極夜は何日続く？',
                     title: '南極点の「極夜」、太陽が昇らない夜はどれくらい続く？ | MathCoco',
                     url: 'https://youtube.com/shorts/4VBMTKXwhzU'
                 },
                 {
-                    label: '🌍 月から見ると地球は沈む？沈まない？',
+                    label: '月から見ると地球は沈む？沈まない？',
                     title: '月から見ると、地球は昇って沈む？沈まない？3Dミニ天文台 | MathCoco',
                     url: 'https://youtube.com/shorts/glyYPGQFVtg'
                 },
                 {
-                    label: '🪐 算数アプリの3Dミニ天文台（土星の環・皆既日食）',
+                    label: '算数アプリの3Dミニ天文台（土星の環・皆既日食）',
                     title: 'これが算数アプリの実際の3D画面です 土星の環の中から地球・皆既日食まで | MathCoco',
                     url: 'https://youtube.com/shorts/tUwjdANPnpM'
                 },
                 {
-                    label: '🧱 つみき＆てんびんたし算4選（CPA視覚教具）',
+                    label: 'つみき＆てんびんたし算4選（CPA視覚教具）',
                     title: 'つみき＆てんびんたし算4選 | MathCoco',
                     url: 'https://youtube.com/shorts/o8NMiNTRuWM'
                 },
                 {
-                    label: '📏 図でわかるたし算4選（テープ図・数直線）',
+                    label: '図でわかるたし算4選（テープ図・数直線）',
                     title: '図でわかるたし算4選 テープ図・数直線 | MathCoco',
                     url: 'https://youtube.com/shorts/gr6EC4iMFxI'
                 },
                 {
-                    label: '🍫 ビジュアルたし算4選（チョコ箱・玉そろばん）',
+                    label: 'ビジュアルたし算4選（チョコ箱・玉そろばん）',
                     title: 'ビジュアルたし算4選 チョコ箱・玉そろばん | MathCoco',
                     url: 'https://youtube.com/shorts/Gh-zlzrVAlg'
                 },
                 {
-                    label: '👁️ 見るだけでわかる4つのビジュアルたし算',
+                    label: '見るだけでわかる4つのビジュアルたし算',
                     title: '見るだけでわかる4つのビジュアルたし算 | MathCoco',
                     url: 'https://youtube.com/shorts/1gmP1ZqRbX4'
                 },
                 {
-                    label: '✖️ 毎朝1分・8段階かけ算ルーティン',
+                    label: '毎朝1分・8段階かけ算ルーティン',
                     title: '毎朝1分で基礎から筆算まで かけ算8ステップ | MathCoco（マスココ）',
                     url: 'https://youtube.com/shorts/H3sdVkdSgB0'
                 },
                 {
-                    label: '🍉 目でわかる九九 (7×8)',
+                    label: '目でわかる九九 (7×8)',
                     title: '7×8、1秒で言える？丸暗記に頼らない「目でわかる九九」 | MathCoco',
                     url: 'https://youtube.com/shorts/s28g8EQR8qI'
                 },
                 {
-                    label: '➕ 毎日の算数：たし算 レベル2（くり上がりあり）',
+                    label: '毎日の算数：たし算 レベル2（くり上がりあり）',
                     title: '毎日の算数：たし算 レベル2 - 1けたのたし算（くり上がりあり） | MathCoco',
                     url: 'https://youtube.com/shorts/_B1nnhFz-sI'
                 },
                 {
-                    label: '➕ 毎日の算数：たし算 レベル1（くり上がりなし）',
+                    label: '毎日の算数：たし算 レベル1（くり上がりなし）',
                     title: '毎日の算数：たし算 レベル1 - 1けたのたし算（くり上がりなし） | MathCoco',
                     url: 'https://youtube.com/shorts/pBtFoXRXewg'
                 },
                 {
-                    label: '🌙 月の形はなぜ変わる？3Dミニ天文台',
+                    label: '月の形はなぜ変わる？3Dミニ天文台',
                     title: '月の形はなぜ変わる？算数アプリの中に「3Dミニ天文台」を作った理由 | MathCoco',
                     url: 'https://youtube.com/shorts/5jijBrMwSZg'
                 }
-            ],
-            clock: {
-                am: '午前',
-                pm: '午後',
-                mode24: '24時間',
-                btnTo24: '24時間表示',
-                btnTo12: '12時間表示',
-                formatTime: (padH, padM) => `${padH}:${padM}`,
-                dialFont: '"Noto Sans JP", Inter, sans-serif'
-            }
+            ]
         };
     </script>
-    <script src="assets/mathcoco.js?v=20261222"></script>
+    <script src="assets/mathcoco-v3.js?v=20270102-v3" defer></script>
 </body>
 </html>

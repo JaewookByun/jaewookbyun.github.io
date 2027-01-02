@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-Hant-TW">
 <head>
+
     <!-- Google Analytics (GA4) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
     <script>
@@ -85,630 +86,627 @@
     }
     </script>
 
-    <!-- CSS Libraries -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800;900&family=Inter:wght@400;600;700;800;900&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Fonts (Strictly 2 Font Families Max, Zero Render-Blocking Frameworks) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-    <!-- PDF.js Library (Live PDF Worksheet Renderer) -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-
-    <link rel="stylesheet" href="assets/mathcoco.css?v=20261222">
+    <link rel="stylesheet" href="assets/mathcoco-v3.css?v=20270102-v3">
 </head>
 <body>
+    <a class="mc-skip-link" href="#main-content">跳至主要內容</a>
+    <div id="mc-scroll-sentinel" class="mc-scroll-sentinel" aria-hidden="true"></div>
 
-    <!-- Fixed Navbar -->
-    <nav class="navbar navbar-expand-lg fixed-top">
-        <div class="container">
-            <a class="navbar-brand d-flex align-items-center fw-bold fs-4 text-dark" href="index-tw.html">
-                <img src="mathcoco/icon-192.png" alt="MathCoco Logo" width="36" height="36" class="me-2 rounded-3 shadow-sm">
-                <span style="font-weight: 900; letter-spacing: -0.02em;">ChronoLab</span>
-            </a>
+    <header class="mc-nav">
+        <div class="mc-container mc-nav-inner">
+            <div class="mc-nav-left">
+                <a class="mc-brand" href="index-tw.html">
+                    <img src="mathcoco/icon-192.png" alt="" width="34" height="34" class="mc-brand-icon">
+                    <span>MathCoco</span>
+                </a>
 
-            <button class="navbar-toggler border-0 shadow-none px-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="展開選單">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                <nav class="mc-app-switch" aria-label="切換 ChronoLab 應用程式">
+                    <a href="index-tw.html" aria-current="page">MathCoco</a>
+                    <a href="chronofit-tw.html">ChronoFit</a>
+                </nav>
 
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav nav-app-switcher me-auto ms-lg-4 mt-2 mt-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="index-tw.html">⏰ MathCoco</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="chronofit-tw.html">🏋️ ChronoFit</a>
-                    </li>
+                <nav aria-label="主要區塊導覽">
+                    <ul class="mc-nav-links">
+                        <li><a href="#web-taste-section">網頁體驗</a></li>
+                        <li><a href="#pdf-bank-section">PDF 題庫</a></li>
+                        <li><a href="#curriculum-section">課程總覽</a></li>
+                        <li><a href="#safety-section">安心承諾</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="mc-nav-right">
+                <button
+                    type="button"
+                    id="mc-lang-trigger"
+                    class="mc-lang-btn"
+                    popovertarget="mc-lang-menu"
+                    popovertargetaction="toggle"
+                    aria-expanded="false"
+                    aria-controls="mc-lang-menu"
+                    aria-label="選擇語言（繁體中文 台灣）">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M2 12h20"/>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                    </svg>
+                    <span>繁體中文</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 12 15 18 9"/>
+                    </svg>
+                </button>
+                <ul id="mc-lang-menu" class="mc-lang-popover" popover="auto">
+                    <li><a href="index.html">English (EN)</a></li>
+                    <li><a href="index-kr.html">한국어 (매쓰고치)</a></li>
+                    <li><a href="index-jp.html">日本語 (JP)</a></li>
+                    <li><a href="index-tw.html" aria-current="true">繁體中文 (台灣) (TW)</a></li>
+                    <li><a href="index-hk.html">繁體中文 (香港) (HK)</a></li>
+                    <li><a href="index-cn.html">简体中文 (CN)</a></li>
+                    <li><a href="index-de.html">Deutsch (DE)</a></li>
+                    <li><a href="index-es.html">Español (LATAM) (ES)</a></li>
+                    <li><a href="index-es-es.html">Español (España) (ES-ES)</a></li>
+                    <li><a href="index-fr.html">Français (FR)</a></li>
+                    <li><a href="index-it.html">Italiano (IT)</a></li>
+                    <li><a href="index-nl.html">Nederlands (NL)</a></li>
+                    <li><a href="index-pt.html">Português (BR) (PT-BR)</a></li>
+                    <li><a href="index-pt-pt.html">Português (PT) (PT-PT)</a></li>
+                    <li><a href="index-ru.html">Русский (RU)</a></li>
+                    <li><a href="index-id.html">Bahasa Indonesia (ID)</a></li>
+                    <li><a href="index-ms.html">Bahasa Melayu (MS)</a></li>
+                    <li><a href="index-th.html">ไทย (TH)</a></li>
+                    <li><a href="index-vi.html">Tiếng Việt (VI)</a></li>
                 </ul>
 
-                <div class="ms-auto d-flex flex-wrap align-items-center gap-2 mt-3 mt-lg-0">
-                    <div class="dropdown position-relative">
-                        <button class="btn btn-light dropdown-toggle btn-sm rounded-pill border px-3 fw-bold" type="button" data-bs-toggle="dropdown">
-                            🌐 繁體中文
-                        </button>
-                        <ul class="dropdown-menu dropdown-menu-start dropdown-menu-lg-end border-0 shadow rounded-4" style="max-height: 360px; overflow-y: auto;">
-                            <li><a class="dropdown-item" href="index.html">English (EN)</a></li>
-                            <li><a class="dropdown-item" href="index-kr.html">한국어 (매쓰고치)</a></li>
-                            <li><a class="dropdown-item" href="index-jp.html">日本語 (JP)</a></li>
-                            <li><a class="dropdown-item active fw-bold" href="index-tw.html">繁體中文 (台灣) (TW)</a></li>
-                            <li><a class="dropdown-item" href="index-hk.html">繁體中文 (香港) (HK)</a></li>
-                            <li><a class="dropdown-item" href="index-cn.html">简体中文 (CN)</a></li>
-                            <li><a class="dropdown-item" href="index-de.html">Deutsch (DE)</a></li>
-                            <li><a class="dropdown-item" href="index-es.html">Español (LATAM) (ES)</a></li>
-                            <li><a class="dropdown-item" href="index-es-es.html">Español (España) (ES-ES)</a></li>
-                            <li><a class="dropdown-item" href="index-fr.html">Français (FR)</a></li>
-                            <li><a class="dropdown-item" href="index-it.html">Italiano (IT)</a></li>
-                            <li><a class="dropdown-item" href="index-nl.html">Nederlands (NL)</a></li>
-                            <li><a class="dropdown-item" href="index-pt.html">Português (BR) (PT-BR)</a></li>
-                            <li><a class="dropdown-item" href="index-pt-pt.html">Português (PT) (PT-PT)</a></li>
-                            <li><a class="dropdown-item" href="index-ru.html">Русский (RU)</a></li>
-                            <li><a class="dropdown-item" href="index-id.html">Bahasa Indonesia (ID)</a></li>
-                            <li><a class="dropdown-item" href="index-ms.html">Bahasa Melayu (MS)</a></li>
-                            <li><a class="dropdown-item" href="index-th.html">ไทย (TH)</a></li>
-                            <li><a class="dropdown-item" href="index-vi.html">Tiếng Việt (VI)</a></li>
-                        </ul>
-                    </div>
+                <a href="mailto:chrono.lab.sole@gmail.com" class="mc-nav-support">聯絡客服</a>
 
-                    <a href="mailto:chrono.lab.sole@gmail.com" class="btn btn-clay btn-support-email btn-sm px-3">
-                        <i class="bi bi-envelope-fill me-1"></i> 聯絡客服
-                    </a>
-                </div>
+                <button
+                    type="button"
+                    id="mc-nav-toggle"
+                    class="mc-nav-toggle"
+                    aria-expanded="false"
+                    aria-controls="mc-mobile-drawer"
+                    aria-label="開啟選單">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="4" y1="7" x2="20" y2="7"/>
+                        <line x1="4" y1="12" x2="20" y2="12"/>
+                        <line x1="4" y1="17" x2="20" y2="17"/>
+                    </svg>
+                </button>
             </div>
         </div>
-    </nav>
 
-    <!-- Hero Section & Shorts Toy Showroom -->
-    <section class="hero-section">
-        <div class="container">
-            <div class="row align-items-center g-4 g-lg-5">
-                
-                <!-- Left: Headline & Store CTA -->
-                <div class="col-lg-6 text-center text-lg-start" data-aos="fade-up">
-                    <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start mb-3">
-                        <span class="badge hero-badge px-3 py-2 rounded-pill">
-                            👁️ 用眼看 · 👂 用耳聽 · ✋ 親手觸摸領悟原理的數學應用
-                        </span>
-                        <span class="badge new-v16-pill px-3 py-2 rounded-pill">
-                            v2.4 更新：數感探索專區 · 訂閱前 20 種免費體驗 · PIN 鎖定篩選 · 4K 自由飛行
-                        </span>
-                        <span class="badge release-pill px-3 py-2 rounded-pill">
-                            iOS · Android 正式上架
-                        </span>
-                    </div>
+        <div id="mc-mobile-drawer" class="mc-mobile-drawer">
+            <nav class="mc-mobile-drawer-links" aria-label="主要區塊導覽">
+                <a href="#web-taste-section">網頁體驗</a>
+                <a href="#pdf-bank-section">PDF 題庫</a>
+                <a href="#curriculum-section">課程總覽</a>
+                <a href="#safety-section">安心承諾</a>
+            </nav>
+            <div class="mc-mobile-drawer-actions">
+                <a href="chronofit-tw.html" class="mc-text-action">ChronoFit</a>
+                <a href="mailto:chrono.lab.sole@gmail.com" class="mc-btn-ink">聯絡客服</a>
+            </div>
+        </div>
+    </header>
 
-                    <h1 class="hero-headline mb-3">
-                        用眼看、用耳聽、親手觸摸<br>
-                        <span class="highlight">從底層原理讀懂數學，MathCoco 2.4</span>
+    <main id="main-content">
+        <!-- 1. Hero Section & Wide 5-Card 3D Shorts Stage -->
+        <section class="mc-hero" aria-labelledby="hero-heading">
+            <div class="mc-container">
+                <div class="mc-hero-head">
+                    <h1 id="hero-heading" class="mc-hero-title">
+                        用眼看、用耳聽、親手觸摸 <span class="mc-hero-accent">從底層原理讀懂數學</span>，<img src="mathcoco/icon-192.png" alt="" width="56" height="56" class="mc-inline-mark">MathCoco 2.4
                     </h1>
 
-                    <p class="lead text-secondary mb-4" style="line-height: 1.8; font-size: 1.05rem;">
-                        從<strong>數感探索（數數・分與合・照順序數・湊 10 消消樂）</strong>，到<strong>25 款碎形藝廊、火柴棒道場、七巧板・3D 積木・自由數圖形</strong>、<strong>13 級珠心算閃卡</strong>、四則運算 35 級與 <strong>4K 3D 天文台（自由飛行）</strong>—4 大領域 30 個單元與 14 種 PDF 題庫一次完備。
-                    </p>
+                    <p class="mc-hero-lead">從數感探索（數數・分與合・照順序數・湊 10 消消樂），到25 款碎形藝廊、火柴棒道場、七巧板・3D 積木・自由數圖形、13 級珠心算閃卡、四則運算 35 級與 4K 3D 天文台（自由飛行），4 大領域 30 個單元與 14 種 PDF 題庫一次完備。</p>
 
-                    <!-- Store Download Buttons -->
-                    <div class="d-flex flex-column flex-sm-row flex-wrap gap-3 justify-content-center justify-content-lg-start align-items-stretch align-items-sm-center mb-3">
-                        <a href="https://apps.apple.com/tw/app/id6806621843" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-appstore">
-                            <i class="bi bi-apple fs-3"></i>
-                            <div class="text-start" style="line-height: 1.15;">
-                                <div style="font-size: 0.68rem; opacity: 0.85;">Download on the</div>
-                                <div style="font-size: 1.05rem; font-weight: 800;">App Store</div>
-                            </div>
+                    <div class="mc-store-row">
+                        <a href="https://apps.apple.com/tw/app/id6806621843" target="_blank" rel="noopener noreferrer" class="mc-store-btn mc-store-btn-primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94.99-3.07-.96.04-2.13.64-2.82 1.45-.61.7-.15 1.85-.01 2.96 1.07.08 2.17-.53 2.84-1.34"/>
+                            </svg>
+                            <span>前往 App Store 下載</span>
                         </a>
 
-                        <a href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-googleplay">
-                            <i class="bi bi-google-play fs-3" style="color: #00B894;"></i>
-                            <div class="text-start" style="line-height: 1.15;">
-                                <div style="font-size: 0.68rem; color: #64748B;">GET IT ON</div>
-                                <div style="font-size: 1.05rem; font-weight: 800; color: #1E1B4B;">Google Play</div>
-                            </div>
+                        <a href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer" class="mc-store-btn mc-store-btn-secondary">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M3.6 2.6A1.3 1.3 0 0 0 3 3.7v16.6a1.3 1.3 0 0 0 .6 1.1l9.5-9.4L3.6 2.6z" fill="#0A755C"/>
+                                <path d="M16.2 8.9 5 2.5l8.1 9.5 3.1-3.1z" fill="#1D4ED8"/>
+                                <path d="M16.2 15.1 13.1 12 5 21.5l11.2-6.4z" fill="#C2412D"/>
+                                <path d="M20.4 11.3 16.2 8.9 13.1 12l3.1 3.1 4.2-2.4a1.1 1.1 0 0 0 0-1.4z" fill="#A86008"/>
+                            </svg>
+                            <span>前往 Google Play 下載</span>
                         </a>
                     </div>
 
-                    <div class="text-muted small mt-2">
-                        100% 無廣告 · 本機優先安心學 · 訂閱前 20 種免費體驗 · 家長驗證選用式排行
-                    </div>
+                    <p class="mc-hero-note">100% 無廣告 · 本機優先安心學 · 訂閱前 20 種免費體驗 · 家長驗證選用式排行</p>
                 </div>
 
-                <!-- Right: Click-to-Play 3D Shorts Carousel -->
-                <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="150">
-                    <div class="shorts-carousel-section">
-                        <div id="shorts-carousel-stage" class="shorts-carousel-stage" aria-label="MathCoco 介紹影片"></div>
+                <div class="mc-shorts-showcase">
+                    <div id="shorts-carousel-stage" class="mc-shorts-stage" aria-label="MathCoco 介紹影片"></div>
 
-                        <div class="shorts-carousel-controls">
-                            <button type="button" class="shorts-arrow-btn" onclick="stepShortsCarousel(-1)" aria-label="上一段影片">
-                                ‹
+                    <div class="mc-shorts-bar">
+                        <div class="mc-shorts-arrows">
+                            <button type="button" class="mc-circle-btn" onclick="stepShortsCarousel(-1)" aria-label="上一段影片">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="15 18 9 12 15 6"/>
+                                </svg>
                             </button>
-                            <div id="shorts-carousel-dots" class="shorts-dots" role="tablist" aria-label="選擇影片"></div>
-                            <button type="button" class="shorts-arrow-btn" onclick="stepShortsCarousel(1)" aria-label="下一段影片">
-                                ›
+                            <button type="button" class="mc-circle-btn" onclick="stepShortsCarousel(1)" aria-label="下一段影片">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="9 18 15 12 9 6"/>
+                                </svg>
                             </button>
                         </div>
 
-                        <div class="shorts-caption-bar">
-                            <span id="shorts-active-label" class="shorts-active-pill"></span>
-                            <a id="shorts-yt-external" href="#" target="_blank" rel="noopener noreferrer" class="shorts-yt-link">
-                                <i class="bi bi-youtube"></i> 在 YouTube 觀看
-                            </a>
+                        <div class="mc-shorts-status">
+                            <span id="shorts-counter" class="mc-shorts-counter">01 / 17</span>
+                            <span id="shorts-active-label" class="mc-shorts-label">三層金字塔裡藏了幾個三角形？</span>
                         </div>
-                        <div class="text-center text-muted mt-2" style="font-size: 0.78rem; font-weight: 600;">
-                            ▶ 點擊影片即可開啟聲音播放 • 點擊左右卡片切換短片
-                        </div>
-                        <div class="doc-series-strip">
-                            <a href="https://youtu.be/kfPqeAnz3Q4" target="_blank" rel="noopener noreferrer" class="doc-series-link">
-                                <i class="bi bi-play-circle-fill"></i> 觀看完整 16:9 影片：北極永晝與永夜哪個更長？ (2:44)
-                            </a>
-                        </div>
-                    </div>
-                </div>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- 網頁互動體驗專區 (WASM) -->
-    <section id="web-taste-section" class="web-taste-section">
-        <div class="container">
-            <div class="web-taste-stack">
-                <!-- 1. MathCoco Play 20 款免費數學體驗中心 -->
-                <div class="web-taste-card" data-aos="fade-up">
-                    <div class="web-taste-emblem" aria-hidden="true">
-                        <img src="demo/play/composeResources/wooagong.shared.generated.resources/drawable/icon_cray_study.webp" alt="MathCoco Play 20 款免費數學體驗中心">
-                        <span class="web-taste-live-dot"></span>
-                    </div>
-                    <div class="web-taste-body">
-                        <div class="web-taste-eyebrow">
-                            v2.4 · 免安裝免登入免費體驗 · 即時全球排行榜
-                        </div>
-                        <h2 class="web-taste-title">MathCoco Play · 20 款免費數學體驗中心</h2>
-                        <p class="web-taste-desc">
-                            數數・湊 10 消消樂・照順序數 20 秒試玩、分與合、閃電珠心算 Lv.1（5 題）、九九乘法 81 題、四則運算 4 款、時鐘與月曆 6 款、自由數圖形・3D 積木與三視圖，支援螢幕手寫作答與全球即時排行。
-                        </p>
-                        <div class="web-taste-chips">
-                            <span class="web-taste-chip">數感探索 3 款</span>
-                            <span class="web-taste-chip">運算與珠心算 7 款</span>
-                            <span class="web-taste-chip">時鐘・月曆 6 款</span>
-                            <span class="web-taste-chip">圖形・3D 4 款</span>
-                            <span class="web-taste-chip">手寫辨識・即時排行</span>
-                        </div>
-                    </div>
-                    <div class="web-taste-action">
-                        <a href="demo/play/tw.html" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-web-taste-launch">
-                            <span>免費暢玩 20 款體驗</span>
-                            <i class="bi bi-box-arrow-up-right" style="font-size: 0.9rem;"></i>
+                        <a id="shorts-yt-external" href="https://youtube.com/shorts/PcIFcej6xP4" target="_blank" rel="noopener noreferrer" class="mc-shorts-yt">
+                            <span>在 YouTube 觀看</span>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                <polyline points="15 3 21 3 21 9"/>
+                                <line x1="10" y1="14" x2="21" y2="3"/>
+                            </svg>
                         </a>
-                        <div class="web-taste-hint">於新分頁開啟 · 支援電腦、平板與手機</div>
                     </div>
-                </div>
-
-                <!-- 2. 3D 迷你天文台 1 分鐘體驗 -->
-                <div class="web-taste-card web-taste-card-cosmic" data-aos="fade-up" data-aos-delay="60">
-                    <div class="web-taste-emblem" aria-hidden="true">
-                        <svg width="58" height="58" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <defs>
-                                <radialGradient id="obsEarthTw" cx="35%" cy="32%" r="68%">
-                                    <stop offset="0%" stop-color="#38BDF8"/>
-                                    <stop offset="55%" stop-color="#0284C7"/>
-                                    <stop offset="100%" stop-color="#1E3A8A"/>
-                                </radialGradient>
-                            </defs>
-                            <ellipse cx="32" cy="34" rx="28" ry="11" transform="rotate(-18 32 34)" stroke="#7DD3FC" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
-                            <circle cx="31" cy="33" r="18" fill="url(#obsEarthTw)"/>
-                            <path d="M23 23C27 21 31 23 30 27C29 31 24 31 22 35C20 38 17 36 17 32C17 28 19 25 23 23Z" fill="#34D399" fill-opacity="0.9"/>
-                            <path d="M35 28C39 27 44 30 43 35C42 39 37 42 34 39C32 36 32 30 35 28Z" fill="#10B981" fill-opacity="0.88"/>
-                            <circle cx="51" cy="22" r="5.2" fill="#FEF08A"/>
-                            <circle cx="52.6" cy="21.4" r="4.6" fill="#0F172A" fill-opacity="0.42"/>
-                            <circle cx="13" cy="17" r="1.6" fill="#FEF08A"/>
-                            <circle cx="50" cy="46" r="1.4" fill="#BAE6FD"/>
-                        </svg>
-                        <span class="web-taste-live-dot"></span>
-                    </div>
-                    <div class="web-taste-body">
-                        <div class="web-taste-eyebrow">
-                            🌌 免安裝免登入 • 免費 3D 宇宙網頁體驗
-                        </div>
-                        <h2 class="web-taste-title">3D 迷你天文台 · 1 分鐘宇宙體驗</h2>
-                        <p class="web-taste-desc">
-                            360° 旋轉探索地球與月球、即時觀看月相與太陽系八大行星公轉，30 秒後更會自動從衛星 HD 變身為霧面黏土風格！
-                        </p>
-                        <div class="web-taste-chips">
-                            <span class="web-taste-chip">🌍 地球・月球 360°</span>
-                            <span class="web-taste-chip">◎ 尋找 Coco</span>
-                            <span class="web-taste-chip">🪐 太陽系 1x~3x 播放</span>
-                            <span class="web-taste-chip">🎨 30 秒霧面黏土變身</span>
-                        </div>
-                    </div>
-                    <div class="web-taste-action">
-                        <a href="demo/observatory/tw.html" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-web-taste-cosmic">
-                            <span>🚀 體驗 1 分鐘</span>
-                            <i class="bi bi-box-arrow-up-right" style="font-size: 0.9rem;"></i>
+                    <div class="mc-doc-row">
+                        <a href="https://youtu.be/kfPqeAnz3Q4" target="_blank" rel="noopener noreferrer" class="mc-doc-link">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polygon points="10 8 16 12 10 16 10 8"/>
+                            </svg>
+                            <span>觀看完整 16:9 影片：北極永晝與永夜哪個更長？ (2:44)</span>
                         </a>
-                        <div class="web-taste-hint">於新分頁開啟 · 支援電腦、平板與手機</div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- MathCoco 設計理念：唯有應用才能實現的三大答案 -->
-    <section id="philosophy-section" class="philosophy-section">
-        <div class="container text-center">
-            <div data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">
-                    💡 MathCoco 設計理念
-                </span>
-                <h2 class="fw-bold display-6 mb-3" style="color: #1E1B4B;">
-                    紙本書做不到，<span style="color: var(--brand-purple);">唯有應用才能實現</span>的三大答案
-                </h2>
-                <p class="philosophy-quote-lead">
-                    在探索如何真正學懂「時間、運算、幾何與數感」的過程中，我們不斷思考核心價值，並將這<strong>三大答案</strong>融為一體打造 MathCoco 2.4。
-                </p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="50">
-                    <div class="philosophy-card">
-                        <div class="philosophy-num">01</div>
-                        <h4>將腦海中的抽象想像鮮活呈現在眼前的自由</h4>
-                        <p>與時鐘、月曆即時連動的 3D 太陽系天體運行與 16 款 CPA 視覺教具，把抽象概念直接化為眼前看得懂的畫面。</p>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="120">
-                    <div class="philosophy-card">
-                        <div class="philosophy-num">02</div>
-                        <h4>指尖一觸即刻反應、可動態互動的鮮活教具</h4>
-                        <p>親手撥動指針、轉動地球公轉，或在螢幕上直接書寫進退位與長除法直式，離線也能即時互動與精準批改。</p>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="190">
-                    <div class="philosophy-card">
-                        <div class="philosophy-num">03</div>
-                        <h4>依關卡源源不斷產生全新題目的無限體系</h4>
-                        <p>涵蓋時鐘、時間、月曆測驗與自然數四則運算 35 級、每日 5 分鐘自動出題播放，以及無限列印 CPA 視覺 PDF 學習單與詳解卷。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        <!-- 2. Dark Atmospheric Glass Web Taste Showcase (Multi-Plane Parallax) -->
+        <section id="web-taste-section" class="mc-cosmos-section" aria-labelledby="web-taste-heading">
+            <div class="mc-cosmos-bg-layer" aria-hidden="true"></div>
+            <div class="mc-cosmos-mid-layer" aria-hidden="true"></div>
+            <div class="mc-cosmos-scrim" aria-hidden="true"></div>
 
-<!-- Unlimited Printable PDF Worksheet Bank -->
-    <section id="pdf-bank-section" class="pdf-showcase-section">
-        <div class="container">
-            <div class="text-center mb-4" data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">
-                    🖨️ 螢幕與紙本靈活互補 • 無限列印客製化 PDF 學習單
-                </span>
-                <h2 class="fw-bold display-6 mb-3" style="color: #1E1B4B; line-height: 1.35;">
-                    擔心低齡孩子長時間盯著螢幕？<br>
-                    <span style="color: var(--brand-purple);">在家無限列印專屬學習單與紅筆詳解卷！</span>
-                </h2>
-                <p class="text-muted mx-auto mb-4" style="max-width: 740px; line-height: 1.75; font-size: 1.02rem;">
-                    先透過螢幕互動搞懂原理，再拿起鉛筆在紙上靜心打好基礎。<br class="d-none d-md-inline">
-                    除了四則運算外，<strong>時鐘、時間與月曆測驗及 CPA 視覺教具</strong>同樣全面支援無限產生 PDF 學習單與紅筆詳解卷！
-                </p>
-
-                <!-- 4 Key Customization Highlights -->
-                <div class="row g-3 justify-content-center mx-auto mb-4 text-start" style="max-width: 980px;">
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">📐</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">A4 至 A0 • 直橫排版</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">自由設定紙張尺寸與方向</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">🔢</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">自由調整每頁題數</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">依孩子專注力設定題目密度</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">💡</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">視覺化輔助引導格</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">進退位輔助格與除法「估商」提示</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">🖍️</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">紅筆分步詳解卷</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">完整呈現每一步直式計算過程</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Live PDF Worksheet Showroom (pdfs/zh-tw/manifest.json — 全14種測驗 · 105關卡 · 257款) -->
-            <div class="pdf-library-card" data-aos="zoom-in">
-                <div class="pdf-spec-meta-bar">
-                    <span class="pdf-spec-chip">📐 A4 直式 · 固定 10 題</span>
-                    <span class="pdf-spec-chip">🖍️ 學生學習單 + 紅筆詳解卷（2 頁）</span>
-                    <span class="pdf-spec-chip">📚 全 14 種測驗 · 105 關卡 · 共 <strong id="pdf-total-count">257</strong> 款</span>
+            <div class="mc-container mc-cosmos-content">
+                <div class="mc-section-head" data-reveal>
+                    <h2 id="web-taste-heading" class="mc-section-title">免安裝，直接在瀏覽器裡立即體驗</h2>
+                    <p class="mc-section-desc">無需註冊或下載應用程式，現在就能在瀏覽器裡親手體驗 MathCoco 2.4 的 20 種核心數學測驗與 3D 迷你天文台。</p>
                 </div>
 
-                <!-- 1. 14 Quiz Tabs (四則・珠心算 5 + 時鐘・時間・日曆 6 + 幾何 3) -->
-                <div class="pdf-subject-tabs" id="pdf-subject-tabs">
-                    <div class="pdf-tab-row">
-                        <span class="pdf-tab-group-label">四則運算・珠心算</span>
-                        <button type="button" class="pdf-subject-btn active" data-subj="add" onclick="selectPdfSubject('add', this)">
-                            ➕ 加法 <span class="count-pill" id="count-add">30</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="sub" onclick="selectPdfSubject('sub', this)">
-                            ➖ 減法 <span class="count-pill" id="count-sub">33</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="mul" onclick="selectPdfSubject('mul', this)">
-                            ✖️ 乘法 <span class="count-pill" id="count-mul">29</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="div" onclick="selectPdfSubject('div', this)">
-                            ➗ 除法 <span class="count-pill" id="count-div">23</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="flash-anzan" onclick="selectPdfSubject('flash-anzan', this)">
-                            🧮 珠心算閃卡 <span class="count-pill" id="count-flash-anzan">25</span>
-                        </button>
-                    </div>
-                    <div class="pdf-tab-row">
-                        <span class="pdf-tab-group-label">時鐘・時間・日曆</span>
-                        <button type="button" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" onclick="selectPdfSubject('clock', this)">
-                            ⏰ 認識時鐘 <span class="count-pill" id="count-clock">14</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="duration" onclick="selectPdfSubject('duration', this)">
-                            ⏱️ 時間計算 <span class="count-pill" id="count-duration">22</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="timeop" onclick="selectPdfSubject('timeop', this)">
-                            🕒 時鐘運算 <span class="count-pill" id="count-timeop">21</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="cal-period" onclick="selectPdfSubject('cal-period', this)">
-                            📆 天數計算 <span class="count-pill" id="count-cal-period">12</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="cal-datecalc" onclick="selectPdfSubject('cal-datecalc', this)">
-                            📅 日期推算 <span class="count-pill" id="count-cal-datecalc">10</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="cal-datefind" onclick="selectPdfSubject('cal-datefind', this)">
-                            🔍 尋找日期 <span class="count-pill" id="count-cal-datefind">4</span>
-                        </button>
-                    </div>
-                    <div class="pdf-tab-row">
-                        <span class="pdf-tab-group-label">幾何・空間推理</span>
-                        <button type="button" class="pdf-subject-btn" data-subj="cubes" onclick="selectPdfSubject('cubes', this)">
-                            🧊 積木計數 <span class="count-pill" id="count-cubes">10</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="triview" onclick="selectPdfSubject('triview', this)">
-                            📐 三視圖推理 <span class="count-pill" id="count-triview">12</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="shapecount" onclick="selectPdfSubject('shapecount', this)">
-                            🔺 圖形計數 <span class="count-pill" id="count-shapecount">12</span>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- 2. Level & Option Selector Toolbar -->
-                <div class="pdf-selector-toolbar">
-                    <div class="pdf-select-group">
-                        <label for="pdf-stage-select" class="small fw-bold text-secondary mb-0">關卡選擇</label>
-                        <select id="pdf-stage-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfStageChange()">
-                        </select>
-
-                        <label for="pdf-num-select" class="small fw-bold text-secondary mb-0 ms-1">題型選項</label>
-                        <select id="pdf-num-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfNumberChange()">
-                        </select>
-                    </div>
-
-                    <div class="d-flex align-items-center gap-2">
-                        <button type="button" id="pdf-prev-btn" class="pdf-nav-btn" onclick="stepPdfItem(-1)" title="上一份學習單">
-                            <i class="bi bi-chevron-left"></i> 上一份
-                        </button>
-                        <button type="button" id="pdf-random-btn" class="pdf-nav-btn" onclick="pickRandomPdfItem()" title="隨機挑選範例">
-                            🎲 隨機挑選
-                        </button>
-                        <button type="button" id="pdf-next-btn" class="pdf-nav-btn" onclick="stepPdfItem(1)" title="下一份學習單">
-                            下一份 <i class="bi bi-chevron-right"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- 3. Dual Page Live PDF Stage (Page 1: Worksheet / Page 2: Red-Pen Solution Key) -->
-                <div class="pdf-paper-stage">
-                    <div class="row g-3 justify-content-center" id="pdf-pages-row">
-                        <!-- Page 1: Student Worksheet -->
-                        <div class="col-md-6" id="pdf-col-page1">
-                            <div class="pdf-sheet-box">
-                                <div class="d-flex justify-content-between align-items-center mb-2 px-1">
-                                    <span class="badge bg-dark rounded-pill px-3 py-1">📄 第 1 頁：學生學習單</span>
-                                    <span class="text-muted small fw-bold font-monospace" id="current-pdf-title">加法 · Lv.1 · 具體物 · 綜合混合</span>
+                <div class="mc-glass-grid">
+                    <article class="mc-glass-card" data-reveal>
+                        <div>
+                            <div class="mc-glass-top">
+                                <div class="mc-glass-emblem" aria-hidden="true">
+                                    <img src="demo/play/composeResources/wooagong.shared.generated.resources/drawable/icon_cray_study.webp" alt="" width="44" height="44" loading="lazy">
                                 </div>
-                                <div class="pdf-canvas-wrap" onclick="openCurrentPdfInNewTab()" title="點擊在新分頁開啟完整 PDF">
+                                <div>
+                                    <h3 class="mc-glass-title">MathCoco Play · 20 款免費數學體驗中心</h3>
+                                    <p class="mc-glass-meta">v2.4 · 免安裝免登入免費體驗 · 即時全球排行榜</p>
+                                </div>
+                            </div>
+
+                            <p class="mc-glass-desc">數數・湊 10 消消樂・照順序數 20 秒試玩、分與合、閃電珠心算 Lv.1（5 題）、九九乘法 81 題、四則運算 4 款、時鐘與月曆 6 款、自由數圖形・3D 積木與三視圖，支援螢幕手寫作答與全球即時排行。</p>
+                            <p class="mc-glass-spec">數感探索 3 款 · 運算與珠心算 7 款 · 時鐘・月曆 6 款 · 圖形・3D 4 款 · 手寫辨識・即時排行</p>
+                        </div>
+
+                        <div class="mc-glass-footer">
+                            <a href="demo/play/tw.html" target="_blank" rel="noopener noreferrer" class="mc-glass-cta">
+                                <span>免費暢玩 20 款體驗</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7 17L17 7"/>
+                                    <polyline points="7 7 17 7 17 17"/>
+                                </svg>
+                            </a>
+                            <span class="mc-glass-hint">於新分頁開啟 · 支援電腦、平板與手機</span>
+                        </div>
+                    </article>
+
+                    <article class="mc-glass-card" data-reveal>
+                        <div>
+                            <div class="mc-glass-top">
+                                <div class="mc-glass-emblem" aria-hidden="true">
+                                    <svg width="40" height="40" viewBox="0 0 64 64" fill="none">
+                                        <ellipse cx="32" cy="34" rx="26" ry="10" transform="rotate(-18 32 34)" stroke="#ADC9EB" stroke-opacity="0.72" stroke-width="2" stroke-dasharray="4 3"/>
+                                        <circle cx="31" cy="33" r="16" fill="#38BDF8" fill-opacity="0.22" stroke="#DAE2FD" stroke-width="2"/>
+                                        <path d="M22 25c4-2 8 0 7 4s-5 4-7 7c-2 2-4 0-4-3 0-4 1-6 4-8Z" fill="#34D399" fill-opacity="0.88"/>
+                                        <path d="M35 28c4-1 8 2 7 7s-5 6-8 4c-2-2-2-9 1-11Z" fill="#34D399" fill-opacity="0.74"/>
+                                        <circle cx="51" cy="21" r="4.5" fill="#F8FAFC"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="mc-glass-title">3D 迷你天文台 · 1 分鐘宇宙體驗</h3>
+                                    <p class="mc-glass-meta">免安裝免登入 • 免費 3D 宇宙網頁體驗</p>
+                                </div>
+                            </div>
+
+                            <p class="mc-glass-desc">360° 旋轉探索地球與月球、即時觀看月相與太陽系八大行星公轉，30 秒後更會自動從衛星 HD 變身為霧面黏土風格！</p>
+                            <p class="mc-glass-spec">地球・月球 360° · ◎ 尋找 Coco · 太陽系 1x~3x 播放 · 30 秒霧面黏土變身</p>
+                        </div>
+
+                        <div class="mc-glass-footer">
+                            <a href="demo/observatory/tw.html" target="_blank" rel="noopener noreferrer" class="mc-glass-cta">
+                                <span>體驗 1 分鐘</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7 17L17 7"/>
+                                    <polyline points="7 7 17 7 17 17"/>
+                                </svg>
+                            </a>
+                            <span class="mc-glass-hint">於新分頁開啟 · 支援電腦、平板與手機</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Design Philosophy (Asymmetric 2-Column Editorial Split) -->
+        <section id="philosophy-section" class="mc-section" aria-labelledby="philosophy-heading">
+            <div class="mc-container">
+                <div class="mc-split-editorial">
+                    <div class="mc-sticky-lead" data-reveal>
+                        <h2 id="philosophy-heading" class="mc-section-title">紙本書做不到，唯有應用才能實現的三大答案</h2>
+                        <p class="mc-section-desc">在探索如何真正學懂「時間、運算、幾何與數感」的過程中，我們不斷思考核心價值，並將這三大答案融為一體打造 MathCoco 2.4。</p>
+                    </div>
+
+                    <div class="mc-editorial-list">
+                        <article class="mc-editorial-row" data-reveal>
+                            <h3>將腦海中的抽象想像鮮活呈現在眼前的自由</h3>
+                            <p>與時鐘、月曆即時連動的 3D 太陽系天體運行與 16 款 CPA 視覺教具，把抽象概念直接化為眼前看得懂的畫面。</p>
+                        </article>
+
+                        <article class="mc-editorial-row" data-reveal>
+                            <h3>指尖一觸即刻反應、可動態互動的鮮活教具</h3>
+                            <p>親手撥動指針、轉動地球公轉，或在螢幕上直接書寫進退位與長除法直式，離線也能即時互動與精準批改。</p>
+                        </article>
+
+                        <article class="mc-editorial-row" data-reveal>
+                            <h3>依關卡源源不斷產生全新題目的無限體系</h3>
+                            <p>涵蓋時鐘、時間、月曆測驗與自然數四則運算 35 級、每日 5 分鐘自動出題播放，以及無限列印 CPA 視覺 PDF 學習單與詳解卷。</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Printable PDF Worksheet Bank (Lazy pdf.js + Real 2-Page Preview) -->
+        <section id="pdf-bank-section" class="mc-section mc-section-subtle mc-deferred-section" aria-labelledby="pdf-bank-heading">
+            <div class="mc-container">
+                <div class="mc-section-head mc-section-head-center" data-reveal>
+                    <h2 id="pdf-bank-heading" class="mc-section-title">擔心低齡孩子長時間盯著螢幕？ 在家無限列印專屬學習單與紅筆詳解卷！</h2>
+                    <p class="mc-section-desc">先透過螢幕互動搞懂原理，再拿起鉛筆在紙上靜心打好基礎。 除了四則運算外，時鐘、時間與月曆測驗及 CPA 視覺教具同樣全面支援無限產生 PDF 學習單與紅筆詳解卷！</p>
+                </div>
+
+                <div class="mc-pdf-features" data-reveal>
+                    <div class="mc-pdf-feature">
+                        <h3>A4 至 A0 • 直橫排版</h3>
+                        <p>自由設定紙張尺寸與方向</p>
+                    </div>
+                    <div class="mc-pdf-feature">
+                        <h3>自由調整每頁題數</h3>
+                        <p>依孩子專注力設定題目密度</p>
+                    </div>
+                    <div class="mc-pdf-feature">
+                        <h3>視覺化輔助引導格</h3>
+                        <p>進退位輔助格與除法「估商」提示</p>
+                    </div>
+                    <div class="mc-pdf-feature">
+                        <h3>紅筆分步詳解卷</h3>
+                        <p>完整呈現每一步直式計算過程</p>
+                    </div>
+                </div>
+
+                <div class="mc-pdf-desk" data-reveal>
+                    <div class="mc-pdf-summary-row">
+                        <p class="mc-pdf-summary">A4 直式 · 固定 10 題 · 學生學習單 + 紅筆詳解卷（2 頁） · 全 14 種測驗 · 105 關卡 · 共 <strong id="pdf-total-count">257</strong> 款</p>
+                    </div>
+
+                    <div class="mc-pdf-tabs" id="pdf-subject-tabs" role="tablist" aria-label="PDF 題庫">
+                        <div class="mc-pdf-tab-row">
+                            <span class="mc-pdf-group-label">
+                                <span class="mc-domain-dot mc-domain-dot-arithmetic" aria-hidden="true"></span>
+                                <span>四則運算・珠心算</span>
+                            </span>
+                            <div class="mc-segmented-strip">
+                                <button type="button" role="tab" class="pdf-subject-btn active" data-subj="add" aria-selected="true" onclick="selectPdfSubject('add', this)">
+                                    加法 <span class="count-pill" id="count-add">30</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="sub" aria-selected="false" onclick="selectPdfSubject('sub', this)">
+                                    減法 <span class="count-pill" id="count-sub">33</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="mul" aria-selected="false" onclick="selectPdfSubject('mul', this)">
+                                    乘法 <span class="count-pill" id="count-mul">29</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="div" aria-selected="false" onclick="selectPdfSubject('div', this)">
+                                    除法 <span class="count-pill" id="count-div">23</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="flash-anzan" aria-selected="false" onclick="selectPdfSubject('flash-anzan', this)">
+                                    珠心算閃卡 <span class="count-pill" id="count-flash-anzan">25</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="mc-pdf-tab-row">
+                            <span class="mc-pdf-group-label">
+                                <span class="mc-domain-dot mc-domain-dot-time" aria-hidden="true"></span>
+                                <span>時鐘・時間・日曆</span>
+                            </span>
+                            <div class="mc-segmented-strip">
+                                <button type="button" role="tab" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" aria-selected="false" onclick="selectPdfSubject('clock', this)">
+                                    認識時鐘 <span class="count-pill" id="count-clock">14</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="duration" aria-selected="false" onclick="selectPdfSubject('duration', this)">
+                                    時間計算 <span class="count-pill" id="count-duration">22</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="timeop" aria-selected="false" onclick="selectPdfSubject('timeop', this)">
+                                    時鐘運算 <span class="count-pill" id="count-timeop">21</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cal-period" aria-selected="false" onclick="selectPdfSubject('cal-period', this)">
+                                    天數計算 <span class="count-pill" id="count-cal-period">12</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cal-datecalc" aria-selected="false" onclick="selectPdfSubject('cal-datecalc', this)">
+                                    日期推算 <span class="count-pill" id="count-cal-datecalc">10</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cal-datefind" aria-selected="false" onclick="selectPdfSubject('cal-datefind', this)">
+                                    尋找日期 <span class="count-pill" id="count-cal-datefind">4</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="mc-pdf-tab-row">
+                            <span class="mc-pdf-group-label">
+                                <span class="mc-domain-dot mc-domain-dot-geometry" aria-hidden="true"></span>
+                                <span>幾何・空間推理</span>
+                            </span>
+                            <div class="mc-segmented-strip">
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cubes" aria-selected="false" onclick="selectPdfSubject('cubes', this)">
+                                    積木計數 <span class="count-pill" id="count-cubes">10</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="triview" aria-selected="false" onclick="selectPdfSubject('triview', this)">
+                                    三視圖推理 <span class="count-pill" id="count-triview">12</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="shapecount" aria-selected="false" onclick="selectPdfSubject('shapecount', this)">
+                                    圖形計數 <span class="count-pill" id="count-shapecount">12</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mc-pdf-toolbar">
+                        <div class="mc-pdf-selects">
+                            <div class="mc-select-field">
+                                <label for="pdf-stage-select">關卡選擇</label>
+                                <select id="pdf-stage-select" class="mc-select" onchange="onPdfStageChange()"></select>
+                            </div>
+                            <div class="mc-select-field">
+                                <label for="pdf-num-select">題型選項</label>
+                                <select id="pdf-num-select" class="mc-select" onchange="onPdfNumberChange()"></select>
+                            </div>
+                        </div>
+
+                        <div class="mc-pdf-nav-group">
+                            <button type="button" id="pdf-prev-btn" class="pdf-nav-btn" onclick="stepPdfItem(-1)">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="15 18 9 12 15 6"/>
+                                </svg>
+                                <span>上一份</span>
+                            </button>
+                            <button type="button" id="pdf-random-btn" class="pdf-nav-btn" onclick="pickRandomPdfItem()">
+                                <span>隨機挑選</span>
+                            </button>
+                            <button type="button" id="pdf-next-btn" class="pdf-nav-btn" onclick="stepPdfItem(1)">
+                                <span>下一份</span>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="9 18 15 12 9 6"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="mc-pdf-stage">
+                        <div class="mc-pdf-pages">
+                            <div class="mc-pdf-col" id="pdf-col-page1">
+                                <div class="mc-sheet-header">
+                                    <span class="mc-sheet-label">第 1 頁：學生學習單</span>
+                                    <span class="mc-sheet-title" id="current-pdf-title">加法 · Lv.1 · 具體物 · 綜合混合</span>
+                                </div>
+                                <button type="button" class="mc-canvas-trigger is-loading" data-loading-label="載入 A4 PDF 預覽中..." onclick="openCurrentPdfInNewTab()" aria-label="在新分頁開啟第 1 頁學生練習卷 PDF">
                                     <canvas id="pdfCanvasPage1"></canvas>
-                                </div>
+                                </button>
                             </div>
-                        </div>
 
-                        <!-- Page 2: Red-Pen Solution Key -->
-                        <div class="col-md-6" id="pdf-col-page2">
-                            <div class="pdf-sheet-box">
-                                <div class="d-flex justify-content-between align-items-center mb-2 px-1">
-                                    <span class="badge bg-danger rounded-pill px-3 py-1">🖍️ 第 2 頁：紅筆詳解答案卷</span>
-                                    <span class="text-danger small fw-bold">附完整直式分步解析</span>
+                            <div class="mc-pdf-col" id="pdf-col-page2">
+                                <div class="mc-sheet-header">
+                                    <span class="mc-sheet-label mc-sheet-label-answer">第 2 頁：紅筆詳解答案卷</span>
+                                    <span class="mc-sheet-title">附完整直式分步解析</span>
                                 </div>
-                                <div class="pdf-canvas-wrap" onclick="openCurrentPdfInNewTab()" title="點擊在新分頁開啟完整 PDF">
+                                <button type="button" class="mc-canvas-trigger is-loading" data-loading-label="載入 A4 PDF 預覽中..." onclick="openCurrentPdfInNewTab()" aria-label="在新分頁開啟第 2 頁紅筆詳解 PDF">
                                     <canvas id="pdfCanvasPage2"></canvas>
-                                </div>
+                                </button>
                             </div>
                         </div>
+
+                        <div id="pdf-status-msg" class="mc-pdf-status" hidden></div>
                     </div>
 
-                    <!-- Status / Loading Message -->
-                    <div id="pdf-status-msg" class="text-center text-muted small py-2 d-none"></div>
+                    <div class="mc-pdf-footer">
+                        <p class="mc-pdf-tip">點擊上方任意學習單頁面或右側按鈕，免註冊即可立即開啟列印！</p>
+                        <div class="mc-pdf-actions">
+                            <a id="pdf-open-btn" href="pdfs/zh-tw/add/add_lv01__c-mix_a4_p10.pdf" target="_blank" rel="noopener noreferrer" class="mc-btn-ink">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="6 9 6 2 18 2 18 9"/>
+                                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                                    <rect x="6" y="14" width="12" height="8"/>
+                                </svg>
+                                <span>開啟完整 PDF • 列印</span>
+                            </a>
+                            <a id="pdf-download-btn" href="pdfs/zh-tw/add/add_lv01__c-mix_a4_p10.pdf" download="add_lv01__c-mix_a4_p10.pdf" class="mc-text-action">
+                                <span>儲存 PDF</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curriculum (v2.4 Spotlight + 2-Column Domain Grid) -->
+        <section id="curriculum-section" class="mc-section mc-deferred-section" aria-labelledby="curriculum-heading">
+            <div class="mc-container">
+                <div class="mc-section-head" data-reveal>
+                    <h2 id="curriculum-heading" class="mc-section-title">MathCoco 2.4 核心學習領域</h2>
+                    <p class="mc-section-desc">從數感探索、四則運算與珠心算、3D 幾何與碎形到 4K 天文台自由飛行與 14 種 PDF 題庫 QR 批改。</p>
                 </div>
 
-                <!-- 4. Bottom Print & Download Action Bar -->
-                <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mt-3 px-2">
-                    <span class="text-muted small">
-                        💡 點擊上方任意學習單頁面或右側按鈕，免註冊即可立即開啟列印！
-                    </span>
-                    <div class="d-flex flex-wrap gap-2">
-                        <a id="pdf-open-btn" href="pdfs/zh-tw/add/add_lv01__c-mix_a4_p10.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-learn-minute btn-sm px-4 py-2">
-                            <i class="bi bi-printer-fill"></i> 開啟完整 PDF • 列印
+                <div class="mc-spotlight" data-reveal>
+                    <div>
+                        <h3>數感探索專區、訂閱前 20 種免費體驗與長按 PIN 鎖定</h3>
+                        <p>整合數數・分與合・照順序數・湊 10 消消樂打造全新數感探索領域。訂閱前即可直接試玩 20 種實際 Lv.1 測驗以及 CPA、PDF 與 4K 天文台預覽；新增長按學習單元與關卡的 PIN 鎖定與篩選隱藏、自由轉向的 4K 天文台飛行模式與第 4 款黃金蝴蝶寵物。</p>
+                    </div>
+                    <ul class="mc-spotlight-list">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>數感探索 4 單元新設</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>訂閱前 20 種免費體驗</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>單元・關卡長按 PIN 鎖定</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>4K 天文台自由飛行與夜間光學</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>自由數圖形・25 款碎形藝廊</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>4 款 8 位元寵物・4 水果 2048</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mc-curriculum-grid">
+                    <article class="mc-domain-row" data-domain="time" data-reveal>
+                        <span class="mc-domain-meta">時間探險 9 單元</span>
+                        <h3>時鐘・時間計算・月曆・日期</h3>
+                        <p>5 步時鐘引導與 7 級測驗、雙時鐘 12／24 小時制 18 級時間運算，加上即時連動月曆與天數・日期推算・尋找日期（15 級）完整收錄。</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="time" data-reveal>
+                        <span class="mc-domain-meta">4K 天文台與自由飛行</span>
+                        <h3>3D 天文台・大氣實驗室・自由轉向飛行</h3>
+                        <p>探索行星、冥王星、極地軌道與地球大氣密度（0–250%）實驗，自由操控航向與高度體驗 3D 飛行視角（3D 迷你地球儀・夜間光學・雲層・極光・換日線），並提供選用衛星圖與 3 首氛圍 BGM。</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="arithmetic" data-reveal>
+                        <span class="mc-domain-meta">運算與珠心算 8 單元</span>
+                        <h3>分與合・四則運算 35 級・珠心算</h3>
+                        <p>直覺套索分與合、加法(9)、減法(10)、乘法(9)、除法(7) 35 級、81 格九九乘法極速挑戰、16 款 CPA 教具、13 級虛擬算盤珠心算（2 倍大型手寫作答區）與 7 關火柴棒運算道場。</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="geometry" data-reveal>
+                        <span class="mc-domain-meta">幾何與碎形 9 單元</span>
+                        <h3>七巧板・3D 積木・自由數圖形・碎形藝廊</h3>
+                        <p>七巧板闖關(7)、3D 積木探索與計數(5)、三視圖推理(6)、3D 立體拆解圖形計數(6)、非對稱分割自由數圖形、火柴棒幾何道場(7)與 25 款碎形藝廊全面鍛鍊空間思維。</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="number" data-reveal>
+                        <span class="mc-domain-meta">14 種 PDF 與 QR 批改</span>
+                        <h3>無限 PDF 題庫・測驗卷模式・QR 掃描</h3>
+                        <p>無限列印涵蓋四則運算、珠心算、時鐘月曆與幾何全 14 種（105 關卡）學習單與紅筆詳解卷；支援應用內測驗卷批改與掃描紙本 QR 碼自動記錄成績與獎勵。</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="number" data-reveal>
+                        <span class="mc-domain-meta">數感・4 款寵物・PIN 鎖定</span>
+                        <h3>數感探索・4 款寵物・PIN 篩選・排行</h3>
+                        <p>數數・照順序數・湊 10 消消樂 3 單元，時鐘・骰子・稜鏡龜・黃金蝴蝶 4 款寵物與 4 水果 2048，長按單元與關卡 PIN 鎖定及隱藏篩選，搭配家長驗證選用式全球排行榜與 5 語系。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Safety Promises & 1:1 Support (Asymmetric Split) -->
+        <section id="safety-section" class="mc-section mc-section-subtle mc-deferred-section" aria-labelledby="safety-heading">
+            <div class="mc-container">
+                <div class="mc-section-head" data-reveal>
+                    <h2 id="safety-heading" class="mc-section-title">MathCoco 安心學習 3 大承諾</h2>
+                </div>
+
+                <div class="mc-safety-split">
+                    <div class="mc-safety-list">
+                        <article class="mc-safety-item" data-reveal>
+                            <h3>100% 純淨無廣告</h3>
+                            <p>絕無干擾學習專注力的橫幅、彈窗或影片廣告，也不內建任何第三方行為追蹤 SDK。</p>
+                        </article>
+
+                        <article class="mc-safety-item" data-reveal>
+                            <h3>本機優先・選用式匿名排行榜</h3>
+                            <p>無需註冊帳號，課程、手寫辨識、QR 掃描與加油錄音皆在本機運行；線上排行榜預設關閉，經家長驗證後僅以匿名暱稱參加且可隨時即時刪除。</p>
+                        </article>
+
+                        <article class="mc-safety-item" data-reveal>
+                            <h3>家長驗證鎖與成人檔案 PIN</h3>
+                            <p>內建乘法驗證鎖（Parental Gate）與成人檔案 PIN 碼，安全保護設定畫面、訂閱付款、家庭任務與外部連結。</p>
+                        </article>
+                    </div>
+
+                    <aside class="mc-support-panel" data-reveal aria-label="1:1 客服與問題回報">
+                        <h3>1:1 客服與問題回報</h3>
+                        <p>對 MathCoco 的使用、訂閱或新功能建議有任何疑問嗎？歡迎直接來信聯絡，開發者將及時為您解答。</p>
+                        <a href="mailto:chrono.lab.sole@gmail.com" class="mc-btn-support-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                                <polyline points="3 7 12 13 21 7"/>
+                            </svg>
+                            <span>寫信給開發者客服</span>
                         </a>
-                        <a id="pdf-download-btn" href="pdfs/zh-tw/add/add_lv01__c-mix_a4_p10.pdf" download="add_lv01__c-mix_a4_p10.pdf" class="btn btn-clay btn-googleplay btn-sm px-3 py-2" style="min-height: 40px;">
-                            <i class="bi bi-download"></i> 儲存 PDF
-                        </a>
-                    </div>
+                        <a href="mailto:chrono.lab.sole@gmail.com" class="mc-support-email">chrono.lab.sole@gmail.com</a>
+                    </aside>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- MathCoco 2.4 核心學習領域 -->
-    <section class="py-5">
-        <div class="container py-4">
-            <div class="text-center mb-5" data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">MathCoco 2.4 完整課程體系 · 4 大領域 30 單元</span>
-                <h2 class="fw-bold display-6 mb-2" style="color: #1E1B4B;">MathCoco 2.4 核心學習領域</h2>
-                <p class="text-muted mb-0">從數感探索、四則運算與珠心算、3D 幾何與碎形到 4K 天文台自由飛行與 14 種 PDF 題庫 QR 批改。</p>
-            </div>
-
-            <!-- v2.4 NEW 焦點 -->
-            <div class="v21-spotlight-card" data-aos="fade-up">
-                <span class="v21-spotlight-badge">v2.4 NEW · 數感探索 · 訂閱前 20 種體驗 · PIN 鎖定篩選 · 4 款寵物</span>
-                <h3 class="fw-bold mb-2" style="color: #1E1B4B;">數感探索專區、訂閱前 20 種免費體驗與長按 PIN 鎖定</h3>
-                <p class="text-muted mb-0" style="line-height: 1.7;">
-                    整合<strong>數數・分與合・照順序數・湊 10 消消樂</strong>打造全新<strong>數感探索</strong>領域。訂閱前即可直接試玩 <strong>20 種實際 Lv.1 測驗</strong>以及 CPA、PDF 與 4K 天文台預覽；新增長按學習單元與關卡的 <strong>PIN 鎖定與篩選隱藏</strong>、自由轉向的 <strong>4K 天文台飛行模式</strong>與第 4 款<strong>黃金蝴蝶</strong>寵物。
-                </p>
-                <div class="v21-pill-list">
-                    <span class="v21-pill">數感探索 4 單元新設</span>
-                    <span class="v21-pill">訂閱前 20 種免費體驗</span>
-                    <span class="v21-pill">單元・關卡長按 PIN 鎖定</span>
-                    <span class="v21-pill">4K 天文台自由飛行與夜間光學</span>
-                    <span class="v21-pill">自由數圖形・25 款碎形藝廊</span>
-                    <span class="v21-pill">4 款 8 位元寵物・4 水果 2048</span>
+    <footer class="mc-footer">
+        <div class="mc-container mc-footer-inner">
+            <div>
+                <p class="mc-footer-brand">ChronoLab</p>
+                <div class="mc-footer-legal">
+                    <span>© 2026 ChronoLab. All rights reserved.</span>
+                    <a href="terms-mathcoco.html?lang=zh-tw">服務條款</a>
+                    <a href="privacy-mathcoco.html?lang=zh-tw">隱私權政策</a>
                 </div>
             </div>
 
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
-                    <div class="feature-box">
-                        <span class="playground-tag">領域 01 • 時間探險 9 單元</span>
-                        <div class="fs-1 mb-2">⏰</div>
-                        <h4 class="fw-bold mb-2">時鐘・時間計算・月曆・日期</h4>
-                        <p class="text-muted small mb-0">5 步時鐘引導與 7 級測驗、雙時鐘 12／24 小時制 18 級時間運算，加上即時連動月曆與天數・日期推算・尋找日期（15 級）完整收錄。</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="feature-box">
-                        <span class="playground-tag">領域 02 • 4K 天文台與自由飛行</span>
-                        <div class="fs-1 mb-2">🌌</div>
-                        <h4 class="fw-bold mb-2">3D 天文台・大氣實驗室・自由轉向飛行</h4>
-                        <p class="text-muted small mb-0">探索行星、冥王星、極地軌道與地球大氣密度（0–250%）實驗，自由操控航向與高度體驗 3D 飛行視角（3D 迷你地球儀・夜間光學・雲層・極光・換日線），並提供選用衛星圖與 3 首氛圍 BGM。</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
-                    <div class="feature-box">
-                        <span class="playground-tag">領域 03 • 運算與珠心算 8 單元</span>
-                        <div class="fs-1 mb-2">✍️</div>
-                        <h4 class="fw-bold mb-2">分與合・四則運算 35 級・珠心算</h4>
-                        <p class="text-muted small mb-0">直覺套索分與合、加法(9)、減法(10)、乘法(9)、除法(7) 35 級、81 格九九乘法極速挑戰、16 款 CPA 教具、13 級虛擬算盤珠心算（2 倍大型手寫作答區）與 7 關火柴棒運算道場。</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="feature-box">
-                        <span class="playground-tag">領域 04 • 幾何與碎形 9 單元</span>
-                        <div class="fs-1 mb-2">🧊</div>
-                        <h4 class="fw-bold mb-2">七巧板・3D 積木・自由數圖形・碎形藝廊</h4>
-                        <p class="text-muted small mb-0">七巧板闖關(7)、3D 積木探索與計數(5)、三視圖推理(6)、3D 立體拆解圖形計數(6)、非對稱分割自由數圖形、火柴棒幾何道場(7)與 25 款碎形藝廊全面鍛鍊空間思維。</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
-                    <div class="feature-box">
-                        <span class="playground-tag">領域 05 • 14 種 PDF 與 QR 批改</span>
-                        <div class="fs-1 mb-2">🖨️</div>
-                        <h4 class="fw-bold mb-2">無限 PDF 題庫・測驗卷模式・QR 掃描</h4>
-                        <p class="text-muted small mb-0">無限列印涵蓋四則運算、珠心算、時鐘月曆與幾何全 14 種（105 關卡）學習單與紅筆詳解卷；支援應用內測驗卷批改與掃描紙本 QR 碼自動記錄成績與獎勵。</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="feature-box">
-                        <span class="playground-tag">領域 06 • 數感・4 款寵物・PIN 鎖定</span>
-                        <div class="fs-1 mb-2">🦋</div>
-                        <h4 class="fw-bold mb-2">數感探索・4 款寵物・PIN 篩選・排行</h4>
-                        <p class="text-muted small mb-0">數數・照順序數・湊 10 消消樂 3 單元，時鐘・骰子・稜鏡龜・黃金蝴蝶 4 款寵物與 4 水果 2048，長按單元與關卡 PIN 鎖定及隱藏篩選，搭配家長驗證選用式全球排行榜與 5 語系。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 安心學習 3 大承諾 -->
-    <section class="py-5 bg-white border-top border-bottom">
-        <div class="container text-center">
-            <h2 class="fw-bold mb-4">MathCoco 安心學習 3 大承諾</h2>
-            <div class="row g-4 justify-content-center">
-                <div class="col-md-4">
-                    <div class="p-4 rounded-4 bg-light h-100">
-                        <div class="fs-1 mb-2">🚫</div>
-                        <h5 class="fw-bold mb-2">100% 純淨無廣告</h5>
-                        <p class="text-muted small mb-0">絕無干擾學習專注力的橫幅、彈窗或影片廣告，也不內建任何第三方行為追蹤 SDK。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4 rounded-4 bg-light h-100">
-                        <div class="fs-1 mb-2">🔒</div>
-                        <h5 class="fw-bold mb-2">本機優先・選用式匿名排行榜</h5>
-                        <p class="text-muted small mb-0">無需註冊帳號，課程、手寫辨識、QR 掃描與加油錄音皆在本機運行；線上排行榜預設關閉，經家長驗證後僅以匿名暱稱參加且可隨時即時刪除。</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4 rounded-4 bg-light h-100">
-                        <div class="fs-1 mb-2">🛡️</div>
-                        <h5 class="fw-bold mb-2">家長驗證鎖與成人檔案 PIN</h5>
-                        <p class="text-muted small mb-0">內建乘法驗證鎖（Parental Gate）與成人檔案 PIN 碼，安全保護設定畫面、訂閱付款、家庭任務與外部連結。</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 1:1 Customer Support -->
-    <section class="py-5" style="background-color: #FAF5FF;">
-        <div class="container text-center">
-            <div class="p-4 p-lg-5 rounded-4 bg-white border shadow-sm mx-auto" style="max-width: 680px;">
-                <div class="fs-1 mb-2">💬</div>
-                <h3 class="fw-bold mb-2 text-dark">1:1 客服與問題回報</h3>
-                <p class="text-muted mb-4 small">
-                    對 MathCoco 的使用、訂閱或新功能建議有任何疑問嗎？歡迎直接來信聯絡，開發者將及時為您解答。
-                </p>
-                <a href="mailto:chrono.lab.sole@gmail.com" class="btn btn-clay btn-support-email btn-lg px-4">
-                    <i class="bi bi-envelope-fill me-2 fs-5"></i> 寫信給開發者客服 →
+            <div class="mc-footer-social">
+                <a href="https://www.youtube.com/channel/UCIPJg0HK4JKuNKo4rS9xPjg" target="_blank" rel="noopener noreferrer" class="mc-icon-link" aria-label="ChronoLab YouTube">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+                    </svg>
+                </a>
+                <a href="mailto:chrono.lab.sole@gmail.com" class="mc-icon-link" aria-label="客服信箱">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="5" width="18" height="14" rx="2"/>
+                        <polyline points="3 7 12 13 21 7"/>
+                    </svg>
                 </a>
             </div>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-white py-5 border-top">
-        <div class="container text-center">
-            <h5 class="fw-bold mb-3">ChronoLab</h5>
-            <div class="d-flex justify-content-center gap-3 mb-4">
-                <a href="https://www.youtube.com/channel/UCIPJg0HK4JKuNKo4rS9xPjg" target="_blank" rel="noopener noreferrer" class="text-secondary fs-4" aria-label="ChronoLab YouTube"><i class="bi bi-youtube"></i></a>
-                <a href="mailto:chrono.lab.sole@gmail.com" class="text-secondary fs-4" aria-label="客服信箱"><i class="bi bi-envelope"></i></a>
-            </div>
-            <p class="text-muted small mb-0">
-                © 2026 ChronoLab. All rights reserved.<br>
-                <a href="terms-mathcoco.html?lang=zh-tw" class="text-decoration-none text-muted">服務條款</a> | 
-                <a href="privacy-mathcoco.html?lang=zh-tw" class="text-decoration-none text-muted">隱私權政策</a>
-            </p>
-        </div>
     </footer>
-
-    <!-- JS Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
     <script>
         window.MATHCOCO_CONFIG = {
@@ -716,107 +714,99 @@
             pdfManifestUrl: 'pdfs/zh-tw/manifest.json',
             stageLabel: (st) => `第 ${st} 關`,
             emptyStageText: '尚無關卡資料',
-            pdfErrorHtml: (url, folder, fn) => `📂 找不到 <code>${url}</code>，請確認 <code>${folder}/</code> 資料夾內是否有 <strong>${fn}</strong>。`,
+            pdfErrorHtml: (url, folder, fn) => `找不到 <code>${url}</code>，請確認 <code>${folder}/</code> 資料夾內是否有 <strong>${fn}</strong>。`,
             switchVideoAria: (label) => `切換至 ${label}`,
+            playVideoAria: (label) => `播放 ${label}`,
             longformVideoId: null,
             shortsList: [
                 {
-                    label: '🔺 三層金字塔裡藏了幾個三角形？',
+                    label: '三層金字塔裡藏了幾個三角形？',
                     title: 'How many triangles are hidden in this 3-row pyramid? | MathCoco',
                     url: 'https://youtube.com/shorts/PcIFcej6xP4'
                 },
                 {
-                    label: '🧊 只看三張平面圖！共有幾塊 3D 積木？',
+                    label: '只看三張平面圖！共有幾塊 3D 積木？',
                     title: 'Only 3 Flat Blueprints! How Many 3D Blocks? | MathCoco',
                     url: 'https://youtube.com/shorts/EsoZyPpNemE'
                 },
                 {
-                    label: '🌗 白天持續 42 年的神秘行星',
+                    label: '白天持續 42 年的神秘行星',
                     title: 'On This Planet, Daytime Lasts 42 Years | MathCoco',
                     url: 'https://youtube.com/shorts/_KxqLPPJgi8'
                 },
                 {
-                    label: '🔥 一天比一年還長的行星：金星',
+                    label: '一天比一年還長的行星：金星',
                     title: 'On This Planet, One Day Is Longer Than a Year | MathCoco',
                     url: 'https://youtube.com/shorts/0zB4ukUyOeU'
                 },
                 {
-                    label: '💍 從土星雲層上方仰望天空',
+                    label: '從土星雲層上方仰望天空',
                     title: 'What the Sky Looks Like From Saturns Clouds | MathCoco',
                     url: 'https://youtube.com/shorts/yPhFAhcDWTc'
                 },
                 {
-                    label: '🌕 在月球上，地球永遠不會落下',
+                    label: '在月球上，地球永遠不會落下',
                     title: 'From the Moon, Earth NEVER Sets | MathCoco',
                     url: 'https://youtube.com/shorts/bRP6bktIJ1Y'
                 },
                 {
-                    label: '📆 為什麼 2100 年不是閏年？',
+                    label: '為什麼 2100 年不是閏年？',
                     title: '2100 Is NOT a Leap Year (Heres Why) | MathCoco',
                     url: 'https://youtube.com/shorts/H_35WDaLAFs'
                 },
                 {
-                    label: '🏺 古埃及人如何算出一年 365 天？',
+                    label: '古埃及人如何算出一年 365 天？',
                     title: 'How Egypt Cracked 365 Days (No Telescopes) | MathCoco',
                     url: 'https://youtube.com/shorts/7CxpKmW_sro'
                 },
                 {
-                    label: '🌍 一年其實不是剛好 365 天？',
-                    title: 'Wait—a year is NOT 365 days? Look closely at Earths orbit | MathCoco',
+                    label: '一年其實不是剛好 365 天？',
+                    title: 'Wait - a year is NOT 365 days? Look closely at Earths orbit | MathCoco',
                     url: 'https://youtube.com/shorts/j17xs9rkmJw'
                 },
                 {
-                    label: '⚖️ 在北極與赤道量體重一樣嗎？',
+                    label: '在北極與赤道量體重一樣嗎？',
                     title: 'Do You Weigh the SAME at the North Pole & Equator? | MathCoco',
                     url: 'https://youtube.com/shorts/cCPJKvTZnPo'
                 },
                 {
-                    label: '🧭 北極永晝與永夜，哪個更長？',
+                    label: '北極永晝與永夜，哪個更長？',
                     title: 'Midnight Sun vs Polar Night | MathCoco 3D 迷你天文台',
                     url: 'https://youtube.com/shorts/dtO6Gw0oTjs'
                 },
                 {
-                    label: '☀️ 北極太陽幾天後才下山？',
+                    label: '北極太陽幾天後才下山？',
                     title: 'How Many Days Until the Sun Sets at the North Pole? | MathCoco',
                     url: 'https://youtube.com/shorts/h_KOOQNQkMc'
                 },
                 {
-                    label: '✖️ 8 階段視覺乘法練習',
+                    label: '8 階段視覺乘法練習',
                     title: 'Morning Math: 8-Level Multiplication | MathCoco',
                     url: 'https://youtube.com/shorts/cHKi1Z4Z1Ow'
                 },
                 {
-                    label: '➕ 每日手寫加法練習（第 2 關）',
+                    label: '每日手寫加法練習（第 2 關）',
                     title: 'Daily Math: Addition Level 2 | MathCoco',
                     url: 'https://youtube.com/shorts/mH-HKkZfKuM'
                 },
                 {
-                    label: '➕ 每日手寫加法練習（第 1 關）',
+                    label: '每日手寫加法練習（第 1 關）',
                     title: 'Daily Math: Addition Level 1 | MathCoco',
                     url: 'https://youtube.com/shorts/GzCOXFkDuQQ'
                 },
                 {
-                    label: '⚡ 九九乘法視覺閃卡極速挑戰',
+                    label: '九九乘法視覺閃卡極速挑戰',
                     title: 'Visual Flash Cards to Speedrun Multiplication | MathCoco',
                     url: 'https://youtube.com/shorts/KsA-ytVW1TA'
                 },
                 {
-                    label: '🌙 月亮為什麼會變形？3D 迷你天文台',
+                    label: '月亮為什麼會變形？3D 迷你天文台',
                     title: 'Why Does the Moon Change Shape? 3D Observatory in MathCoco',
                     url: 'https://youtube.com/shorts/fU5f1l5DAaw'
                 }
-            ],
-            clock: {
-                am: '上午',
-                pm: '下午',
-                mode24: '24時制',
-                btnTo24: '24小時制',
-                btnTo12: '12小時制',
-                formatTime: (padH, padM) => `${padH}:${padM}`,
-                dialFont: '"Noto Sans TC", Inter, sans-serif'
-            }
+            ]
         };
     </script>
-    <script src="assets/mathcoco.js?v=20261222"></script>
+    <script src="assets/mathcoco-v3.js?v=20270102-v3" defer></script>
 </body>
 </html>

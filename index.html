@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
     <!-- Google Analytics (GA4) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
     <script>
@@ -85,634 +86,634 @@
     }
     </script>
 
-    <!-- CSS Libraries -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Fonts (Strictly 2 Font Families Max, Zero Render-Blocking Frameworks) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- PDF.js Library (Live PDF Worksheet Renderer) -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-
-    <link rel="stylesheet" href="assets/mathcoco.css?v=20261222">
+    <link rel="stylesheet" href="assets/mathcoco-v3.css?v=20270102-v3">
 </head>
 <body>
+    <a class="mc-skip-link" href="#main-content">Skip to content</a>
+    <div id="mc-scroll-sentinel" class="mc-scroll-sentinel" aria-hidden="true"></div>
 
-    <!-- Fixed Navbar -->
-    <nav class="navbar navbar-expand-lg fixed-top">
-        <div class="container">
-            <a class="navbar-brand d-flex align-items-center fw-bold fs-4 text-dark" href="index.html">
-                <img src="mathcoco/icon-192.png" alt="MathCoco Logo" width="36" height="36" class="me-2 rounded-3 shadow-sm">
-                <span style="font-weight: 900; letter-spacing: -0.02em;">ChronoLab</span>
-            </a>
+    <header class="mc-nav">
+        <div class="mc-container mc-nav-inner">
+            <div class="mc-nav-left">
+                <a class="mc-brand" href="index.html">
+                    <img src="mathcoco/icon-192.png" alt="" width="34" height="34" class="mc-brand-icon">
+                    <span>MathCoco</span>
+                </a>
 
-            <button class="navbar-toggler border-0 shadow-none px-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                <nav class="mc-app-switch" aria-label="Switch ChronoLab app">
+                    <a href="index.html" aria-current="page">MathCoco</a>
+                    <a href="chronofit.html">ChronoFit</a>
+                </nav>
 
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav nav-app-switcher me-auto ms-lg-4 mt-2 mt-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="index.html">⏰ MathCoco</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="chronofit.html">🏋️ ChronoFit</a>
-                    </li>
+                <nav aria-label="Primary sections">
+                    <ul class="mc-nav-links">
+                        <li><a href="#web-taste-section">Web Preview</a></li>
+                        <li><a href="#pdf-bank-section">PDF Bank</a></li>
+                        <li><a href="#curriculum-section">Curriculum</a></li>
+                        <li><a href="#safety-section">Safety</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="mc-nav-right">
+                <button
+                    type="button"
+                    id="mc-lang-trigger"
+                    class="mc-lang-btn"
+                    popovertarget="mc-lang-menu"
+                    popovertargetaction="toggle"
+                    aria-expanded="false"
+                    aria-controls="mc-lang-menu"
+                    aria-label="Select language (English)">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M2 12h20"/>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                    </svg>
+                    <span>English</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 12 15 18 9"/>
+                    </svg>
+                </button>
+                <ul id="mc-lang-menu" class="mc-lang-popover" popover="auto">
+                    <li><a href="index.html" aria-current="true">English (EN)</a></li>
+                    <li><a href="index-kr.html">한국어 (매쓰고치)</a></li>
+                    <li><a href="index-jp.html">日本語 (JP)</a></li>
+                    <li><a href="index-tw.html">繁體中文 (台灣) (TW)</a></li>
+                    <li><a href="index-hk.html">繁體中文 (香港) (HK)</a></li>
+                    <li><a href="index-cn.html">简体中文 (CN)</a></li>
+                    <li><a href="index-de.html">Deutsch (DE)</a></li>
+                    <li><a href="index-es.html">Español (LATAM) (ES)</a></li>
+                    <li><a href="index-es-es.html">Español (España) (ES-ES)</a></li>
+                    <li><a href="index-fr.html">Français (FR)</a></li>
+                    <li><a href="index-it.html">Italiano (IT)</a></li>
+                    <li><a href="index-nl.html">Nederlands (NL)</a></li>
+                    <li><a href="index-pt.html">Português (BR) (PT-BR)</a></li>
+                    <li><a href="index-pt-pt.html">Português (PT) (PT-PT)</a></li>
+                    <li><a href="index-ru.html">Русский (RU)</a></li>
+                    <li><a href="index-id.html">Bahasa Indonesia (ID)</a></li>
+                    <li><a href="index-ms.html">Bahasa Melayu (MS)</a></li>
+                    <li><a href="index-th.html">ไทย (TH)</a></li>
+                    <li><a href="index-vi.html">Tiếng Việt (VI)</a></li>
                 </ul>
 
-                <div class="ms-auto d-flex flex-wrap align-items-center gap-2 mt-3 mt-lg-0">
-                    <div class="dropdown position-relative">
-                        <button class="btn btn-light dropdown-toggle btn-sm rounded-pill border px-3 fw-bold" type="button" data-bs-toggle="dropdown">
-                            🌐 English
-                        </button>
-                        <ul class="dropdown-menu dropdown-menu-start dropdown-menu-lg-end border-0 shadow rounded-4" style="max-height: 360px; overflow-y: auto;">
-                            <li><a class="dropdown-item active fw-bold" href="index.html">English (EN)</a></li>
-                            <li><a class="dropdown-item" href="index-kr.html">한국어 (매쓰고치)</a></li>
-                            <li><a class="dropdown-item" href="index-jp.html">日本語 (JP)</a></li>
-                            <li><a class="dropdown-item" href="index-tw.html">繁體中文 (台灣) (TW)</a></li>
-                            <li><a class="dropdown-item" href="index-hk.html">繁體中文 (香港) (HK)</a></li>
-                            <li><a class="dropdown-item" href="index-cn.html">简体中文 (CN)</a></li>
-                            <li><a class="dropdown-item" href="index-de.html">Deutsch (DE)</a></li>
-                            <li><a class="dropdown-item" href="index-es.html">Español (LATAM) (ES)</a></li>
-                            <li><a class="dropdown-item" href="index-es-es.html">Español (España) (ES-ES)</a></li>
-                            <li><a class="dropdown-item" href="index-fr.html">Français (FR)</a></li>
-                            <li><a class="dropdown-item" href="index-it.html">Italiano (IT)</a></li>
-                            <li><a class="dropdown-item" href="index-nl.html">Nederlands (NL)</a></li>
-                            <li><a class="dropdown-item" href="index-pt.html">Português (BR) (PT-BR)</a></li>
-                            <li><a class="dropdown-item" href="index-pt-pt.html">Português (PT) (PT-PT)</a></li>
-                            <li><a class="dropdown-item" href="index-ru.html">Русский (RU)</a></li>
-                            <li><a class="dropdown-item" href="index-id.html">Bahasa Indonesia (ID)</a></li>
-                            <li><a class="dropdown-item" href="index-ms.html">Bahasa Melayu (MS)</a></li>
-                            <li><a class="dropdown-item" href="index-th.html">ไทย (TH)</a></li>
-                            <li><a class="dropdown-item" href="index-vi.html">Tiếng Việt (VI)</a></li>
-                        </ul>
-                    </div>
+                <a href="mailto:chrono.lab.sole@gmail.com" class="mc-nav-support">Contact Support</a>
 
-                    <a href="mailto:chrono.lab.sole@gmail.com" class="btn btn-clay btn-support-email btn-sm px-3">
-                        <i class="bi bi-envelope-fill me-1"></i> Contact Support
-                    </a>
-                </div>
+                <button
+                    type="button"
+                    id="mc-nav-toggle"
+                    class="mc-nav-toggle"
+                    aria-expanded="false"
+                    aria-controls="mc-mobile-drawer"
+                    aria-label="Open menu">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="4" y1="7" x2="20" y2="7"/>
+                        <line x1="4" y1="12" x2="20" y2="12"/>
+                        <line x1="4" y1="17" x2="20" y2="17"/>
+                    </svg>
+                </button>
             </div>
         </div>
-    </nav>
 
-    <!-- Hero Section & Click-to-Play 3D Shorts Carousel -->
-    <section class="hero-section">
-        <div class="container">
-            <div class="row align-items-center g-4 g-lg-5">
-                
-                <!-- Left: Headline & Store CTA -->
-                <div class="col-lg-6 text-center text-lg-start" data-aos="fade-up">
-                    <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start mb-3">
-                        <span class="badge hero-badge px-3 py-2 rounded-pill">
-                            👁️ See · 👂 Hear · ✋ Touch How Math Truly Works
-                        </span>
-                        <span class="badge new-v16-pill px-3 py-2 rounded-pill">
-                            v2.4 Update: Number Sense · 20 Free Previews · PIN Lock Filter · 4K Free Flight
-                        </span>
-                        <span class="badge release-pill px-3 py-2 rounded-pill">
-                            iOS · Android Official Release
-                        </span>
-                    </div>
+        <div id="mc-mobile-drawer" class="mc-mobile-drawer">
+            <nav class="mc-mobile-drawer-links" aria-label="Primary sections">
+                <a href="#web-taste-section">Web Preview</a>
+                <a href="#pdf-bank-section">PDF Bank</a>
+                <a href="#curriculum-section">Curriculum</a>
+                <a href="#safety-section">Safety</a>
+            </nav>
+            <div class="mc-mobile-drawer-actions">
+                <a href="chronofit.html" class="mc-text-action">ChronoFit</a>
+                <a href="mailto:chrono.lab.sole@gmail.com" class="mc-btn-ink">Contact Support</a>
+            </div>
+        </div>
+    </header>
 
-                    <h1 class="hero-headline mb-3">
-                        See, Hear & Touch<br>
-                        <span class="highlight">How Math Truly Works — MathCoco 2.4</span>
+    <main id="main-content">
+        <!-- 1. Hero Section & Wide 5-Card 3D Shorts Stage -->
+        <section class="mc-hero" aria-labelledby="hero-heading">
+            <div class="mc-container">
+                <div class="mc-hero-head">
+                    <h1 id="hero-heading" class="mc-hero-title">
+                        See, Hear & Touch <span class="mc-hero-accent">How Math Truly Works</span>, <img src="mathcoco/icon-192.png" alt="" width="56" height="56" class="mc-inline-mark">MathCoco 2.4
                     </h1>
 
-                    <p class="lead text-secondary mb-4" style="line-height: 1.8; font-size: 1.05rem;">
-                        Build foundational <strong>Number Sense (Counting, Number Bonds, Order Counting &amp; Make-10 Pair Pop)</strong>, explore <strong>25 Fractals, Matchstick Dojos, Tangram, 3D Cubes &amp; Free Shape Counting</strong>, train <strong>13-level Flash Anzan</strong>, steer the <strong>4K Observatory Free Flight</strong>, and print 14 PDF banks—30 units across 4 worlds.
-                    </p>
+                    <p class="mc-hero-lead">Build foundational Number Sense (Counting, Number Bonds, Order Counting &amp; Make-10 Pair Pop), explore 25 Fractals, Matchstick Dojos, Tangram, 3D Cubes &amp; Free Shape Counting, train 13-level Flash Anzan, steer the 4K Observatory Free Flight, and print 14 PDF banks, 30 units across 4 worlds.</p>
 
-                    <!-- Store Download Buttons -->
-                    <div class="d-flex flex-column flex-sm-row flex-wrap gap-3 justify-content-center justify-content-lg-start align-items-stretch align-items-sm-center mb-3">
-                        <a href="https://apps.apple.com/us/app/id6806621843" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-appstore">
-                            <i class="bi bi-apple fs-3"></i>
-                            <div class="text-start" style="line-height: 1.15;">
-                                <div style="font-size: 0.68rem; opacity: 0.85;">Download on the</div>
-                                <div style="font-size: 1.05rem; font-weight: 800;">App Store</div>
-                            </div>
+                    <div class="mc-store-row">
+                        <a href="https://apps.apple.com/us/app/id6806621843" target="_blank" rel="noopener noreferrer" class="mc-store-btn mc-store-btn-primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94.99-3.07-.96.04-2.13.64-2.82 1.45-.61.7-.15 1.85-.01 2.96 1.07.08 2.17-.53 2.84-1.34"/>
+                            </svg>
+                            <span>Download on App Store</span>
                         </a>
 
-                        <a href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-googleplay">
-                            <i class="bi bi-google-play fs-3" style="color: #00B894;"></i>
-                            <div class="text-start" style="line-height: 1.15;">
-                                <div style="font-size: 0.68rem; color: #64748B;">GET IT ON</div>
-                                <div style="font-size: 1.05rem; font-weight: 800; color: #1E1B4B;">Google Play</div>
-                            </div>
+                        <a href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer" class="mc-store-btn mc-store-btn-secondary">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M3.6 2.6A1.3 1.3 0 0 0 3 3.7v16.6a1.3 1.3 0 0 0 .6 1.1l9.5-9.4L3.6 2.6z" fill="#0A755C"/>
+                                <path d="M16.2 8.9 5 2.5l8.1 9.5 3.1-3.1z" fill="#1D4ED8"/>
+                                <path d="M16.2 15.1 13.1 12 5 21.5l11.2-6.4z" fill="#C2412D"/>
+                                <path d="M20.4 11.3 16.2 8.9 13.1 12l3.1 3.1 4.2-2.4a1.1 1.1 0 0 0 0-1.4z" fill="#A86008"/>
+                            </svg>
+                            <span>Get it on Google Play</span>
                         </a>
                     </div>
 
-                    <div class="text-muted small mt-2">
-                        100% Ad-Free · On-Device First · 20 Free Previews Before Subscribing · Parent-Verified Opt-In Rankings
-                    </div>
+                    <p class="mc-hero-note">100% Ad-Free · On-Device First · 20 Free Previews Before Subscribing · Parent-Verified Opt-In Rankings</p>
                 </div>
 
-                <!-- Right: Click-to-Play 3D Shorts Carousel Showroom -->
-                <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="150">
-                    <div class="shorts-carousel-section">
-                        <!-- 3D Peek Carousel Stage -->
-                        <div id="shorts-carousel-stage" class="shorts-carousel-stage" aria-label="MathCoco Video Showcase"></div>
+                <div class="mc-shorts-showcase">
+                    <div id="shorts-carousel-stage" class="mc-shorts-stage" aria-label="MathCoco Video Showcase"></div>
 
-                        <!-- Prev / Dots / Next Controls -->
-                        <div class="shorts-carousel-controls">
-                            <button type="button" class="shorts-arrow-btn" onclick="stepShortsCarousel(-1)" aria-label="Previous video">
-                                ‹
+                    <div class="mc-shorts-bar">
+                        <div class="mc-shorts-arrows">
+                            <button type="button" class="mc-circle-btn" onclick="stepShortsCarousel(-1)" aria-label="Previous video">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="15 18 9 12 15 6"/>
+                                </svg>
                             </button>
-                            <div id="shorts-carousel-dots" class="shorts-dots" role="tablist" aria-label="Select video"></div>
-                            <button type="button" class="shorts-arrow-btn" onclick="stepShortsCarousel(1)" aria-label="Next video">
-                                ›
+                            <button type="button" class="mc-circle-btn" onclick="stepShortsCarousel(1)" aria-label="Next video">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="9 18 15 12 9 6"/>
+                                </svg>
                             </button>
                         </div>
 
-                        <!-- Active Video Label & Direct YouTube Link -->
-                        <div class="shorts-caption-bar">
-                            <span id="shorts-active-label" class="shorts-active-pill"></span>
-                            <a id="shorts-yt-external" href="#" target="_blank" rel="noopener noreferrer" class="shorts-yt-link">
-                                <i class="bi bi-youtube"></i> Watch on YouTube
-                            </a>
+                        <div class="mc-shorts-status">
+                            <span id="shorts-counter" class="mc-shorts-counter">01 / 17</span>
+                            <span id="shorts-active-label" class="mc-shorts-label">How Many Triangles in This 3-Row Pyramid?</span>
                         </div>
-                        <div class="text-center text-muted mt-2" style="font-size: 0.78rem; font-weight: 600;">
-                            ▶ Tap the video to play with sound • Tap side cards to switch
-                        </div>
-                        <div class="doc-series-strip">
-                            <a href="https://youtu.be/kfPqeAnz3Q4" target="_blank" rel="noopener noreferrer" class="doc-series-link">
-                                <i class="bi bi-play-circle-fill"></i> Watch Full 16:9 Episode: Midnight Sun vs Polar Night (2:44)
-                            </a>
-                        </div>
-                    </div>
-                </div>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- Interactive Web Taste Showcase (WASM) -->
-    <section id="web-taste-section" class="web-taste-section">
-        <div class="container">
-            <div class="web-taste-stack">
-                <!-- 1. MathCoco Play 20 Free Interactive Math Quizzes Hub -->
-                <div class="web-taste-card" data-aos="fade-up">
-                    <div class="web-taste-emblem" aria-hidden="true">
-                        <img src="demo/play/composeResources/wooagong.shared.generated.resources/drawable/icon_cray_study.webp" alt="MathCoco Play 20 Free Math Quizzes">
-                        <span class="web-taste-live-dot"></span>
-                    </div>
-                    <div class="web-taste-body">
-                        <div class="web-taste-eyebrow">
-                            v2.4 · Free Web Arcade (No Install) · Live Global Rankings
-                        </div>
-                        <h2 class="web-taste-title">MathCoco Play · 20 Free Interactive Math Quizzes</h2>
-                        <p class="web-taste-desc">
-                            Try Number Counting, Make-10 Pair Pop &amp; Order Counting 20s previews, Number Bonds, Flash Anzan Lv.1 (5 problems), 81-card Times Tables, 4 Operations, 6 Clock &amp; Calendar quizzes, Free Shape Counting, 3D Stacking Cubes &amp; Tri-View right in your browser with handwriting recognition and live rankings.
-                        </p>
-                        <div class="web-taste-chips">
-                            <span class="web-taste-chip">3 Number Sense</span>
-                            <span class="web-taste-chip">7 Arithmetic &amp; Anzan</span>
-                            <span class="web-taste-chip">6 Time &amp; Calendar</span>
-                            <span class="web-taste-chip">4 Geometry &amp; 3D</span>
-                            <span class="web-taste-chip">Handwriting &amp; Live Ranking</span>
-                        </div>
-                    </div>
-                    <div class="web-taste-action">
-                        <a href="demo/play/" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-web-taste-launch">
-                            <span>Play 20 Free Quizzes</span>
-                            <i class="bi bi-box-arrow-up-right" style="font-size: 0.9rem;"></i>
+                        <a id="shorts-yt-external" href="https://youtube.com/shorts/PcIFcej6xP4" target="_blank" rel="noopener noreferrer" class="mc-shorts-yt">
+                            <span>Watch on YouTube</span>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                <polyline points="15 3 21 3 21 9"/>
+                                <line x1="10" y1="14" x2="21" y2="3"/>
+                            </svg>
                         </a>
-                        <div class="web-taste-hint">Opens in a new tab · Desktop &amp; Mobile</div>
                     </div>
-                </div>
-
-                <!-- 2. 3D Mini Observatory 1-Min Preview -->
-                <div class="web-taste-card web-taste-card-cosmic" data-aos="fade-up" data-aos-delay="60">
-                    <div class="web-taste-emblem" aria-hidden="true">
-                        <svg width="58" height="58" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <defs>
-                                <radialGradient id="obsEarthEn" cx="35%" cy="32%" r="68%">
-                                    <stop offset="0%" stop-color="#38BDF8"/>
-                                    <stop offset="55%" stop-color="#0284C7"/>
-                                    <stop offset="100%" stop-color="#1E3A8A"/>
-                                </radialGradient>
-                            </defs>
-                            <ellipse cx="32" cy="34" rx="28" ry="11" transform="rotate(-18 32 34)" stroke="#7DD3FC" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
-                            <circle cx="31" cy="33" r="18" fill="url(#obsEarthEn)"/>
-                            <path d="M23 23C27 21 31 23 30 27C29 31 24 31 22 35C20 38 17 36 17 32C17 28 19 25 23 23Z" fill="#34D399" fill-opacity="0.9"/>
-                            <path d="M35 28C39 27 44 30 43 35C42 39 37 42 34 39C32 36 32 30 35 28Z" fill="#10B981" fill-opacity="0.88"/>
-                            <circle cx="51" cy="22" r="5.2" fill="#FEF08A"/>
-                            <circle cx="52.6" cy="21.4" r="4.6" fill="#0F172A" fill-opacity="0.42"/>
-                            <circle cx="13" cy="17" r="1.6" fill="#FEF08A"/>
-                            <circle cx="50" cy="46" r="1.4" fill="#BAE6FD"/>
-                        </svg>
-                        <span class="web-taste-live-dot"></span>
-                    </div>
-                    <div class="web-taste-body">
-                        <div class="web-taste-eyebrow">
-                            🌌 Free 3D Web Space Tour • No Install or Login
-                        </div>
-                        <h2 class="web-taste-title">3D Mini Observatory · 1-Minute Space Tour</h2>
-                        <p class="web-taste-desc">
-                            Spin Earth &amp; the Moon 360°, locate Coco, watch real-time Moon phases and the Solar System, and see Satellite HD transform into Matte Clay at 30 seconds.
-                        </p>
-                        <div class="web-taste-chips">
-                            <span class="web-taste-chip">🌍 360° Earth &amp; Moon</span>
-                            <span class="web-taste-chip">◎ Find Coco</span>
-                            <span class="web-taste-chip">🪐 1x–3x Solar System</span>
-                            <span class="web-taste-chip">🎨 30s Matte Clay Switch</span>
-                        </div>
-                    </div>
-                    <div class="web-taste-action">
-                        <a href="demo/observatory/" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-web-taste-cosmic">
-                            <span>🚀 Try 1-Min Tour</span>
-                            <i class="bi bi-box-arrow-up-right" style="font-size: 0.9rem;"></i>
+                    <div class="mc-doc-row">
+                        <a href="https://youtu.be/kfPqeAnz3Q4" target="_blank" rel="noopener noreferrer" class="mc-doc-link">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polygon points="10 8 16 12 10 16 10 8"/>
+                            </svg>
+                            <span>Watch Full 16:9 Episode: Midnight Sun vs Polar Night (2:44)</span>
                         </a>
-                        <div class="web-taste-hint">Opens in a new tab · Desktop &amp; Mobile</div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- MathCoco Design Philosophy: 3 Answers Only an App Can Deliver -->
-    <section id="philosophy-section" class="philosophy-section">
-        <div class="container text-center">
-            <div data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">
-                    💡 MathCoco Design Philosophy
-                </span>
-                <h2 class="fw-bold display-6 mb-3" style="color: #1E1B4B;">
-                    What Can an App Do That <span style="color: var(--brand-purple);">Paper Alone Never Could?</span>
-                </h2>
-                <p class="philosophy-quote-lead">
-                    While building MathCoco, we kept asking what makes time, arithmetic, geometry, and number sense truly click—and united these <strong>three answers</strong> into MathCoco 2.4.
-                </p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="50">
-                    <div class="philosophy-card">
-                        <div class="philosophy-num">01</div>
-                        <h4>The freedom to bring unseen mental concepts vividly to life</h4>
-                        <p>Watch live 3D celestial motion synced with clocks & calendars and 16 CPA visual models turn abstract numbers into clear intuition.</p>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="120">
-                    <div class="philosophy-card">
-                        <div class="philosophy-num">02</div>
-                        <h4>Living manipulatives that respond the instant you touch them</h4>
-                        <p>Turn clock hands, orbit Earth around the Sun, and write carries, borrows & long division directly on screen with instant offline grading.</p>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="190">
-                    <div class="philosophy-card">
-                        <div class="philosophy-num">03</div>
-                        <h4>An endless engine that generates fresh step-by-step problems</h4>
-                        <p>From clock, time & calendar quizzes to 35 arithmetic levels, 5-minute daily Auto Play, and unlimited printable CPA PDF worksheets & answer keys.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        <!-- 2. Dark Atmospheric Glass Web Taste Showcase (Multi-Plane Parallax) -->
+        <section id="web-taste-section" class="mc-cosmos-section" aria-labelledby="web-taste-heading">
+            <div class="mc-cosmos-bg-layer" aria-hidden="true"></div>
+            <div class="mc-cosmos-mid-layer" aria-hidden="true"></div>
+            <div class="mc-cosmos-scrim" aria-hidden="true"></div>
 
-<!-- Unlimited Printable PDF Worksheet Bank -->
-    <section id="pdf-bank-section" class="pdf-showcase-section">
-        <div class="container">
-            <div class="text-center mb-4" data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">
-                    🖨️ Screen & Paper Balance • Unlimited Printable PDF Worksheet Bank
-                </span>
-                <h2 class="fw-bold display-6 mb-3" style="color: #1E1B4B; line-height: 1.3;">
-                    Hesitant about screen-only learning for young kids?<br>
-                    <span style="color: var(--brand-purple);">Print unlimited custom worksheets & red-pen keys at home!</span>
-                </h2>
-                <p class="text-muted mx-auto mb-4" style="max-width: 740px; line-height: 1.75; font-size: 1.02rem;">
-                    Understand the concept interactively on screen, then build calm focus with pencil and paper.<br class="d-none d-md-inline">
-                    Print unlimited fresh <strong>CPA visual worksheets & red-pen answer keys</strong>—for both whole-number arithmetic and clock, time & calendar quizzes!
-                </p>
-
-                <!-- 4 Key Customization Highlights -->
-                <div class="row g-3 justify-content-center mx-auto mb-4 text-start" style="max-width: 980px;">
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">📐</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">A4 to A0 • Orientation</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">Portrait or landscape layouts</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">🔢</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">Problem Count Control</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">Adjust problems per page</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">💡</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">Visual Scaffolding</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">Regrouping & estimation boxes</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">🖍️</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">Red-Pen Answer Keys</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">Full vertical solution steps</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Live PDF Worksheet Showroom (pdfs/en/manifest.json — 14 Quizzes · 105 Levels · 257 US Letter Sheets) -->
-            <div class="pdf-library-card" data-aos="zoom-in">
-                <div class="pdf-spec-meta-bar">
-                    <span class="pdf-spec-chip">📐 US Letter Portrait · 10 Problems</span>
-                    <span class="pdf-spec-chip">🖍️ Worksheet + Red-Pen Answer Key (2 Pages)</span>
-                    <span class="pdf-spec-chip">📚 All 14 Quizzes · 105 Levels · <strong id="pdf-total-count">257</strong> Sheets</span>
-                    <a href="worksheets/" class="pdf-spec-chip text-decoration-none fw-bold" style="color: var(--brand-purple);">Printable Topic Guides (Grades 1–6 / Primary 1–6) &rarr;</a>
+            <div class="mc-container mc-cosmos-content">
+                <div class="mc-section-head" data-reveal>
+                    <h2 id="web-taste-heading" class="mc-section-title">Try MathCoco right in your browser</h2>
+                    <p class="mc-section-desc">Explore 20 hands-on math quizzes and the 3D Mini Observatory right away, with no install or sign-up required.</p>
                 </div>
 
-                <!-- 1. 14 Quiz Tabs (5 Arithmetic & Anzan + 6 Time & Calendar + 3 Geometry) -->
-                <div class="pdf-subject-tabs" id="pdf-subject-tabs">
-                    <div class="pdf-tab-row">
-                        <span class="pdf-tab-group-label">Arithmetic · Anzan</span>
-                        <button type="button" class="pdf-subject-btn active" data-subj="add" onclick="selectPdfSubject('add', this)">
-                            ➕ Addition <span class="count-pill" id="count-add">30</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="sub" onclick="selectPdfSubject('sub', this)">
-                            ➖ Subtraction <span class="count-pill" id="count-sub">33</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="mul" onclick="selectPdfSubject('mul', this)">
-                            ✖️ Multiplication <span class="count-pill" id="count-mul">29</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="div" onclick="selectPdfSubject('div', this)">
-                            ➗ Division <span class="count-pill" id="count-div">23</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="flash-anzan" onclick="selectPdfSubject('flash-anzan', this)">
-                            🧮 Flash Anzan <span class="count-pill" id="count-flash-anzan">25</span>
-                        </button>
-                    </div>
-                    <div class="pdf-tab-row">
-                        <span class="pdf-tab-group-label">Clock · Time · Calendar</span>
-                        <button type="button" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" onclick="selectPdfSubject('clock', this)">
-                            ⏰ Clock Reading <span class="count-pill" id="count-clock">14</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="duration" onclick="selectPdfSubject('duration', this)">
-                            ⏱️ Elapsed Time <span class="count-pill" id="count-duration">22</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="timeop" onclick="selectPdfSubject('timeop', this)">
-                            🕒 Time Math <span class="count-pill" id="count-timeop">21</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="cal-period" onclick="selectPdfSubject('cal-period', this)">
-                            📆 Period Count <span class="count-pill" id="count-cal-period">12</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="cal-datecalc" onclick="selectPdfSubject('cal-datecalc', this)">
-                            📅 Date Math <span class="count-pill" id="count-cal-datecalc">10</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="cal-datefind" onclick="selectPdfSubject('cal-datefind', this)">
-                            🔍 Date Finder <span class="count-pill" id="count-cal-datefind">4</span>
-                        </button>
-                    </div>
-                    <div class="pdf-tab-row">
-                        <span class="pdf-tab-group-label">Geometry · 3D Spatial</span>
-                        <button type="button" class="pdf-subject-btn" data-subj="cubes" onclick="selectPdfSubject('cubes', this)">
-                            🧊 Stacking Cubes <span class="count-pill" id="count-cubes">10</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="triview" onclick="selectPdfSubject('triview', this)">
-                            📐 Tri-View Cubes <span class="count-pill" id="count-triview">12</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="shapecount" onclick="selectPdfSubject('shapecount', this)">
-                            🔺 Shape Counting <span class="count-pill" id="count-shapecount">12</span>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- 2. Level & Option Selector Toolbar -->
-                <div class="pdf-selector-toolbar">
-                    <div class="pdf-select-group">
-                        <label for="pdf-stage-select" class="small fw-bold text-secondary mb-0">Level</label>
-                        <select id="pdf-stage-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfStageChange()">
-                        </select>
-
-                        <label for="pdf-num-select" class="small fw-bold text-secondary mb-0 ms-1">Style &amp; Option</label>
-                        <select id="pdf-num-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfNumberChange()">
-                        </select>
-                    </div>
-
-                    <div class="d-flex align-items-center gap-2">
-                        <button type="button" id="pdf-prev-btn" class="pdf-nav-btn" onclick="stepPdfItem(-1)" title="Previous Worksheet">
-                            <i class="bi bi-chevron-left"></i> Prev
-                        </button>
-                        <button type="button" id="pdf-random-btn" class="pdf-nav-btn" onclick="pickRandomPdfItem()" title="Pick Random Sample">
-                            🎲 Random
-                        </button>
-                        <button type="button" id="pdf-next-btn" class="pdf-nav-btn" onclick="stepPdfItem(1)" title="Next Worksheet">
-                            Next <i class="bi bi-chevron-right"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- 3. Dual Page Live PDF Stage (Page 1: Worksheet / Page 2: Red-Pen Solution Key) -->
-                <div class="pdf-paper-stage">
-                    <div class="row g-3 justify-content-center" id="pdf-pages-row">
-                        <!-- Page 1: Student Worksheet -->
-                        <div class="col-md-6" id="pdf-col-page1">
-                            <div class="pdf-sheet-box">
-                                <div class="d-flex justify-content-between align-items-center mb-2 px-1">
-                                    <span class="badge bg-dark rounded-pill px-3 py-1">📄 Page 1 : Student Worksheet</span>
-                                    <span class="text-muted small fw-bold font-monospace" id="current-pdf-title">Addition · Lv.1 · Concrete · Mixed Scenes</span>
+                <div class="mc-glass-grid">
+                    <article class="mc-glass-card" data-reveal>
+                        <div>
+                            <div class="mc-glass-top">
+                                <div class="mc-glass-emblem" aria-hidden="true">
+                                    <img src="demo/play/composeResources/wooagong.shared.generated.resources/drawable/icon_cray_study.webp" alt="" width="44" height="44" loading="lazy">
                                 </div>
-                                <div class="pdf-canvas-wrap" onclick="openCurrentPdfInNewTab()" title="Click to open full PDF in a new tab">
+                                <div>
+                                    <h3 class="mc-glass-title">MathCoco Play · 20 Free Interactive Math Quizzes</h3>
+                                    <p class="mc-glass-meta">v2.4 · Free Web Arcade (No Install) · Live Global Rankings</p>
+                                </div>
+                            </div>
+
+                            <p class="mc-glass-desc">Try Number Counting, Make-10 Pair Pop &amp; Order Counting 20s previews, Number Bonds, Flash Anzan Lv.1 (5 problems), 81-card Times Tables, 4 Operations, 6 Clock &amp; Calendar quizzes, Free Shape Counting, 3D Stacking Cubes &amp; Tri-View right in your browser with handwriting recognition and live rankings.</p>
+                            <p class="mc-glass-spec">3 Number Sense · 7 Arithmetic &amp; Anzan · 6 Time &amp; Calendar · 4 Geometry &amp; 3D · Handwriting &amp; Live Ranking</p>
+                        </div>
+
+                        <div class="mc-glass-footer">
+                            <a href="demo/play/" target="_blank" rel="noopener noreferrer" class="mc-glass-cta">
+                                <span>Play 20 Free Quizzes</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7 17L17 7"/>
+                                    <polyline points="7 7 17 7 17 17"/>
+                                </svg>
+                            </a>
+                            <span class="mc-glass-hint">Opens in a new tab · Desktop &amp; Mobile</span>
+                        </div>
+                    </article>
+
+                    <article class="mc-glass-card" data-reveal>
+                        <div>
+                            <div class="mc-glass-top">
+                                <div class="mc-glass-emblem" aria-hidden="true">
+                                    <svg width="40" height="40" viewBox="0 0 64 64" fill="none">
+                                        <ellipse cx="32" cy="34" rx="26" ry="10" transform="rotate(-18 32 34)" stroke="#ADC9EB" stroke-opacity="0.72" stroke-width="2" stroke-dasharray="4 3"/>
+                                        <circle cx="31" cy="33" r="16" fill="#38BDF8" fill-opacity="0.22" stroke="#DAE2FD" stroke-width="2"/>
+                                        <path d="M22 25c4-2 8 0 7 4s-5 4-7 7c-2 2-4 0-4-3 0-4 1-6 4-8Z" fill="#34D399" fill-opacity="0.88"/>
+                                        <path d="M35 28c4-1 8 2 7 7s-5 6-8 4c-2-2-2-9 1-11Z" fill="#34D399" fill-opacity="0.74"/>
+                                        <circle cx="51" cy="21" r="4.5" fill="#F8FAFC"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="mc-glass-title">3D Mini Observatory · 1-Minute Space Tour</h3>
+                                    <p class="mc-glass-meta">Free 3D Web Space Tour • No Install or Login</p>
+                                </div>
+                            </div>
+
+                            <p class="mc-glass-desc">Spin Earth &amp; the Moon 360°, locate Coco, watch real-time Moon phases and the Solar System, and see Satellite HD transform into Matte Clay at 30 seconds.</p>
+                            <p class="mc-glass-spec">360° Earth &amp; Moon · ◎ Find Coco · 1x–3x Solar System · 30s Matte Clay Switch</p>
+                        </div>
+
+                        <div class="mc-glass-footer">
+                            <a href="demo/observatory/" target="_blank" rel="noopener noreferrer" class="mc-glass-cta">
+                                <span>Try 1-Min Tour</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7 17L17 7"/>
+                                    <polyline points="7 7 17 7 17 17"/>
+                                </svg>
+                            </a>
+                            <span class="mc-glass-hint">Opens in a new tab · Desktop &amp; Mobile</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Design Philosophy (Asymmetric 2-Column Editorial Split) -->
+        <section id="philosophy-section" class="mc-section" aria-labelledby="philosophy-heading">
+            <div class="mc-container">
+                <div class="mc-split-editorial">
+                    <div class="mc-sticky-lead" data-reveal>
+                        <h2 id="philosophy-heading" class="mc-section-title">What Can an App Do That Paper Alone Never Could?</h2>
+                        <p class="mc-section-desc">While building MathCoco, we kept asking what makes time, arithmetic, geometry, and number sense truly click, and united these three answers into MathCoco 2.4.</p>
+                    </div>
+
+                    <div class="mc-editorial-list">
+                        <article class="mc-editorial-row" data-reveal>
+                            <h3>The freedom to bring unseen mental concepts vividly to life</h3>
+                            <p>Watch live 3D celestial motion synced with clocks & calendars and 16 CPA visual models turn abstract numbers into clear intuition.</p>
+                        </article>
+
+                        <article class="mc-editorial-row" data-reveal>
+                            <h3>Living manipulatives that respond the instant you touch them</h3>
+                            <p>Turn clock hands, orbit Earth around the Sun, and write carries, borrows & long division directly on screen with instant offline grading.</p>
+                        </article>
+
+                        <article class="mc-editorial-row" data-reveal>
+                            <h3>An endless engine that generates fresh step-by-step problems</h3>
+                            <p>From clock, time & calendar quizzes to 35 arithmetic levels, 5-minute daily Auto Play, and unlimited printable CPA PDF worksheets & answer keys.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Printable PDF Worksheet Bank (Lazy pdf.js + Real 2-Page Preview) -->
+        <section id="pdf-bank-section" class="mc-section mc-section-subtle mc-deferred-section" aria-labelledby="pdf-bank-heading">
+            <div class="mc-container">
+                <div class="mc-section-head mc-section-head-center" data-reveal>
+                    <h2 id="pdf-bank-heading" class="mc-section-title">Hesitant about screen-only learning for young kids? Print unlimited custom worksheets & red-pen keys at home!</h2>
+                    <p class="mc-section-desc">Understand the concept interactively on screen, then build calm focus with pencil and paper. Print unlimited fresh CPA visual worksheets & red-pen answer keys, for both whole-number arithmetic and clock, time & calendar quizzes!</p>
+                </div>
+
+                <div class="mc-pdf-features" data-reveal>
+                    <div class="mc-pdf-feature">
+                        <h3>A4 to A0 • Orientation</h3>
+                        <p>Portrait or landscape layouts</p>
+                    </div>
+                    <div class="mc-pdf-feature">
+                        <h3>Problem Count Control</h3>
+                        <p>Adjust problems per page</p>
+                    </div>
+                    <div class="mc-pdf-feature">
+                        <h3>Visual Scaffolding</h3>
+                        <p>Regrouping & estimation boxes</p>
+                    </div>
+                    <div class="mc-pdf-feature">
+                        <h3>Red-Pen Answer Keys</h3>
+                        <p>Full vertical solution steps</p>
+                    </div>
+                </div>
+
+                <div class="mc-pdf-desk" data-reveal>
+                    <div class="mc-pdf-summary-row">
+                        <p class="mc-pdf-summary">US Letter Portrait · 10 Problems · Worksheet + Red-Pen Answer Key (2 Pages) · All 14 Quizzes · 105 Levels · <strong id="pdf-total-count">257</strong> Sheets</p>
+                        <a href="worksheets/" class="mc-pdf-guide-link">
+                            <span>Printable Topic Guides (Grades 1–6 / Primary 1–6)</span>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <div class="mc-pdf-tabs" id="pdf-subject-tabs" role="tablist" aria-label="PDF Bank">
+                        <div class="mc-pdf-tab-row">
+                            <span class="mc-pdf-group-label">
+                                <span class="mc-domain-dot mc-domain-dot-arithmetic" aria-hidden="true"></span>
+                                <span>Arithmetic · Anzan</span>
+                            </span>
+                            <div class="mc-segmented-strip">
+                                <button type="button" role="tab" class="pdf-subject-btn active" data-subj="add" aria-selected="true" onclick="selectPdfSubject('add', this)">
+                                    Addition <span class="count-pill" id="count-add">30</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="sub" aria-selected="false" onclick="selectPdfSubject('sub', this)">
+                                    Subtraction <span class="count-pill" id="count-sub">33</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="mul" aria-selected="false" onclick="selectPdfSubject('mul', this)">
+                                    Multiplication <span class="count-pill" id="count-mul">29</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="div" aria-selected="false" onclick="selectPdfSubject('div', this)">
+                                    Division <span class="count-pill" id="count-div">23</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="flash-anzan" aria-selected="false" onclick="selectPdfSubject('flash-anzan', this)">
+                                    Flash Anzan <span class="count-pill" id="count-flash-anzan">25</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="mc-pdf-tab-row">
+                            <span class="mc-pdf-group-label">
+                                <span class="mc-domain-dot mc-domain-dot-time" aria-hidden="true"></span>
+                                <span>Clock · Time · Calendar</span>
+                            </span>
+                            <div class="mc-segmented-strip">
+                                <button type="button" role="tab" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" aria-selected="false" onclick="selectPdfSubject('clock', this)">
+                                    Clock Reading <span class="count-pill" id="count-clock">14</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="duration" aria-selected="false" onclick="selectPdfSubject('duration', this)">
+                                    Elapsed Time <span class="count-pill" id="count-duration">22</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="timeop" aria-selected="false" onclick="selectPdfSubject('timeop', this)">
+                                    Time Math <span class="count-pill" id="count-timeop">21</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cal-period" aria-selected="false" onclick="selectPdfSubject('cal-period', this)">
+                                    Period Count <span class="count-pill" id="count-cal-period">12</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cal-datecalc" aria-selected="false" onclick="selectPdfSubject('cal-datecalc', this)">
+                                    Date Math <span class="count-pill" id="count-cal-datecalc">10</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cal-datefind" aria-selected="false" onclick="selectPdfSubject('cal-datefind', this)">
+                                    Date Finder <span class="count-pill" id="count-cal-datefind">4</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="mc-pdf-tab-row">
+                            <span class="mc-pdf-group-label">
+                                <span class="mc-domain-dot mc-domain-dot-geometry" aria-hidden="true"></span>
+                                <span>Geometry · 3D Spatial</span>
+                            </span>
+                            <div class="mc-segmented-strip">
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cubes" aria-selected="false" onclick="selectPdfSubject('cubes', this)">
+                                    Stacking Cubes <span class="count-pill" id="count-cubes">10</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="triview" aria-selected="false" onclick="selectPdfSubject('triview', this)">
+                                    Tri-View Cubes <span class="count-pill" id="count-triview">12</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="shapecount" aria-selected="false" onclick="selectPdfSubject('shapecount', this)">
+                                    Shape Counting <span class="count-pill" id="count-shapecount">12</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mc-pdf-toolbar">
+                        <div class="mc-pdf-selects">
+                            <div class="mc-select-field">
+                                <label for="pdf-stage-select">Level</label>
+                                <select id="pdf-stage-select" class="mc-select" onchange="onPdfStageChange()"></select>
+                            </div>
+                            <div class="mc-select-field">
+                                <label for="pdf-num-select">Style &amp; Option</label>
+                                <select id="pdf-num-select" class="mc-select" onchange="onPdfNumberChange()"></select>
+                            </div>
+                        </div>
+
+                        <div class="mc-pdf-nav-group">
+                            <button type="button" id="pdf-prev-btn" class="pdf-nav-btn" onclick="stepPdfItem(-1)">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="15 18 9 12 15 6"/>
+                                </svg>
+                                <span>Prev</span>
+                            </button>
+                            <button type="button" id="pdf-random-btn" class="pdf-nav-btn" onclick="pickRandomPdfItem()">
+                                <span>Random</span>
+                            </button>
+                            <button type="button" id="pdf-next-btn" class="pdf-nav-btn" onclick="stepPdfItem(1)">
+                                <span>Next</span>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="9 18 15 12 9 6"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="mc-pdf-stage">
+                        <div class="mc-pdf-pages">
+                            <div class="mc-pdf-col" id="pdf-col-page1">
+                                <div class="mc-sheet-header">
+                                    <span class="mc-sheet-label">Page 1 : Student Worksheet</span>
+                                    <span class="mc-sheet-title" id="current-pdf-title">Addition · Lv.1 · Concrete · Mixed Scenes</span>
+                                </div>
+                                <button type="button" class="mc-canvas-trigger is-loading" data-loading-label="Loading PDF preview..." onclick="openCurrentPdfInNewTab()" aria-label="Open Page 1 student worksheet PDF in a new tab">
                                     <canvas id="pdfCanvasPage1"></canvas>
-                                </div>
+                                </button>
                             </div>
-                        </div>
 
-                        <!-- Page 2: Red-Pen Solution Key -->
-                        <div class="col-md-6" id="pdf-col-page2">
-                            <div class="pdf-sheet-box">
-                                <div class="d-flex justify-content-between align-items-center mb-2 px-1">
-                                    <span class="badge bg-danger rounded-pill px-3 py-1">🖍️ Page 2 : Red-Pen Answer Key</span>
-                                    <span class="text-danger small fw-bold">Step-by-Step Working Included</span>
+                            <div class="mc-pdf-col" id="pdf-col-page2">
+                                <div class="mc-sheet-header">
+                                    <span class="mc-sheet-label mc-sheet-label-answer">Page 2 : Red-Pen Answer Key</span>
+                                    <span class="mc-sheet-title">Step-by-Step Working Included</span>
                                 </div>
-                                <div class="pdf-canvas-wrap" onclick="openCurrentPdfInNewTab()" title="Click to open full PDF in a new tab">
+                                <button type="button" class="mc-canvas-trigger is-loading" data-loading-label="Loading PDF preview..." onclick="openCurrentPdfInNewTab()" aria-label="Open Page 2 red-pen answer key PDF in a new tab">
                                     <canvas id="pdfCanvasPage2"></canvas>
-                                </div>
+                                </button>
                             </div>
                         </div>
+
+                        <div id="pdf-status-msg" class="mc-pdf-status" hidden></div>
                     </div>
 
-                    <!-- Status / Loading Message -->
-                    <div id="pdf-status-msg" class="text-center text-muted small py-2 d-none"></div>
+                    <div class="mc-pdf-footer">
+                        <p class="mc-pdf-tip">Click any sample page above or use the buttons on the right to print right away, no sign-up needed!</p>
+                        <div class="mc-pdf-actions">
+                            <a id="pdf-open-btn" href="pdfs/en/add/add_lv01__c-mix_letter_p10.pdf" target="_blank" rel="noopener noreferrer" class="mc-btn-ink">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="6 9 6 2 18 2 18 9"/>
+                                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                                    <rect x="6" y="14" width="12" height="8"/>
+                                </svg>
+                                <span>Open Full PDF • Print</span>
+                            </a>
+                            <a id="pdf-download-btn" href="pdfs/en/add/add_lv01__c-mix_letter_p10.pdf" download="add_lv01__c-mix_letter_p10.pdf" class="mc-text-action">
+                                <span>Save PDF</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curriculum (v2.4 Spotlight + 2-Column Domain Grid) -->
+        <section id="curriculum-section" class="mc-section mc-deferred-section" aria-labelledby="curriculum-heading">
+            <div class="mc-container">
+                <div class="mc-section-head" data-reveal>
+                    <h2 id="curriculum-heading" class="mc-section-title">Core Learning Worlds in MathCoco 2.4</h2>
+                    <p class="mc-section-desc">Number Sense, Arithmetic &amp; Flash Anzan, 3D Geometry &amp; Fractals, 4K Observatory Free Flight, and 14 PDF worksheet banks in one app.</p>
                 </div>
 
-                <!-- 4. Bottom Print & Download Action Bar -->
-                <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mt-3 px-2">
-                    <span class="text-muted small">
-                        💡 Click any sample page above or use the buttons on the right to print right away—no sign-up needed!
-                    </span>
-                    <div class="d-flex flex-wrap gap-2">
-                        <a id="pdf-open-btn" href="pdfs/en/add/add_lv01__c-mix_letter_p10.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-learn-minute btn-sm px-4 py-2">
-                            <i class="bi bi-printer-fill"></i> Open Full PDF • Print
+                <div class="mc-spotlight" data-reveal>
+                    <div>
+                        <h3>Number Sense Section, 20 Previews Before Subscribing &amp; PIN Lock Controls</h3>
+                        <p>We introduced a dedicated Number Sense world (Number Counting, Number Bonds, Order Counting &amp; Make-10 Pair Pop) and expanded the paywall with 20 real Level 1 previews plus CPA, PDF, and 4K Observatory demos before subscribing. Long-press any study room or level to lock it with a PIN and hide locked items with one filter toggle, steer the upgraded 4K Observatory Free Flight, and unlock the 4th Golden Butterfly pet.</p>
+                    </div>
+                    <ul class="mc-spotlight-list">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Number Sense 4 Units</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>20 Free Previews Before Subscribing</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Long-Press PIN Lock &amp; Hide Filter</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>4K Observatory Free Flight &amp; Night Optics</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Free Shape Counting &amp; 25 Fractals</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>4 8-Bit Pets &amp; 4-Fruit 2048</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mc-curriculum-grid">
+                    <article class="mc-domain-row" data-domain="time" data-reveal>
+                        <span class="mc-domain-meta">Time Adventure (9 Units)</span>
+                        <h3>Clocks, Elapsed Time &amp; Calendars</h3>
+                        <p>5-step clock guide &amp; 7-level reading quiz, 12/24H dual-clock animations with 18 elapsed/time-math levels, plus synced calendars and 15 date &amp; period quiz levels.</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="time" data-reveal>
+                        <span class="mc-domain-meta">4K Observatory &amp; Free Flight</span>
+                        <h3>3D Observatory, Air Lab &amp; Free-Heading Flight</h3>
+                        <p>Explore planets, Pluto, polar orbits &amp; Earth Air Lab (0–250% atmosphere), steer heading and altitude freely in 3D Flight Mode with a live mini-globe, night optics, clouds, aurora, optional satellite maps &amp; Ambient BGM.</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="arithmetic" data-reveal>
+                        <span class="mc-domain-meta">Arithmetic &amp; Anzan (8 Units)</span>
+                        <h3>Number Bonds, 35 Arithmetic Levels &amp; Flash Anzan</h3>
+                        <p>Visual lasso Number Bonds, Addition (9), Subtraction (10), Multiplication (9), Division (7), 81-card Speed-Run, 16 CPA tools, 13-level Abacus Flash Anzan (2x large pad), and 7-level Matchstick Arithmetic Dojo with offline handwriting.</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="geometry" data-reveal>
+                        <span class="mc-domain-meta">Geometry &amp; Fractals (9 Units)</span>
+                        <h3>Tangram, 3D Cubes, Free Shape Counting &amp; Fractals</h3>
+                        <p>Tangram Dojo (7), 3D Stacking Cubes explore &amp; count (5), Tri-View deduction (6), 3D layer-peel Shape Counting (6), asymmetric Free Shape Counting, Matchstick Geometry Dojo (7), and the 25-exhibit Fractal Gallery.</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="number" data-reveal>
+                        <span class="mc-domain-meta">14 PDF Banks &amp; QR Grading</span>
+                        <h3>Unlimited PDF Worksheets, Quiz Mode &amp; QR Scan</h3>
+                        <p>Print fresh CPA visual worksheets and red-pen answer keys across all 14 quiz types (105 levels). Take untimed Worksheet Quizzes in-app or scan printed paper QR codes on-device to record scores &amp; earn rewards.</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="number" data-reveal>
+                        <span class="mc-domain-meta">Number Sense · 4 Pets · PIN Lock</span>
+                        <h3>Number Sense, 4 Pets, PIN Lock Filter &amp; Rankings</h3>
+                        <p>3 Number Sense arcade &amp; counting labs, 4 8-bit pets (Clock, Dice, Prism Turtle &amp; Golden Butterfly), 4-fruit 2048, long-press PIN lock &amp; hide filter for study rooms and levels, Family Missions, and parent-verified opt-in global rankings.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Safety Promises & 1:1 Support (Asymmetric Split) -->
+        <section id="safety-section" class="mc-section mc-section-subtle mc-deferred-section" aria-labelledby="safety-heading">
+            <div class="mc-container">
+                <div class="mc-section-head" data-reveal>
+                    <h2 id="safety-heading" class="mc-section-title">Our 3 Promises for Safe, Distraction-Free Learning</h2>
+                </div>
+
+                <div class="mc-safety-split">
+                    <div class="mc-safety-list">
+                        <article class="mc-safety-item" data-reveal>
+                            <h3>100% Ad-Free</h3>
+                            <p>Zero distracting banners, pop-ups, rewarded video ads, or third-party behavioral tracking SDKs.</p>
+                        </article>
+
+                        <article class="mc-safety-item" data-reveal>
+                            <h3>On-Device First · Optional Opt-In Rankings</h3>
+                            <p>No account needed, lessons, handwriting, QR scans &amp; family recordings run on-device. Online rankings are OFF by default, require parent verification, use anonymous nicknames, and can be deleted anytime.</p>
+                        </article>
+
+                        <article class="mc-safety-item" data-reveal>
+                            <h3>Parental Gate &amp; Adult Profile PIN</h3>
+                            <p>A multiplication Parental Gate and Adult Profile PIN safeguard Settings, subscriptions, Family Missions, and external links.</p>
+                        </article>
+                    </div>
+
+                    <aside class="mc-support-panel" data-reveal aria-label="1:1 Inquiries & Developer Support">
+                        <h3>1:1 Inquiries & Developer Support</h3>
+                        <p>Have questions about MathCoco features, subscriptions, or feedback? Reach out directly and the developer will assist you promptly.</p>
+                        <a href="mailto:chrono.lab.sole@gmail.com" class="mc-btn-support-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                                <polyline points="3 7 12 13 21 7"/>
+                            </svg>
+                            <span>Email Developer Support</span>
                         </a>
-                        <a id="pdf-download-btn" href="pdfs/en/add/add_lv01__c-mix_letter_p10.pdf" download="add_lv01__c-mix_letter_p10.pdf" class="btn btn-clay btn-googleplay btn-sm px-3 py-2" style="min-height: 40px;">
-                            <i class="bi bi-download"></i> Save PDF
-                        </a>
-                    </div>
+                        <a href="mailto:chrono.lab.sole@gmail.com" class="mc-support-email">chrono.lab.sole@gmail.com</a>
+                    </aside>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Core Learning Modules in MathCoco 2.4 -->
-    <section class="py-5">
-        <div class="container py-4">
-            <div class="text-center mb-5" data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">MathCoco 2.4 Full Curriculum · 4 Worlds · 30 Units</span>
-                <h2 class="fw-bold display-6 mb-2" style="color: #1E1B4B;">Core Learning Worlds in MathCoco 2.4</h2>
-                <p class="text-muted mb-0">Number Sense, Arithmetic &amp; Flash Anzan, 3D Geometry &amp; Fractals, 4K Observatory Free Flight, and 14 PDF worksheet banks in one app.</p>
-            </div>
-
-            <!-- v2.4 NEW Spotlight -->
-            <div class="v21-spotlight-card" data-aos="fade-up">
-                <span class="v21-spotlight-badge">v2.4 NEW · Number Sense · 20 In-App Previews · PIN Lock Filter · 4 Pets</span>
-                <h3 class="fw-bold mb-2" style="color: #1E1B4B;">Number Sense Section, 20 Previews Before Subscribing &amp; PIN Lock Controls</h3>
-                <p class="text-muted mb-0" style="line-height: 1.7;">
-                    We introduced a dedicated <strong>Number Sense</strong> world (Number Counting, Number Bonds, Order Counting &amp; Make-10 Pair Pop) and expanded the paywall with <strong>20 real Level 1 previews</strong> plus CPA, PDF, and 4K Observatory demos before subscribing. Long-press any study room or level to <strong>lock it with a PIN and hide locked items with one filter toggle</strong>, steer the upgraded <strong>4K Observatory Free Flight</strong>, and unlock the 4th <strong>Golden Butterfly</strong> pet.
-                </p>
-                <div class="v21-pill-list">
-                    <span class="v21-pill">Number Sense 4 Units</span>
-                    <span class="v21-pill">20 Free Previews Before Subscribing</span>
-                    <span class="v21-pill">Long-Press PIN Lock &amp; Hide Filter</span>
-                    <span class="v21-pill">4K Observatory Free Flight &amp; Night Optics</span>
-                    <span class="v21-pill">Free Shape Counting &amp; 25 Fractals</span>
-                    <span class="v21-pill">4 8-Bit Pets &amp; 4-Fruit 2048</span>
+    <footer class="mc-footer">
+        <div class="mc-container mc-footer-inner">
+            <div>
+                <p class="mc-footer-brand">ChronoLab</p>
+                <div class="mc-footer-legal">
+                    <span>© 2026 ChronoLab. All rights reserved.</span>
+                    <a href="terms-mathcoco.html?lang=en">Terms of Use (EULA)</a>
+                    <a href="privacy-mathcoco.html?lang=en">Privacy Policy</a>
                 </div>
             </div>
 
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
-                    <div class="feature-box">
-                        <span class="playground-tag">World 01 • Time Adventure (9 Units)</span>
-                        <div class="fs-1 mb-2">⏰</div>
-                        <h4 class="fw-bold mb-2">Clocks, Elapsed Time &amp; Calendars</h4>
-                        <p class="text-muted small mb-0">5-step clock guide &amp; 7-level reading quiz, 12/24H dual-clock animations with 18 elapsed/time-math levels, plus synced calendars and 15 date &amp; period quiz levels.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="feature-box">
-                        <span class="playground-tag">World 02 • 4K Observatory &amp; Free Flight</span>
-                        <div class="fs-1 mb-2">🌌</div>
-                        <h4 class="fw-bold mb-2">3D Observatory, Air Lab &amp; Free-Heading Flight</h4>
-                        <p class="text-muted small mb-0">Explore planets, Pluto, polar orbits &amp; Earth Air Lab (0–250% atmosphere), steer heading and altitude freely in 3D Flight Mode with a live mini-globe, night optics, clouds, aurora, optional satellite maps &amp; Ambient BGM.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
-                    <div class="feature-box">
-                        <span class="playground-tag">World 03 • Arithmetic &amp; Anzan (8 Units)</span>
-                        <div class="fs-1 mb-2">✍️</div>
-                        <h4 class="fw-bold mb-2">Number Bonds, 35 Arithmetic Levels &amp; Flash Anzan</h4>
-                        <p class="text-muted small mb-0">Visual lasso Number Bonds, Addition (9), Subtraction (10), Multiplication (9), Division (7), 81-card Speed-Run, 16 CPA tools, 13-level Abacus Flash Anzan (2x large pad), and 7-level Matchstick Arithmetic Dojo with offline handwriting.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="feature-box">
-                        <span class="playground-tag">World 04 • Geometry &amp; Fractals (9 Units)</span>
-                        <div class="fs-1 mb-2">🧊</div>
-                        <h4 class="fw-bold mb-2">Tangram, 3D Cubes, Free Shape Counting &amp; Fractals</h4>
-                        <p class="text-muted small mb-0">Tangram Dojo (7), 3D Stacking Cubes explore &amp; count (5), Tri-View deduction (6), 3D layer-peel Shape Counting (6), asymmetric Free Shape Counting, Matchstick Geometry Dojo (7), and the 25-exhibit Fractal Gallery.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
-                    <div class="feature-box">
-                        <span class="playground-tag">World 05 • 14 PDF Banks &amp; QR Grading</span>
-                        <div class="fs-1 mb-2">🖨️</div>
-                        <h4 class="fw-bold mb-2">Unlimited PDF Worksheets, Quiz Mode &amp; QR Scan</h4>
-                        <p class="text-muted small mb-0">Print fresh CPA visual worksheets and red-pen answer keys across all 14 quiz types (105 levels). Take untimed Worksheet Quizzes in-app or scan printed paper QR codes on-device to record scores &amp; earn rewards.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="feature-box">
-                        <span class="playground-tag">World 06 • Number Sense · 4 Pets · PIN Lock</span>
-                        <div class="fs-1 mb-2">🦋</div>
-                        <h4 class="fw-bold mb-2">Number Sense, 4 Pets, PIN Lock Filter &amp; Rankings</h4>
-                        <p class="text-muted small mb-0">3 Number Sense arcade &amp; counting labs, 4 8-bit pets (Clock, Dice, Prism Turtle &amp; Golden Butterfly), 4-fruit 2048, long-press PIN lock &amp; hide filter for study rooms and levels, Family Missions, and parent-verified opt-in global rankings.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 3 Promises for Safe, Distraction-Free Learning -->
-    <section class="py-5 bg-white border-top border-bottom">
-        <div class="container text-center">
-            <h2 class="fw-bold mb-4">Our 3 Promises for Safe, Distraction-Free Learning</h2>
-            <div class="row g-4 justify-content-center">
-                <div class="col-md-4">
-                    <div class="p-4 rounded-4 bg-light h-100">
-                        <div class="fs-1 mb-2">🚫</div>
-                        <h5 class="fw-bold mb-2">100% Ad-Free</h5>
-                        <p class="text-muted small mb-0">Zero distracting banners, pop-ups, rewarded video ads, or third-party behavioral tracking SDKs.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4 rounded-4 bg-light h-100">
-                        <div class="fs-1 mb-2">🔒</div>
-                        <h5 class="fw-bold mb-2">On-Device First · Optional Opt-In Rankings</h5>
-                        <p class="text-muted small mb-0">No account needed—lessons, handwriting, QR scans &amp; family recordings run on-device. Online rankings are OFF by default, require parent verification, use anonymous nicknames, and can be deleted anytime.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4 rounded-4 bg-light h-100">
-                        <div class="fs-1 mb-2">🛡️</div>
-                        <h5 class="fw-bold mb-2">Parental Gate &amp; Adult Profile PIN</h5>
-                        <p class="text-muted small mb-0">A multiplication Parental Gate and Adult Profile PIN safeguard Settings, subscriptions, Family Missions, and external links.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 1:1 Customer Support -->
-    <section class="py-5" style="background-color: #FAF5FF;">
-        <div class="container text-center">
-            <div class="p-4 p-lg-5 rounded-4 bg-white border shadow-sm mx-auto" style="max-width: 680px;">
-                <div class="fs-1 mb-2">💬</div>
-                <h3 class="fw-bold mb-2 text-dark">1:1 Inquiries & Developer Support</h3>
-                <p class="text-muted mb-4 small">
-                    Have questions about MathCoco features, subscriptions, or feedback? Reach out directly and the developer will assist you promptly.
-                </p>
-                <a href="mailto:chrono.lab.sole@gmail.com" class="btn btn-clay btn-support-email btn-lg px-4">
-                    <i class="bi bi-envelope-fill me-2 fs-5"></i> Email Developer Support →
+            <div class="mc-footer-social">
+                <a href="https://www.youtube.com/channel/UCIPJg0HK4JKuNKo4rS9xPjg" target="_blank" rel="noopener noreferrer" class="mc-icon-link" aria-label="MathCoco Official YouTube">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+                    </svg>
+                </a>
+                <a href="mailto:chrono.lab.sole@gmail.com" class="mc-icon-link" aria-label="Email ChronoLab">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="5" width="18" height="14" rx="2"/>
+                        <polyline points="3 7 12 13 21 7"/>
+                    </svg>
                 </a>
             </div>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-white py-5 border-top">
-        <div class="container text-center">
-            <h5 class="fw-bold mb-3">ChronoLab</h5>
-            <div class="d-flex justify-content-center gap-3 mb-4">
-                <a href="https://www.youtube.com/channel/UCIPJg0HK4JKuNKo4rS9xPjg" target="_blank" rel="noopener noreferrer" class="text-secondary fs-4" aria-label="MathCoco Official YouTube"><i class="bi bi-youtube"></i></a>
-                <a href="mailto:chrono.lab.sole@gmail.com" class="text-secondary fs-4" aria-label="Email ChronoLab"><i class="bi bi-envelope"></i></a>
-            </div>
-            <p class="text-muted small mb-0">
-                © 2026 ChronoLab. All rights reserved.<br>
-                <a href="terms-mathcoco.html?lang=en" class="text-decoration-none text-muted">Terms of Use (EULA)</a> | 
-                <a href="privacy-mathcoco.html?lang=en" class="text-decoration-none text-muted">Privacy Policy</a>
-            </p>
-        </div>
     </footer>
-
-    <!-- JS Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
     <script>
         window.MATHCOCO_CONFIG = {
@@ -720,107 +721,99 @@
             pdfManifestUrl: 'pdfs/en/manifest.json',
             stageLabel: (st) => `Lv.${st}`,
             emptyStageText: 'No levels available',
-            pdfErrorHtml: (url, folder, fn) => `📂 Could not find <code>${url}</code>. Please check <strong>${fn}</strong> inside <code>${folder}/</code>.`,
+            pdfErrorHtml: (url, folder, fn) => `Could not find <code>${url}</code>. Please check <strong>${fn}</strong> inside <code>${folder}/</code>.`,
             switchVideoAria: (label) => `Switch to ${label}`,
+            playVideoAria: (label) => `Play ${label}`,
             longformVideoId: null,
             shortsList: [
                 {
-                    label: '🔺 How Many Triangles in This 3-Row Pyramid?',
+                    label: 'How Many Triangles in This 3-Row Pyramid?',
                     title: 'How many triangles are hidden in this 3-row pyramid? | MathCoco',
                     url: 'https://youtube.com/shorts/PcIFcej6xP4'
                 },
                 {
-                    label: '🧊 Only 3 Flat Blueprints! How Many 3D Blocks?',
+                    label: 'Only 3 Flat Blueprints! How Many 3D Blocks?',
                     title: 'Only 3 Flat Blueprints! How Many 3D Blocks? | MathCoco',
                     url: 'https://youtube.com/shorts/EsoZyPpNemE'
                 },
                 {
-                    label: '🌗 On This Planet, Daytime Lasts 42 Years',
+                    label: 'On This Planet, Daytime Lasts 42 Years',
                     title: 'On This Planet, Daytime Lasts 42 Years | MathCoco 3D Observatory',
                     url: 'https://youtube.com/shorts/_KxqLPPJgi8'
                 },
                 {
-                    label: '🔥 On This Planet, One Day Is Longer Than a Year',
+                    label: 'On This Planet, One Day Is Longer Than a Year',
                     title: 'On This Planet, One Day Is Longer Than a Year | MathCoco',
                     url: 'https://youtube.com/shorts/0zB4ukUyOeU'
                 },
                 {
-                    label: '💍 What the Sky Looks Like From Saturn’s Clouds',
+                    label: 'What the Sky Looks Like From Saturn’s Clouds',
                     title: 'What the Sky Looks Like From Saturns Clouds | MathCoco',
                     url: 'https://youtube.com/shorts/yPhFAhcDWTc'
                 },
                 {
-                    label: '🌕 From the Moon, Earth NEVER Sets',
+                    label: 'From the Moon, Earth NEVER Sets',
                     title: 'From the Moon, Earth NEVER Sets | MathCoco 3D Observatory',
                     url: 'https://youtube.com/shorts/bRP6bktIJ1Y'
                 },
                 {
-                    label: '📆 2100 Is NOT a Leap Year (Here’s Why)',
+                    label: '2100 Is NOT a Leap Year (Here’s Why)',
                     title: '2100 Is NOT a Leap Year (Heres Why) | MathCoco',
                     url: 'https://youtube.com/shorts/H_35WDaLAFs'
                 },
                 {
-                    label: '🏺 How Egypt Cracked 365 Days (No Telescopes)',
+                    label: 'How Egypt Cracked 365 Days (No Telescopes)',
                     title: 'How Egypt Cracked 365 Days (No Telescopes) | MathCoco',
                     url: 'https://youtube.com/shorts/7CxpKmW_sro'
                 },
                 {
-                    label: '🌍 Wait—A Year Is NOT 365 Days?',
-                    title: 'Wait—a year is NOT 365 days? Look closely at Earths orbit | MathCoco',
+                    label: 'Wait - A Year Is NOT 365 Days?',
+                    title: 'Wait - a year is NOT 365 days? Look closely at Earths orbit | MathCoco',
                     url: 'https://youtube.com/shorts/j17xs9rkmJw'
                 },
                 {
-                    label: '⚖️ Same Weight at the North Pole & Equator?',
+                    label: 'Same Weight at the North Pole & Equator?',
                     title: 'Do You Weigh the SAME at the North Pole & Equator? 5-Second Physics Quiz | MathCoco',
                     url: 'https://youtube.com/shorts/cCPJKvTZnPo'
                 },
                 {
-                    label: '🧭 Midnight Sun vs Polar Night: Which Lasts Longer?',
+                    label: 'Midnight Sun vs Polar Night: Which Lasts Longer?',
                     title: 'Midnight Sun vs Polar Night: Which Lasts Longer? | MathCoco 3D Observatory',
                     url: 'https://youtube.com/shorts/dtO6Gw0oTjs'
                 },
                 {
-                    label: '☀️ How Many Days Until Sunset at the North Pole?',
+                    label: 'How Many Days Until Sunset at the North Pole?',
                     title: 'How many days until the Sun sets at the North Pole? | MathCoco',
                     url: 'https://youtube.com/shorts/h_KOOQNQkMc'
                 },
                 {
-                    label: '✖️ Morning Math: 8-Level Multiplication',
+                    label: 'Morning Math: 8-Level Multiplication',
                     title: 'Morning Math: 8-Level Multiplication (Times Tables to 3-Digit) | MathCoco',
                     url: 'https://youtube.com/shorts/cHKi1Z4Z1Ow'
                 },
                 {
-                    label: '➕ Daily Math: Addition Level 2',
+                    label: 'Daily Math: Addition Level 2',
                     title: 'Daily Math: Addition Level 2 - Single-Digit Addition | MathCoco',
                     url: 'https://youtube.com/shorts/mH-HKkZfKuM'
                 },
                 {
-                    label: '➕ Daily Math: Addition Level 1',
+                    label: 'Daily Math: Addition Level 1',
                     title: 'Daily Math: Addition Level 1 - Single-Digit Addition | MathCoco',
                     url: 'https://youtube.com/shorts/GzCOXFkDuQQ'
                 },
                 {
-                    label: '⚡ Visual Times Tables Speedrun',
+                    label: 'Visual Times Tables Speedrun',
                     title: 'Not Fluent in Multiplication Yet? Visual Flash Cards to Speedrun! | MathCoco',
                     url: 'https://youtube.com/shorts/KsA-ytVW1TA'
                 },
                 {
-                    label: '🌙 Why Does the Moon Change Shape? 3D Observatory',
+                    label: 'Why Does the Moon Change Shape? 3D Observatory',
                     title: 'Why Does the Moon Change Shape? We Built a 3D Observatory in MathCoco',
                     url: 'https://youtube.com/shorts/fU5f1l5DAaw'
                 }
-            ],
-            clock: {
-                am: 'AM',
-                pm: 'PM',
-                mode24: '24H',
-                btnTo24: '24H View',
-                btnTo12: '12H View',
-                formatTime: (padH, padM) => `${padH}:${padM}`,
-                dialFont: 'Inter, sans-serif'
-            }
+            ]
         };
     </script>
-    <script src="assets/mathcoco.js?v=20261222"></script>
+    <script src="assets/mathcoco-v3.js?v=20270102-v3" defer></script>
 </body>
 </html>

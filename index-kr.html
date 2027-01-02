@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+
     <!-- Google Analytics (GA4) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
     <script>
@@ -85,704 +86,718 @@
     }
     </script>
 
-    <!-- CSS 라이브러리 -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <!-- Fonts (Strictly 2 Font Families Max, Zero Render-Blocking Frameworks) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-    <!-- PDF.js 라이브러리 (실물 PDF 렌더링용) -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-
-    <link rel="stylesheet" href="assets/mathcoco.css?v=20261222">
+    <link rel="stylesheet" href="assets/mathcoco-v3.css?v=20270102-v3">
 </head>
 <body>
+    <a class="mc-skip-link" href="#main-content">본문으로 바로가기</a>
+    <div id="mc-scroll-sentinel" class="mc-scroll-sentinel" aria-hidden="true"></div>
 
-    <!-- 상단 고정 네비게이션 -->
-    <nav class="navbar navbar-expand-lg fixed-top">
-        <div class="container">
-            <a class="navbar-brand d-flex align-items-center fw-bold fs-4 text-dark" href="index-kr.html">
-                <img src="mathcoco/icon-192.png" alt="매쓰고치 (MathCoco) 로고" width="36" height="36" class="me-2 rounded-3 shadow-sm">
-                <span style="font-weight: 900; letter-spacing: -0.02em;">매쓰고치</span>
-            </a>
+    <header class="mc-nav">
+        <div class="mc-container mc-nav-inner">
+            <div class="mc-nav-left">
+                <a class="mc-brand" href="index-kr.html">
+                    <img src="mathcoco/icon-192.png" alt="" width="34" height="34" class="mc-brand-icon">
+                    <span>매쓰고치</span>
+                </a>
 
-            <button class="navbar-toggler border-0 shadow-none px-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="메뉴 열기">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                <nav class="mc-app-switch" aria-label="ChronoLab 앱 전환">
+                    <a href="index-kr.html" aria-current="page">매쓰고치</a>
+                    <a href="chronofit-kr.html">크로노핏</a>
+                </nav>
 
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav nav-app-switcher me-auto ms-lg-4 mt-2 mt-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="index-kr.html">⏰ 매쓰고치</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="chronofit-kr.html">🏋️ 크로노핏</a>
-                    </li>
+                <nav aria-label="주요 섹션 이동">
+                    <ul class="mc-nav-links">
+                        <li><a href="#web-taste-section">웹 체험</a></li>
+                        <li><a href="#pdf-bank-section">PDF 문제은행</a></li>
+                        <li><a href="#curriculum-section">커리큘럼</a></li>
+                        <li><a href="#safety-section">안심 약속</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="mc-nav-right">
+                <button
+                    type="button"
+                    id="mc-lang-trigger"
+                    class="mc-lang-btn"
+                    popovertarget="mc-lang-menu"
+                    popovertargetaction="toggle"
+                    aria-expanded="false"
+                    aria-controls="mc-lang-menu"
+                    aria-label="언어 선택 (현재 한국어)">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M2 12h20"/>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                    </svg>
+                    <span>한국어</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 12 15 18 9"/>
+                    </svg>
+                </button>
+                <ul id="mc-lang-menu" class="mc-lang-popover" popover="auto">
+                    <li><a href="index.html">English (EN)</a></li>
+                    <li><a href="index-kr.html" aria-current="true">한국어 (매쓰고치)</a></li>
+                    <li><a href="index-jp.html">日本語 (JP)</a></li>
+                    <li><a href="index-tw.html">繁體中文 (台灣) (TW)</a></li>
+                    <li><a href="index-hk.html">繁體中文 (香港) (HK)</a></li>
+                    <li><a href="index-cn.html">简体中文 (CN)</a></li>
+                    <li><a href="index-de.html">Deutsch (DE)</a></li>
+                    <li><a href="index-es.html">Español (LATAM) (ES)</a></li>
+                    <li><a href="index-es-es.html">Español (España) (ES-ES)</a></li>
+                    <li><a href="index-fr.html">Français (FR)</a></li>
+                    <li><a href="index-it.html">Italiano (IT)</a></li>
+                    <li><a href="index-nl.html">Nederlands (NL)</a></li>
+                    <li><a href="index-pt.html">Português (BR) (PT-BR)</a></li>
+                    <li><a href="index-pt-pt.html">Português (PT) (PT-PT)</a></li>
+                    <li><a href="index-ru.html">Русский (RU)</a></li>
+                    <li><a href="index-id.html">Bahasa Indonesia (ID)</a></li>
+                    <li><a href="index-ms.html">Bahasa Melayu (MS)</a></li>
+                    <li><a href="index-th.html">ไทย (TH)</a></li>
+                    <li><a href="index-vi.html">Tiếng Việt (VI)</a></li>
                 </ul>
 
-                <div class="ms-auto d-flex flex-wrap align-items-center gap-2 mt-3 mt-lg-0">
-                    <div class="dropdown position-relative">
-                        <button class="btn btn-light dropdown-toggle btn-sm rounded-pill border px-3 fw-bold" type="button" data-bs-toggle="dropdown">
-                            🌐 한국어
-                        </button>
-                        <ul class="dropdown-menu dropdown-menu-start dropdown-menu-lg-end border-0 shadow rounded-4" style="max-height: 360px; overflow-y: auto;">
-                            <li><a class="dropdown-item" href="index.html">English (EN)</a></li>
-                            <li><a class="dropdown-item active fw-bold" href="index-kr.html">한국어 (매쓰고치)</a></li>
-                            <li><a class="dropdown-item" href="index-jp.html">日本語 (JP)</a></li>
-                            <li><a class="dropdown-item" href="index-tw.html">繁體中文 (台灣) (TW)</a></li>
-                            <li><a class="dropdown-item" href="index-hk.html">繁體中文 (香港) (HK)</a></li>
-                            <li><a class="dropdown-item" href="index-cn.html">简体中文 (CN)</a></li>
-                            <li><a class="dropdown-item" href="index-de.html">Deutsch (DE)</a></li>
-                            <li><a class="dropdown-item" href="index-es.html">Español (LATAM) (ES)</a></li>
-                            <li><a class="dropdown-item" href="index-es-es.html">Español (España) (ES-ES)</a></li>
-                            <li><a class="dropdown-item" href="index-fr.html">Français (FR)</a></li>
-                            <li><a class="dropdown-item" href="index-it.html">Italiano (IT)</a></li>
-                            <li><a class="dropdown-item" href="index-nl.html">Nederlands (NL)</a></li>
-                            <li><a class="dropdown-item" href="index-pt.html">Português (BR) (PT-BR)</a></li>
-                            <li><a class="dropdown-item" href="index-pt-pt.html">Português (PT) (PT-PT)</a></li>
-                            <li><a class="dropdown-item" href="index-ru.html">Русский (RU)</a></li>
-                            <li><a class="dropdown-item" href="index-id.html">Bahasa Indonesia (ID)</a></li>
-                            <li><a class="dropdown-item" href="index-ms.html">Bahasa Melayu (MS)</a></li>
-                            <li><a class="dropdown-item" href="index-th.html">ไทย (TH)</a></li>
-                            <li><a class="dropdown-item" href="index-vi.html">Tiếng Việt (VI)</a></li>
-                        </ul>
-                    </div>
+                <a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer" class="mc-nav-support">1:1 카톡 문의</a>
 
-                    <a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-kakao btn-sm px-3">
-                        <i class="bi bi-chat-fill me-1"></i> 1:1 카톡 문의
-                    </a>
-                </div>
+                <button
+                    type="button"
+                    id="mc-nav-toggle"
+                    class="mc-nav-toggle"
+                    aria-expanded="false"
+                    aria-controls="mc-mobile-drawer"
+                    aria-label="메뉴 열기">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="4" y1="7" x2="20" y2="7"/>
+                        <line x1="4" y1="12" x2="20" y2="12"/>
+                        <line x1="4" y1="17" x2="20" y2="17"/>
+                    </svg>
+                </button>
             </div>
         </div>
-    </nav>
 
-    <!-- Hero Section & 클릭 재생 3D 쇼츠 캐러셀 -->
-    <section class="hero-section">
-        <div class="container">
-            <div class="row align-items-center g-4 g-lg-5">
-                
-                <!-- 좌측: 카피 및 스토어 CTA -->
-                <div class="col-lg-6 text-center text-lg-start" data-aos="fade-up">
-                    <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start mb-3">
-                        <span class="badge hero-badge px-3 py-2 rounded-pill">
-                            👁️ 보고 · 👂 듣고 · ✋ 만지며 원리를 깨치는 수학 앱
-                        </span>
-                        <span class="badge new-v16-pill px-3 py-2 rounded-pill">
-                            v2.4 업데이트: 수 감각 섹션 · 구독 전 20종 무료 체험 · PIN 잠금 필터 · 4K 자유 비행
-                        </span>
-                        <span class="badge release-pill px-3 py-2 rounded-pill">
-                            iOS · Android 정식 출시
-                        </span>
-                    </div>
+        <div id="mc-mobile-drawer" class="mc-mobile-drawer">
+            <nav class="mc-mobile-drawer-links" aria-label="주요 섹션 이동">
+                <a href="#web-taste-section">웹 체험</a>
+                <a href="#pdf-bank-section">PDF 문제은행</a>
+                <a href="#curriculum-section">커리큘럼</a>
+                <a href="#safety-section">안심 약속</a>
+            </nav>
+            <div class="mc-mobile-drawer-actions">
+                <a href="chronofit-kr.html" class="mc-text-action">크로노핏</a>
+                <a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer" class="mc-btn-ink">1:1 카톡 문의</a>
+            </div>
+        </div>
+    </header>
 
-                    <h1 class="hero-headline mb-3">
-                        보고·듣고·만지며<br>
-                        <span class="highlight">원리를 깨치는 수학, 매쓰고치 2.4</span>
+    <main id="main-content">
+        <!-- 1. Hero Section & Wide 5-Card 3D Shorts Stage -->
+        <section class="mc-hero" aria-labelledby="hero-heading">
+            <div class="mc-container">
+                <div class="mc-hero-head">
+                    <h1 id="hero-heading" class="mc-hero-title">
+                        보고·듣고·만지며 <span class="mc-hero-accent">원리를 깨치는 수학</span>, <img src="mathcoco/icon-192.png" alt="" width="56" height="56" class="mc-inline-mark">매쓰고치 2.4
                     </h1>
 
-                    <p class="lead text-secondary mb-4" style="line-height: 1.8; font-size: 1.05rem;">
-                        <strong>수 감각(수 세기·가르기모으기·차례대로 세기·짝꿍 터뜨리기)</strong>부터 <strong>프랙탈 25종·성냥개비 도장·칠교·3D 쌓기나무·자유도형세기</strong>, <strong>주산암산 13단계</strong>·사칙연산 35단계·시계·달력·<strong>4K 3D 천문대(자유 비행)</strong>까지 4대 영역 30개 단원과 14종 PDF 문제은행을 하나로 담았습니다.
-                    </p>
+                    <p class="mc-hero-lead">수 감각(수 세기·가르기모으기·차례대로 세기·짝꿍 터뜨리기)부터 프랙탈 25종·성냥개비 도장·칠교·3D 쌓기나무·자유도형세기, 주산암산 13단계·사칙연산 35단계·시계·달력·4K 3D 천문대(자유 비행)까지 4대 영역 30개 단원과 14종 PDF 문제은행을 하나로 담았습니다.</p>
 
-                    <!-- 스토어 다운로드 버튼 그룹 -->
-                    <div class="d-flex flex-column flex-sm-row flex-wrap gap-3 justify-content-center justify-content-lg-start align-items-stretch align-items-sm-center mb-3">
-                        <a href="https://apps.apple.com/kr/app/id6806621843" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-appstore">
-                            <i class="bi bi-apple fs-3"></i>
-                            <div class="text-start" style="line-height: 1.15;">
-                                <div style="font-size: 0.68rem; opacity: 0.85;">Download on the</div>
-                                <div style="font-size: 1.05rem; font-weight: 800;">App Store</div>
-                            </div>
+                    <div class="mc-store-row">
+                        <a href="https://apps.apple.com/kr/app/id6806621843" target="_blank" rel="noopener noreferrer" class="mc-store-btn mc-store-btn-primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94.99-3.07-.96.04-2.13.64-2.82 1.45-.61.7-.15 1.85-.01 2.96 1.07.08 2.17-.53 2.84-1.34"/>
+                            </svg>
+                            <span>App Store에서 다운로드</span>
                         </a>
 
-                        <a href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-googleplay">
-                            <i class="bi bi-google-play fs-3" style="color: #00B894;"></i>
-                            <div class="text-start" style="line-height: 1.15;">
-                                <div style="font-size: 0.68rem; color: #64748B;">다운로드</div>
-                                <div style="font-size: 1.05rem; font-weight: 800; color: #1E1B4B;">Google Play</div>
-                            </div>
+                        <a href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer" class="mc-store-btn mc-store-btn-secondary">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M3.6 2.6A1.3 1.3 0 0 0 3 3.7v16.6a1.3 1.3 0 0 0 .6 1.1l9.5-9.4L3.6 2.6z" fill="#0A755C"/>
+                                <path d="M16.2 8.9 5 2.5l8.1 9.5 3.1-3.1z" fill="#1D4ED8"/>
+                                <path d="M16.2 15.1 13.1 12 5 21.5l11.2-6.4z" fill="#C2412D"/>
+                                <path d="M20.4 11.3 16.2 8.9 13.1 12l3.1 3.1 4.2-2.4a1.1 1.1 0 0 0 0-1.4z" fill="#A86008"/>
+                            </svg>
+                            <span>Google Play에서 다운로드</span>
                         </a>
                     </div>
 
-                    <div class="text-muted small mt-2">
-                        100% 무광고 · 기본 온디바이스 안심 학습 · 구독 전 20종 무료 체험 · 보호자 확인 선택형 랭킹
-                    </div>
+                    <p class="mc-hero-note">100% 무광고 · 기본 온디바이스 안심 학습 · 구독 전 20종 무료 체험 · 보호자 확인 선택형 랭킹</p>
                 </div>
 
-                <!-- 우측: 클릭 재생 3D 쇼츠 캐러셀 쇼룸 -->
-                <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="150">
-                    <div class="shorts-carousel-section">
-                        <!-- 3D 캐러셀 스테이지 -->
-                        <div id="shorts-carousel-stage" class="shorts-carousel-stage" aria-label="매쓰고치 소개 영상"></div>
+                <div class="mc-shorts-showcase">
+                    <div id="shorts-carousel-stage" class="mc-shorts-stage" aria-label="매쓰고치 소개 영상"></div>
 
-                        <!-- 이전 / 점 / 다음 컨트롤 바 -->
-                        <div class="shorts-carousel-controls">
-                            <button type="button" class="shorts-arrow-btn" onclick="stepShortsCarousel(-1)" aria-label="이전 영상">
-                                ‹
+                    <div class="mc-shorts-bar">
+                        <div class="mc-shorts-arrows">
+                            <button type="button" class="mc-circle-btn" onclick="stepShortsCarousel(-1)" aria-label="이전 영상">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="15 18 9 12 15 6"/>
+                                </svg>
                             </button>
-                            <div id="shorts-carousel-dots" class="shorts-dots" role="tablist" aria-label="영상 선택"></div>
-                            <button type="button" class="shorts-arrow-btn" onclick="stepShortsCarousel(1)" aria-label="다음 영상">
-                                ›
+                            <button type="button" class="mc-circle-btn" onclick="stepShortsCarousel(1)" aria-label="다음 영상">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="9 18 15 12 9 6"/>
+                                </svg>
                             </button>
                         </div>
 
-                        <!-- 현재 선택된 영상 라벨 & 유튜브 직행 링크 -->
-                        <div class="shorts-caption-bar">
-                            <span id="shorts-active-label" class="shorts-active-pill"></span>
-                            <a id="shorts-yt-external" href="#" target="_blank" rel="noopener noreferrer" class="shorts-yt-link">
-                                <i class="bi bi-youtube"></i> YouTube에서 보기
-                            </a>
+                        <div class="mc-shorts-status">
+                            <span id="shorts-counter" class="mc-shorts-counter">01 / 21</span>
+                            <span id="shorts-active-label" class="mc-shorts-label">7 × 8 = ? 1초 만에 바로 나오나요</span>
                         </div>
-                        <div class="text-center text-muted mt-2" style="font-size: 0.78rem; font-weight: 600;">
-                            ▶ 영상을 눌러 소리와 함께 재생 • 양옆 카드를 눌러 전환
-                        </div>
-                        <div class="doc-series-strip">
-                            <a href="https://youtu.be/xZlNY9niKeo" target="_blank" rel="noopener noreferrer" class="doc-series-link">
-                                <i class="bi bi-play-circle-fill"></i> 1부 풀버전: 1년 365일의 비밀 (3:12)
-                            </a>
-                            <a href="https://youtu.be/toavfFx9jUI" target="_blank" rel="noopener noreferrer" class="doc-series-link">
-                                <i class="bi bi-play-circle-fill"></i> 2부 풀버전: 이집트·시리우스 (2:26)
-                            </a>
-                        </div>
-                    </div>
-                </div>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- 웹 맛보기 인터랙티브 체험 섹션 (WASM) -->
-    <section id="web-taste-section" class="web-taste-section">
-        <div class="container">
-            <div class="web-taste-stack">
-                <!-- 1. MathCoco Play 20종 무료 수학 체험 허브 -->
-                <div class="web-taste-card" data-aos="fade-up">
-                    <div class="web-taste-emblem" aria-hidden="true">
-                        <img src="demo/play/composeResources/wooagong.shared.generated.resources/drawable/icon_cray_study.webp" alt="매쓰고치 플레이 20종 무료 체험 허브">
-                        <span class="web-taste-live-dot"></span>
-                    </div>
-                    <div class="web-taste-body">
-                        <div class="web-taste-eyebrow">
-                            v2.4 · 설치·로그인 없는 무료 웹 체험 · 실시간 글로벌 랭킹
-                        </div>
-                        <h2 class="web-taste-title">매쓰고치 플레이 · 20종 무료 수학 체험 허브</h2>
-                        <p class="web-taste-desc">
-                            수 세기·짝꿍 터뜨리기·차례대로 세기 20초 맛보기, 가르기모으기, 주산암산 Lv.1(5문제), 구구단 81, 사칙연산 4종, 시계·달력 6종, 자유도형세기·3D 쌓기나무·삼면도까지 화면에 손글씨로 풀고 실시간 랭킹에 참여해 보세요.
-                        </p>
-                        <div class="web-taste-chips">
-                            <span class="web-taste-chip">수 탐험 3종</span>
-                            <span class="web-taste-chip">연산·주산 7종</span>
-                            <span class="web-taste-chip">시계·달력 6종</span>
-                            <span class="web-taste-chip">도형·3D 4종</span>
-                            <span class="web-taste-chip">손글씨·실시간 랭킹</span>
-                        </div>
-                    </div>
-                    <div class="web-taste-action">
-                        <a href="demo/play/kr.html" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-web-taste-launch">
-                            <span>20종 무료 체험하기</span>
-                            <i class="bi bi-box-arrow-up-right" style="font-size: 0.9rem;"></i>
+                        <a id="shorts-yt-external" href="https://youtube.com/shorts/ehNf8QdW-Fw" target="_blank" rel="noopener noreferrer" class="mc-shorts-yt">
+                            <span>YouTube에서 보기</span>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                <polyline points="15 3 21 3 21 9"/>
+                                <line x1="10" y1="14" x2="21" y2="3"/>
+                            </svg>
                         </a>
-                        <div class="web-taste-hint">새 탭에서 열림 · PC · 태블릿 · 모바일</div>
                     </div>
-                </div>
-
-                <!-- 2. 3D 미니 천문대 1분 체험 -->
-                <div class="web-taste-card web-taste-card-cosmic" data-aos="fade-up" data-aos-delay="60">
-                    <div class="web-taste-emblem" aria-hidden="true">
-                        <svg width="58" height="58" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <defs>
-                                <radialGradient id="obsEarthKr" cx="35%" cy="32%" r="68%">
-                                    <stop offset="0%" stop-color="#38BDF8"/>
-                                    <stop offset="55%" stop-color="#0284C7"/>
-                                    <stop offset="100%" stop-color="#1E3A8A"/>
-                                </radialGradient>
-                            </defs>
-                            <ellipse cx="32" cy="34" rx="28" ry="11" transform="rotate(-18 32 34)" stroke="#7DD3FC" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
-                            <circle cx="31" cy="33" r="18" fill="url(#obsEarthKr)"/>
-                            <path d="M23 23C27 21 31 23 30 27C29 31 24 31 22 35C20 38 17 36 17 32C17 28 19 25 23 23Z" fill="#34D399" fill-opacity="0.9"/>
-                            <path d="M35 28C39 27 44 30 43 35C42 39 37 42 34 39C32 36 32 30 35 28Z" fill="#10B981" fill-opacity="0.88"/>
-                            <circle cx="51" cy="22" r="5.2" fill="#FEF08A"/>
-                            <circle cx="52.6" cy="21.4" r="4.6" fill="#0F172A" fill-opacity="0.42"/>
-                            <circle cx="13" cy="17" r="1.6" fill="#FEF08A"/>
-                            <circle cx="50" cy="46" r="1.4" fill="#BAE6FD"/>
-                        </svg>
-                        <span class="web-taste-live-dot"></span>
-                    </div>
-                    <div class="web-taste-body">
-                        <div class="web-taste-eyebrow">
-                            🌌 설치·로그인 없는 무료 3D 우주 웹 체험
-                        </div>
-                        <h2 class="web-taste-title">3D 미니 천문대 · 1분 우주 맛보기</h2>
-                        <p class="web-taste-desc">
-                            지구와 달을 360° 돌려보며 실시간 달의 위상과 태양계 8행성 공전을 관찰하고, 30초 뒤 위성 HD에서 무광 클레이로 변신하는 모습까지 체험해 보세요.
-                        </p>
-                        <div class="web-taste-chips">
-                            <span class="web-taste-chip">🌍 지구·달 360° 탐험</span>
-                            <span class="web-taste-chip">◎ Coco 위치 찾기</span>
-                            <span class="web-taste-chip">🪐 태양계 1x~3x 재생</span>
-                            <span class="web-taste-chip">🎨 30초 무광 클레이 변신</span>
-                        </div>
-                    </div>
-                    <div class="web-taste-action">
-                        <a href="demo/observatory/kr.html" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-web-taste-cosmic">
-                            <span>🚀 1분 체험하기</span>
-                            <i class="bi bi-box-arrow-up-right" style="font-size: 0.9rem;"></i>
+                    <div class="mc-doc-row">
+                        <a href="https://youtu.be/xZlNY9niKeo" target="_blank" rel="noopener noreferrer" class="mc-doc-link">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polygon points="10 8 16 12 10 16 10 8"/>
+                            </svg>
+                            <span>1부 풀버전: 1년 365일의 비밀 (3:12)</span>
                         </a>
-                        <div class="web-taste-hint">새 탭에서 열림 · PC · 태블릿 · 모바일</div>
+                        <a href="https://youtu.be/toavfFx9jUI" target="_blank" rel="noopener noreferrer" class="mc-doc-link">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polygon points="10 8 16 12 10 16 10 8"/>
+                            </svg>
+                            <span>2부 풀버전: 이집트·시리우스 (2:26)</span>
+                        </a>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- 매쓰고치 설계 철학: 앱만이 할 수 있는 3가지 답 -->
-    <section id="philosophy-section" class="philosophy-section">
-        <div class="container text-center">
-            <div data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">
-                    💡 매쓰고치 설계 철학
-                </span>
-                <h2 class="fw-bold display-6 mb-3" style="color: #1E1B4B;">
-                    종이 책이 아닌, <span style="color: var(--brand-purple);">‘앱만이 할 수 있는 것’</span> 3가지
-                </h2>
-                <p class="philosophy-quote-lead">
-                    시간·연산·도형·수 감각을 진심으로 이해하는 데 있어 <strong>‘앱만이 할 수 있는 것’</strong>이 무엇인지 끊임없이 고민했고, 그 세 가지 답을 매쓰고치 2.4에 담아냈습니다.
-                </p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="50">
-                    <div class="philosophy-card">
-                        <div class="philosophy-num">01</div>
-                        <h4>머릿속 상상을 눈앞에 생생히 펼쳐 보여주는 자유로움</h4>
-                        <p>시계·달력과 맞물려 돌아가는 태양·지구·달의 실시간 3D 천체 운행과 16종 CPA 시각 교구로, 추상적인 원리를 눈앞에서 바로 확인합니다.</p>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="120">
-                    <div class="philosophy-card">
-                        <div class="philosophy-num">02</div>
-                        <h4>만지면 즉시 반응하며 상호작용하는 살아있는 교구</h4>
-                        <p>시곗바늘을 돌리고, 지구를 공전시키고, 화면에 받아올림·나눗셈 세로셈을 직접 쓰면 즉각적으로 반응하고 오프라인에서 바로 채점됩니다.</p>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="190">
-                    <div class="philosophy-card">
-                        <div class="philosophy-num">03</div>
-                        <h4>단계별로 새 문제를 끝없이 만들어내는 무한한 체계</h4>
-                        <p>시계·시간·달력 퀴즈부터 자연수 사칙연산 35단계, 매일 5분 자동 문제 재생과 무제한 PDF 문제은행·상세 정답지까지 멈추지 않고 확장됩니다.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        <!-- 2. Dark Atmospheric Glass Web Taste Showcase (Multi-Plane Parallax) -->
+        <section id="web-taste-section" class="mc-cosmos-section" aria-labelledby="web-taste-heading">
+            <div class="mc-cosmos-bg-layer" aria-hidden="true"></div>
+            <div class="mc-cosmos-mid-layer" aria-hidden="true"></div>
+            <div class="mc-cosmos-scrim" aria-hidden="true"></div>
 
-<!-- 맞춤형 PDF 문제은행 생성 파트 -->
-    <section id="pdf-bank-section" class="pdf-showcase-section">
-        <div class="container">
-            <div class="text-center mb-4" data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">
-                    🖨️ 태블릿과 지면 학습의 완벽한 조화 • 무제한 PDF 문제은행
-                </span>
-                <h2 class="fw-bold display-6 mb-3" style="color: #1E1B4B; line-height: 1.3;">
-                    어린아이에게 태블릿으로만 가르치기 꺼려지시죠?<br>
-                    <span style="color: var(--brand-purple);">종이 문제지와 빨간펜 풀이집까지 무제한 뽑아 쓰세요</span>
-                </h2>
-                <p class="text-muted mx-auto mb-4" style="max-width: 740px; line-height: 1.75; font-size: 1.02rem;">
-                    화면에서 원리를 깨친 뒤에는 연필을 쥐고 종이 위에서 차분하게 다져보세요.<br class="d-none d-md-inline">
-                    사칙연산은 물론 <strong>시계·시간·달력 퀴즈와 CPA 시각 교구</strong>가 담긴 새 문제지·빨간펜 풀이집을 무제한 PDF로 출력할 수 있습니다.
-                </p>
-
-                <!-- 4대 핵심 맞춤 설정 안내 그리드 -->
-                <div class="row g-3 justify-content-center mx-auto mb-4 text-start" style="max-width: 980px;">
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">📐</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">A4 ~ A0 · 가로/세로</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">용지 규격과 방향 자유 선택</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">🔢</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">문항 수 · 배치 조절</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">한 장에 들어갈 문제 수 설정</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">💡</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">맞춤형 시각 도움 추가</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">받아올림·어림셈 보조 가이드</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">🖍️</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">빨간펜 풀이집 동시 생성</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">세로셈 풀이 과정이 담긴 답지</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 실물 PDF 뷰어 쇼룸 (pdfs/ko/manifest.json 14개 퀴즈 · 105단계 · 257종 연동) -->
-            <div class="pdf-library-card" data-aos="zoom-in">
-                <div class="pdf-spec-meta-bar">
-                    <span class="pdf-spec-chip">📐 A4 세로 · 10문제 고정</span>
-                    <span class="pdf-spec-chip">🖍️ 문제지 + 빨간펜 풀이집 (2쪽)</span>
-                    <span class="pdf-spec-chip">📚 전 14개 퀴즈 · 105단계 · 총 <strong id="pdf-total-count">257</strong>종</span>
+            <div class="mc-container mc-cosmos-content">
+                <div class="mc-section-head" data-reveal>
+                    <h2 id="web-taste-heading" class="mc-section-title">설치 없이 브라우저에서 바로 체험해 보세요</h2>
+                    <p class="mc-section-desc">회원가입이나 앱 설치 없이 매쓰고치 2.4의 핵심 수학 퀴즈 20종과 3D 미니 천문대를 지금 바로 손으로 조작해 볼 수 있습니다.</p>
                 </div>
 
-                <!-- 1. 14개 퀴즈 3-그룹 탭 (사칙연산·암산 5 + 시계·시간·달력 6 + 도형 3) -->
-                <div class="pdf-subject-tabs" id="pdf-subject-tabs">
-                    <div class="pdf-tab-row">
-                        <span class="pdf-tab-group-label">사칙연산 · 암산</span>
-                        <button type="button" class="pdf-subject-btn active" data-subj="add" onclick="selectPdfSubject('add', this)">
-                            ➕ 덧셈 <span class="count-pill" id="count-add">30</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="sub" onclick="selectPdfSubject('sub', this)">
-                            ➖ 뺄셈 <span class="count-pill" id="count-sub">33</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="mul" onclick="selectPdfSubject('mul', this)">
-                            ✖️ 곱셈 <span class="count-pill" id="count-mul">29</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="div" onclick="selectPdfSubject('div', this)">
-                            ➗ 나눗셈 <span class="count-pill" id="count-div">23</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="flash-anzan" onclick="selectPdfSubject('flash-anzan', this)">
-                            🧮 주산암산 <span class="count-pill" id="count-flash-anzan">25</span>
-                        </button>
-                    </div>
-                    <div class="pdf-tab-row">
-                        <span class="pdf-tab-group-label">시계 · 시간 · 달력</span>
-                        <button type="button" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" onclick="selectPdfSubject('clock', this)">
-                            ⏰ 시계 읽기 <span class="count-pill" id="count-clock">14</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="duration" onclick="selectPdfSubject('duration', this)">
-                            ⏱️ 시간 계산 <span class="count-pill" id="count-duration">22</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="timeop" onclick="selectPdfSubject('timeop', this)">
-                            🕒 시계 연산 <span class="count-pill" id="count-timeop">21</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="cal-period" onclick="selectPdfSubject('cal-period', this)">
-                            📆 기간 계산 <span class="count-pill" id="count-cal-period">12</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="cal-datecalc" onclick="selectPdfSubject('cal-datecalc', this)">
-                            📅 날짜 계산 <span class="count-pill" id="count-cal-datecalc">10</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="cal-datefind" onclick="selectPdfSubject('cal-datefind', this)">
-                            🔍 날짜 찾기 <span class="count-pill" id="count-cal-datefind">4</span>
-                        </button>
-                    </div>
-                    <div class="pdf-tab-row">
-                        <span class="pdf-tab-group-label">도형 · 공간 추론</span>
-                        <button type="button" class="pdf-subject-btn" data-subj="cubes" onclick="selectPdfSubject('cubes', this)">
-                            🧊 쌓기나무 세기 <span class="count-pill" id="count-cubes">10</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="triview" onclick="selectPdfSubject('triview', this)">
-                            📐 삼면도 추론 <span class="count-pill" id="count-triview">12</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="shapecount" onclick="selectPdfSubject('shapecount', this)">
-                            🔺 도형 세기 <span class="count-pill" id="count-shapecount">12</span>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- 2. 단계(Stage) & 옵션(Option) 컨트롤 바 -->
-                <div class="pdf-selector-toolbar">
-                    <div class="pdf-select-group">
-                        <label for="pdf-stage-select" class="small fw-bold text-secondary mb-0">단계 선택</label>
-                        <select id="pdf-stage-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfStageChange()">
-                        </select>
-
-                        <label for="pdf-num-select" class="small fw-bold text-secondary mb-0 ms-1">옵션 · 유형</label>
-                        <select id="pdf-num-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfNumberChange()">
-                        </select>
-                    </div>
-
-                    <div class="d-flex align-items-center gap-2">
-                        <button type="button" id="pdf-prev-btn" class="pdf-nav-btn" onclick="stepPdfItem(-1)" title="이전 학습지">
-                            <i class="bi bi-chevron-left"></i> 이전
-                        </button>
-                        <button type="button" id="pdf-random-btn" class="pdf-nav-btn" onclick="pickRandomPdfItem()" title="랜덤 샘플 보기">
-                            🎲 랜덤
-                        </button>
-                        <button type="button" id="pdf-next-btn" class="pdf-nav-btn" onclick="stepPdfItem(1)" title="다음 학습지">
-                            다음 <i class="bi bi-chevron-right"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- 3. 실제 PDF 렌더링 스테이지 (1p 문제지 + 2p 답안지) -->
-                <div class="pdf-paper-stage">
-                    <div class="row g-3 justify-content-center" id="pdf-pages-row">
-                        <!-- 1페이지: 학생용 문제지 -->
-                        <div class="col-md-6" id="pdf-col-page1">
-                            <div class="pdf-sheet-box">
-                                <div class="d-flex justify-content-between align-items-center mb-2 px-1">
-                                    <span class="badge bg-dark rounded-pill px-3 py-1">📄 1페이지 : 학생용 문제지</span>
-                                    <span class="text-muted small fw-bold font-monospace" id="current-pdf-title">덧셈 · Lv.1 · 구체물 · 종합 믹스</span>
+                <div class="mc-glass-grid">
+                    <article class="mc-glass-card" data-reveal>
+                        <div>
+                            <div class="mc-glass-top">
+                                <div class="mc-glass-emblem" aria-hidden="true">
+                                    <img src="demo/play/composeResources/wooagong.shared.generated.resources/drawable/icon_cray_study.webp" alt="" width="44" height="44" loading="lazy">
                                 </div>
-                                <div class="pdf-canvas-wrap" onclick="openCurrentPdfInNewTab()" title="클릭하면 원본 PDF가 새 창에서 열립니다">
+                                <div>
+                                    <h3 class="mc-glass-title">매쓰고치 플레이 · 20종 무료 수학 체험 허브</h3>
+                                    <p class="mc-glass-meta">v2.4 · 설치·로그인 없는 무료 웹 체험 · 실시간 글로벌 랭킹</p>
+                                </div>
+                            </div>
+
+                            <p class="mc-glass-desc">수 세기·짝꿍 터뜨리기·차례대로 세기 20초 맛보기, 가르기모으기, 주산암산 Lv.1(5문제), 구구단 81, 사칙연산 4종, 시계·달력 6종, 자유도형세기·3D 쌓기나무·삼면도까지 화면에 손글씨로 풀고 실시간 랭킹에 참여해 보세요.</p>
+                            <p class="mc-glass-spec">수 탐험 3종 · 연산·주산 7종 · 시계·달력 6종 · 도형·3D 4종 · 손글씨·실시간 랭킹</p>
+                        </div>
+
+                        <div class="mc-glass-footer">
+                            <a href="demo/play/kr.html" target="_blank" rel="noopener noreferrer" class="mc-glass-cta">
+                                <span>20종 무료 체험하기</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7 17L17 7"/>
+                                    <polyline points="7 7 17 7 17 17"/>
+                                </svg>
+                            </a>
+                            <span class="mc-glass-hint">새 탭에서 열림 · PC · 태블릿 · 모바일</span>
+                        </div>
+                    </article>
+
+                    <article class="mc-glass-card" data-reveal>
+                        <div>
+                            <div class="mc-glass-top">
+                                <div class="mc-glass-emblem" aria-hidden="true">
+                                    <svg width="40" height="40" viewBox="0 0 64 64" fill="none">
+                                        <ellipse cx="32" cy="34" rx="26" ry="10" transform="rotate(-18 32 34)" stroke="#ADC9EB" stroke-opacity="0.72" stroke-width="2" stroke-dasharray="4 3"/>
+                                        <circle cx="31" cy="33" r="16" fill="#38BDF8" fill-opacity="0.22" stroke="#DAE2FD" stroke-width="2"/>
+                                        <path d="M22 25c4-2 8 0 7 4s-5 4-7 7c-2 2-4 0-4-3 0-4 1-6 4-8Z" fill="#34D399" fill-opacity="0.88"/>
+                                        <path d="M35 28c4-1 8 2 7 7s-5 6-8 4c-2-2-2-9 1-11Z" fill="#34D399" fill-opacity="0.74"/>
+                                        <circle cx="51" cy="21" r="4.5" fill="#F8FAFC"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="mc-glass-title">3D 미니 천문대 · 1분 우주 맛보기</h3>
+                                    <p class="mc-glass-meta">설치·로그인 없는 무료 3D 우주 웹 체험</p>
+                                </div>
+                            </div>
+
+                            <p class="mc-glass-desc">지구와 달을 360° 돌려보며 실시간 달의 위상과 태양계 8행성 공전을 관찰하고, 30초 뒤 위성 HD에서 무광 클레이로 변신하는 모습까지 체험해 보세요.</p>
+                            <p class="mc-glass-spec">지구·달 360° 탐험 · ◎ Coco 위치 찾기 · 태양계 1x~3x 재생 · 30초 무광 클레이 변신</p>
+                        </div>
+
+                        <div class="mc-glass-footer">
+                            <a href="demo/observatory/kr.html" target="_blank" rel="noopener noreferrer" class="mc-glass-cta">
+                                <span>1분 체험하기</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7 17L17 7"/>
+                                    <polyline points="7 7 17 7 17 17"/>
+                                </svg>
+                            </a>
+                            <span class="mc-glass-hint">새 탭에서 열림 · PC · 태블릿 · 모바일</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Design Philosophy (Asymmetric 2-Column Editorial Split) -->
+        <section id="philosophy-section" class="mc-section" aria-labelledby="philosophy-heading">
+            <div class="mc-container">
+                <div class="mc-split-editorial">
+                    <div class="mc-sticky-lead" data-reveal>
+                        <h2 id="philosophy-heading" class="mc-section-title">종이 책이 아닌, ‘앱만이 할 수 있는 것’ 3가지</h2>
+                        <p class="mc-section-desc">시간·연산·도형·수 감각을 진심으로 이해하는 데 있어 ‘앱만이 할 수 있는 것’이 무엇인지 끊임없이 고민했고, 그 세 가지 답을 매쓰고치 2.4에 담아냈습니다.</p>
+                    </div>
+
+                    <div class="mc-editorial-list">
+                        <article class="mc-editorial-row" data-reveal>
+                            <h3>머릿속 상상을 눈앞에 생생히 펼쳐 보여주는 자유로움</h3>
+                            <p>시계·달력과 맞물려 돌아가는 태양·지구·달의 실시간 3D 천체 운행과 16종 CPA 시각 교구로, 추상적인 원리를 눈앞에서 바로 확인합니다.</p>
+                        </article>
+
+                        <article class="mc-editorial-row" data-reveal>
+                            <h3>만지면 즉시 반응하며 상호작용하는 살아있는 교구</h3>
+                            <p>시곗바늘을 돌리고, 지구를 공전시키고, 화면에 받아올림·나눗셈 세로셈을 직접 쓰면 즉각적으로 반응하고 오프라인에서 바로 채점됩니다.</p>
+                        </article>
+
+                        <article class="mc-editorial-row" data-reveal>
+                            <h3>단계별로 새 문제를 끝없이 만들어내는 무한한 체계</h3>
+                            <p>시계·시간·달력 퀴즈부터 자연수 사칙연산 35단계, 매일 5분 자동 문제 재생과 무제한 PDF 문제은행·상세 정답지까지 멈추지 않고 확장됩니다.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Printable PDF Worksheet Bank (Lazy pdf.js + Real 2-Page Preview) -->
+        <section id="pdf-bank-section" class="mc-section mc-section-subtle mc-deferred-section" aria-labelledby="pdf-bank-heading">
+            <div class="mc-container">
+                <div class="mc-section-head mc-section-head-center" data-reveal>
+                    <h2 id="pdf-bank-heading" class="mc-section-title">어린아이에게 태블릿으로만 가르치기 꺼려지시죠? 종이 문제지와 빨간펜 풀이집까지 무제한 뽑아 쓰세요</h2>
+                    <p class="mc-section-desc">화면에서 원리를 깨친 뒤에는 연필을 쥐고 종이 위에서 차분하게 다져보세요. 사칙연산은 물론 시계·시간·달력 퀴즈와 CPA 시각 교구가 담긴 새 문제지·빨간펜 풀이집을 무제한 PDF로 출력할 수 있습니다.</p>
+                </div>
+
+                <div class="mc-pdf-features" data-reveal>
+                    <div class="mc-pdf-feature">
+                        <h3>A4 ~ A0 · 가로/세로</h3>
+                        <p>용지 규격과 방향 자유 선택</p>
+                    </div>
+                    <div class="mc-pdf-feature">
+                        <h3>문항 수 · 배치 조절</h3>
+                        <p>한 장에 들어갈 문제 수 설정</p>
+                    </div>
+                    <div class="mc-pdf-feature">
+                        <h3>맞춤형 시각 도움 추가</h3>
+                        <p>받아올림·어림셈 보조 가이드</p>
+                    </div>
+                    <div class="mc-pdf-feature">
+                        <h3>빨간펜 풀이집 동시 생성</h3>
+                        <p>세로셈 풀이 과정이 담긴 답지</p>
+                    </div>
+                </div>
+
+                <div class="mc-pdf-desk" data-reveal>
+                    <div class="mc-pdf-summary-row">
+                        <p class="mc-pdf-summary">A4 세로 · 10문제 고정 · 문제지 + 빨간펜 풀이집 (2쪽) · 전 14개 퀴즈 · 105단계 · 총 <strong id="pdf-total-count">257</strong>종</p>
+                    </div>
+
+                    <div class="mc-pdf-tabs" id="pdf-subject-tabs" role="tablist" aria-label="PDF 문제은행">
+                        <div class="mc-pdf-tab-row">
+                            <span class="mc-pdf-group-label">
+                                <span class="mc-domain-dot mc-domain-dot-arithmetic" aria-hidden="true"></span>
+                                <span>사칙연산 · 암산</span>
+                            </span>
+                            <div class="mc-segmented-strip">
+                                <button type="button" role="tab" class="pdf-subject-btn active" data-subj="add" aria-selected="true" onclick="selectPdfSubject('add', this)">
+                                    덧셈 <span class="count-pill" id="count-add">30</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="sub" aria-selected="false" onclick="selectPdfSubject('sub', this)">
+                                    뺄셈 <span class="count-pill" id="count-sub">33</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="mul" aria-selected="false" onclick="selectPdfSubject('mul', this)">
+                                    곱셈 <span class="count-pill" id="count-mul">29</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="div" aria-selected="false" onclick="selectPdfSubject('div', this)">
+                                    나눗셈 <span class="count-pill" id="count-div">23</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="flash-anzan" aria-selected="false" onclick="selectPdfSubject('flash-anzan', this)">
+                                    주산암산 <span class="count-pill" id="count-flash-anzan">25</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="mc-pdf-tab-row">
+                            <span class="mc-pdf-group-label">
+                                <span class="mc-domain-dot mc-domain-dot-time" aria-hidden="true"></span>
+                                <span>시계 · 시간 · 달력</span>
+                            </span>
+                            <div class="mc-segmented-strip">
+                                <button type="button" role="tab" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" aria-selected="false" onclick="selectPdfSubject('clock', this)">
+                                    시계 읽기 <span class="count-pill" id="count-clock">14</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="duration" aria-selected="false" onclick="selectPdfSubject('duration', this)">
+                                    시간 계산 <span class="count-pill" id="count-duration">22</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="timeop" aria-selected="false" onclick="selectPdfSubject('timeop', this)">
+                                    시계 연산 <span class="count-pill" id="count-timeop">21</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cal-period" aria-selected="false" onclick="selectPdfSubject('cal-period', this)">
+                                    기간 계산 <span class="count-pill" id="count-cal-period">12</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cal-datecalc" aria-selected="false" onclick="selectPdfSubject('cal-datecalc', this)">
+                                    날짜 계산 <span class="count-pill" id="count-cal-datecalc">10</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cal-datefind" aria-selected="false" onclick="selectPdfSubject('cal-datefind', this)">
+                                    날짜 찾기 <span class="count-pill" id="count-cal-datefind">4</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="mc-pdf-tab-row">
+                            <span class="mc-pdf-group-label">
+                                <span class="mc-domain-dot mc-domain-dot-geometry" aria-hidden="true"></span>
+                                <span>도형 · 공간 추론</span>
+                            </span>
+                            <div class="mc-segmented-strip">
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cubes" aria-selected="false" onclick="selectPdfSubject('cubes', this)">
+                                    쌓기나무 세기 <span class="count-pill" id="count-cubes">10</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="triview" aria-selected="false" onclick="selectPdfSubject('triview', this)">
+                                    삼면도 추론 <span class="count-pill" id="count-triview">12</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="shapecount" aria-selected="false" onclick="selectPdfSubject('shapecount', this)">
+                                    도형 세기 <span class="count-pill" id="count-shapecount">12</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mc-pdf-toolbar">
+                        <div class="mc-pdf-selects">
+                            <div class="mc-select-field">
+                                <label for="pdf-stage-select">단계 선택</label>
+                                <select id="pdf-stage-select" class="mc-select" onchange="onPdfStageChange()"></select>
+                            </div>
+                            <div class="mc-select-field">
+                                <label for="pdf-num-select">옵션 · 유형</label>
+                                <select id="pdf-num-select" class="mc-select" onchange="onPdfNumberChange()"></select>
+                            </div>
+                        </div>
+
+                        <div class="mc-pdf-nav-group">
+                            <button type="button" id="pdf-prev-btn" class="pdf-nav-btn" onclick="stepPdfItem(-1)">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="15 18 9 12 15 6"/>
+                                </svg>
+                                <span>이전</span>
+                            </button>
+                            <button type="button" id="pdf-random-btn" class="pdf-nav-btn" onclick="pickRandomPdfItem()">
+                                <span>랜덤</span>
+                            </button>
+                            <button type="button" id="pdf-next-btn" class="pdf-nav-btn" onclick="stepPdfItem(1)">
+                                <span>다음</span>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="9 18 15 12 9 6"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="mc-pdf-stage">
+                        <div class="mc-pdf-pages">
+                            <div class="mc-pdf-col" id="pdf-col-page1">
+                                <div class="mc-sheet-header">
+                                    <span class="mc-sheet-label">1페이지 : 학생용 문제지</span>
+                                    <span class="mc-sheet-title" id="current-pdf-title">덧셈 · Lv.1 · 구체물 · 종합 믹스</span>
+                                </div>
+                                <button type="button" class="mc-canvas-trigger is-loading" data-loading-label="실물 A4 PDF 불러오는 중..." onclick="openCurrentPdfInNewTab()" aria-label="1페이지 학생용 문제지 원본 PDF 새 창에서 열기">
                                     <canvas id="pdfCanvasPage1"></canvas>
-                                </div>
+                                </button>
                             </div>
-                        </div>
 
-                        <!-- 2페이지: 빨간펜 답안지·풀이집 -->
-                        <div class="col-md-6" id="pdf-col-page2">
-                            <div class="pdf-sheet-box">
-                                <div class="d-flex justify-content-between align-items-center mb-2 px-1">
-                                    <span class="badge bg-danger rounded-pill px-3 py-1">🖍️ 2페이지 : 빨간펜 풀이집 · 답안지</span>
-                                    <span class="text-danger small fw-bold">풀이 과정 & 정답 자동 표기</span>
+                            <div class="mc-pdf-col" id="pdf-col-page2">
+                                <div class="mc-sheet-header">
+                                    <span class="mc-sheet-label mc-sheet-label-answer">2페이지 : 빨간펜 풀이집 · 답안지</span>
+                                    <span class="mc-sheet-title">풀이 과정 & 정답 자동 표기</span>
                                 </div>
-                                <div class="pdf-canvas-wrap" onclick="openCurrentPdfInNewTab()" title="클릭하면 원본 PDF가 새 창에서 열립니다">
+                                <button type="button" class="mc-canvas-trigger is-loading" data-loading-label="실물 A4 PDF 불러오는 중..." onclick="openCurrentPdfInNewTab()" aria-label="2페이지 빨간펜 풀이집 원본 PDF 새 창에서 열기">
                                     <canvas id="pdfCanvasPage2"></canvas>
-                                </div>
+                                </button>
                             </div>
+                        </div>
+
+                        <div id="pdf-status-msg" class="mc-pdf-status" hidden></div>
+                    </div>
+
+                    <div class="mc-pdf-footer">
+                        <p class="mc-pdf-tip">위 샘플 학습지 화면을 클릭하거나 우측 버튼을 눌러 회원가입 없이 지금 바로 인쇄해 보세요!</p>
+                        <div class="mc-pdf-actions">
+                            <a id="pdf-open-btn" href="pdfs/ko/add/add_lv01__c-mix_a4_p10.pdf" target="_blank" rel="noopener noreferrer" class="mc-btn-ink">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="6 9 6 2 18 2 18 9"/>
+                                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                                    <rect x="6" y="14" width="12" height="8"/>
+                                </svg>
+                                <span>원본 PDF 크게 보기 · 인쇄하기</span>
+                            </a>
+                            <a id="pdf-download-btn" href="pdfs/ko/add/add_lv01__c-mix_a4_p10.pdf" download="add_lv01__c-mix_a4_p10.pdf" class="mc-text-action">
+                                <span>파일 저장</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Onboarding & Clock Mastery Full Video (Click-to-Play Facade) -->
+        <section id="onboarding-video-section" class="mc-section mc-deferred-section" aria-labelledby="onboarding-heading">
+            <div class="mc-container">
+                <div class="mc-section-head mc-section-head-center" data-reveal>
+                    <h2 id="onboarding-heading" class="mc-section-title">이 영상만 아이와 함께 보셔도, 시계를 읽기 시작합니다</h2>
+                    <p class="mc-section-desc">대학에서 강의를 준비하듯 컴퓨팅의 논리에 기반하여, 아이들이 시계와 연산에서 가장 어려워하는 병목지점을 직접 고안해 앱에 담았습니다. 아래 시간 버튼을 누르면 원하는 장면부터 바로 보실 수 있어요!</p>
+                </div>
+
+                <div class="mc-video-shell" data-reveal>
+                    <div id="longform-video-frame" class="mc-video-frame">
+                        <button type="button" id="longform-facade-btn" class="mc-video-facade" aria-label="매쓰고치 온보딩 & 시계 원리 풀버전 (07:50) 재생">
+                            <img
+                                src="https://i.ytimg.com/vi/wf1RxHSHKQE/maxresdefault.jpg"
+                                alt="매쓰고치 온보딩 & 시계 원리 풀버전 (07:50)"
+                                width="1280"
+                                height="720"
+                                loading="lazy"
+                                decoding="async"
+                                onerror="this.onerror=null; this.src='https://i.ytimg.com/vi/wf1RxHSHKQE/hqdefault.jpg';">
+                            <span class="mc-video-facade-overlay">
+                                <span class="mc-video-play-btn" aria-hidden="true">
+                                    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11.02-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14z"/>
+                                    </svg>
+                                </span>
+                                <span class="mc-video-facade-label">매쓰고치 온보딩 & 시계 원리 풀버전 (07:50)</span>
+                            </span>
+                        </button>
+                    </div>
+
+                    <div class="mc-chapters">
+                        <div class="mc-chapters-list" role="group" aria-label="영상 챕터 이동">
+                            <button type="button" class="chapter-jump-btn active" aria-pressed="true" onclick="seekLongformVideo(0, this)">
+                                <span class="time-badge">00:00</span>
+                                <span>온보딩</span>
+                            </button>
+                            <button type="button" class="chapter-jump-btn" aria-pressed="false" onclick="seekLongformVideo(34, this)">
+                                <span class="time-badge">00:34</span>
+                                <span>아이의 선택은?</span>
+                            </button>
+                            <button type="button" class="chapter-jump-btn" aria-pressed="false" onclick="seekLongformVideo(76, this)">
+                                <span class="time-badge">01:16</span>
+                                <span>인터랙티브 시계 학습 맛보기</span>
+                            </button>
+                            <button type="button" class="chapter-jump-btn" aria-pressed="false" onclick="seekLongformVideo(155, this)">
+                                <span class="time-badge">02:35</span>
+                                <span>'분'의 개념을 익히기 (병목지점)</span>
+                            </button>
+                            <button type="button" class="chapter-jump-btn" aria-pressed="false" onclick="seekLongformVideo(341, this)">
+                                <span class="time-badge">05:41</span>
+                                <span>실전 1분 시계 퀴즈 (손글씨·키보드)</span>
+                            </button>
+                            <button type="button" class="chapter-jump-btn" aria-pressed="false" onclick="seekLongformVideo(383, this)">
+                                <span class="time-badge">06:23</span>
+                                <span>맞춤형 보조선 & 실시간 오답 코칭</span>
+                            </button>
+                            <button type="button" class="chapter-jump-btn" aria-pressed="false" onclick="seekLongformVideo(451, this)">
+                                <span class="time-badge">07:31</span>
+                                <span>무료 체험 & 시작 안내</span>
+                            </button>
                         </div>
                     </div>
 
-                    <!-- 로딩/안내 메시지 영역 -->
-                    <div id="pdf-status-msg" class="text-center text-muted small py-2 d-none"></div>
-                </div>
-
-                <!-- 4. 하단 인쇄 및 원본 다운로드 액션 바 -->
-                <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mt-3 px-2">
-                    <span class="text-muted small">
-                        💡 위 샘플 학습지 화면을 클릭하거나 우측 버튼을 눌러 회원가입 없이 지금 바로 인쇄해 보세요!
-                    </span>
-                    <div class="d-flex flex-wrap gap-2">
-                        <a id="pdf-open-btn" href="pdfs/ko/add/add_lv01__c-mix_a4_p10.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-learn-minute btn-sm px-4 py-2">
-                            <i class="bi bi-printer-fill"></i> 원본 PDF 크게 보기 · 인쇄하기
-                        </a>
-                        <a id="pdf-download-btn" href="pdfs/ko/add/add_lv01__c-mix_a4_p10.pdf" download="add_lv01__c-mix_a4_p10.pdf" class="btn btn-clay btn-googleplay btn-sm px-3 py-2" style="min-height: 40px;">
-                            <i class="bi bi-download"></i> 파일 저장
+                    <div class="mc-video-meta-bar">
+                        <span>매쓰고치 온보딩 & 시계 원리 풀버전 (07:50)</span>
+                        <a href="https://youtu.be/wf1RxHSHKQE" target="_blank" rel="noopener noreferrer" class="mc-shorts-yt">
+                            <span>YouTube에서 크게 보기</span>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                <polyline points="15 3 21 3 21 9"/>
+                                <line x1="10" y1="14" x2="21" y2="3"/>
+                            </svg>
                         </a>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- 온보딩 & 시계 원리 풀버전 영상 섹션 -->
-    <section id="onboarding-video-section" class="longform-showcase-section">
-        <div class="container">
-            <div class="text-center mb-4" data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">
-                    🎬 온보딩 & 시계 원리 학습 풀버전 공개
-                </span>
-                <h2 class="fw-bold display-6 mb-2" style="color: #1E1B4B;">
-                    이 영상만 아이와 함께 보셔도,<br class="d-sm-none"> 시계를 읽기 시작합니다
-                </h2>
-                <p class="text-muted mx-auto" style="max-width: 680px; line-height: 1.7;">
-                    대학에서 강의를 준비하듯 컴퓨팅의 논리에 기반하여, 아이들이 시계와 연산에서 가장 어려워하는 병목지점을 직접 고안해 앱에 담았습니다. 아래 <strong>시간 버튼</strong>을 누르면 원하는 장면부터 바로 보실 수 있어요!
-                </p>
-            </div>
-
-            <div class="tablet-video-card" data-aos="zoom-in">
-                <!-- 16:10 태블릿 비디오 스크린 -->
-                <div class="tablet-screen-16x10">
-                    <iframe id="main-longform-iframe"
-                            class="w-100 h-100 border-0"
-                            src="https://www.youtube.com/embed/wf1RxHSHKQE?rel=0&playsinline=1"
-                            title="이 영상만 봐도 시계를 읽기 시작합니다 - 매쓰고치 온보딩 & 시계 공부 풀버전"
-                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                            allowfullscreen>
-                    </iframe>
+        <!-- Curriculum (v2.4 Spotlight + 2-Column Domain Grid) -->
+        <section id="curriculum-section" class="mc-section mc-section-subtle mc-deferred-section" aria-labelledby="curriculum-heading">
+            <div class="mc-container">
+                <div class="mc-section-head" data-reveal>
+                    <h2 id="curriculum-heading" class="mc-section-title">매쓰고치 2.4 핵심 배움터</h2>
+                    <p class="mc-section-desc">수 감각, 연산·주산암산, 도형·프랙탈, 시계·달력·4K 3D 천문대(자유 비행), 14종 PDF와 QR 채점까지 하나로 연결합니다.</p>
                 </div>
 
-                <!-- 중요 지점 원클릭 시간 이동 버튼바 -->
-                <div class="chapter-pills-wrap">
-                    <div class="w-100 text-center small fw-bold text-secondary mb-1">
-                        ⏱️ 중요 지점 바로가기 (버튼을 누르면 해당 장면으로 즉시 이동합니다)
+                <div class="mc-spotlight" data-reveal>
+                    <div>
+                        <h3>수 감각 섹션과 구독 전 20종 무료 체험, 공부방·레벨 PIN 잠금</h3>
+                        <p>수 세기·가르기모으기·차례대로 세기·짝꿍 터뜨리기를 묶은 수 감각(Number Sense) 영역을 신설했습니다. 앱 설치 직후 페이월에서 20종 실제 1단계 체험과 4K 천문대·CPA·PDF 미리보기를 먼저 경험할 수 있으며, 공부방 카드와 세부 레벨을 길게 눌러 PIN으로 잠그고 필터로 숨기는 기능, 자유 방향 4K 천문대 비행, 황금 나비(4번째 펫)까지 더해졌습니다.</p>
                     </div>
-                    <button type="button" class="chapter-jump-btn active" onclick="seekLongformVideo(0, this)">
-                        <span class="time-badge">00:00</span> 온보딩
-                    </button>
-                    <button type="button" class="chapter-jump-btn" onclick="seekLongformVideo(34, this)">
-                        <span class="time-badge">00:34</span> 아이의 선택은?
-                    </button>
-                    <button type="button" class="chapter-jump-btn" onclick="seekLongformVideo(76, this)">
-                        <span class="time-badge">01:16</span> 인터랙티브 시계 학습 맛보기
-                    </button>
-                    <button type="button" class="chapter-jump-btn" onclick="seekLongformVideo(155, this)">
-                        <span class="time-badge">02:35</span> 🔥 '분'의 개념을 익히기 (병목지점)
-                    </button>
-                    <button type="button" class="chapter-jump-btn" onclick="seekLongformVideo(341, this)">
-                        <span class="time-badge">05:41</span> 실전 1분 시계 퀴즈 (손글씨·키보드)
-                    </button>
-                    <button type="button" class="chapter-jump-btn" onclick="seekLongformVideo(383, this)">
-                        <span class="time-badge">06:23</span> 맞춤형 보조선 & 실시간 오답 코칭
-                    </button>
-                    <button type="button" class="chapter-jump-btn" onclick="seekLongformVideo(451, this)">
-                        <span class="time-badge">07:31</span> 무료 체험 & 시작 안내
-                    </button>
+                    <ul class="mc-spotlight-list">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>수 감각 4단원 신설</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>구독 전 20종 실제 체험</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>공부방·레벨 PIN 잠금 및 필터</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>4K 천문대 자유 비행 · 야간 광학</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>자유도형세기 · 프랙탈 25종</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>4종 8비트 펫 · 4과일 2048</span>
+                        </li>
+                    </ul>
                 </div>
 
-                <!-- 하단 유튜브 직행 링크 바 -->
-                <div class="d-flex justify-content-between align-items-center mt-3 px-2 small">
-                    <span class="text-muted">📺 매쓰고치 온보딩 & 시계 원리 풀버전 (07:50)</span>
-                    <a href="https://youtu.be/wf1RxHSHKQE" target="_blank" rel="noopener noreferrer" class="badge bg-danger text-white text-decoration-none py-1 px-2 d-inline-flex align-items-center">
-                        <i class="bi bi-youtube me-1"></i> YouTube에서 크게 보기
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
+                <div class="mc-curriculum-grid">
+                    <article class="mc-domain-row" data-domain="time" data-reveal>
+                        <span class="mc-domain-meta">시간 탐험 9단원</span>
+                        <h3>시계 · 시간 계산 · 달력 · 날짜</h3>
+                        <p>5단계 시계 가이드·7단계 시계 퀴즈, 12·24시간 교구와 11단계 시간 계산·7단계 시계 연산은 물론, 시계와 맞물려 움직이는 달력 읽기와 기간·날짜 계산(15단계)까지 단계별로 익힙니다.</p>
+                    </article>
 
-    <!-- 매쓰고치 2.4 핵심 배움터 -->
-    <section class="py-5">
-        <div class="container py-4">
-            <div class="text-center mb-5" data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">MathCoco 2.4 전체 커리큘럼 · 4대 영역 30개 단원</span>
-                <h2 class="fw-bold display-6 mb-2" style="color: #1E1B4B;">매쓰고치 2.4 핵심 배움터</h2>
-                <p class="text-muted mb-0">수 감각, 연산·주산암산, 도형·프랙탈, 시계·달력·4K 3D 천문대(자유 비행), 14종 PDF와 QR 채점까지 하나로 연결합니다.</p>
-            </div>
+                    <article class="mc-domain-row" data-domain="time" data-reveal>
+                        <span class="mc-domain-meta">4K 3D 천문대 &amp; 자유 비행</span>
+                        <h3>3D 천문대 · 지구 대기실 · 자유 방향 비행</h3>
+                        <p>태양계·명왕성·극궤도·지구 대기 밀도(0~250%) 실험은 물론, 조향과 고도를 직접 다루는 3D 자유 비행 모드(3D 미니 지구본·야간 광학·구름·오로라·날짜변경선), 선택형 위성지도와 앰비언트 BGM 3곡을 제공합니다.</p>
+                    </article>
 
-            <!-- v2.4 NEW 스포트라이트 -->
-            <div class="v21-spotlight-card" data-aos="fade-up">
-                <span class="v21-spotlight-badge">v2.4 NEW · 수 감각 신설 · 구독 전 20종 체험 · PIN 잠금 필터 · 4종 펫</span>
-                <h3 class="fw-bold mb-2" style="color: #1E1B4B;">수 감각 섹션과 구독 전 20종 무료 체험, 공부방·레벨 PIN 잠금</h3>
-                <p class="text-muted mb-0" style="line-height: 1.7;">
-                    <strong>수 세기·가르기모으기·차례대로 세기·짝꿍 터뜨리기</strong>를 묶은 <strong>수 감각(Number Sense)</strong> 영역을 신설했습니다. 앱 설치 직후 페이월에서 <strong>20종 실제 1단계 체험</strong>과 4K 천문대·CPA·PDF 미리보기를 먼저 경험할 수 있으며, 공부방 카드와 세부 레벨을 길게 눌러 <strong>PIN으로 잠그고 필터로 숨기는 기능</strong>, <strong>자유 방향 4K 천문대 비행</strong>, <strong>황금 나비(4번째 펫)</strong>까지 더해졌습니다.
-                </p>
-                <div class="v21-pill-list">
-                    <span class="v21-pill">수 감각 4단원 신설</span>
-                    <span class="v21-pill">구독 전 20종 실제 체험</span>
-                    <span class="v21-pill">공부방·레벨 PIN 잠금 및 필터</span>
-                    <span class="v21-pill">4K 천문대 자유 비행 · 야간 광학</span>
-                    <span class="v21-pill">자유도형세기 · 프랙탈 25종</span>
-                    <span class="v21-pill">4종 8비트 펫 · 4과일 2048</span>
+                    <article class="mc-domain-row" data-domain="arithmetic" data-reveal>
+                        <span class="mc-domain-meta">연산 · 암산 8단원</span>
+                        <h3>가르기모으기 · 사칙연산 35단계 · 주산암산</h3>
+                        <p>올가미로 수를 모으는 가르기·모으기부터 덧셈(9)·뺄셈(10)·곱셈(9)·나눗셈(7) 35단계, 구구단 81 스피드런, 16종 CPA 교구, 가상 주판 주산암산 13단계, 성냥개비 연산 도장 7단계와 오프라인 손글씨 인식을 지원합니다.</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="geometry" data-reveal>
+                        <span class="mc-domain-meta">도형 · 프랙탈 9단원</span>
+                        <h3>칠교 · 3D 쌓기나무 · 자유도형세기 · 프랙탈</h3>
+                        <p>칠교판 도장깨기(7), 3D 쌓기나무 탐험·세기(5)·삼면도 추론(6), 3D 입체 분해 도형 세기(6), 비대칭 분할 자유도형세기, 성냥개비 도형 도장(7), 25종 프랙탈 갤러리로 공간 사고력을 기릅니다.</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="number" data-reveal>
+                        <span class="mc-domain-meta">14종 PDF &amp; QR 채점</span>
+                        <h3>무제한 PDF 문제은행 · 시험지 · QR 채점</h3>
+                        <p>사칙연산·주산암산·시계·달력·도형 전 14종(105단계) 문제지와 빨간펜 풀이집을 무제한 인쇄할 수 있습니다. 앱 내 시험지 채점 모드와 출력한 종이 학습지 QR 스캔 자동 기록·보상 연동을 지원합니다.</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="number" data-reveal>
+                        <span class="mc-domain-meta">수 감각 · 4종 펫 · PIN 잠금</span>
+                        <h3>수 감각 · 4종 펫 · PIN 잠금 필터 · 랭킹</h3>
+                        <p>수 세기·차례대로 세기·짝꿍 터뜨리기 수 감각 3단원, 시계·주사위·프리즘 거북·황금 나비 4종 펫과 4과일 2048, 공부방·레벨 길게 눌러 PIN 잠금·숨기기 필터, 보호자 확인 기반 선택형 글로벌 랭킹을 5개 국어로 제공합니다.</p>
+                    </article>
                 </div>
             </div>
+        </section>
 
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
-                    <div class="feature-box">
-                        <span class="playground-tag">배움터 01 • 시간 탐험 9단원</span>
-                        <div class="fs-1 mb-2">⏰</div>
-                        <h4 class="fw-bold mb-2">시계 · 시간 계산 · 달력 · 날짜</h4>
-                        <p class="text-muted small mb-0">5단계 시계 가이드·7단계 시계 퀴즈, 12·24시간 교구와 11단계 시간 계산·7단계 시계 연산은 물론, 시계와 맞물려 움직이는 달력 읽기와 기간·날짜 계산(15단계)까지 단계별로 익힙니다.</p>
-                    </div>
+        <!-- Safety Promises & 1:1 Support (Asymmetric Split) -->
+        <section id="safety-section" class="mc-section mc-deferred-section" aria-labelledby="safety-heading">
+            <div class="mc-container">
+                <div class="mc-section-head" data-reveal>
+                    <h2 id="safety-heading" class="mc-section-title">매쓰고치 안심 학습 3대 약속</h2>
                 </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="feature-box">
-                        <span class="playground-tag">배움터 02 • 4K 3D 천문대 &amp; 자유 비행</span>
-                        <div class="fs-1 mb-2">🌌</div>
-                        <h4 class="fw-bold mb-2">3D 천문대 · 지구 대기실 · 자유 방향 비행</h4>
-                        <p class="text-muted small mb-0">태양계·명왕성·극궤도·지구 대기 밀도(0~250%) 실험은 물론, 조향과 고도를 직접 다루는 3D 자유 비행 모드(3D 미니 지구본·야간 광학·구름·오로라·날짜변경선), 선택형 위성지도와 앰비언트 BGM 3곡을 제공합니다.</p>
+
+                <div class="mc-safety-split">
+                    <div class="mc-safety-list">
+                        <article class="mc-safety-item" data-reveal>
+                            <h3>100% 무광고 (Ad-Free)</h3>
+                            <p>학습 집중을 방해하거나 외부 유해 콘텐츠로 유도하는 배너·전면·동영상 광고와 행동 추적 SDK가 일절 없습니다.</p>
+                        </article>
+
+                        <article class="mc-safety-item" data-reveal>
+                            <h3>기본 온디바이스 · 선택형 익명 랭킹</h3>
+                            <p>회원가입 없이 모든 학습·필기·QR 채점·가족 응원은 기기 안에서만 작동합니다. 온라인 랭킹은 기본 꺼짐이며, 보호자 확인 후 익명 별명으로만 선택 참여·즉시 삭제할 수 있습니다.</p>
+                        </article>
+
+                        <article class="mc-safety-item" data-reveal>
+                            <h3>안심 잠금 &amp; 어른 PIN 보호</h3>
+                            <p>곱셈 성인 인증 잠금(Parental Gate)과 어른 프로필 PIN이 결제·설정·가족 미션·외부 링크를 안전하게 보호합니다.</p>
+                        </article>
                     </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
-                    <div class="feature-box">
-                        <span class="playground-tag">배움터 03 • 연산·암산 8단원</span>
-                        <div class="fs-1 mb-2">✍️</div>
-                        <h4 class="fw-bold mb-2">가르기모으기 · 사칙연산 35단계 · 주산암산</h4>
-                        <p class="text-muted small mb-0">올가미로 수를 모으는 가르기·모으기부터 덧셈(9)·뺄셈(10)·곱셈(9)·나눗셈(7) 35단계, 구구단 81 스피드런, 16종 CPA 교구, 가상 주판 주산암산 13단계, 성냥개비 연산 도장 7단계와 오프라인 손글씨 인식을 지원합니다.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="feature-box">
-                        <span class="playground-tag">배움터 04 • 도형·프랙탈 9단원</span>
-                        <div class="fs-1 mb-2">🧊</div>
-                        <h4 class="fw-bold mb-2">칠교 · 3D 쌓기나무 · 자유도형세기 · 프랙탈</h4>
-                        <p class="text-muted small mb-0">칠교판 도장깨기(7), 3D 쌓기나무 탐험·세기(5)·삼면도 추론(6), 3D 입체 분해 도형 세기(6), 비대칭 분할 자유도형세기, 성냥개비 도형 도장(7), 25종 프랙탈 갤러리로 공간 사고력을 기릅니다.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
-                    <div class="feature-box">
-                        <span class="playground-tag">배움터 05 • 14종 PDF &amp; QR 채점</span>
-                        <div class="fs-1 mb-2">🖨️</div>
-                        <h4 class="fw-bold mb-2">무제한 PDF 문제은행 · 시험지 · QR 채점</h4>
-                        <p class="text-muted small mb-0">사칙연산·주산암산·시계·달력·도형 전 14종(105단계) 문제지와 빨간펜 풀이집을 무제한 인쇄할 수 있습니다. 앱 내 시험지 채점 모드와 출력한 종이 학습지 QR 스캔 자동 기록·보상 연동을 지원합니다.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="feature-box">
-                        <span class="playground-tag">배움터 06 • 수 감각 · 4종 펫 · PIN 잠금</span>
-                        <div class="fs-1 mb-2">🦋</div>
-                        <h4 class="fw-bold mb-2">수 감각 · 4종 펫 · PIN 잠금 필터 · 랭킹</h4>
-                        <p class="text-muted small mb-0">수 세기·차례대로 세기·짝꿍 터뜨리기 수 감각 3단원, 시계·주사위·프리즘 거북·황금 나비 4종 펫과 4과일 2048, 공부방·레벨 길게 눌러 PIN 잠금·숨기기 필터, 보호자 확인 기반 선택형 글로벌 랭킹을 5개 국어로 제공합니다.</p>
-                    </div>
+
+                    <aside class="mc-support-panel" data-reveal aria-label="1:1 문의 및 고객지원">
+                        <h3>1:1 문의 및 고객지원</h3>
+                        <p>앱 이용 중 궁금한 점, 구독·결제 문의, 개선 제안 등 어떤 이야기든 편하게 남겨주시면 개발자가 직접 빠르게 답변드립니다.</p>
+                        <a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer" class="mc-btn-kakao">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.85 5.31 4.64 6.73-.19.72-.7 2.61-.8 3.01-.12.49.18.48.38.35.16-.1 2.48-1.69 3.49-2.37.73.11 1.49.17 2.29.17 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/>
+                            </svg>
+                            <span>1:1 카카오톡 문의하기</span>
+                        </a>
+                        <a href="mailto:chrono.lab.sole@gmail.com" class="mc-support-email">chrono.lab.sole@gmail.com</a>
+                    </aside>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- 안심 학습 3대 약속 -->
-    <section class="py-5 bg-white border-top border-bottom">
-        <div class="container text-center">
-            <h2 class="fw-bold mb-4">매쓰고치 안심 학습 3대 약속</h2>
-            <div class="row g-4 justify-content-center">
-                <div class="col-md-4">
-                    <div class="p-4 rounded-4 bg-light h-100">
-                        <div class="fs-1 mb-2">🚫</div>
-                        <h5 class="fw-bold mb-2">100% 무광고 (Ad-Free)</h5>
-                        <p class="text-muted small mb-0">학습 집중을 방해하거나 외부 유해 콘텐츠로 유도하는 배너·전면·동영상 광고와 행동 추적 SDK가 일절 없습니다.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4 rounded-4 bg-light h-100">
-                        <div class="fs-1 mb-2">🔒</div>
-                        <h5 class="fw-bold mb-2">기본 온디바이스 · 선택형 익명 랭킹</h5>
-                        <p class="text-muted small mb-0">회원가입 없이 모든 학습·필기·QR 채점·가족 응원은 기기 안에서만 작동합니다. 온라인 랭킹은 기본 꺼짐이며, 보호자 확인 후 익명 별명으로만 선택 참여·즉시 삭제할 수 있습니다.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4 rounded-4 bg-light h-100">
-                        <div class="fs-1 mb-2">🛡️</div>
-                        <h5 class="fw-bold mb-2">안심 잠금 &amp; 어른 PIN 보호</h5>
-                        <p class="text-muted small mb-0">곱셈 성인 인증 잠금(Parental Gate)과 어른 프로필 PIN이 결제·설정·가족 미션·외부 링크를 안전하게 보호합니다.</p>
-                    </div>
+    <footer class="mc-footer">
+        <div class="mc-container mc-footer-inner">
+            <div>
+                <p class="mc-footer-brand">ChronoLab</p>
+                <div class="mc-footer-legal">
+                    <span>© 2026 ChronoLab. All rights reserved.</span>
+                    <a href="terms-mathcoco.html?lang=ko">이용약관</a>
+                    <a href="privacy-mathcoco.html?lang=ko">개인정보처리방침</a>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- 1:1 고객지원 -->
-    <section class="py-5" style="background-color: #FAF5FF;">
-        <div class="container text-center">
-            <div class="p-4 p-lg-5 rounded-4 bg-white border shadow-sm mx-auto" style="max-width: 680px;">
-                <div class="fs-1 mb-2">💬</div>
-                <h3 class="fw-bold mb-2 text-dark">1:1 문의 및 고객지원</h3>
-                <p class="text-muted mb-4 small">
-                    앱 이용 중 궁금한 점, 구독·결제 문의, 개선 제안 등 어떤 이야기든 편하게 남겨주시면 개발자가 직접 빠르게 답변드립니다.
-                </p>
-                <a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-kakao btn-lg px-4">
-                    <i class="bi bi-chat-fill me-2 fs-5"></i> 1:1 카카오톡 문의하기 →
+            <div class="mc-footer-social">
+                <a href="https://www.youtube.com/channel/UCBus5t8EYnSKv1rFYfZkrMA" target="_blank" rel="noopener noreferrer" class="mc-icon-link" aria-label="매쓰고치 공식 유튜브">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+                    </svg>
+                </a>
+                <a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer" class="mc-icon-link" aria-label="1:1 카카오톡 상담">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M12 3C6.48 3 2 6.58 2 11c0 2.83 1.85 5.31 4.64 6.73-.19.72-.7 2.61-.8 3.01-.12.49.18.48.38.35.16-.1 2.48-1.69 3.49-2.37.73.11 1.49.17 2.29.17 5.52 0 10-3.58 10-8s-4.48-8-10-8z"/>
+                    </svg>
+                </a>
+                <a href="mailto:chrono.lab.sole@gmail.com" class="mc-icon-link" aria-label="이메일 문의">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="5" width="18" height="14" rx="2"/>
+                        <polyline points="3 7 12 13 21 7"/>
+                    </svg>
                 </a>
             </div>
         </div>
-    </section>
-
-    <!-- 푸터 -->
-    <footer class="bg-white py-5 border-top">
-        <div class="container text-center">
-            <h5 class="fw-bold mb-3">ChronoLab</h5>
-            <div class="d-flex justify-content-center gap-3 mb-4">
-                <a href="https://www.youtube.com/channel/UCBus5t8EYnSKv1rFYfZkrMA" target="_blank" rel="noopener noreferrer" class="text-secondary fs-4" aria-label="매쓰고치 공식 유튜브"><i class="bi bi-youtube"></i></a>
-                <a href="https://open.kakao.com/o/sqj5v6Ki" target="_blank" rel="noopener noreferrer" class="text-secondary fs-4" aria-label="1:1 카카오톡 상담"><i class="bi bi-chat-dots-fill"></i></a>
-                <a href="mailto:chrono.lab.sole@gmail.com" class="text-secondary fs-4" aria-label="이메일 문의"><i class="bi bi-envelope"></i></a>
-            </div>
-            <p class="text-muted small mb-0">
-                © 2026 ChronoLab. All rights reserved.<br>
-                <a href="terms-mathcoco.html?lang=ko" class="text-decoration-none text-muted">이용약관</a> | 
-                <a href="privacy-mathcoco.html?lang=ko" class="text-decoration-none text-muted">개인정보처리방침</a>
-            </p>
-        </div>
     </footer>
-
-    <!-- JS 스크립트 -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
     <script>
         window.MATHCOCO_CONFIG = {
@@ -790,127 +805,119 @@
             pdfManifestUrl: 'pdfs/ko/manifest.json',
             stageLabel: (st) => `${st}단계`,
             emptyStageText: '등록된 단계 없음',
-            pdfErrorHtml: (url, folder, fn) => `📂 <code>${url}</code> 파일을 찾지 못했습니다. <code>${folder}/</code> 폴더 안에 <strong>${fn}</strong> 파일이 들어있는지 확인해 주세요.`,
+            pdfErrorHtml: (url, folder, fn) => `<code>${url}</code> 파일을 찾지 못했습니다. <code>${folder}/</code> 폴더 안에 <strong>${fn}</strong> 파일이 들어있는지 확인해 주세요.`,
             switchVideoAria: (label) => `${label} 영상으로 전환`,
+            playVideoAria: (label) => `${label} 영상 재생`,
             longformVideoId: 'wf1RxHSHKQE',
             shortsList: [
                 {
-                    label: '✖️ 7 × 8 = ? 1초 만에 바로 나오나요',
+                    label: '7 × 8 = ? 1초 만에 바로 나오나요',
                     title: '7 × 8 = ? 1초 만에 바로 나오나요 | 매쓰고치',
                     url: 'https://youtube.com/shorts/ehNf8QdW-Fw'
                 },
                 {
-                    label: '🧊 쌓기나무 3D 퀴즈: 모두 몇 개일까?',
+                    label: '쌓기나무 3D 퀴즈: 모두 몇 개일까?',
                     title: '쌓기나무 문제 모두 몇 개일까? | 매쓰고치 도형 탐험',
                     url: 'https://youtube.com/shorts/EbcGfmvkVHE'
                 },
                 {
-                    label: '🔺 삼각형 몇 개? 숨은 진짜 개수 찾기',
+                    label: '삼각형 몇 개? 숨은 진짜 개수 찾기',
                     title: '삼각형 몇 개? 놓치기 쉬운 진짜 개수 | 매쓰고치',
                     url: 'https://youtube.com/shorts/NoCbtPMC7ok'
                 },
                 {
-                    label: '🌑 태양이 400배 큰데 달이 딱 가리는 이유',
+                    label: '태양이 400배 큰데 달이 딱 가리는 이유',
                     title: '태양이 400배 큰데 달이 딱 가리는 이유 | 매쓰고치 3D 천문대',
                     url: 'https://youtube.com/shorts/KkcrKfXm3VU'
                 },
                 {
-                    label: '☀️ 태양이 멈췄다가 거꾸로 도는 행성',
+                    label: '태양이 멈췄다가 거꾸로 도는 행성',
                     title: '태양이 하늘에서 멈췄다가 거꾸로 돌아가는 행성 | 매쓰고치',
                     url: 'https://youtube.com/shorts/V4G8xWEIMVA'
                 },
                 {
-                    label: '🪐 가장 큰 행성 목성이 하루는 제일 짧은 이유',
+                    label: '가장 큰 행성 목성이 하루는 제일 짧은 이유',
                     title: '태양계에서 가장 큰 행성이 하루는 제일 짧은 이유 | 매쓰고치',
                     url: 'https://youtube.com/shorts/GceYlJ4_wjM'
                 },
                 {
-                    label: '🌗 낮이 42년, 밤이 42년 계속되는 행성',
+                    label: '낮이 42년, 밤이 42년 계속되는 행성',
                     title: '낮이 42년, 밤이 42년 동안 계속되는 행성 | 매쓰고치',
                     url: 'https://youtube.com/shorts/4bwo9RTOBtE'
                 },
                 {
-                    label: '🔥 금성에서는 하루가 1년보다 깁니다',
+                    label: '금성에서는 하루가 1년보다 깁니다',
                     title: '금성에서는 하루가 1년보다 깁니다 | 매쓰고치 3D 천문대',
                     url: 'https://youtube.com/shorts/kkJUp030CX0'
                 },
                 {
-                    label: '💍 토성 구름 위에서 하늘을 올려다보면',
+                    label: '토성 구름 위에서 하늘을 올려다보면',
                     title: '토성 구름 위에서 하늘을 보면 벌어지는 광경 | 매쓰고치',
                     url: 'https://youtube.com/shorts/40XefoCgczM'
                 },
                 {
-                    label: '🌕 달에서는 지구가 평생 절대 지지 않는다',
+                    label: '달에서는 지구가 평생 절대 지지 않는다',
                     title: '달에서는 지구가 평생 절대 지지 않습니다 | 매쓰고치',
                     url: 'https://youtube.com/shorts/XGMdyH-_Wcg'
                 },
                 {
-                    label: '🧭 북극 퀴즈: 극야 vs 백야, 어느 쪽이 7일 더 길까?',
+                    label: '북극 퀴즈: 극야 vs 백야, 어느 쪽이 7일 더 길까?',
                     title: '북극 퀴즈: 극야 vs 백야, 어느 쪽이 7일 더 길까? | 매쓰고치',
                     url: 'https://youtube.com/shorts/7uJq6d8dktw'
                 },
                 {
-                    label: '⚖️ 북극 vs 적도 체중계 값은 같다? O/X 퀴즈',
+                    label: '북극 vs 적도 체중계 값은 같다? O/X 퀴즈',
                     title: '북극 vs 적도 체중계 값은 같다? O/X 5초 퀴즈 | 매쓰고치',
                     url: 'https://youtube.com/shorts/tBxj1DMu7m4'
                 },
                 {
-                    label: '📆 2100년에는 2월 29일이 사라진다? 윤년의 비밀',
+                    label: '2100년에는 2월 29일이 사라진다? 윤년의 비밀',
                     title: '2100년에는 2월 29일이 사라진다? 4의 배수인데 윤년이 아닌 이유 | 매쓰고치',
                     url: 'https://youtube.com/shorts/2wHthoBogcY'
                 },
                 {
-                    label: '🏺 이집트와 시리우스 365일 (2부)',
+                    label: '이집트와 시리우스 365일 (2부)',
                     title: '5,000년 전 이집트는 달력도 없이 어떻게 365일을 알았을까? | 매쓰고치',
                     url: 'https://youtube.com/shorts/Tb0DShrIOyg'
                 },
                 {
-                    label: '🌍 1년은 왜 대략 365일일까? (1부)',
+                    label: '1년은 왜 대략 365일일까? (1부)',
                     title: '1년이 왜 대략 365일인지 설명할 수 있는 분? | 매쓰고치 3D 천문대',
                     url: 'https://youtube.com/shorts/c6gzK6vUnH0'
                 },
                 {
-                    label: '✖️ 매일 아침 1분 · 곱셈 8단계 루틴',
+                    label: '매일 아침 1분 · 곱셈 8단계 루틴',
                     title: '우리 아이 곱셈, 지금 몇 단계인가요? 초등 8단계 시각 연산 루틴 | 매쓰고치',
                     url: 'https://youtube.com/shorts/R58k47wsDKs'
                 },
                 {
-                    label: '🍉 7×8 눈으로 깨치는 구구단',
+                    label: '7×8 눈으로 깨치는 구구단',
                     title: '7×8, 1초 만에 나올까? 무작정 외우지 않는 눈으로 깨치는 구구단 | 매쓰고치',
                     url: 'https://youtube.com/shorts/w7rVR-GlgIg'
                 },
                 {
-                    label: '➕ 오늘의 수학: 덧셈 2단계 (올림 있음)',
+                    label: '오늘의 수학: 덧셈 2단계 (올림 있음)',
                     title: '오늘의 수학: 덧셈 2단계 - 한 자리 수 덧셈 (올림 있음) | 매쓰고치',
                     url: 'https://youtube.com/shorts/odjicwGx3IY'
                 },
                 {
-                    label: '🗓️ 큰달 작은달 키캡 기억법',
+                    label: '큰달 작은달 키캡 기억법',
                     title: '주먹으로 날짜 세다 헷갈린다면? 큰달 작은달 한 번에 외우는 키캡 기억법',
                     url: 'https://youtube.com/shorts/Ar6pqACl5Ys'
                 },
                 {
-                    label: '➕ 오늘의 수학: 덧셈 1단계 (올림 없음)',
+                    label: '오늘의 수학: 덧셈 1단계 (올림 없음)',
                     title: '오늘의 수학: 덧셈 1단계 - 한 자리 수 덧셈 (올림 없음) | 매쓰고치',
                     url: 'https://youtube.com/shorts/m-zv_obt-W4'
                 },
                 {
-                    label: '🌙 달의 모양은 왜 바뀔까? 3D 미니 천문대',
+                    label: '달의 모양은 왜 바뀔까? 3D 미니 천문대',
                     title: '달의 모양은 왜 바뀔까? 3D 천문대로 살펴보세요 | 매쓰고치',
                     url: 'https://youtube.com/shorts/QqFTiQzFWI8'
                 }
-            ],
-            clock: {
-                am: '오전',
-                pm: '오후',
-                mode24: '24시',
-                btnTo24: '24시 보기',
-                btnTo12: '12시 보기',
-                formatTime: (padH, padM) => `${padH}시 ${padM}분`,
-                dialFont: '"Pretendard Variable", Pretendard, sans-serif'
-            }
+            ]
         };
     </script>
-    <script src="assets/mathcoco.js?v=20261222"></script>
+    <script src="assets/mathcoco-v3.js?v=20270102-v3" defer></script>
 </body>
 </html>

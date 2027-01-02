@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="ms">
 <head>
+
     <!-- Google Analytics (GA4) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DCW9DPCM02"></script>
     <script>
@@ -86,637 +87,634 @@
     }
     </script>
 
-    <!-- CSS Libraries -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- Fonts (Strictly 2 Font Families Max, Zero Render-Blocking Frameworks) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- PDF.js Library (Live PDF Worksheet Renderer) -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-
-    <link rel="stylesheet" href="assets/mathcoco.css?v=20261222">
+    <link rel="stylesheet" href="assets/mathcoco-v3.css?v=20270102-v3">
 </head>
 <body>
+    <a class="mc-skip-link" href="#main-content">Langkau ke kandungan</a>
+    <div id="mc-scroll-sentinel" class="mc-scroll-sentinel" aria-hidden="true"></div>
 
-    <!-- Fixed Navbar -->
-    <nav class="navbar navbar-expand-lg fixed-top">
-        <div class="container">
-            <a class="navbar-brand d-flex align-items-center fw-bold fs-4 text-dark" href="index-ms.html">
-                <img src="mathcoco/icon-192.png" alt="MathCoco Logo" width="36" height="36" class="me-2 rounded-3 shadow-sm">
-                <span style="font-weight: 900; letter-spacing: -0.02em;">ChronoLab</span>
-            </a>
+    <header class="mc-nav">
+        <div class="mc-container mc-nav-inner">
+            <div class="mc-nav-left">
+                <a class="mc-brand" href="index-ms.html">
+                    <img src="mathcoco/icon-192.png" alt="" width="34" height="34" class="mc-brand-icon">
+                    <span>MathCoco</span>
+                </a>
 
-            <button class="navbar-toggler border-0 shadow-none px-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Togol navigasi">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                <nav class="mc-app-switch" aria-label="Tukar aplikasi ChronoLab">
+                    <a href="index-ms.html" aria-current="page">MathCoco</a>
+                    <a href="chronofit-ms.html">ChronoFit</a>
+                </nav>
 
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav nav-app-switcher me-auto ms-lg-4 mt-2 mt-lg-0">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="index-ms.html">⏰ MathCoco</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="chronofit-ms.html">🏋️ ChronoFit</a>
-                    </li>
+                <nav aria-label="Bahagian utama">
+                    <ul class="mc-nav-links">
+                        <li><a href="#web-taste-section">Cuba Web</a></li>
+                        <li><a href="#pdf-bank-section">Bank PDF</a></li>
+                        <li><a href="#curriculum-section">Kurikulum</a></li>
+                        <li><a href="#safety-section">Keselamatan</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="mc-nav-right">
+                <button
+                    type="button"
+                    id="mc-lang-trigger"
+                    class="mc-lang-btn"
+                    popovertarget="mc-lang-menu"
+                    popovertargetaction="toggle"
+                    aria-expanded="false"
+                    aria-controls="mc-lang-menu"
+                    aria-label="Pilih bahasa (Bahasa Melayu)">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M2 12h20"/>
+                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                    </svg>
+                    <span>Bahasa Melayu</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 12 15 18 9"/>
+                    </svg>
+                </button>
+                <ul id="mc-lang-menu" class="mc-lang-popover" popover="auto">
+                    <li><a href="index.html">English (EN)</a></li>
+                    <li><a href="index-kr.html">한국어 (매쓰고치)</a></li>
+                    <li><a href="index-jp.html">日本語 (JP)</a></li>
+                    <li><a href="index-tw.html">繁體中文 (台灣) (TW)</a></li>
+                    <li><a href="index-hk.html">繁體中文 (香港) (HK)</a></li>
+                    <li><a href="index-cn.html">简体中文 (CN)</a></li>
+                    <li><a href="index-de.html">Deutsch (DE)</a></li>
+                    <li><a href="index-es.html">Español (LATAM) (ES)</a></li>
+                    <li><a href="index-es-es.html">Español (España) (ES-ES)</a></li>
+                    <li><a href="index-fr.html">Français (FR)</a></li>
+                    <li><a href="index-it.html">Italiano (IT)</a></li>
+                    <li><a href="index-nl.html">Nederlands (NL)</a></li>
+                    <li><a href="index-pt.html">Português (BR) (PT-BR)</a></li>
+                    <li><a href="index-pt-pt.html">Português (PT) (PT-PT)</a></li>
+                    <li><a href="index-ru.html">Русский (RU)</a></li>
+                    <li><a href="index-id.html">Bahasa Indonesia (ID)</a></li>
+                    <li><a href="index-ms.html" aria-current="true">Bahasa Melayu (MS)</a></li>
+                    <li><a href="index-th.html">ไทย (TH)</a></li>
+                    <li><a href="index-vi.html">Tiếng Việt (VI)</a></li>
                 </ul>
 
-                <div class="ms-auto d-flex flex-wrap align-items-center gap-2 mt-3 mt-lg-0">
-                    <div class="dropdown position-relative">
-                        <button class="btn btn-light dropdown-toggle btn-sm rounded-pill border px-3 fw-bold" type="button" data-bs-toggle="dropdown">
-                            🌐 Bahasa Melayu
-                        </button>
-                        <ul class="dropdown-menu dropdown-menu-start dropdown-menu-lg-end border-0 shadow rounded-4" style="max-height: 360px; overflow-y: auto;">
-                            <li><a class="dropdown-item" href="index.html">English (EN)</a></li>
-                            <li><a class="dropdown-item" href="index-kr.html">한국어 (매쓰고치)</a></li>
-                            <li><a class="dropdown-item" href="index-jp.html">日本語 (JP)</a></li>
-                            <li><a class="dropdown-item" href="index-tw.html">繁體中文 (台灣) (TW)</a></li>
-                            <li><a class="dropdown-item" href="index-hk.html">繁體中文 (香港) (HK)</a></li>
-                            <li><a class="dropdown-item" href="index-cn.html">简体中文 (CN)</a></li>
-                            <li><a class="dropdown-item" href="index-de.html">Deutsch (DE)</a></li>
-                            <li><a class="dropdown-item" href="index-es.html">Español (LATAM) (ES)</a></li>
-                            <li><a class="dropdown-item" href="index-es-es.html">Español (España) (ES-ES)</a></li>
-                            <li><a class="dropdown-item" href="index-fr.html">Français (FR)</a></li>
-                            <li><a class="dropdown-item" href="index-it.html">Italiano (IT)</a></li>
-                            <li><a class="dropdown-item" href="index-nl.html">Nederlands (NL)</a></li>
-                            <li><a class="dropdown-item" href="index-pt.html">Português (BR) (PT-BR)</a></li>
-                            <li><a class="dropdown-item" href="index-pt-pt.html">Português (PT) (PT-PT)</a></li>
-                            <li><a class="dropdown-item" href="index-ru.html">Русский (RU)</a></li>
-                            <li><a class="dropdown-item" href="index-id.html">Bahasa Indonesia (ID)</a></li>
-                            <li><a class="dropdown-item active fw-bold" href="index-ms.html">Bahasa Melayu (MS)</a></li>
-                            <li><a class="dropdown-item" href="index-th.html">ไทย (TH)</a></li>
-                            <li><a class="dropdown-item" href="index-vi.html">Tiếng Việt (VI)</a></li>
-                        </ul>
-                    </div>
+                <a href="mailto:chrono.lab.sole@gmail.com" class="mc-nav-support">Hubungi Sokongan</a>
 
-                    <a href="mailto:chrono.lab.sole@gmail.com" class="btn btn-clay btn-support-email btn-sm px-3">
-                        <i class="bi bi-envelope-fill me-1"></i> Hubungi Sokongan
-                    </a>
-                </div>
+                <button
+                    type="button"
+                    id="mc-nav-toggle"
+                    class="mc-nav-toggle"
+                    aria-expanded="false"
+                    aria-controls="mc-mobile-drawer"
+                    aria-label="Buka menu">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="4" y1="7" x2="20" y2="7"/>
+                        <line x1="4" y1="12" x2="20" y2="12"/>
+                        <line x1="4" y1="17" x2="20" y2="17"/>
+                    </svg>
+                </button>
             </div>
         </div>
-    </nav>
 
-    <!-- Hero Section & Click-to-Play 3D Shorts Carousel -->
-    <section class="hero-section">
-        <div class="container">
-            <div class="row align-items-center g-4 g-lg-5">
-                
-                <!-- Left: Headline & Store CTA -->
-                <div class="col-lg-6 text-center text-lg-start" data-aos="fade-up">
-                    <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start mb-3">
-                        <span class="badge hero-badge px-3 py-2 rounded-pill">
-                            👁️ Lihat · 👂 Dengar · ✋ Sentuh Cara Matematik Sebenarnya Berfungsi
-                        </span>
-                        <span class="badge new-v16-pill px-3 py-2 rounded-pill">
-                            Kemas Kini v2.4: Kepekaan Nombor · 20 Pratonton Percuma · Penapis Kunci PIN · Penerbangan Bebas 4K
-                        </span>
-                        <span class="badge release-pill px-3 py-2 rounded-pill">
-                            Keluaran Rasmi iOS · Android
-                        </span>
-                    </div>
+        <div id="mc-mobile-drawer" class="mc-mobile-drawer">
+            <nav class="mc-mobile-drawer-links" aria-label="Bahagian utama">
+                <a href="#web-taste-section">Cuba Web</a>
+                <a href="#pdf-bank-section">Bank PDF</a>
+                <a href="#curriculum-section">Kurikulum</a>
+                <a href="#safety-section">Keselamatan</a>
+            </nav>
+            <div class="mc-mobile-drawer-actions">
+                <a href="chronofit-ms.html" class="mc-text-action">ChronoFit</a>
+                <a href="mailto:chrono.lab.sole@gmail.com" class="mc-btn-ink">Hubungi Sokongan</a>
+            </div>
+        </div>
+    </header>
 
-                    <h1 class="hero-headline mb-3">
-                        Lihat, Dengar & Sentuh<br>
-                        <span class="highlight">Cara Matematik Sebenarnya Berfungsi — MathCoco 2.4</span>
+    <main id="main-content">
+        <!-- 1. Hero Section & Wide 5-Card 3D Shorts Stage -->
+        <section class="mc-hero" aria-labelledby="hero-heading">
+            <div class="mc-container">
+                <div class="mc-hero-head">
+                    <h1 id="hero-heading" class="mc-hero-title">
+                        Lihat, Dengar & Sentuh <span class="mc-hero-accent">Cara Matematik Sebenarnya Berfungsi</span>, <img src="mathcoco/icon-192.png" alt="" width="56" height="56" class="mc-inline-mark">MathCoco 2.4
                     </h1>
 
-                    <p class="lead text-secondary mb-4" style="line-height: 1.8; font-size: 1.05rem;">
-                        Bina asas <strong>Kepekaan Nombor (Mengira, Ikatan Nombor, Kiraan Urutan &amp; Pair Pop Bentuk-10)</strong>, terokai <strong>25 Fraktal, Dojo Mancis, Tangram, Kiub 3D &amp; Kiraan Bentuk Bebas</strong>, latih <strong>Flash Anzan 13 tahap</strong>, pandu <strong>Penerbangan Bebas Balai Cerap 4K</strong> dan cetak 14 bank PDF—30 unit merentasi 4 dunia.
-                    </p>
+                    <p class="mc-hero-lead">Bina asas Kepekaan Nombor (Mengira, Ikatan Nombor, Kiraan Urutan &amp; Pair Pop Bentuk-10), terokai 25 Fraktal, Dojo Mancis, Tangram, Kiub 3D &amp; Kiraan Bentuk Bebas, latih Flash Anzan 13 tahap, pandu Penerbangan Bebas Balai Cerap 4K dan cetak 14 bank PDF, 30 unit merentasi 4 dunia.</p>
 
-                    <!-- Store Download Buttons -->
-                    <div class="d-flex flex-column flex-sm-row flex-wrap gap-3 justify-content-center justify-content-lg-start align-items-stretch align-items-sm-center mb-3">
-                        <a href="https://apps.apple.com/my/app/id6806621843" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-appstore">
-                            <i class="bi bi-apple fs-3"></i>
-                            <div class="text-start" style="line-height: 1.15;">
-                                <div style="font-size: 0.68rem; opacity: 0.85;">Muat turun di</div>
-                                <div style="font-size: 1.05rem; font-weight: 800;">App Store</div>
-                            </div>
+                    <div class="mc-store-row">
+                        <a href="https://apps.apple.com/my/app/id6806621843" target="_blank" rel="noopener noreferrer" class="mc-store-btn mc-store-btn-primary">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94.99-3.07-.96.04-2.13.64-2.82 1.45-.61.7-.15 1.85-.01 2.96 1.07.08 2.17-.53 2.84-1.34"/>
+                            </svg>
+                            <span>Muat turun di App Store</span>
                         </a>
 
-                        <a href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-googleplay">
-                            <i class="bi bi-google-play fs-3" style="color: #00B894;"></i>
-                            <div class="text-start" style="line-height: 1.15;">
-                                <div style="font-size: 0.68rem; color: #64748B;">DAPATKAN DI</div>
-                                <div style="font-size: 1.05rem; font-weight: 800; color: #1E1B4B;">Google Play</div>
-                            </div>
+                        <a href="https://play.google.com/store/apps/details?id=com.chronolab.wooagong" target="_blank" rel="noopener noreferrer" class="mc-store-btn mc-store-btn-secondary">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                                <path d="M3.6 2.6A1.3 1.3 0 0 0 3 3.7v16.6a1.3 1.3 0 0 0 .6 1.1l9.5-9.4L3.6 2.6z" fill="#0A755C"/>
+                                <path d="M16.2 8.9 5 2.5l8.1 9.5 3.1-3.1z" fill="#1D4ED8"/>
+                                <path d="M16.2 15.1 13.1 12 5 21.5l11.2-6.4z" fill="#C2412D"/>
+                                <path d="M20.4 11.3 16.2 8.9 13.1 12l3.1 3.1 4.2-2.4a1.1 1.1 0 0 0 0-1.4z" fill="#A86008"/>
+                            </svg>
+                            <span>Dapatkan di Google Play</span>
                         </a>
                     </div>
 
-                    <div class="text-muted small mt-2">
-                        100% Tanpa Iklan · Utamakan Peranti · 20 Pratonton Percuma Sebelum Melanggan · Kedudukan Pilihan Disahkan Ibu Bapa
-                    </div>
-                    <div class="mt-3 p-3 rounded-4 border small text-start" style="background: rgba(108, 92, 231, 0.06); border-color: rgba(108, 92, 231, 0.22) !important; color: #334155; line-height: 1.55;">
-                        <i class="bi bi-translate me-1" style="color: var(--brand-purple);"></i>Nota: Antara muka aplikasi MathCoco kini menyokong Bahasa Inggeris, Korea, Jepun dan Cina (Tradisional & Ringkas). Namun alat matematik visual, pratonton web dan lembaran kerja PDF boleh cetak direka intuitif untuk pengguna seluruh dunia — dan aplikasi saudara kami ChronoFit menyokong penuh Bahasa Melayu! <a href="chronofit-ms.html" class="fw-bold text-decoration-underline" style="color: var(--brand-purple);">ChronoFit (MS) &rarr;</a>
-                    </div>
+                    <p class="mc-hero-note">100% Tanpa Iklan · Utamakan Peranti · 20 Pratonton Percuma Sebelum Melanggan · Kedudukan Pilihan Disahkan Ibu Bapa</p>
                 </div>
 
-                <!-- Right: Click-to-Play 3D Shorts Carousel Showroom -->
-                <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="150">
-                    <div class="shorts-carousel-section">
-                        <!-- 3D Peek Carousel Stage -->
-                        <div id="shorts-carousel-stage" class="shorts-carousel-stage" aria-label="Pameran Video MathCoco"></div>
+                <div class="mc-shorts-showcase">
+                    <div id="shorts-carousel-stage" class="mc-shorts-stage" aria-label="Pameran Video MathCoco"></div>
 
-                        <!-- Prev / Dots / Next Controls -->
-                        <div class="shorts-carousel-controls">
-                            <button type="button" class="shorts-arrow-btn" onclick="stepShortsCarousel(-1)" aria-label="Video sebelumnya">
-                                ‹
+                    <div class="mc-shorts-bar">
+                        <div class="mc-shorts-arrows">
+                            <button type="button" class="mc-circle-btn" onclick="stepShortsCarousel(-1)" aria-label="Video sebelumnya">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="15 18 9 12 15 6"/>
+                                </svg>
                             </button>
-                            <div id="shorts-carousel-dots" class="shorts-dots" role="tablist" aria-label="Pilih video"></div>
-                            <button type="button" class="shorts-arrow-btn" onclick="stepShortsCarousel(1)" aria-label="Video seterusnya">
-                                ›
+                            <button type="button" class="mc-circle-btn" onclick="stepShortsCarousel(1)" aria-label="Video seterusnya">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="9 18 15 12 9 6"/>
+                                </svg>
                             </button>
                         </div>
 
-                        <!-- Active Video Label & Direct YouTube Link -->
-                        <div class="shorts-caption-bar">
-                            <span id="shorts-active-label" class="shorts-active-pill"></span>
-                            <a id="shorts-yt-external" href="#" target="_blank" rel="noopener noreferrer" class="shorts-yt-link">
-                                <i class="bi bi-youtube"></i> Tonton di YouTube
-                            </a>
+                        <div class="mc-shorts-status">
+                            <span id="shorts-counter" class="mc-shorts-counter">01 / 17</span>
+                            <span id="shorts-active-label" class="mc-shorts-label">Berapa Banyak Segi Tiga Dalam Piramid 3 Baris Ini?</span>
                         </div>
-                        <div class="text-center text-muted mt-2" style="font-size: 0.78rem; font-weight: 600;">
-                            ▶ Ketik video untuk main dengan bunyi • Ketik kad sisi untuk menukar
-                        </div>
-                        <div class="doc-series-strip">
-                            <a href="https://youtu.be/kfPqeAnz3Q4" target="_blank" rel="noopener noreferrer" class="doc-series-link">
-                                <i class="bi bi-play-circle-fill"></i> Tonton Episod Penuh 16:9: Matahari Tengah Malam lwn. Malam Kutub (2:44)
-                            </a>
-                        </div>
-                    </div>
-                </div>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- Interactive Web Taste Showcase (WASM) -->
-    <section id="web-taste-section" class="web-taste-section">
-        <div class="container">
-            <div class="web-taste-stack">
-                <!-- 1. MathCoco Play 20 Free Interactive Math Quizzes Hub -->
-                <div class="web-taste-card" data-aos="fade-up">
-                    <div class="web-taste-emblem" aria-hidden="true">
-                        <img src="demo/play/composeResources/wooagong.shared.generated.resources/drawable/icon_cray_study.webp" alt="MathCoco Play 20 Free Math Quizzes">
-                        <span class="web-taste-live-dot"></span>
-                    </div>
-                    <div class="web-taste-body">
-                        <div class="web-taste-eyebrow">
-                            v2.4 · Arked Web Percuma (Tanpa Pemasangan) · Kedudukan Global Langsung
-                        </div>
-                        <h2 class="web-taste-title">MathCoco Play · 20 Kuiz Matematik Interaktif Percuma</h2>
-                        <p class="web-taste-desc">
-                            Cuba pratonton 20 saat Mengira Nombor, Pair Pop Bentuk-10 &amp; Kiraan Urutan, Ikatan Nombor, Flash Anzan Thp.1 (5 soalan), Sifir Darab 81 kad, 4 Operasi Asas, 6 kuiz Jam &amp; Kalendar, Kiraan Bentuk Bebas, Kiub Susun 3D &amp; Tiga Pandangan terus di pelayar anda dengan pengecaman tulisan tangan dan kedudukan langsung.
-                        </p>
-                        <div class="web-taste-chips">
-                            <span class="web-taste-chip">3 Kepekaan Nombor</span>
-                            <span class="web-taste-chip">7 Aritmetik &amp; Anzan</span>
-                            <span class="web-taste-chip">6 Masa &amp; Kalendar</span>
-                            <span class="web-taste-chip">4 Geometri &amp; 3D</span>
-                            <span class="web-taste-chip">Tulisan Tangan &amp; Kedudukan Langsung</span>
-                        </div>
-                    </div>
-                    <div class="web-taste-action">
-                        <a href="demo/play/" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-web-taste-launch">
-                            <span>Main 20 Kuiz Percuma</span>
-                            <i class="bi bi-box-arrow-up-right" style="font-size: 0.9rem;"></i>
+                        <a id="shorts-yt-external" href="https://youtube.com/shorts/PcIFcej6xP4" target="_blank" rel="noopener noreferrer" class="mc-shorts-yt">
+                            <span>Tonton di YouTube</span>
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+                                <polyline points="15 3 21 3 21 9"/>
+                                <line x1="10" y1="14" x2="21" y2="3"/>
+                            </svg>
                         </a>
-                        <div class="web-taste-hint">Dibuka dalam tab baharu · Desktop &amp; Mudah Alih</div>
                     </div>
-                </div>
-
-                <!-- 2. 3D Mini Observatory 1-Min Preview -->
-                <div class="web-taste-card web-taste-card-cosmic" data-aos="fade-up" data-aos-delay="60">
-                    <div class="web-taste-emblem" aria-hidden="true">
-                        <svg width="58" height="58" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <defs>
-                                <radialGradient id="obsEarthEn" cx="35%" cy="32%" r="68%">
-                                    <stop offset="0%" stop-color="#38BDF8"/>
-                                    <stop offset="55%" stop-color="#0284C7"/>
-                                    <stop offset="100%" stop-color="#1E3A8A"/>
-                                </radialGradient>
-                            </defs>
-                            <ellipse cx="32" cy="34" rx="28" ry="11" transform="rotate(-18 32 34)" stroke="#7DD3FC" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="4 3"/>
-                            <circle cx="31" cy="33" r="18" fill="url(#obsEarthEn)"/>
-                            <path d="M23 23C27 21 31 23 30 27C29 31 24 31 22 35C20 38 17 36 17 32C17 28 19 25 23 23Z" fill="#34D399" fill-opacity="0.9"/>
-                            <path d="M35 28C39 27 44 30 43 35C42 39 37 42 34 39C32 36 32 30 35 28Z" fill="#10B981" fill-opacity="0.88"/>
-                            <circle cx="51" cy="22" r="5.2" fill="#FEF08A"/>
-                            <circle cx="52.6" cy="21.4" r="4.6" fill="#0F172A" fill-opacity="0.42"/>
-                            <circle cx="13" cy="17" r="1.6" fill="#FEF08A"/>
-                            <circle cx="50" cy="46" r="1.4" fill="#BAE6FD"/>
-                        </svg>
-                        <span class="web-taste-live-dot"></span>
-                    </div>
-                    <div class="web-taste-body">
-                        <div class="web-taste-eyebrow">
-                            🌌 Lawatan Angkasa Web 3D Percuma • Tanpa Pemasangan atau Log Masuk
-                        </div>
-                        <h2 class="web-taste-title">Balai Cerap Mini 3D · Lawatan Angkasa 1 Minit</h2>
-                        <p class="web-taste-desc">
-                            Putar Bumi &amp; Bulan 360°, cari Coco, saksikan fasa Bulan dan Sistem Suria secara masa nyata, dan lihat Satelit HD bertukar menjadi Tanah Liat Matte pada saat ke-30.
-                        </p>
-                        <div class="web-taste-chips">
-                            <span class="web-taste-chip">🌍 Bumi &amp; Bulan 360°</span>
-                            <span class="web-taste-chip">◎ Cari Coco</span>
-                            <span class="web-taste-chip">🪐 Sistem Suria 1x–3x</span>
-                            <span class="web-taste-chip">🎨 Tukar Tanah Liat 30s</span>
-                        </div>
-                    </div>
-                    <div class="web-taste-action">
-                        <a href="demo/observatory/" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-web-taste-cosmic">
-                            <span>🚀 Cuba Lawatan 1 Minit</span>
-                            <i class="bi bi-box-arrow-up-right" style="font-size: 0.9rem;"></i>
+                    <div class="mc-doc-row">
+                        <a href="https://youtu.be/kfPqeAnz3Q4" target="_blank" rel="noopener noreferrer" class="mc-doc-link">
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10"/>
+                                <polygon points="10 8 16 12 10 16 10 8"/>
+                            </svg>
+                            <span>Tonton Episod Penuh 16:9: Matahari Tengah Malam lwn. Malam Kutub (2:44)</span>
                         </a>
-                        <div class="web-taste-hint">Dibuka dalam tab baharu · Desktop &amp; Mudah Alih</div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- MathCoco Design Philosophy: 3 Answers Only an App Can Deliver -->
-    <section id="philosophy-section" class="philosophy-section">
-        <div class="container text-center">
-            <div data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">
-                    💡 Falsafah Reka Bentuk MathCoco
-                </span>
-                <h2 class="fw-bold display-6 mb-3" style="color: #1E1B4B;">
-                    Apakah yang Mampu Dilakukan Aplikasi yang <span style="color: var(--brand-purple);">Kertas Sahaja Tidak Pernah Mampu?</span>
-                </h2>
-                <p class="philosophy-quote-lead">
-                    Semasa membina MathCoco, kami sentiasa bertanya apa yang membuatkan masa, aritmetik, geometri dan kepekaan nombor benar-benar mudah difahami—lalu menyatukan <strong>tiga jawapan</strong> ini dalam MathCoco 2.4.
-                </p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="50">
-                    <div class="philosophy-card">
-                        <div class="philosophy-num">01</div>
-                        <h4>Kebebasan menghidupkan konsep minda yang tidak kelihatan dengan jelas</h4>
-                        <p>Saksikan pergerakan jasad samawi 3D langsung yang disegerakkan dengan jam & kalendar serta 16 model visual CPA menukarkan nombor abstrak menjadi intuisi yang terang.</p>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="120">
-                    <div class="philosophy-card">
-                        <div class="philosophy-num">02</div>
-                        <h4>Bahan bantu hidup yang bertindak balas serta-merta apabila disentuh</h4>
-                        <p>Pusingkan jarum jam, orbitkan Bumi mengelilingi Matahari dan tulis kumpul semula, pinjam & bahagi panjang terus di skrin dengan semakan luar talian segera.</p>
-                    </div>
-                </div>
-                <div class="col-md-4" data-aos="fade-up" data-aos-delay="190">
-                    <div class="philosophy-card">
-                        <div class="philosophy-num">03</div>
-                        <h4>Enjin tanpa henti yang menjana soalan langkah demi langkah baharu</h4>
-                        <p>Daripada kuiz jam, masa & kalendar hingga 35 tahap aritmetik, Main Automatik harian 5 minit serta lembaran kerja PDF CPA boleh cetak dan skema jawapan tanpa had.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+        <!-- 2. Dark Atmospheric Glass Web Taste Showcase (Multi-Plane Parallax) -->
+        <section id="web-taste-section" class="mc-cosmos-section" aria-labelledby="web-taste-heading">
+            <div class="mc-cosmos-bg-layer" aria-hidden="true"></div>
+            <div class="mc-cosmos-mid-layer" aria-hidden="true"></div>
+            <div class="mc-cosmos-scrim" aria-hidden="true"></div>
 
-<!-- Unlimited Printable PDF Worksheet Bank -->
-    <section id="pdf-bank-section" class="pdf-showcase-section">
-        <div class="container">
-            <div class="text-center mb-4" data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">
-                    🖨️ Keseimbangan Skrin & Kertas • Bank Lembaran Kerja PDF Boleh Cetak Tanpa Had
-                </span>
-                <h2 class="fw-bold display-6 mb-3" style="color: #1E1B4B; line-height: 1.3;">
-                    Ragu-ragu dengan pembelajaran skrin semata-mata untuk anak kecil?<br>
-                    <span style="color: var(--brand-purple);">Cetak lembaran kerja tersuai & skema pen merah tanpa had di rumah!</span>
-                </h2>
-                <p class="text-muted mx-auto mb-4" style="max-width: 740px; line-height: 1.75; font-size: 1.02rem;">
-                    Fahami konsep secara interaktif di skrin, kemudian bina tumpuan tenang dengan pensel dan kertas.<br class="d-none d-md-inline">
-                    Cetak tanpa had <strong>lembaran kerja visual CPA & skema jawapan pen merah</strong> yang segar—bagi aritmetik nombor bulat mahupun kuiz jam, masa & kalendar!
-                </p>
-
-                <!-- 4 Key Customization Highlights -->
-                <div class="row g-3 justify-content-center mx-auto mb-4 text-start" style="max-width: 980px;">
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">📐</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">A4 hingga A0 • Orientasi</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">Susun atur potret atau landskap</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">🔢</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">Kawalan Bilangan Soalan</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">Laras bilangan soalan setiap halaman</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">💡</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">Bimbingan Visual Berperingkat</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">Kotak kumpul semula & anggaran</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-sm-6 col-lg-3">
-                        <div class="pdf-spec-pill">
-                            <div class="pdf-spec-icon">🖍️</div>
-                            <div>
-                                <div class="fw-bold text-dark" style="font-size: 0.92rem;">Skema Jawapan Pen Merah</div>
-                                <div class="text-muted" style="font-size: 0.78rem;">Langkah bentuk lazim lengkap</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Live PDF Worksheet Showroom (pdfs/en/manifest.json — 14 Quizzes · 105 Levels · 257 US Letter Sheets) -->
-            <div class="pdf-library-card" data-aos="zoom-in">
-                <div class="pdf-spec-meta-bar">
-                    <span class="pdf-spec-chip">📐 Potret US Letter · 10 Soalan</span>
-                    <span class="pdf-spec-chip">🖍️ Lembaran Kerja + Skema Pen Merah (2 Halaman)</span>
-                    <span class="pdf-spec-chip">📚 Semua 14 Kuiz · 105 Tahap · <strong id="pdf-total-count">257</strong> Helaian</span>
-                    <a href="worksheets/" class="pdf-spec-chip text-decoration-none fw-bold" style="color: var(--brand-purple);">Panduan Topik Boleh Cetak (Tahun 1–6 Sekolah Rendah) &rarr;</a>
+            <div class="mc-container mc-cosmos-content">
+                <div class="mc-section-head" data-reveal>
+                    <h2 id="web-taste-heading" class="mc-section-title">Cuba terus dalam pelayar anda</h2>
+                    <p class="mc-section-desc">Terokai 20 kuiz matematik interaktif dan Balai Cerap Mini 3D MathCoco 2.4 tanpa pemasangan atau pendaftaran.</p>
                 </div>
 
-                <!-- 1. 14 Quiz Tabs (5 Arithmetic & Anzan + 6 Time & Calendar + 3 Geometry) -->
-                <div class="pdf-subject-tabs" id="pdf-subject-tabs">
-                    <div class="pdf-tab-row">
-                        <span class="pdf-tab-group-label">Aritmetik · Anzan</span>
-                        <button type="button" class="pdf-subject-btn active" data-subj="add" onclick="selectPdfSubject('add', this)">
-                            ➕ Penambahan <span class="count-pill" id="count-add">30</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="sub" onclick="selectPdfSubject('sub', this)">
-                            ➖ Penolakan <span class="count-pill" id="count-sub">33</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="mul" onclick="selectPdfSubject('mul', this)">
-                            ✖️ Pendaraban <span class="count-pill" id="count-mul">29</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="div" onclick="selectPdfSubject('div', this)">
-                            ➗ Pembahagian <span class="count-pill" id="count-div">23</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="flash-anzan" onclick="selectPdfSubject('flash-anzan', this)">
-                            🧮 Flash Anzan <span class="count-pill" id="count-flash-anzan">25</span>
-                        </button>
-                    </div>
-                    <div class="pdf-tab-row">
-                        <span class="pdf-tab-group-label">Jam · Masa · Kalendar</span>
-                        <button type="button" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" onclick="selectPdfSubject('clock', this)">
-                            ⏰ Membaca Jam <span class="count-pill" id="count-clock">14</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="duration" onclick="selectPdfSubject('duration', this)">
-                            ⏱️ Tempoh Masa <span class="count-pill" id="count-duration">22</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="timeop" onclick="selectPdfSubject('timeop', this)">
-                            🕒 Operasi Masa <span class="count-pill" id="count-timeop">21</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="cal-period" onclick="selectPdfSubject('cal-period', this)">
-                            📆 Kiraan Tempoh <span class="count-pill" id="count-cal-period">12</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="cal-datecalc" onclick="selectPdfSubject('cal-datecalc', this)">
-                            📅 Operasi Tarikh <span class="count-pill" id="count-cal-datecalc">10</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="cal-datefind" onclick="selectPdfSubject('cal-datefind', this)">
-                            🔍 Cari Tarikh <span class="count-pill" id="count-cal-datefind">4</span>
-                        </button>
-                    </div>
-                    <div class="pdf-tab-row">
-                        <span class="pdf-tab-group-label">Geometri · Ruang 3D</span>
-                        <button type="button" class="pdf-subject-btn" data-subj="cubes" onclick="selectPdfSubject('cubes', this)">
-                            🧊 Kiub Susun <span class="count-pill" id="count-cubes">10</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="triview" onclick="selectPdfSubject('triview', this)">
-                            📐 Kiub Tiga Pandangan <span class="count-pill" id="count-triview">12</span>
-                        </button>
-                        <button type="button" class="pdf-subject-btn" data-subj="shapecount" onclick="selectPdfSubject('shapecount', this)">
-                            🔺 Kiraan Bentuk <span class="count-pill" id="count-shapecount">12</span>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- 2. Level & Option Selector Toolbar -->
-                <div class="pdf-selector-toolbar">
-                    <div class="pdf-select-group">
-                        <label for="pdf-stage-select" class="small fw-bold text-secondary mb-0">Tahap</label>
-                        <select id="pdf-stage-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfStageChange()">
-                        </select>
-
-                        <label for="pdf-num-select" class="small fw-bold text-secondary mb-0 ms-1">Gaya &amp; Pilihan</label>
-                        <select id="pdf-num-select" class="form-select form-select-sm pdf-select-box" style="width: auto;" onchange="onPdfNumberChange()">
-                        </select>
-                    </div>
-
-                    <div class="d-flex align-items-center gap-2">
-                        <button type="button" id="pdf-prev-btn" class="pdf-nav-btn" onclick="stepPdfItem(-1)" title="Previous Worksheet">
-                            <i class="bi bi-chevron-left"></i> Sblm
-                        </button>
-                        <button type="button" id="pdf-random-btn" class="pdf-nav-btn" onclick="pickRandomPdfItem()" title="Pick Random Sample">
-                            🎲 Rawak
-                        </button>
-                        <button type="button" id="pdf-next-btn" class="pdf-nav-btn" onclick="stepPdfItem(1)" title="Next Worksheet">
-                            Strs <i class="bi bi-chevron-right"></i>
-                        </button>
-                    </div>
-                </div>
-
-                <!-- 3. Dual Page Live PDF Stage (Page 1: Worksheet / Page 2: Red-Pen Solution Key) -->
-                <div class="pdf-paper-stage">
-                    <div class="row g-3 justify-content-center" id="pdf-pages-row">
-                        <!-- Page 1: Student Worksheet -->
-                        <div class="col-md-6" id="pdf-col-page1">
-                            <div class="pdf-sheet-box">
-                                <div class="d-flex justify-content-between align-items-center mb-2 px-1">
-                                    <span class="badge bg-dark rounded-pill px-3 py-1">📄 Halaman 1 : Lembaran Kerja Murid</span>
-                                    <span class="text-muted small fw-bold font-monospace" id="current-pdf-title">Addition · Lv.1 · Concrete · Mixed Scenes</span>
+                <div class="mc-glass-grid">
+                    <article class="mc-glass-card" data-reveal>
+                        <div>
+                            <div class="mc-glass-top">
+                                <div class="mc-glass-emblem" aria-hidden="true">
+                                    <img src="demo/play/composeResources/wooagong.shared.generated.resources/drawable/icon_cray_study.webp" alt="" width="44" height="44" loading="lazy">
                                 </div>
-                                <div class="pdf-canvas-wrap" onclick="openCurrentPdfInNewTab()" title="Klik untuk buka PDF penuh dalam tab baharu">
+                                <div>
+                                    <h3 class="mc-glass-title">MathCoco Play · 20 Kuiz Matematik Interaktif Percuma</h3>
+                                    <p class="mc-glass-meta">v2.4 · Arked Web Percuma (Tanpa Pemasangan) · Kedudukan Global Langsung</p>
+                                </div>
+                            </div>
+
+                            <p class="mc-glass-desc">Cuba pratonton 20 saat Mengira Nombor, Pair Pop Bentuk-10 &amp; Kiraan Urutan, Ikatan Nombor, Flash Anzan Thp.1 (5 soalan), Sifir Darab 81 kad, 4 Operasi Asas, 6 kuiz Jam &amp; Kalendar, Kiraan Bentuk Bebas, Kiub Susun 3D &amp; Tiga Pandangan terus di pelayar anda dengan pengecaman tulisan tangan dan kedudukan langsung.</p>
+                            <p class="mc-glass-spec">3 Kepekaan Nombor · 7 Aritmetik &amp; Anzan · 6 Masa &amp; Kalendar · 4 Geometri &amp; 3D · Tulisan Tangan &amp; Kedudukan Langsung</p>
+                        </div>
+
+                        <div class="mc-glass-footer">
+                            <a href="demo/play/" target="_blank" rel="noopener noreferrer" class="mc-glass-cta">
+                                <span>Main 20 Kuiz Percuma</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7 17L17 7"/>
+                                    <polyline points="7 7 17 7 17 17"/>
+                                </svg>
+                            </a>
+                            <span class="mc-glass-hint">Dibuka dalam tab baharu · Desktop &amp; Mudah Alih</span>
+                        </div>
+                    </article>
+
+                    <article class="mc-glass-card" data-reveal>
+                        <div>
+                            <div class="mc-glass-top">
+                                <div class="mc-glass-emblem" aria-hidden="true">
+                                    <svg width="40" height="40" viewBox="0 0 64 64" fill="none">
+                                        <ellipse cx="32" cy="34" rx="26" ry="10" transform="rotate(-18 32 34)" stroke="#ADC9EB" stroke-opacity="0.72" stroke-width="2" stroke-dasharray="4 3"/>
+                                        <circle cx="31" cy="33" r="16" fill="#38BDF8" fill-opacity="0.22" stroke="#DAE2FD" stroke-width="2"/>
+                                        <path d="M22 25c4-2 8 0 7 4s-5 4-7 7c-2 2-4 0-4-3 0-4 1-6 4-8Z" fill="#34D399" fill-opacity="0.88"/>
+                                        <path d="M35 28c4-1 8 2 7 7s-5 6-8 4c-2-2-2-9 1-11Z" fill="#34D399" fill-opacity="0.74"/>
+                                        <circle cx="51" cy="21" r="4.5" fill="#F8FAFC"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="mc-glass-title">Balai Cerap Mini 3D · Lawatan Angkasa 1 Minit</h3>
+                                    <p class="mc-glass-meta">Lawatan Angkasa Web 3D Percuma • Tanpa Pemasangan atau Log Masuk</p>
+                                </div>
+                            </div>
+
+                            <p class="mc-glass-desc">Putar Bumi &amp; Bulan 360°, cari Coco, saksikan fasa Bulan dan Sistem Suria secara masa nyata, dan lihat Satelit HD bertukar menjadi Tanah Liat Matte pada saat ke-30.</p>
+                            <p class="mc-glass-spec">Bumi &amp; Bulan 360° · ◎ Cari Coco · Sistem Suria 1x–3x · Tukar Tanah Liat 30s</p>
+                        </div>
+
+                        <div class="mc-glass-footer">
+                            <a href="demo/observatory/" target="_blank" rel="noopener noreferrer" class="mc-glass-cta">
+                                <span>Cuba Lawatan 1 Minit</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M7 17L17 7"/>
+                                    <polyline points="7 7 17 7 17 17"/>
+                                </svg>
+                            </a>
+                            <span class="mc-glass-hint">Dibuka dalam tab baharu · Desktop &amp; Mudah Alih</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Design Philosophy (Asymmetric 2-Column Editorial Split) -->
+        <section id="philosophy-section" class="mc-section" aria-labelledby="philosophy-heading">
+            <div class="mc-container">
+                <div class="mc-split-editorial">
+                    <div class="mc-sticky-lead" data-reveal>
+                        <h2 id="philosophy-heading" class="mc-section-title">Apakah yang Mampu Dilakukan Aplikasi yang Kertas Sahaja Tidak Pernah Mampu?</h2>
+                        <p class="mc-section-desc">Semasa membina MathCoco, kami sentiasa bertanya apa yang membuatkan masa, aritmetik, geometri dan kepekaan nombor benar-benar mudah difahami, lalu menyatukan tiga jawapan ini dalam MathCoco 2.4.</p>
+                    </div>
+
+                    <div class="mc-editorial-list">
+                        <article class="mc-editorial-row" data-reveal>
+                            <h3>Kebebasan menghidupkan konsep minda yang tidak kelihatan dengan jelas</h3>
+                            <p>Saksikan pergerakan jasad samawi 3D langsung yang disegerakkan dengan jam & kalendar serta 16 model visual CPA menukarkan nombor abstrak menjadi intuisi yang terang.</p>
+                        </article>
+
+                        <article class="mc-editorial-row" data-reveal>
+                            <h3>Bahan bantu hidup yang bertindak balas serta-merta apabila disentuh</h3>
+                            <p>Pusingkan jarum jam, orbitkan Bumi mengelilingi Matahari dan tulis kumpul semula, pinjam & bahagi panjang terus di skrin dengan semakan luar talian segera.</p>
+                        </article>
+
+                        <article class="mc-editorial-row" data-reveal>
+                            <h3>Enjin tanpa henti yang menjana soalan langkah demi langkah baharu</h3>
+                            <p>Daripada kuiz jam, masa & kalendar hingga 35 tahap aritmetik, Main Automatik harian 5 minit serta lembaran kerja PDF CPA boleh cetak dan skema jawapan tanpa had.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Printable PDF Worksheet Bank (Lazy pdf.js + Real 2-Page Preview) -->
+        <section id="pdf-bank-section" class="mc-section mc-section-subtle mc-deferred-section" aria-labelledby="pdf-bank-heading">
+            <div class="mc-container">
+                <div class="mc-section-head mc-section-head-center" data-reveal>
+                    <h2 id="pdf-bank-heading" class="mc-section-title">Ragu-ragu dengan pembelajaran skrin semata-mata untuk anak kecil? Cetak lembaran kerja tersuai & skema pen merah tanpa had di rumah!</h2>
+                    <p class="mc-section-desc">Fahami konsep secara interaktif di skrin, kemudian bina tumpuan tenang dengan pensel dan kertas. Cetak tanpa had lembaran kerja visual CPA & skema jawapan pen merah yang segar, bagi aritmetik nombor bulat mahupun kuiz jam, masa & kalendar!</p>
+                </div>
+
+                <div class="mc-pdf-features" data-reveal>
+                    <div class="mc-pdf-feature">
+                        <h3>A4 hingga A0 • Orientasi</h3>
+                        <p>Susun atur potret atau landskap</p>
+                    </div>
+                    <div class="mc-pdf-feature">
+                        <h3>Kawalan Bilangan Soalan</h3>
+                        <p>Laras bilangan soalan setiap halaman</p>
+                    </div>
+                    <div class="mc-pdf-feature">
+                        <h3>Bimbingan Visual Berperingkat</h3>
+                        <p>Kotak kumpul semula & anggaran</p>
+                    </div>
+                    <div class="mc-pdf-feature">
+                        <h3>Skema Jawapan Pen Merah</h3>
+                        <p>Langkah bentuk lazim lengkap</p>
+                    </div>
+                </div>
+
+                <div class="mc-pdf-desk" data-reveal>
+                    <div class="mc-pdf-summary-row">
+                        <p class="mc-pdf-summary">Potret US Letter · 10 Soalan · Lembaran Kerja + Skema Pen Merah (2 Halaman) · Semua 14 Kuiz · 105 Tahap · <strong id="pdf-total-count">257</strong> Helaian</p>
+                        <a href="worksheets/" class="mc-pdf-guide-link">
+                            <span>Panduan Topik Boleh Cetak (Tahun 1–6 Sekolah Rendah)</span>
+                            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <line x1="5" y1="12" x2="19" y2="12"/>
+                                <polyline points="12 5 19 12 12 19"/>
+                            </svg>
+                        </a>
+                    </div>
+
+                    <div class="mc-pdf-tabs" id="pdf-subject-tabs" role="tablist" aria-label="Bank PDF">
+                        <div class="mc-pdf-tab-row">
+                            <span class="mc-pdf-group-label">
+                                <span class="mc-domain-dot mc-domain-dot-arithmetic" aria-hidden="true"></span>
+                                <span>Aritmetik · Anzan</span>
+                            </span>
+                            <div class="mc-segmented-strip">
+                                <button type="button" role="tab" class="pdf-subject-btn active" data-subj="add" aria-selected="true" onclick="selectPdfSubject('add', this)">
+                                    Penambahan <span class="count-pill" id="count-add">30</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="sub" aria-selected="false" onclick="selectPdfSubject('sub', this)">
+                                    Penolakan <span class="count-pill" id="count-sub">33</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="mul" aria-selected="false" onclick="selectPdfSubject('mul', this)">
+                                    Pendaraban <span class="count-pill" id="count-mul">29</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="div" aria-selected="false" onclick="selectPdfSubject('div', this)">
+                                    Pembahagian <span class="count-pill" id="count-div">23</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="flash-anzan" aria-selected="false" onclick="selectPdfSubject('flash-anzan', this)">
+                                    Flash Anzan <span class="count-pill" id="count-flash-anzan">25</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="mc-pdf-tab-row">
+                            <span class="mc-pdf-group-label">
+                                <span class="mc-domain-dot mc-domain-dot-time" aria-hidden="true"></span>
+                                <span>Jam · Masa · Kalendar</span>
+                            </span>
+                            <div class="mc-segmented-strip">
+                                <button type="button" role="tab" class="pdf-subject-btn" id="tab-btn-clock" data-subj="clock" aria-selected="false" onclick="selectPdfSubject('clock', this)">
+                                    Membaca Jam <span class="count-pill" id="count-clock">14</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="duration" aria-selected="false" onclick="selectPdfSubject('duration', this)">
+                                    Tempoh Masa <span class="count-pill" id="count-duration">22</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="timeop" aria-selected="false" onclick="selectPdfSubject('timeop', this)">
+                                    Operasi Masa <span class="count-pill" id="count-timeop">21</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cal-period" aria-selected="false" onclick="selectPdfSubject('cal-period', this)">
+                                    Kiraan Tempoh <span class="count-pill" id="count-cal-period">12</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cal-datecalc" aria-selected="false" onclick="selectPdfSubject('cal-datecalc', this)">
+                                    Operasi Tarikh <span class="count-pill" id="count-cal-datecalc">10</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cal-datefind" aria-selected="false" onclick="selectPdfSubject('cal-datefind', this)">
+                                    Cari Tarikh <span class="count-pill" id="count-cal-datefind">4</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="mc-pdf-tab-row">
+                            <span class="mc-pdf-group-label">
+                                <span class="mc-domain-dot mc-domain-dot-geometry" aria-hidden="true"></span>
+                                <span>Geometri · Ruang 3D</span>
+                            </span>
+                            <div class="mc-segmented-strip">
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="cubes" aria-selected="false" onclick="selectPdfSubject('cubes', this)">
+                                    Kiub Susun <span class="count-pill" id="count-cubes">10</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="triview" aria-selected="false" onclick="selectPdfSubject('triview', this)">
+                                    Kiub Tiga Pandangan <span class="count-pill" id="count-triview">12</span>
+                                </button>
+                                <button type="button" role="tab" class="pdf-subject-btn" data-subj="shapecount" aria-selected="false" onclick="selectPdfSubject('shapecount', this)">
+                                    Kiraan Bentuk <span class="count-pill" id="count-shapecount">12</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mc-pdf-toolbar">
+                        <div class="mc-pdf-selects">
+                            <div class="mc-select-field">
+                                <label for="pdf-stage-select">Tahap</label>
+                                <select id="pdf-stage-select" class="mc-select" onchange="onPdfStageChange()"></select>
+                            </div>
+                            <div class="mc-select-field">
+                                <label for="pdf-num-select">Gaya &amp; Pilihan</label>
+                                <select id="pdf-num-select" class="mc-select" onchange="onPdfNumberChange()"></select>
+                            </div>
+                        </div>
+
+                        <div class="mc-pdf-nav-group">
+                            <button type="button" id="pdf-prev-btn" class="pdf-nav-btn" onclick="stepPdfItem(-1)">
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="15 18 9 12 15 6"/>
+                                </svg>
+                                <span>Sblm</span>
+                            </button>
+                            <button type="button" id="pdf-random-btn" class="pdf-nav-btn" onclick="pickRandomPdfItem()">
+                                <span>Rawak</span>
+                            </button>
+                            <button type="button" id="pdf-next-btn" class="pdf-nav-btn" onclick="stepPdfItem(1)">
+                                <span>Strs</span>
+                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="9 18 15 12 9 6"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="mc-pdf-stage">
+                        <div class="mc-pdf-pages">
+                            <div class="mc-pdf-col" id="pdf-col-page1">
+                                <div class="mc-sheet-header">
+                                    <span class="mc-sheet-label">Halaman 1 : Lembaran Kerja Murid</span>
+                                    <span class="mc-sheet-title" id="current-pdf-title">Addition · Lv.1 · Concrete · Mixed Scenes</span>
+                                </div>
+                                <button type="button" class="mc-canvas-trigger is-loading" data-loading-label="Memuatkan pratonton PDF..." onclick="openCurrentPdfInNewTab()" aria-label="Buka PDF lembaran soalan halaman 1 dalam tab baharu">
                                     <canvas id="pdfCanvasPage1"></canvas>
-                                </div>
+                                </button>
                             </div>
-                        </div>
 
-                        <!-- Page 2: Red-Pen Solution Key -->
-                        <div class="col-md-6" id="pdf-col-page2">
-                            <div class="pdf-sheet-box">
-                                <div class="d-flex justify-content-between align-items-center mb-2 px-1">
-                                    <span class="badge bg-danger rounded-pill px-3 py-1">🖍️ Halaman 2 : Skema Jawapan Pen Merah</span>
-                                    <span class="text-danger small fw-bold">Langkah Kerja Lengkap Disertakan</span>
+                            <div class="mc-pdf-col" id="pdf-col-page2">
+                                <div class="mc-sheet-header">
+                                    <span class="mc-sheet-label mc-sheet-label-answer">Halaman 2 : Skema Jawapan Pen Merah</span>
+                                    <span class="mc-sheet-title">Langkah Kerja Lengkap Disertakan</span>
                                 </div>
-                                <div class="pdf-canvas-wrap" onclick="openCurrentPdfInNewTab()" title="Klik untuk buka PDF penuh dalam tab baharu">
+                                <button type="button" class="mc-canvas-trigger is-loading" data-loading-label="Memuatkan pratonton PDF..." onclick="openCurrentPdfInNewTab()" aria-label="Buka PDF jawapan halaman 2 dalam tab baharu">
                                     <canvas id="pdfCanvasPage2"></canvas>
-                                </div>
+                                </button>
                             </div>
                         </div>
+
+                        <div id="pdf-status-msg" class="mc-pdf-status" hidden></div>
                     </div>
 
-                    <!-- Status / Loading Message -->
-                    <div id="pdf-status-msg" class="text-center text-muted small py-2 d-none"></div>
+                    <div class="mc-pdf-footer">
+                        <p class="mc-pdf-tip">Klik mana-mana halaman contoh di atas atau gunakan butang di sebelah kanan untuk mencetak terus, tiada pendaftaran diperlukan!</p>
+                        <div class="mc-pdf-actions">
+                            <a id="pdf-open-btn" href="pdfs/en/add/add_lv01__c-mix_letter_p10.pdf" target="_blank" rel="noopener noreferrer" class="mc-btn-ink">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="6 9 6 2 18 2 18 9"/>
+                                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                                    <rect x="6" y="14" width="12" height="8"/>
+                                </svg>
+                                <span>Buka PDF Penuh • Cetak</span>
+                            </a>
+                            <a id="pdf-download-btn" href="pdfs/en/add/add_lv01__c-mix_letter_p10.pdf" download="add_lv01__c-mix_letter_p10.pdf" class="mc-text-action">
+                                <span>Simpan PDF</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curriculum (v2.4 Spotlight + 2-Column Domain Grid) -->
+        <section id="curriculum-section" class="mc-section mc-deferred-section" aria-labelledby="curriculum-heading">
+            <div class="mc-container">
+                <div class="mc-section-head" data-reveal>
+                    <h2 id="curriculum-heading" class="mc-section-title">Dunia Pembelajaran Teras Dalam MathCoco 2.4</h2>
+                    <p class="mc-section-desc">Kepekaan Nombor, Aritmetik &amp; Flash Anzan, Geometri 3D &amp; Fraktal, Penerbangan Bebas Balai Cerap 4K dan 14 bank lembaran kerja PDF dalam satu aplikasi.</p>
                 </div>
 
-                <!-- 4. Bottom Print & Download Action Bar -->
-                <div class="d-flex flex-wrap gap-2 justify-content-between align-items-center mt-3 px-2">
-                    <span class="text-muted small">
-                        💡 Klik mana-mana halaman contoh di atas atau gunakan butang di sebelah kanan untuk mencetak terus—tiada pendaftaran diperlukan!
-                    </span>
-                    <div class="d-flex flex-wrap gap-2">
-                        <a id="pdf-open-btn" href="pdfs/en/add/add_lv01__c-mix_letter_p10.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-clay btn-learn-minute btn-sm px-4 py-2">
-                            <i class="bi bi-printer-fill"></i> Buka PDF Penuh • Cetak
+                <div class="mc-spotlight" data-reveal>
+                    <div>
+                        <h3>Bahagian Kepekaan Nombor, 20 Pratonton Sebelum Melanggan &amp; Kawalan Kunci PIN</h3>
+                        <p>Kami memperkenalkan dunia Kepekaan Nombor khusus (Mengira Nombor, Ikatan Nombor, Kiraan Urutan &amp; Pair Pop Bentuk-10) dan meluaskan pratonton percuma kepada 20 pratonton Tahap 1 sebenar berserta demo CPA, PDF dan Balai Cerap 4K sebelum melanggan. Tekan lama mana-mana bilik belajar atau tahap untuk menguncinya dengan PIN dan menyembunyikan item terkunci dengan satu togol penapis, pandu Penerbangan Bebas Balai Cerap 4K yang dipertingkat dan buka kunci haiwan peliharaan ke-4 Rama-rama Emas.</p>
+                    </div>
+                    <ul class="mc-spotlight-list">
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>4 Unit Kepekaan Nombor</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>20 Pratonton Percuma Sebelum Melanggan</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Kunci PIN Tekan Lama &amp; Penapis Sembunyi</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Penerbangan Bebas Balai Cerap 4K &amp; Optik Malam</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Kiraan Bentuk Bebas &amp; 25 Fraktal</span>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>4 Haiwan 8-Bit &amp; 2048 4-Buah</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mc-curriculum-grid">
+                    <article class="mc-domain-row" data-domain="time" data-reveal>
+                        <span class="mc-domain-meta">Kembara Masa (9 Unit)</span>
+                        <h3>Jam, Tempoh Masa &amp; Kalendar</h3>
+                        <p>Panduan jam 5 langkah &amp; kuiz bacaan 7 tahap, animasi dwijam 12/24J dengan 18 tahap tempoh/operasi masa, ditambah kalendar disegerakkan dan 15 tahap kuiz tarikh &amp; tempoh.</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="time" data-reveal>
+                        <span class="mc-domain-meta">Balai Cerap 4K &amp; Penerbangan Bebas</span>
+                        <h3>Balai Cerap 3D, Makmal Udara &amp; Penerbangan Arah Bebas</h3>
+                        <p>Terokai planet, Pluto, orbit kutub &amp; Makmal Udara Bumi (0–250% atmosfera), kemudi arah dan altitud bebas dalam Mod Penerbangan 3D bersama glob mini langsung, optik malam, awan, aurora, peta satelit pilihan &amp; BGM ambien.</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="arithmetic" data-reveal>
+                        <span class="mc-domain-meta">Aritmetik &amp; Anzan (8 Unit)</span>
+                        <h3>Ikatan Nombor, 35 Tahap Aritmetik &amp; Flash Anzan</h3>
+                        <p>Ikatan Nombor laso visual, Penambahan (9), Penolakan (10), Pendaraban (9), Pembahagian (7), Larian Pantas Sifir 81 kad, 16 alat CPA, Sempoa Flash Anzan 13 tahap (pad besar 2x) dan Dojo Aritmetik Mancis 7 tahap dengan tulisan tangan luar talian.</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="geometry" data-reveal>
+                        <span class="mc-domain-meta">Geometri &amp; Fraktal (9 Unit)</span>
+                        <h3>Tangram, Kiub 3D, Kiraan Bentuk Bebas &amp; Fraktal</h3>
+                        <p>Dojo Tangram (7), teroka &amp; kira Kiub Susun 3D (5), deduksi Tiga Pandangan (6), Kiraan Bentuk kupas lapisan 3D (6), Kiraan Bentuk Bebas tidak simetri, Dojo Geometri Mancis (7) dan Galeri Fraktal 25 pameran.</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="number" data-reveal>
+                        <span class="mc-domain-meta">14 Bank PDF &amp; Pemarkahan QR</span>
+                        <h3>Lembaran Kerja PDF Tanpa Had, Mod Kuiz &amp; Imbas QR</h3>
+                        <p>Cetak lembaran kerja visual CPA segar dan skema jawapan pen merah merentasi semua 14 jenis kuiz (105 tahap). Jawab Kuiz Lembaran Kerja tanpa had masa dalam aplikasi atau imbas kod QR kertas bercetak pada peranti untuk merekod markah &amp; raih ganjaran.</p>
+                    </article>
+
+                    <article class="mc-domain-row" data-domain="number" data-reveal>
+                        <span class="mc-domain-meta">Kepekaan Nombor · 4 Haiwan · Kunci PIN</span>
+                        <h3>Kepekaan Nombor, 4 Haiwan, Penapis Kunci PIN &amp; Kedudukan</h3>
+                        <p>3 makmal kiraan &amp; arked Kepekaan Nombor, 4 haiwan peliharaan 8-bit (Jam, Dadu, Penyu Prisma &amp; Rama-rama Emas), 2048 4-buah, kunci PIN tekan lama &amp; penapis sembunyi bagi bilik belajar dan tahap, Misi Keluarga serta kedudukan global pilihan disahkan ibu bapa.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Safety Promises & 1:1 Support (Asymmetric Split) -->
+        <section id="safety-section" class="mc-section mc-section-subtle mc-deferred-section" aria-labelledby="safety-heading">
+            <div class="mc-container">
+                <div class="mc-section-head" data-reveal>
+                    <h2 id="safety-heading" class="mc-section-title">3 Janji Kami Untuk Pembelajaran Selamat &amp; Tanpa Gangguan</h2>
+                </div>
+
+                <div class="mc-safety-split">
+                    <div class="mc-safety-list">
+                        <article class="mc-safety-item" data-reveal>
+                            <h3>100% Tanpa Iklan</h3>
+                            <p>Tiada sepanduk mengganggu, tetingkap timbul, iklan video ganjaran atau SDK penjejakan tingkah laku pihak ketiga.</p>
+                        </article>
+
+                        <article class="mc-safety-item" data-reveal>
+                            <h3>Utamakan Peranti · Kedudukan Pilihan</h3>
+                            <p>Tiada akaun diperlukan, pelajaran, tulisan tangan, imbasan QR &amp; rakaman keluarga berjalan pada peranti. Kedudukan dalam talian DIMATIKAN secara lalai, memerlukan pengesahan ibu bapa, menggunakan nama samaran tanpa nama dan boleh dipadam bila-bila masa.</p>
+                        </article>
+
+                        <article class="mc-safety-item" data-reveal>
+                            <h3>Sekatan Ibu Bapa &amp; PIN Profil Dewasa</h3>
+                            <p>Sekatan Ibu Bapa berasaskan soalan darab dan PIN Profil Dewasa melindungi Tetapan, langganan, Misi Keluarga dan pautan luar.</p>
+                        </article>
+                    </div>
+
+                    <aside class="mc-support-panel" data-reveal aria-label="Pertanyaan 1:1 & Sokongan Pembangun">
+                        <h3>Pertanyaan 1:1 & Sokongan Pembangun</h3>
+                        <p>Ada soalan tentang ciri MathCoco, langganan atau maklum balas? Hubungi terus dan pembangun akan membantu anda dengan segera.</p>
+                        <a href="mailto:chrono.lab.sole@gmail.com" class="mc-btn-support-primary">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                                <polyline points="3 7 12 13 21 7"/>
+                            </svg>
+                            <span>E-mel Sokongan Pembangun</span>
                         </a>
-                        <a id="pdf-download-btn" href="pdfs/en/add/add_lv01__c-mix_letter_p10.pdf" download="add_lv01__c-mix_letter_p10.pdf" class="btn btn-clay btn-googleplay btn-sm px-3 py-2" style="min-height: 40px;">
-                            <i class="bi bi-download"></i> Simpan PDF
-                        </a>
-                    </div>
+                        <a href="mailto:chrono.lab.sole@gmail.com" class="mc-support-email">chrono.lab.sole@gmail.com</a>
+                    </aside>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <!-- Core Learning Modules in MathCoco 2.4 -->
-    <section class="py-5">
-        <div class="container py-4">
-            <div class="text-center mb-5" data-aos="fade-up">
-                <span class="badge hero-badge px-3 py-2 rounded-pill mb-2">Kurikulum Penuh MathCoco 2.4 · 4 Dunia · 30 Unit</span>
-                <h2 class="fw-bold display-6 mb-2" style="color: #1E1B4B;">Dunia Pembelajaran Teras Dalam MathCoco 2.4</h2>
-                <p class="text-muted mb-0">Kepekaan Nombor, Aritmetik &amp; Flash Anzan, Geometri 3D &amp; Fraktal, Penerbangan Bebas Balai Cerap 4K dan 14 bank lembaran kerja PDF dalam satu aplikasi.</p>
-            </div>
-
-            <!-- v2.4 NEW Spotlight -->
-            <div class="v21-spotlight-card" data-aos="fade-up">
-                <span class="v21-spotlight-badge">BAHARU v2.4 · Kepekaan Nombor · 20 Pratonton Dalam Aplikasi · Penapis Kunci PIN · 4 Haiwan Peliharaan</span>
-                <h3 class="fw-bold mb-2" style="color: #1E1B4B;">Bahagian Kepekaan Nombor, 20 Pratonton Sebelum Melanggan &amp; Kawalan Kunci PIN</h3>
-                <p class="text-muted mb-0" style="line-height: 1.7;">
-                    Kami memperkenalkan dunia <strong>Kepekaan Nombor</strong> khusus (Mengira Nombor, Ikatan Nombor, Kiraan Urutan &amp; Pair Pop Bentuk-10) dan meluaskan pratonton percuma kepada <strong>20 pratonton Tahap 1 sebenar</strong> berserta demo CPA, PDF dan Balai Cerap 4K sebelum melanggan. Tekan lama mana-mana bilik belajar atau tahap untuk <strong>menguncinya dengan PIN dan menyembunyikan item terkunci dengan satu togol penapis</strong>, pandu <strong>Penerbangan Bebas Balai Cerap 4K</strong> yang dipertingkat dan buka kunci haiwan peliharaan ke-4 <strong>Rama-rama Emas</strong>.
-                </p>
-                <div class="v21-pill-list">
-                    <span class="v21-pill">4 Unit Kepekaan Nombor</span>
-                    <span class="v21-pill">20 Pratonton Percuma Sebelum Melanggan</span>
-                    <span class="v21-pill">Kunci PIN Tekan Lama &amp; Penapis Sembunyi</span>
-                    <span class="v21-pill">Penerbangan Bebas Balai Cerap 4K &amp; Optik Malam</span>
-                    <span class="v21-pill">Kiraan Bentuk Bebas &amp; 25 Fraktal</span>
-                    <span class="v21-pill">4 Haiwan 8-Bit &amp; 2048 4-Buah</span>
+    <footer class="mc-footer">
+        <div class="mc-container mc-footer-inner">
+            <div>
+                <p class="mc-footer-brand">ChronoLab</p>
+                <div class="mc-footer-legal">
+                    <span>© 2026 ChronoLab. All rights reserved.</span>
+                    <a href="terms-mathcoco.html?lang=en">Terma Penggunaan (EULA)</a>
+                    <a href="privacy-mathcoco.html?lang=en">Dasar Privasi</a>
                 </div>
             </div>
 
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="50">
-                    <div class="feature-box">
-                        <span class="playground-tag">Dunia 01 • Kembara Masa (9 Unit)</span>
-                        <div class="fs-1 mb-2">⏰</div>
-                        <h4 class="fw-bold mb-2">Jam, Tempoh Masa &amp; Kalendar</h4>
-                        <p class="text-muted small mb-0">Panduan jam 5 langkah &amp; kuiz bacaan 7 tahap, animasi dwijam 12/24J dengan 18 tahap tempoh/operasi masa, ditambah kalendar disegerakkan dan 15 tahap kuiz tarikh &amp; tempoh.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
-                    <div class="feature-box">
-                        <span class="playground-tag">Dunia 02 • Balai Cerap 4K &amp; Penerbangan Bebas</span>
-                        <div class="fs-1 mb-2">🌌</div>
-                        <h4 class="fw-bold mb-2">Balai Cerap 3D, Makmal Udara &amp; Penerbangan Arah Bebas</h4>
-                        <p class="text-muted small mb-0">Terokai planet, Pluto, orbit kutub &amp; Makmal Udara Bumi (0–250% atmosfera), kemudi arah dan altitud bebas dalam Mod Penerbangan 3D bersama glob mini langsung, optik malam, awan, aurora, peta satelit pilihan &amp; BGM ambien.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="150">
-                    <div class="feature-box">
-                        <span class="playground-tag">Dunia 03 • Aritmetik &amp; Anzan (8 Unit)</span>
-                        <div class="fs-1 mb-2">✍️</div>
-                        <h4 class="fw-bold mb-2">Ikatan Nombor, 35 Tahap Aritmetik &amp; Flash Anzan</h4>
-                        <p class="text-muted small mb-0">Ikatan Nombor laso visual, Penambahan (9), Penolakan (10), Pendaraban (9), Pembahagian (7), Larian Pantas Sifir 81 kad, 16 alat CPA, Sempoa Flash Anzan 13 tahap (pad besar 2x) dan Dojo Aritmetik Mancis 7 tahap dengan tulisan tangan luar talian.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
-                    <div class="feature-box">
-                        <span class="playground-tag">Dunia 04 • Geometri &amp; Fraktal (9 Unit)</span>
-                        <div class="fs-1 mb-2">🧊</div>
-                        <h4 class="fw-bold mb-2">Tangram, Kiub 3D, Kiraan Bentuk Bebas &amp; Fraktal</h4>
-                        <p class="text-muted small mb-0">Dojo Tangram (7), teroka &amp; kira Kiub Susun 3D (5), deduksi Tiga Pandangan (6), Kiraan Bentuk kupas lapisan 3D (6), Kiraan Bentuk Bebas tidak simetri, Dojo Geometri Mancis (7) dan Galeri Fraktal 25 pameran.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="250">
-                    <div class="feature-box">
-                        <span class="playground-tag">Dunia 05 • 14 Bank PDF &amp; Pemarkahan QR</span>
-                        <div class="fs-1 mb-2">🖨️</div>
-                        <h4 class="fw-bold mb-2">Lembaran Kerja PDF Tanpa Had, Mod Kuiz &amp; Imbas QR</h4>
-                        <p class="text-muted small mb-0">Cetak lembaran kerja visual CPA segar dan skema jawapan pen merah merentasi semua 14 jenis kuiz (105 tahap). Jawab Kuiz Lembaran Kerja tanpa had masa dalam aplikasi atau imbas kod QR kertas bercetak pada peranti untuk merekod markah &amp; raih ganjaran.</p>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
-                    <div class="feature-box">
-                        <span class="playground-tag">Dunia 06 • Kepekaan Nombor · 4 Haiwan · Kunci PIN</span>
-                        <div class="fs-1 mb-2">🦋</div>
-                        <h4 class="fw-bold mb-2">Kepekaan Nombor, 4 Haiwan, Penapis Kunci PIN &amp; Kedudukan</h4>
-                        <p class="text-muted small mb-0">3 makmal kiraan &amp; arked Kepekaan Nombor, 4 haiwan peliharaan 8-bit (Jam, Dadu, Penyu Prisma &amp; Rama-rama Emas), 2048 4-buah, kunci PIN tekan lama &amp; penapis sembunyi bagi bilik belajar dan tahap, Misi Keluarga serta kedudukan global pilihan disahkan ibu bapa.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 3 Promises for Safe, Distraction-Free Learning -->
-    <section class="py-5 bg-white border-top border-bottom">
-        <div class="container text-center">
-            <h2 class="fw-bold mb-4">3 Janji Kami Untuk Pembelajaran Selamat &amp; Tanpa Gangguan</h2>
-            <div class="row g-4 justify-content-center">
-                <div class="col-md-4">
-                    <div class="p-4 rounded-4 bg-light h-100">
-                        <div class="fs-1 mb-2">🚫</div>
-                        <h5 class="fw-bold mb-2">100% Tanpa Iklan</h5>
-                        <p class="text-muted small mb-0">Tiada sepanduk mengganggu, tetingkap timbul, iklan video ganjaran atau SDK penjejakan tingkah laku pihak ketiga.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4 rounded-4 bg-light h-100">
-                        <div class="fs-1 mb-2">🔒</div>
-                        <h5 class="fw-bold mb-2">Utamakan Peranti · Kedudukan Pilihan</h5>
-                        <p class="text-muted small mb-0">Tiada akaun diperlukan—pelajaran, tulisan tangan, imbasan QR &amp; rakaman keluarga berjalan pada peranti. Kedudukan dalam talian DIMATIKAN secara lalai, memerlukan pengesahan ibu bapa, menggunakan nama samaran tanpa nama dan boleh dipadam bila-bila masa.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="p-4 rounded-4 bg-light h-100">
-                        <div class="fs-1 mb-2">🛡️</div>
-                        <h5 class="fw-bold mb-2">Sekatan Ibu Bapa &amp; PIN Profil Dewasa</h5>
-                        <p class="text-muted small mb-0">Sekatan Ibu Bapa berasaskan soalan darab dan PIN Profil Dewasa melindungi Tetapan, langganan, Misi Keluarga dan pautan luar.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 1:1 Customer Support -->
-    <section class="py-5" style="background-color: #FAF5FF;">
-        <div class="container text-center">
-            <div class="p-4 p-lg-5 rounded-4 bg-white border shadow-sm mx-auto" style="max-width: 680px;">
-                <div class="fs-1 mb-2">💬</div>
-                <h3 class="fw-bold mb-2 text-dark">Pertanyaan 1:1 & Sokongan Pembangun</h3>
-                <p class="text-muted mb-4 small">
-                    Ada soalan tentang ciri MathCoco, langganan atau maklum balas? Hubungi terus dan pembangun akan membantu anda dengan segera.
-                </p>
-                <a href="mailto:chrono.lab.sole@gmail.com" class="btn btn-clay btn-support-email btn-lg px-4">
-                    <i class="bi bi-envelope-fill me-2 fs-5"></i> E-mel Sokongan Pembangun →
+            <div class="mc-footer-social">
+                <a href="https://www.youtube.com/channel/UCIPJg0HK4JKuNKo4rS9xPjg" target="_blank" rel="noopener noreferrer" class="mc-icon-link" aria-label="MathCoco Official YouTube">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>
+                    </svg>
+                </a>
+                <a href="mailto:chrono.lab.sole@gmail.com" class="mc-icon-link" aria-label="Email ChronoLab">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="5" width="18" height="14" rx="2"/>
+                        <polyline points="3 7 12 13 21 7"/>
+                    </svg>
                 </a>
             </div>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="bg-white py-5 border-top">
-        <div class="container text-center">
-            <h5 class="fw-bold mb-3">ChronoLab</h5>
-            <div class="d-flex justify-content-center gap-3 mb-4">
-                <a href="https://www.youtube.com/channel/UCIPJg0HK4JKuNKo4rS9xPjg" target="_blank" rel="noopener noreferrer" class="text-secondary fs-4" aria-label="MathCoco Official YouTube"><i class="bi bi-youtube"></i></a>
-                <a href="mailto:chrono.lab.sole@gmail.com" class="text-secondary fs-4" aria-label="Email ChronoLab"><i class="bi bi-envelope"></i></a>
-            </div>
-            <p class="text-muted small mb-0">
-                © 2026 ChronoLab. All rights reserved.<br>
-                <a href="terms-mathcoco.html?lang=en" class="text-decoration-none text-muted">Terma Penggunaan (EULA)</a> | 
-                <a href="privacy-mathcoco.html?lang=en" class="text-decoration-none text-muted">Dasar Privasi</a>
-            </p>
-        </div>
     </footer>
-
-    <!-- JS Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
     <script>
         window.MATHCOCO_CONFIG = {
@@ -724,107 +722,99 @@
             pdfManifestUrl: 'pdfs/en/manifest.json',
             stageLabel: (st) => `Lv.${st}`,
             emptyStageText: 'Tiada tahap tersedia',
-            pdfErrorHtml: (url, folder, fn) => `📂 Could not find <code>${url}</code>. Please check <strong>${fn}</strong> inside <code>${folder}/</code>.`,
+            pdfErrorHtml: (url, folder, fn) => `Could not find <code>${url}</code>. Please check <strong>${fn}</strong> inside <code>${folder}/</code>.`,
             switchVideoAria: (label) => `Switch to ${label}`,
+            playVideoAria: (label) => `Mainkan ${label}`,
             longformVideoId: null,
             shortsList: [
                 {
-                    label: '🔺 Berapa Banyak Segi Tiga Dalam Piramid 3 Baris Ini?',
+                    label: 'Berapa Banyak Segi Tiga Dalam Piramid 3 Baris Ini?',
                     title: 'How many triangles are hidden in this 3-row pyramid? | MathCoco',
                     url: 'https://youtube.com/shorts/PcIFcej6xP4'
                 },
                 {
-                    label: '🧊 Hanya 3 Pelan Rata! Berapa Banyak Blok 3D?',
+                    label: 'Hanya 3 Pelan Rata! Berapa Banyak Blok 3D?',
                     title: 'Only 3 Flat Blueprints! How Many 3D Blocks? | MathCoco',
                     url: 'https://youtube.com/shorts/EsoZyPpNemE'
                 },
                 {
-                    label: '🌗 Di Planet Ini, Waktu Siang Berlarutan 42 Tahun',
+                    label: 'Di Planet Ini, Waktu Siang Berlarutan 42 Tahun',
                     title: 'On This Planet, Daytime Lasts 42 Years | MathCoco 3D Observatory',
                     url: 'https://youtube.com/shorts/_KxqLPPJgi8'
                 },
                 {
-                    label: '🔥 Di Planet Ini, Sehari Lebih Panjang Daripada Setahun',
+                    label: 'Di Planet Ini, Sehari Lebih Panjang Daripada Setahun',
                     title: 'On This Planet, One Day Is Longer Than a Year | MathCoco',
                     url: 'https://youtube.com/shorts/0zB4ukUyOeU'
                 },
                 {
-                    label: '💍 Beginilah Rupa Langit Dari Awan Zuhal',
+                    label: 'Beginilah Rupa Langit Dari Awan Zuhal',
                     title: 'What the Sky Looks Like From Saturns Clouds | MathCoco',
                     url: 'https://youtube.com/shorts/yPhFAhcDWTc'
                 },
                 {
-                    label: '🌕 Dari Bulan, Bumi TIDAK PERNAH Terbenam',
+                    label: 'Dari Bulan, Bumi TIDAK PERNAH Terbenam',
                     title: 'From the Moon, Earth NEVER Sets | MathCoco 3D Observatory',
                     url: 'https://youtube.com/shorts/bRP6bktIJ1Y'
                 },
                 {
-                    label: '📆 Tahun 2100 BUKAN Tahun Lompat (Ini Sebabnya)',
+                    label: 'Tahun 2100 BUKAN Tahun Lompat (Ini Sebabnya)',
                     title: '2100 Is NOT a Leap Year (Heres Why) | MathCoco',
                     url: 'https://youtube.com/shorts/H_35WDaLAFs'
                 },
                 {
-                    label: '🏺 Cara Mesir Merungkai 365 Hari (Tanpa Teleskop)',
+                    label: 'Cara Mesir Merungkai 365 Hari (Tanpa Teleskop)',
                     title: 'How Egypt Cracked 365 Days (No Telescopes) | MathCoco',
                     url: 'https://youtube.com/shorts/7CxpKmW_sro'
                 },
                 {
-                    label: '🌍 Tunggu—Setahun BUKAN 365 Hari?',
-                    title: 'Wait—a year is NOT 365 days? Look closely at Earths orbit | MathCoco',
+                    label: 'Tunggu - Setahun BUKAN 365 Hari?',
+                    title: 'Wait - a year is NOT 365 days? Look closely at Earths orbit | MathCoco',
                     url: 'https://youtube.com/shorts/j17xs9rkmJw'
                 },
                 {
-                    label: '⚖️ Berat Sama di Kutub Utara & Khatulistiwa?',
+                    label: 'Berat Sama di Kutub Utara & Khatulistiwa?',
                     title: 'Do You Weigh the SAME at the North Pole & Equator? 5-Second Physics Quiz | MathCoco',
                     url: 'https://youtube.com/shorts/cCPJKvTZnPo'
                 },
                 {
-                    label: '🧭 Matahari Tengah Malam lwn. Malam Kutub: Mana Lebih Lama?',
+                    label: 'Matahari Tengah Malam lwn. Malam Kutub: Mana Lebih Lama?',
                     title: 'Midnight Sun vs Polar Night: Which Lasts Longer? | MathCoco 3D Observatory',
                     url: 'https://youtube.com/shorts/dtO6Gw0oTjs'
                 },
                 {
-                    label: '☀️ Berapa Hari Lagi Matahari Terbenam di Kutub Utara?',
+                    label: 'Berapa Hari Lagi Matahari Terbenam di Kutub Utara?',
                     title: 'How many days until the Sun sets at the North Pole? | MathCoco',
                     url: 'https://youtube.com/shorts/h_KOOQNQkMc'
                 },
                 {
-                    label: '✖️ Matematik Pagi: Pendaraban 8 Tahap',
+                    label: 'Matematik Pagi: Pendaraban 8 Tahap',
                     title: 'Morning Math: 8-Level Multiplication (Times Tables to 3-Digit) | MathCoco',
                     url: 'https://youtube.com/shorts/cHKi1Z4Z1Ow'
                 },
                 {
-                    label: '➕ Matematik Harian: Penambahan Tahap 2',
+                    label: 'Matematik Harian: Penambahan Tahap 2',
                     title: 'Daily Math: Addition Level 2 - Single-Digit Addition | MathCoco',
                     url: 'https://youtube.com/shorts/mH-HKkZfKuM'
                 },
                 {
-                    label: '➕ Matematik Harian: Penambahan Tahap 1',
+                    label: 'Matematik Harian: Penambahan Tahap 1',
                     title: 'Daily Math: Addition Level 1 - Single-Digit Addition | MathCoco',
                     url: 'https://youtube.com/shorts/GzCOXFkDuQQ'
                 },
                 {
-                    label: '⚡ Larian Pantas Sifir Darab Visual',
+                    label: 'Larian Pantas Sifir Darab Visual',
                     title: 'Not Fluent in Multiplication Yet? Visual Flash Cards to Speedrun! | MathCoco',
                     url: 'https://youtube.com/shorts/KsA-ytVW1TA'
                 },
                 {
-                    label: '🌙 Mengapa Bentuk Bulan Berubah? Balai Cerap 3D',
+                    label: 'Mengapa Bentuk Bulan Berubah? Balai Cerap 3D',
                     title: 'Why Does the Moon Change Shape? We Built a 3D Observatory in MathCoco',
                     url: 'https://youtube.com/shorts/fU5f1l5DAaw'
                 }
-            ],
-            clock: {
-                am: 'AM',
-                pm: 'PM',
-                mode24: '24H',
-                btnTo24: '24H View',
-                btnTo12: '12H View',
-                formatTime: (padH, padM) => `${padH}:${padM}`,
-                dialFont: 'Inter, sans-serif'
-            }
+            ]
         };
     </script>
-    <script src="assets/mathcoco.js?v=20261222"></script>
+    <script src="assets/mathcoco-v3.js?v=20270102-v3" defer></script>
 </body>
 </html>
